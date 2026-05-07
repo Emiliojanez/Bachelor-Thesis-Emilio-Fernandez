@@ -1,0 +1,21 @@
+species	common_name	clade	family	reliance_initial	reliance_source	ncbi_taxid	assembly_accession	annotation_available	n50_mb	busco_pct	notes
+Thamnophis_elegans	Western terrestrial garter snake	Squamata-Serpentes	Colubridae	high		35034			TRUE
+Python_bivittatus	Burmese python	Squamata-Serpentes	Pythonidae	high		176946			TRUE			V2R reference
+Crotalus_atrox	Western diamondback rattlesnake	Squamata-Serpentes	Viperidae	high		8730			TBD
+Naja_naja	Indian cobra	Squamata-Serpentes	Elapidae	high		35670			TRUE
+Pantherophis_guttatus	Corn snake	Squamata-Serpentes	Colubridae	high		94885			TBD
+Varanus_komodoensis	Komodo dragon	Squamata-Anguimorpha	Varanidae	high		61221			TRUE
+Salvator_merianae	Black-and-white tegu	Squamata-Lacertoidea	Teiidae	high		96440			TBD
+Heloderma_suspectum	Gila monster	Squamata-Anguimorpha	Helodermatidae	high		8554			TBD
+Gekko_japonicus	Schlegel's gecko	Squamata-Gekkota	Gekkonidae	mid		146911			TRUE
+Eublepharis_macularius	Leopard gecko	Squamata-Gekkota	Eublepharidae	mid		481883			TBD
+Podarcis_muralis	Common wall lizard	Squamata-Lacertoidea	Lacertidae	mid		64176			TRUE
+Pogona_vitticeps	Bearded dragon	Squamata-Iguania	Agamidae	mid		103695			TRUE
+Anolis_carolinensis	Green anole	Squamata-Iguania	Dactyloidae	low_mid		28377			TRUE			Reference squamate
+Furcifer_pardalis	Panther chameleon	Squamata-Iguania	Chamaeleonidae	low		34762			TBD			Visual specialist
+Sphenodon_punctatus	Tuatara	Rhynchocephalia	Sphenodontidae	mid		8508			TRUE			Unique outgroup
+Chrysemys_picta	Painted turtle	Testudines	Emydidae	low		8479			TRUE			Reduced VNO
+Pelodiscus_sinensis	Chinese softshell turtle	Testudines	Trionychidae	low		13735			TRUE
+Gopherus_evgoodei	Goode's thornscrub tortoise	Testudines	Testudinidae	low		29657			TBD
+Alligator_mississippiensis	American alligator	Crocodylia	Alligatoridae	low		8496			TRUE			VNO-loss; negative control
+Crocodylus_porosus	Saltwater crocodile	Crocodylia	Crocodylidae	low		8502			TRUE			VNO-loss; negative control

@@ -1,0 +1,5 @@
+samples: data/metadata/species.tsv
+
+raw_dir:      data/raw
+external_dir: data/external
+results_dir:  results

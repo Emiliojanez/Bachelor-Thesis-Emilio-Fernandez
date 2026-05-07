@@ -1,0 +1,36 @@
+name: vno-reptiles
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - snakemake-minimal>=8
+  - mamba
+  - git
+  - jupyterlab
+  - pandas
+  - numpy
+  - scipy
+  - biopython
+  - ete3
+  - dendropy
+  - matplotlib
+  - seaborn
+  - r-base>=4.3
+  - r-tidyverse
+  - r-ape
+  - r-phytools
+  - r-caper
+  - r-phylolm
+  - r-ggtree
+  # Core bioinformatics — install per-rule envs for heavyweight tools
+  # (kept here so the project bootstraps with something usable)
+  - hmmer>=3.4
+  - blast>=2.15
+  - mafft
+  - iqtree>=2.3
+  - paml
+  - hyphy
+  - orthofinder
+  - busco
