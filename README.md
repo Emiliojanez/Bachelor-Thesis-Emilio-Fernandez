@@ -1,3 +1,5 @@
+!Asked claude to make a first README based on the topic's description, will be updated and tailored to the actual work when possible (basically ignore for now although it contains the premise)
+
 # Comparative Genomics of the Reptilian Vomeronasal Organ
 
 Bachelor's thesis project. Comparative analysis of the genetic repertoire driving chemosensory ecology across reptiles, focused on the vomeronasal organ (VNO) and its core gene families.
