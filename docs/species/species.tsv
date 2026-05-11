@@ -1,0 +1,23 @@
+species	common_name	clade	family	phylogenetic_role	reliance_initial	reliance_source	ncbi_taxid	assembly_accession	annotation_available	n50_mb	busco_pct	notes
+Rhinotyphlops_lalandei	Delalande's blind snake	Squamata-Serpentes-Scolecophidia	Typhlopidae	near-basal snake; Afrotyphlopinae	high		196185			TBD			Fossorial, near-eyeless, ant/termite specialist. Diploid sexual (cleaner for genomics than triploid I. braminus). VERIFY assembly quality on NCBI.
+Python_bivittatus	Burmese python	Squamata-Serpentes-Henophidia	Pythonidae	basal henophidian; snake reference	high		176946			TRUE			V2R prior-work reference
+Naja_naja	Indian cobra	Squamata-Serpentes-Caenophidia-Colubroidea	Elapidae	caenophidian	high		35670			TRUE
+Crotalus_adamanteus	Eastern diamondback rattlesnake	Squamata-Serpentes-Caenophidia	Viperidae	pit-viper; tests sensory redundancy hypothesis	high		8729			TBD			Replaces C. atrox (no public assembly); functional role preserved
+Thamnophis_elegans	Western terrestrial garter snake	Squamata-Serpentes-Caenophidia-Colubroidea	Colubridae	chemosensation research model	high		35034			TRUE
+Varanus_komodoensis	Komodo dragon	Squamata-Anguimorpha	Varanidae	anguimorph active forager	high		61221			TRUE
+Salvator_merianae	Black-and-white tegu	Squamata-Lacertoidea	Teiidae	independent active-forager lineage (vs Varanus)	high		96440			TBD
+Heloderma_suspectum	Gila monster	Squamata-Anguimorpha	Helodermatidae	ambusher with strong chemo; dissociates foraging mode from reliance	high		8554			TBD
+Gekko_japonicus	Schlegel's gecko	Squamata-Gekkota	Gekkonidae	Gekkota anchor	mid		146911			TRUE
+Eublepharis_macularius	Leopard gecko	Squamata-Gekkota	Eublepharidae	independent Gekkota lineage	mid		481883			TBD
+Podarcis_muralis	Common wall lizard	Squamata-Lacertoidea	Lacertidae	Lacertidae anchor	mid		64176			TRUE
+Pogona_vitticeps	Bearded dragon	Squamata-Iguania-Acrodonta	Agamidae	Iguania mid-reliance	mid		103695			TRUE
+Anolis_carolinensis	Green anole	Squamata-Iguania-Pleurodonta	Dactyloidae	annotation reference for HMM seeds	low_mid		28377			TRUE			Best-annotated squamate
+Furcifer_pardalis	Panther chameleon	Squamata-Iguania-Acrodonta	Chamaeleonidae	chameleon visual-specialist anchor	low		34762			TBD			
+Sphenodon_punctatus	Tuatara	Rhynchocephalia	Sphenodontidae	sister to all squamates; polarizes Lepidosauria	mid		8508			TRUE
+Chrysemys_picta	Painted turtle	Testudines-Cryptodira	Emydidae	aquatic emydid	low		8479			TRUE			Reduced VNO
+Pelodiscus_sinensis	Chinese softshell turtle	Testudines-Cryptodira	Trionychidae	deep cryptodire	low		13735			TRUE			Reduced VNO
+Gopherus_evgoodei	Goode's thornscrub tortoise	Testudines-Cryptodira	Testudinidae	terrestrial tortoise	low		29657			TBD
+Alligator_mississippiensis	American alligator	Crocodylia	Alligatoridae	VNO-loss negative control	low		8496			TRUE			Expected TRPC2 pseudogenization
+Crocodylus_porosus	Saltwater crocodile	Crocodylia	Crocodylidae	independent crocodilian; confirms ancestral VNO loss	low		8502			TRUE
+Gallus_gallus	Chicken	Aves	Phasianidae	VNO-loss outgroup (Archosauria); textbook TRPC2 pseudogenization	none		9031			TRUE			Sister to Crocodylia; tests whether archosaur VNO/TRPC2 loss is shared
+Rhineura_floridana	Florida worm lizard	Squamata-Lacertoidea-Amphisbaenia	Rhineuridae	stretch: convergent fossorial chemo outside snakes	high		36344			TBD			Stretch species

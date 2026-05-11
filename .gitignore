@@ -76,3 +76,6 @@ Thumbs.db
 results/raw/
 *.tar.gz
 *.zip
+
+# Paper pdfs
+papers/

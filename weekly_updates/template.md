@@ -1,42 +1,19 @@
 # Weekly update — YYYY-Www (e.g., 2026-W19)
 
-**Period:** YYYY-MM-DD → YYYY-MM-DD
-**Hours worked:** ~XX
-**Supervisor meeting:** YYYY-MM-DD
+**Period:** 04-05 → 11-05
 
-## What I planned this week
+## TODO/Done this week
 
-- (from last week's "next week")
-
-## What I actually did
-
-- Concrete, dated bullets. Link to commits where possible.
+- In depth understanding of the existing literature and the topic
+- Preliminary list of organisms to cover the ecological diversity in reptilia
+- System of scoring the trait based on literature (start with it at least)
 
 ## Results / artifacts
 
-- New tables, figures, or scripts produced. Link by relative path.
-
-## What I learned
-
-- Methodological insights, surprising findings, things that were harder than expected.
-
-## What's blocking me
-
-- Be specific. "I'm stuck on X because Y" — not "things are slow."
-- If unblocked by the supervisor, say what you need from them.
+- List of organisms to be confirmed
+- 4 metric system 'docs/trait_scoring.md'
 
 ## Decisions made (link to `docs/decisions_log.md`)
 
-- 
+- Organism tweaks based on available genomic data, still not a final list but all of them have at least a decent assembly for now. 
 
-## Next week
-
-- 1–3 concrete deliverables. Each should be checkable yes/no by next Friday.
-
-## Questions for supervisor
-
-- 
-
----
-
-**Honest self-assessment (1 sentence):** Am I on pace? If not, what's the corrective action?

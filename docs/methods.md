@@ -1,3 +1,5 @@
+! Claude generated markdown based on a vague first description of the project (will be updated as soon as there is something tangible)
+
 # Methods (planned)
 
 Living document. Update as decisions are made; log them in `decisions_log.md`.

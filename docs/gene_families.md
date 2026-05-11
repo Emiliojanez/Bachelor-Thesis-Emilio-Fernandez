@@ -46,15 +46,3 @@ If your hypotheses are well-formed, you should be able to fill this table *befor
 | Crocodilians | None | None | None | Pseudogenized expected |
 
 The "?"s are where your thesis adds value. If you can clearly state which "?" cells you're aiming to fill, that's a thesis abstract.
-
-## Key references to read in week 1 (verify each one yourself)
-
-A starter list — you should have ~10–15 references on the desk. Don't just trust this list; check Google Scholar.
-
-- Brykczynska et al., on snake V2R expansions
-- Vandewege et al., on squamate chemoreceptor evolution
-- Yohe & Brand 2018 (vertebrate chemoreceptor reviews)
-- Liberles & Buck 2006 / Riviere et al. 2009 on FPRs in VNO
-- Grus & Zhang on TRPC2 evolution in mammals (transfer logic to reptiles)
-- A review of reptilian VNO morphology (Halpern & Martínez-Marcos 2003 is foundational)
-- Tonini et al. 2016 / Singhal et al. 2021 for the squamate phylogenetic backbone
