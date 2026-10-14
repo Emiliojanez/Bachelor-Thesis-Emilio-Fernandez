@@ -1,23 +1,16 @@
-species	common_name	clade	family	phylogenetic_role	reliance_initial	reliance_source	ncbi_taxid	assembly_accession	annotation_available	n50_mb	busco_pct	notes
-Rhinotyphlops_lalandei	Delalande's blind snake	Squamata-Serpentes-Scolecophidia	Typhlopidae	near-basal snake; Afrotyphlopinae	high		196185			TBD			Fossorial, near-eyeless, ant/termite specialist. Diploid sexual (cleaner for genomics than triploid I. braminus). VERIFY assembly quality on NCBI.
-Python_bivittatus	Burmese python	Squamata-Serpentes-Henophidia	Pythonidae	basal henophidian; snake reference	high		176946			TRUE			V2R prior-work reference
-Naja_naja	Indian cobra	Squamata-Serpentes-Caenophidia-Colubroidea	Elapidae	caenophidian	high		35670			TRUE
-Crotalus_adamanteus	Eastern diamondback rattlesnake	Squamata-Serpentes-Caenophidia	Viperidae	pit-viper; tests sensory redundancy hypothesis	high		8729			TBD			Replaces C. atrox (no public assembly); functional role preserved
-Thamnophis_elegans	Western terrestrial garter snake	Squamata-Serpentes-Caenophidia-Colubroidea	Colubridae	chemosensation research model	high		35034			TRUE
-Varanus_komodoensis	Komodo dragon	Squamata-Anguimorpha	Varanidae	anguimorph active forager	high		61221			TRUE
-Salvator_merianae	Black-and-white tegu	Squamata-Lacertoidea	Teiidae	independent active-forager lineage (vs Varanus)	high		96440			TBD
-Heloderma_suspectum	Gila monster	Squamata-Anguimorpha	Helodermatidae	ambusher with strong chemo; dissociates foraging mode from reliance	high		8554			TBD
-Gekko_japonicus	Schlegel's gecko	Squamata-Gekkota	Gekkonidae	Gekkota anchor	mid		146911			TRUE
-Eublepharis_macularius	Leopard gecko	Squamata-Gekkota	Eublepharidae	independent Gekkota lineage	mid		481883			TBD
-Podarcis_muralis	Common wall lizard	Squamata-Lacertoidea	Lacertidae	Lacertidae anchor	mid		64176			TRUE
-Pogona_vitticeps	Bearded dragon	Squamata-Iguania-Acrodonta	Agamidae	Iguania mid-reliance	mid		103695			TRUE
-Anolis_carolinensis	Green anole	Squamata-Iguania-Pleurodonta	Dactyloidae	annotation reference for HMM seeds	low_mid		28377			TRUE			Best-annotated squamate
-Furcifer_pardalis	Panther chameleon	Squamata-Iguania-Acrodonta	Chamaeleonidae	chameleon visual-specialist anchor	low		34762			TBD			
-Sphenodon_punctatus	Tuatara	Rhynchocephalia	Sphenodontidae	sister to all squamates; polarizes Lepidosauria	mid		8508			TRUE
-Chrysemys_picta	Painted turtle	Testudines-Cryptodira	Emydidae	aquatic emydid	low		8479			TRUE			Reduced VNO
-Pelodiscus_sinensis	Chinese softshell turtle	Testudines-Cryptodira	Trionychidae	deep cryptodire	low		13735			TRUE			Reduced VNO
-Gopherus_evgoodei	Goode's thornscrub tortoise	Testudines-Cryptodira	Testudinidae	terrestrial tortoise	low		29657			TBD
-Alligator_mississippiensis	American alligator	Crocodylia	Alligatoridae	VNO-loss negative control	low		8496			TRUE			Expected TRPC2 pseudogenization
-Crocodylus_porosus	Saltwater crocodile	Crocodylia	Crocodylidae	independent crocodilian; confirms ancestral VNO loss	low		8502			TRUE
-Gallus_gallus	Chicken	Aves	Phasianidae	VNO-loss outgroup (Archosauria); textbook TRPC2 pseudogenization	none		9031			TRUE			Sister to Crocodylia; tests whether archosaur VNO/TRPC2 loss is shared
-Rhineura_floridana	Florida worm lizard	Squamata-Lacertoidea-Amphisbaenia	Rhineuridae	stretch: convergent fossorial chemo outside snakes	high		36344			TBD			Stretch species
+species	common_name	family	clade	ecology_note	assembly_accession	assembly_name	assembly_level	n_sequences	genome_size_gb	scaffold_n50_mb	annotation_method	status	notes
+Eublepharis_macularius	leopard gecko	Eublepharidae	Gekkota	nocturnal ground forager	GCF_028583425.1	MPM_Emac_v1.0	chromosome	76	2.24	145.6	pipeline	final	
+Correlophus_ciliatus	crested gecko	Diplodactylidae	Gekkota	arboreal sit-and-wait	GCA_040207535.2	USC_Ccil_1.0	chromosome	150	1.65	109.2	pipeline	pending	candidates only
+Salvator_merianae	Argentine black-and-white tegu	Teiidae	Lacertoidea	active forager	GCA_003586115 (version to verify)	HLtupMer3	scaffold	4512	2.07	55.4	pipeline	excluded	V2R array shattered across small scaffolds; assembly unusable for V2R
+Podarcis_muralis	common wall lizard	Lacertidae	Lacertoidea	active forager	GCF_964188315.1	rPodMur119.hap1.1	chromosome	185	1.52	92.0	pipeline	final	haplotype 1 assembly
+Rhineura_floridana	Florida worm lizard	Rhineuridae	Lacertoidea (Amphisbaenia)	fossorial	GCF_030035675.1	rRhiFlo1.hap2	chromosome	76	2.31	188.7	pipeline	final	haplotype 2 assembly
+Anolis_carolinensis	green anole	Dactyloidae	Iguania	visual ambush	GCF_035594765.1	rAnoCar3.1.pri	chromosome	211	1.85	289.0	full-manual	final	
+Pogona_vitticeps	central bearded dragon	Agamidae	Iguania	visual, omnivore	GCF_051106095.1	PviZW2.1	chromosome	90	1.75	266.2	full-manual	in progress	
+Furcifer_pardalis	panther chameleon	Chamaeleonidae	Iguania	visual ambush	GCA_030440675.1	ASM3044067v1	chromosome	11	1.61	184.7	full-manual	final	
+Varanus_komodoensis	Komodo dragon	Varanidae	Anguimorpha	active forager	GCF_004798865.1	ASM479886v1	scaffold	1411	1.51	23.8	pipeline	pending	only processed with the early method so far
+Heloderma_suspectum	Gila monster	Helodermatidae	Anguimorpha	active forager	GCF_057233095.1	16-S_ref	chromosome	19	2.5	316.6	pipeline	pending	candidates only
+Rhinotyphlops_lalandei	Delalande's beaked blind snake	Typhlopidae	Serpentes (Scolecophidia)	blind fossorial	GCA_057127545.1	-	chromosome	125	1.71	236.8	pipeline	final	isolate rRhiLal1
+Liasis_olivaceus	olive python	Pythonidae	Serpentes (Henophidia)	nocturnal ambush	GCA_057929265.1	-	chromosome	45	1.49	203.8	pipeline	in progress	isolate rLiaOli2; subspecies L. o. olivaceus; replaces Python bivittatus from the May plan
+Crotalus_adamanteus	eastern diamondback rattlesnake	Viperidae	Serpentes (Caenophidia)	ambush, chemo-tracking	GCA_039797435.1	-	chromosome	27	1.7	208.9	pipeline	final	isolate DRR0105
+Naja_naja	Indian cobra	Elapidae	Serpentes (Caenophidia)	active forager	GCA_009733165.1	-	chromosome	1897	1.77	224.1	pipeline	final	count is a lower bound: ~30% of V2R candidates on unplaced scaffolds
+Thamnophis_elegans	western terrestrial garter snake	Colubridae (Natricinae)	Serpentes (Caenophidia)	active forager	GCF_009769535.1	rThaEle1.pri	chromosome	365	1.67	100.9	full-manual	final	
