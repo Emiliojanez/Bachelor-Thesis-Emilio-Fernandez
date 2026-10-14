@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg class="grid-svg" width="1768" height="540" viewBox="0 0 1768 540" xmlns="http://www.w3.org/2000/svg">
+<style type="text/css"><![CDATA[
+
+:root {
+    --bg-1: #f3f5fa;
+    --bg-2: #eef1f6;
+    --panel: #ffffff;
+    --panel-border: #e1e6ef;
+    --text: #1a1d26;
+    --muted: #6b7280;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: radial-gradient(1200px 600px at 15% 10%, #f9fafc 0%, #f3f5fa 45%, #eef1f6 100%);
+    font-family: "IBM Plex Sans", "DejaVu Sans", "Liberation Sans", sans-serif;
+    color: #1a1d26;
+}
+.plot-wrapper { width: 100%; overflow: auto; padding: 20px 24px 30px; }
+.grid-svg {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #e1e6ef;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12), 0 2px 8px rgba(15, 23, 42, 0.06);
+    display: block;
+}
+.grid-svg text {
+    font-family: "IBM Plex Sans", "DejaVu Sans", "Liberation Sans", sans-serif;
+    letter-spacing: 0.1px;
+}
+.grid-title {
+    font-family: "Source Serif 4", "Georgia", "Times New Roman", serif;
+    letter-spacing: 0.2px;
+}
+.grid-subtitle {
+    font-family: "IBM Plex Sans", "DejaVu Sans", "Liberation Sans", sans-serif;
+    letter-spacing: 0.1px;
+}
+.acell { transition: opacity 0.15s ease; }
+.acell:hover { opacity: 0.65; }
+.acol-lbl { font-family: inherit; letter-spacing: 0.15px; }
+@media (max-width: 1100px) {
+    .plot-wrapper { padding: 12px; }
+    .grid-svg { border-radius: 10px; }
+}
+
+]]></style>
+<rect x="0" y="0" width="1768" height="540" fill="#ffffff"/>
+<text class="grid-title" x="504.0" y="30" font-size="17" font-weight="700" fill="#1a1d26">Anchor positions - GOI: NFATC4</text>
+<text class="grid-subtitle" x="504.0" y="48" font-size="11" fill="#6b7280">21 anchor genes x 4 genomes | aligned columns + true positions per row</text>
+<rect x="496.0" y="48.0" width="1220.0" height="132.0" fill="#f5f7fb" stroke="#d8dee8" stroke-width="1" rx="8"/>
+<rect x="504.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="596.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="688.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="780.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="872.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="964.0" y="174.0" width="66.0" height="252.0" fill="#e31a1c" opacity="0.07" stroke="#8b0000" stroke-width="0.6" stroke-opacity="0.3"/>
+<rect x="1076.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="1168.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="1260.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="1352.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<rect x="1444.0" y="180.0" width="46.0" height="240.0" fill="#0f172a" opacity="0.015"/>
+<text x="527.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 527.0 172.0)">LOC116521719</text>
+<text x="573.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 573.0 172.0)">LOC116521722</text>
+<text x="619.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 619.0 172.0)">LOC116521723</text>
+<text x="665.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 665.0 172.0)">LOC116521724</text>
+<text x="711.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 711.0 172.0)">LOC116521725</text>
+<text x="757.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 757.0 172.0)">LOC116521727</text>
+<text x="803.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 803.0 172.0)">LOC116521728</text>
+<text x="849.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 849.0 172.0)">LOC116521730</text>
+<text x="895.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 895.0 172.0)">LOC116521731</text>
+<text x="941.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 941.0 172.0)">LOC116522722</text>
+<text x="997.0" y="172.0" font-size="10.5" fill="#8b0000" font-weight="700" transform="rotate(-55 997.0 172.0)">NFATC4</text>
+<text x="1053.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1053.0 172.0)">RIPK3</text>
+<text x="1099.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1099.0 172.0)">ADCY4</text>
+<text x="1145.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1145.0 172.0)">LTB4R</text>
+<text x="1191.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1191.0 172.0)">LOC116520433</text>
+<text x="1237.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1237.0 172.0)">LOC116521735</text>
+<text x="1283.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1283.0 172.0)">LOC116521736</text>
+<text x="1329.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1329.0 172.0)">LOC116520679</text>
+<text x="1375.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1375.0 172.0)">LOC116521737</text>
+<text x="1421.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1421.0 172.0)">LOC116521738</text>
+<text x="1467.0" y="172.0" font-size="10.5" fill="#42495a" font-weight="500" transform="rotate(-55 1467.0 172.0)">LOC116521740</text>
+<rect x="504.0" y="180.0" width="1204.0" height="60.0" fill="#eef2f7"/>
+<line x1="527.0" y1="196.1" x2="1467.0" y2="196.1" stroke="#c2cad6" stroke-width="1"/>
+<path d="M527.0,198.1 L527.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M593.9,198.1 L573.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M631.7,198.1 L619.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M665.0,198.1 L665.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M683.9,198.1 L711.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M714.5,198.1 L757.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M730.3,198.1 L803.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M786.1,198.1 L849.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M806.2,198.1 L895.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M825.4,198.1 L941.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M916.9,198.1 L997.0,205.0" stroke="#e31a1c" stroke-width="1.1" fill="none" opacity="0.85"/>
+<path d="M1039.6,198.1 L1053.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1132.0,198.1 L1099.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1192.7,198.1 L1145.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1217.5,198.1 L1191.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1286.9,198.1 L1237.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1307.6,198.1 L1283.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1338.6,198.1 L1329.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1355.0,198.1 L1375.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1374.5,198.1 L1421.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1467.0,198.1 L1467.0,205.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<circle cx="527.0" cy="196.1" r="2.4" fill="#4e79a7" stroke="#2e4864" stroke-width="0.6"/>
+<circle cx="593.9" cy="196.1" r="2.4" fill="#9467bd" stroke="#583d71" stroke-width="0.6"/>
+<circle cx="631.7" cy="196.1" r="2.4" fill="#59a14f" stroke="#35602f" stroke-width="0.6"/>
+<circle cx="665.0" cy="196.1" r="2.4" fill="#b07aa1" stroke="#694960" stroke-width="0.6"/>
+<circle cx="683.9" cy="196.1" r="2.4" fill="#76b7b2" stroke="#466d6a" stroke-width="0.6"/>
+<circle cx="714.5" cy="196.1" r="2.4" fill="#edc948" stroke="#8e782b" stroke-width="0.6"/>
+<circle cx="730.3" cy="196.1" r="2.4" fill="#17becf" stroke="#0d727c" stroke-width="0.6"/>
+<circle cx="786.1" cy="196.1" r="2.4" fill="#9c755f" stroke="#5d4639" stroke-width="0.6"/>
+<circle cx="806.2" cy="196.1" r="2.4" fill="#86bcb6" stroke="#50706d" stroke-width="0.6"/>
+<circle cx="825.4" cy="196.1" r="2.4" fill="#393b79" stroke="#222348" stroke-width="0.6"/>
+<circle cx="1039.6" cy="196.1" r="2.4" fill="#8cd17d" stroke="#547d4b" stroke-width="0.6"/>
+<circle cx="1132.0" cy="196.1" r="2.4" fill="#499894" stroke="#2b5b58" stroke-width="0.6"/>
+<circle cx="1192.7" cy="196.1" r="2.4" fill="#d4a6c8" stroke="#7f6378" stroke-width="0.6"/>
+<circle cx="1217.5" cy="196.1" r="2.4" fill="#a0cbe8" stroke="#60798b" stroke-width="0.6"/>
+<circle cx="1286.9" cy="196.1" r="2.4" fill="#bcbd22" stroke="#707114" stroke-width="0.6"/>
+<circle cx="1307.6" cy="196.1" r="2.4" fill="#637939" stroke="#3b4822" stroke-width="0.6"/>
+<circle cx="1338.6" cy="196.1" r="2.4" fill="#5254a3" stroke="#313261" stroke-width="0.6"/>
+<circle cx="1355.0" cy="196.1" r="2.4" fill="#b6992d" stroke="#6d5b1b" stroke-width="0.6"/>
+<circle cx="1374.5" cy="196.1" r="2.4" fill="#7b848f" stroke="#494f55" stroke-width="0.6"/>
+<circle cx="1467.0" cy="196.1" r="2.4" fill="#f1ce63" stroke="#907b3b" stroke-width="0.6"/>
+<circle cx="916.9" cy="196.1" r="3.4" fill="#e31a1c" stroke="#8b0000" stroke-width="0.9"/>
+<g class="acell"><title>LOC116521719 (home reference)</title><path d="M508.0,223.0 L521.3,214.0 L543.0,214.0 Q546.0,214.0 546.0,217.0 L546.0,229.0 Q546.0,232.0 543.0,232.0 L521.3,232.0 Z" fill="#4e79a7" stroke="#365474" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521722 (home reference)</title><path d="M554.0,223.0 L567.3,214.0 L589.0,214.0 Q592.0,214.0 592.0,217.0 L592.0,229.0 Q592.0,232.0 589.0,232.0 L567.3,232.0 Z" fill="#9467bd" stroke="#674884" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521723 (home reference)</title><path d="M600.0,223.0 L613.3,214.0 L635.0,214.0 Q638.0,214.0 638.0,217.0 L638.0,229.0 Q638.0,232.0 635.0,232.0 L613.3,232.0 Z" fill="#59a14f" stroke="#3e7037" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521724 (home reference)</title><path d="M646.0,223.0 L659.3,214.0 L681.0,214.0 Q684.0,214.0 684.0,217.0 L684.0,229.0 Q684.0,232.0 681.0,232.0 L659.3,232.0 Z" fill="#b07aa1" stroke="#7b5570" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521725 (home reference)</title><path d="M692.0,223.0 L705.3,214.0 L727.0,214.0 Q730.0,214.0 730.0,217.0 L730.0,229.0 Q730.0,232.0 727.0,232.0 L705.3,232.0 Z" fill="#76b7b2" stroke="#52807c" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521727 (home reference)</title><path d="M738.0,223.0 L751.3,214.0 L773.0,214.0 Q776.0,214.0 776.0,217.0 L776.0,229.0 Q776.0,232.0 773.0,232.0 L751.3,232.0 Z" fill="#edc948" stroke="#a58c32" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521728 (home reference)</title><path d="M784.0,223.0 L797.3,214.0 L819.0,214.0 Q822.0,214.0 822.0,217.0 L822.0,229.0 Q822.0,232.0 819.0,232.0 L797.3,232.0 Z" fill="#17becf" stroke="#108590" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521730 (home reference)</title><path d="M830.0,223.0 L843.3,214.0 L865.0,214.0 Q868.0,214.0 868.0,217.0 L868.0,229.0 Q868.0,232.0 865.0,232.0 L843.3,232.0 Z" fill="#9c755f" stroke="#6d5142" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521731 (home reference)</title><path d="M876.0,223.0 L889.3,214.0 L911.0,214.0 Q914.0,214.0 914.0,217.0 L914.0,229.0 Q914.0,232.0 911.0,232.0 L889.3,232.0 Z" fill="#86bcb6" stroke="#5d837f" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116522722 (home reference)</title><path d="M922.0,223.0 L935.3,214.0 L957.0,214.0 Q960.0,214.0 960.0,217.0 L960.0,229.0 Q960.0,232.0 957.0,232.0 L935.3,232.0 Z" fill="#393b79" stroke="#272954" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>NFATC4 (home reference)</title><path d="M971.0,214.0 L1011.6,214.0 L1026.0,223.0 L1011.6,232.0 L971.0,232.0 Q968.0,232.0 968.0,229.0 L968.0,217.0 Q968.0,214.0 971.0,214.0 Z" fill="#e31a1c" stroke="#9e1213" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>RIPK3 (home reference)</title><path d="M1037.0,214.0 L1058.7,214.0 L1072.0,223.0 L1058.7,232.0 L1037.0,232.0 Q1034.0,232.0 1034.0,229.0 L1034.0,217.0 Q1034.0,214.0 1037.0,214.0 Z" fill="#8cd17d" stroke="#629257" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>ADCY4 (home reference)</title><path d="M1083.0,214.0 L1104.7,214.0 L1118.0,223.0 L1104.7,232.0 L1083.0,232.0 Q1080.0,232.0 1080.0,229.0 L1080.0,217.0 Q1080.0,214.0 1083.0,214.0 Z" fill="#499894" stroke="#336a67" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LTB4R (home reference)</title><path d="M1126.0,223.0 L1139.3,214.0 L1161.0,214.0 Q1164.0,214.0 1164.0,217.0 L1164.0,229.0 Q1164.0,232.0 1161.0,232.0 L1139.3,232.0 Z" fill="#d4a6c8" stroke="#94748c" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116520433 (home reference)</title><path d="M1172.0,223.0 L1185.3,214.0 L1207.0,214.0 Q1210.0,214.0 1210.0,217.0 L1210.0,229.0 Q1210.0,232.0 1207.0,232.0 L1185.3,232.0 Z" fill="#a0cbe8" stroke="#708ea2" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521735 (home reference)</title><path d="M1218.0,223.0 L1231.3,214.0 L1253.0,214.0 Q1256.0,214.0 1256.0,217.0 L1256.0,229.0 Q1256.0,232.0 1253.0,232.0 L1231.3,232.0 Z" fill="#bcbd22" stroke="#838417" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521736 (home reference)</title><path d="M1264.0,223.0 L1277.3,214.0 L1299.0,214.0 Q1302.0,214.0 1302.0,217.0 L1302.0,229.0 Q1302.0,232.0 1299.0,232.0 L1277.3,232.0 Z" fill="#637939" stroke="#455427" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116520679 (home reference)</title><path d="M1313.0,214.0 L1334.7,214.0 L1348.0,223.0 L1334.7,232.0 L1313.0,232.0 Q1310.0,232.0 1310.0,229.0 L1310.0,217.0 Q1310.0,214.0 1313.0,214.0 Z" fill="#5254a3" stroke="#393a72" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521737 (home reference)</title><path d="M1359.0,214.0 L1380.7,214.0 L1394.0,223.0 L1380.7,232.0 L1359.0,232.0 Q1356.0,232.0 1356.0,229.0 L1356.0,217.0 Q1356.0,214.0 1359.0,214.0 Z" fill="#b6992d" stroke="#7f6b1f" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521738 (home reference)</title><path d="M1405.0,214.0 L1426.7,214.0 L1440.0,223.0 L1426.7,232.0 L1405.0,232.0 Q1402.0,232.0 1402.0,229.0 L1402.0,217.0 Q1402.0,214.0 1405.0,214.0 Z" fill="#7b848f" stroke="#565c64" stroke-width="1" opacity="0.95"/></g>
+<g class="acell"><title>LOC116521740 (home reference)</title><path d="M1448.0,223.0 L1461.3,214.0 L1483.0,214.0 Q1486.0,214.0 1486.0,217.0 L1486.0,229.0 Q1486.0,232.0 1483.0,232.0 L1461.3,232.0 Z" fill="#f1ce63" stroke="#a89045" stroke-width="1" opacity="0.95"/></g>
+<text x="152.0" y="214.0" font-size="12" fill="#1a1d26" font-weight="700">Thamnophis elegans (Western terrestrial garter snake) (NC_045558.1)</text>
+<text x="1500.0" y="199.1" font-size="9" fill="#6b7280">NC_045558.1: 127.61-128.34 Mb</text>
+<rect x="504.0" y="240.0" width="1204.0" height="60.0" fill="#f8f9fc"/>
+<line x1="527.0" y1="256.1" x2="1329.0" y2="256.1" stroke="#c2cad6" stroke-width="1"/>
+<path d="M830.6,258.1 L527.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1038.3,258.1 L757.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M629.8,258.1 L803.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1329.0,258.1 L997.0,265.0" stroke="#e31a1c" stroke-width="1.1" fill="none" opacity="0.85"/>
+<path d="M1265.9,258.1 L1053.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1176.0,258.1 L1099.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1140.4,258.1 L1145.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1122.5,258.1 L1191.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M527.0,258.1 L1237.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1093.3,258.1 L1283.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M997.4,258.1 L1329.0,265.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<circle cx="830.6" cy="256.1" r="2.4" fill="#4e79a7" stroke="#2e4864" stroke-width="0.6"/>
+<circle cx="1038.3" cy="256.1" r="2.4" fill="#edc948" stroke="#8e782b" stroke-width="0.6"/>
+<circle cx="629.8" cy="256.1" r="2.4" fill="#17becf" stroke="#0d727c" stroke-width="0.6"/>
+<circle cx="1265.9" cy="256.1" r="2.4" fill="#8cd17d" stroke="#547d4b" stroke-width="0.6"/>
+<circle cx="1176.0" cy="256.1" r="2.4" fill="#499894" stroke="#2b5b58" stroke-width="0.6"/>
+<circle cx="1140.4" cy="256.1" r="2.4" fill="#d4a6c8" stroke="#7f6378" stroke-width="0.6"/>
+<circle cx="1122.5" cy="256.1" r="2.4" fill="#a0cbe8" stroke="#60798b" stroke-width="0.6"/>
+<circle cx="527.0" cy="256.1" r="2.4" fill="#bcbd22" stroke="#707114" stroke-width="0.6"/>
+<circle cx="1093.3" cy="256.1" r="2.4" fill="#637939" stroke="#3b4822" stroke-width="0.6"/>
+<circle cx="997.4" cy="256.1" r="2.4" fill="#5254a3" stroke="#313261" stroke-width="0.6"/>
+<circle cx="1329.0" cy="256.1" r="3.4" fill="#e31a1c" stroke="#8b0000" stroke-width="0.9"/>
+<g class="acell"><title>LOC116521719 in Anolis carolinensis (Anolis_genome) — identity 57.0%, 2× copies</title><path d="M508.0,283.0 L521.3,274.0 L543.0,274.0 Q546.0,274.0 546.0,277.0 L546.0,289.0 Q546.0,292.0 543.0,292.0 L521.3,292.0 Z" fill="#83a1c1" stroke="#324e6c" stroke-width="1" opacity="1.00"/><text x="527.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">57</text><text x="546.0" y="272.0" text-anchor="end" font-size="8.5" fill="#2a425b" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521727 in Anolis carolinensis (Anolis_genome) — identity 67.8%, 3× copies</title><path d="M738.0,283.0 L751.3,274.0 L773.0,274.0 Q776.0,274.0 776.0,277.0 L776.0,289.0 Q776.0,292.0 773.0,292.0 L751.3,292.0 Z" fill="#f1d571" stroke="#9a822e" stroke-width="1" opacity="1.00"/><text x="757.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">68</text><text x="776.0" y="272.0" text-anchor="end" font-size="8.5" fill="#826e27" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×3</text></g>
+<g class="acell"><title>LOC116521728 in Anolis carolinensis (Anolis_genome) — identity 57.1%</title><path d="M784.0,283.0 L797.3,274.0 L819.0,274.0 Q822.0,274.0 822.0,277.0 L822.0,289.0 Q822.0,292.0 819.0,292.0 L797.3,292.0 Z" fill="#5dd2dd" stroke="#0e7b86" stroke-width="1" opacity="1.00"/><text x="803.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">57</text></g>
+<g class="acell"><title>NFATC4 in Anolis carolinensis (Anolis_genome) — identity 82.4%, inverted, 2× copies</title><path d="M968.0,283.0 L982.4,274.0 L1023.0,274.0 Q1026.0,274.0 1026.0,277.0 L1026.0,289.0 Q1026.0,292.0 1023.0,292.0 L982.4,292.0 Z" fill="#e63638" stroke="#931012" stroke-width="1" opacity="1.00"/><text x="997.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">82</text><text x="1026.0" y="272.0" text-anchor="end" font-size="8.5" fill="#7c0e0f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>RIPK3 in Anolis carolinensis (Anolis_genome) — identity 48.4%, inverted</title><path d="M1034.0,283.0 L1047.3,274.0 L1069.0,274.0 Q1072.0,274.0 1072.0,277.0 L1072.0,289.0 Q1072.0,292.0 1069.0,292.0 L1047.3,292.0 Z" fill="#b6e2ac" stroke="#5b8751" stroke-width="1" opacity="1.00"/><text x="1053.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">48</text></g>
+<g class="acell"><title>ADCY4 in Anolis carolinensis (Anolis_genome) — identity 86.0%, inverted</title><path d="M1080.0,283.0 L1093.3,274.0 L1115.0,274.0 Q1118.0,274.0 1118.0,277.0 L1118.0,289.0 Q1118.0,292.0 1115.0,292.0 L1093.3,292.0 Z" fill="#5ba29e" stroke="#2f6260" stroke-width="1" opacity="1.00"/><text x="1099.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">86</text></g>
+<g class="acell"><title>LTB4R in Anolis carolinensis (Anolis_genome) — identity 68.1%, inverted</title><path d="M1129.0,274.0 L1150.7,274.0 L1164.0,283.0 L1150.7,292.0 L1129.0,292.0 Q1126.0,292.0 1126.0,289.0 L1126.0,277.0 Q1126.0,274.0 1129.0,274.0 Z" fill="#debad4" stroke="#896b82" stroke-width="1" opacity="1.00"/><text x="1145.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">68</text></g>
+<g class="acell"><title>LOC116520433 in Anolis carolinensis (Anolis_genome) — identity 77.3%, inverted</title><path d="M1175.0,274.0 L1196.7,274.0 L1210.0,283.0 L1196.7,292.0 L1175.0,292.0 Q1172.0,292.0 1172.0,289.0 L1172.0,277.0 Q1172.0,274.0 1175.0,274.0 Z" fill="#afd3ec" stroke="#688396" stroke-width="1" opacity="1.00"/><text x="1191.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">77</text></g>
+<g class="acell"><title>LOC116521735 in Anolis carolinensis (Anolis_genome) — identity 55.2%, 2× copies</title><path d="M1218.0,283.0 L1231.3,274.0 L1253.0,274.0 Q1256.0,274.0 1256.0,277.0 L1256.0,289.0 Q1256.0,292.0 1253.0,292.0 L1231.3,292.0 Z" fill="#d1d267" stroke="#7a7a16" stroke-width="1" opacity="1.00"/><text x="1237.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">55</text><text x="1256.0" y="272.0" text-anchor="end" font-size="8.5" fill="#676712" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521736 in Anolis carolinensis (Anolis_genome) — identity 59.9%, inverted</title><path d="M1267.0,274.0 L1288.7,274.0 L1302.0,283.0 L1288.7,292.0 L1267.0,292.0 Q1264.0,292.0 1264.0,289.0 L1264.0,277.0 Q1264.0,274.0 1267.0,274.0 Z" fill="#8f9f71" stroke="#404e25" stroke-width="1" opacity="1.00"/><text x="1283.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">60</text></g>
+<g class="acell"><title>LOC116520679 in Anolis carolinensis (Anolis_genome) — identity 60.0%, inverted</title><path d="M1310.0,283.0 L1323.3,274.0 L1345.0,274.0 Q1348.0,274.0 1348.0,277.0 L1348.0,289.0 Q1348.0,292.0 1345.0,292.0 L1323.3,292.0 Z" fill="#8284bd" stroke="#353669" stroke-width="1" opacity="1.00"/><text x="1329.0" y="286.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">60</text></g>
+<text x="152.0" y="274.0" font-size="12" fill="#1a1d26" font-weight="600">Anolis carolinensis (Anolis_genome)</text>
+<text x="1500.0" y="259.1" font-size="9" fill="#6b7280">NC_085846.1: 10.13-10.68 Mb (+1)</text>
+<rect x="504.0" y="300.0" width="1204.0" height="60.0" fill="#ffffff"/>
+<line x1="711.0" y1="316.1" x2="1421.0" y2="316.1" stroke="#c2cad6" stroke-width="1"/>
+<path d="M1071.0,318.1 L711.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1030.1,318.1 L757.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1399.4,318.1 L803.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M901.4,318.1 L849.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1409.4,318.1 L895.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1337.2,318.1 L997.0,325.0" stroke="#e31a1c" stroke-width="1.1" fill="none" opacity="0.85"/>
+<path d="M1281.3,318.1 L1053.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1194.6,318.1 L1099.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1161.5,318.1 L1145.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1139.9,318.1 L1191.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1421.0,318.1 L1283.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1100.4,318.1 L1329.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M711.0,318.1 L1421.0,325.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<circle cx="1071.0" cy="316.1" r="2.4" fill="#76b7b2" stroke="#466d6a" stroke-width="0.6"/>
+<circle cx="1030.1" cy="316.1" r="2.4" fill="#edc948" stroke="#8e782b" stroke-width="0.6"/>
+<circle cx="1399.4" cy="316.1" r="2.4" fill="#17becf" stroke="#0d727c" stroke-width="0.6"/>
+<circle cx="901.4" cy="316.1" r="2.4" fill="#9c755f" stroke="#5d4639" stroke-width="0.6"/>
+<circle cx="1409.4" cy="316.1" r="2.4" fill="#86bcb6" stroke="#50706d" stroke-width="0.6"/>
+<circle cx="1281.3" cy="316.1" r="2.4" fill="#8cd17d" stroke="#547d4b" stroke-width="0.6"/>
+<circle cx="1194.6" cy="316.1" r="2.4" fill="#499894" stroke="#2b5b58" stroke-width="0.6"/>
+<circle cx="1161.5" cy="316.1" r="2.4" fill="#d4a6c8" stroke="#7f6378" stroke-width="0.6"/>
+<circle cx="1139.9" cy="316.1" r="2.4" fill="#a0cbe8" stroke="#60798b" stroke-width="0.6"/>
+<circle cx="1421.0" cy="316.1" r="2.4" fill="#637939" stroke="#3b4822" stroke-width="0.6"/>
+<circle cx="1100.4" cy="316.1" r="2.4" fill="#5254a3" stroke="#313261" stroke-width="0.6"/>
+<circle cx="711.0" cy="316.1" r="2.4" fill="#7b848f" stroke="#494f55" stroke-width="0.6"/>
+<circle cx="1337.2" cy="316.1" r="3.4" fill="#e31a1c" stroke="#8b0000" stroke-width="0.9"/>
+<g class="acell"><title>LOC116521725 in Furcifer pardalis (Furcifer_genome) — identity 55.5%</title><path d="M692.0,343.0 L705.3,334.0 L727.0,334.0 Q730.0,334.0 730.0,337.0 L730.0,349.0 Q730.0,352.0 727.0,352.0 L705.3,352.0 Z" fill="#a1cdca" stroke="#4c7673" stroke-width="1" opacity="1.00"/><text x="711.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">56</text></g>
+<g class="acell"><title>LOC116521727 in Furcifer pardalis (Furcifer_genome) — identity 64.8%, 2× copies</title><path d="M738.0,343.0 L751.3,334.0 L773.0,334.0 Q776.0,334.0 776.0,337.0 L776.0,349.0 Q776.0,352.0 773.0,352.0 L751.3,352.0 Z" fill="#f1d675" stroke="#9a822e" stroke-width="1" opacity="1.00"/><text x="757.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">65</text><text x="776.0" y="332.0" text-anchor="end" font-size="8.5" fill="#826e27" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521728 in Furcifer pardalis (Furcifer_genome) — identity 47.7%</title><path d="M784.0,343.0 L797.3,334.0 L819.0,334.0 Q822.0,334.0 822.0,337.0 L822.0,349.0 Q822.0,352.0 819.0,352.0 L797.3,352.0 Z" fill="#6cd6e1" stroke="#0e7b86" stroke-width="1" opacity="1.00"/><text x="803.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">48</text></g>
+<g class="acell"><title>LOC116521730 in Furcifer pardalis (Furcifer_genome) — identity 52.2%, 2× copies</title><path d="M830.0,343.0 L843.3,334.0 L865.0,334.0 Q868.0,334.0 868.0,337.0 L868.0,349.0 Q868.0,352.0 865.0,352.0 L843.3,352.0 Z" fill="#bda395" stroke="#654c3d" stroke-width="1" opacity="1.00"/><text x="849.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">52</text><text x="868.0" y="332.0" text-anchor="end" font-size="8.5" fill="#554034" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521731 in Furcifer pardalis (Furcifer_genome) — identity 46.9%</title><path d="M876.0,343.0 L889.3,334.0 L911.0,334.0 Q914.0,334.0 914.0,337.0 L914.0,349.0 Q914.0,352.0 911.0,352.0 L889.3,352.0 Z" fill="#b3d5d1" stroke="#577a76" stroke-width="1" opacity="1.00"/><text x="895.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">47</text></g>
+<g class="acell"><title>NFATC4 in Furcifer pardalis (Furcifer_genome) — identity 83.2%, inverted</title><path d="M968.0,343.0 L982.4,334.0 L1023.0,334.0 Q1026.0,334.0 1026.0,337.0 L1026.0,349.0 Q1026.0,352.0 1023.0,352.0 L982.4,352.0 Z" fill="#e63537" stroke="#931012" stroke-width="1" opacity="1.00"/><text x="997.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">83</text></g>
+<g class="acell"><title>RIPK3 in Furcifer pardalis (Furcifer_genome) — identity 50.6%, inverted</title><path d="M1034.0,343.0 L1047.3,334.0 L1069.0,334.0 Q1072.0,334.0 1072.0,337.0 L1072.0,349.0 Q1072.0,352.0 1069.0,352.0 L1047.3,352.0 Z" fill="#b4e1aa" stroke="#5b8751" stroke-width="1" opacity="1.00"/><text x="1053.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">51</text></g>
+<g class="acell"><title>ADCY4 in Furcifer pardalis (Furcifer_genome) — identity 86.0%, inverted</title><path d="M1080.0,343.0 L1093.3,334.0 L1115.0,334.0 Q1118.0,334.0 1118.0,337.0 L1118.0,349.0 Q1118.0,352.0 1115.0,352.0 L1093.3,352.0 Z" fill="#5ba29e" stroke="#2f6260" stroke-width="1" opacity="1.00"/><text x="1099.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">86</text></g>
+<g class="acell"><title>LTB4R in Furcifer pardalis (Furcifer_genome) — identity 65.4%, inverted</title><path d="M1129.0,334.0 L1150.7,334.0 L1164.0,343.0 L1150.7,352.0 L1129.0,352.0 Q1126.0,352.0 1126.0,349.0 L1126.0,337.0 Q1126.0,334.0 1129.0,334.0 Z" fill="#debcd5" stroke="#896b82" stroke-width="1" opacity="1.00"/><text x="1145.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">65</text></g>
+<g class="acell"><title>LOC116520433 in Furcifer pardalis (Furcifer_genome) — identity 78.1%, inverted</title><path d="M1175.0,334.0 L1196.7,334.0 L1210.0,343.0 L1196.7,352.0 L1175.0,352.0 Q1172.0,352.0 1172.0,349.0 L1172.0,337.0 Q1172.0,334.0 1175.0,334.0 Z" fill="#afd3ec" stroke="#688396" stroke-width="1" opacity="1.00"/><text x="1191.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">78</text></g>
+<g class="acell"><title>LOC116521736 in Furcifer pardalis (Furcifer_genome) — identity 49.4%</title><path d="M1264.0,343.0 L1277.3,334.0 L1299.0,334.0 Q1302.0,334.0 1302.0,337.0 L1302.0,349.0 Q1302.0,352.0 1299.0,352.0 L1277.3,352.0 Z" fill="#9aa87f" stroke="#404e25" stroke-width="1" opacity="1.00"/><text x="1283.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">49</text></g>
+<g class="acell"><title>LOC116520679 in Furcifer pardalis (Furcifer_genome) — identity 55.8%, inverted</title><path d="M1310.0,343.0 L1323.3,334.0 L1345.0,334.0 Q1348.0,334.0 1348.0,337.0 L1348.0,349.0 Q1348.0,352.0 1345.0,352.0 L1323.3,352.0 Z" fill="#8889bf" stroke="#353669" stroke-width="1" opacity="1.00"/><text x="1329.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">56</text></g>
+<g class="acell"><title>LOC116521738 in Furcifer pardalis (Furcifer_genome) — identity 54.8%, 2× copies</title><path d="M1405.0,334.0 L1426.7,334.0 L1440.0,343.0 L1426.7,352.0 L1405.0,352.0 Q1402.0,352.0 1402.0,349.0 L1402.0,337.0 Q1402.0,334.0 1405.0,334.0 Z" fill="#a5abb2" stroke="#4f555c" stroke-width="1" opacity="1.00"/><text x="1421.0" y="346.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">55</text><text x="1440.0" y="332.0" text-anchor="end" font-size="8.5" fill="#43484e" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<text x="152.0" y="334.0" font-size="12" fill="#1a1d26" font-weight="600">Furcifer pardalis (Furcifer_genome)</text>
+<text x="1500.0" y="319.1" font-size="9" fill="#6b7280">CP126897.1: 6.86-7.30 Mb</text>
+<rect x="504.0" y="360.0" width="1204.0" height="60.0" fill="#f8f9fc"/>
+<line x1="527.0" y1="376.1" x2="1467.0" y2="376.1" stroke="#c2cad6" stroke-width="1"/>
+<path d="M770.0,378.1 L527.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1336.4,378.1 L573.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1267.9,378.1 L619.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1182.2,378.1 L665.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1467.0,378.1 L711.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M841.0,378.1 L757.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M714.8,378.1 L803.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1229.6,378.1 L849.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M723.8,378.1 L895.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M730.8,378.1 L941.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M527.0,378.1 L997.0,385.0" stroke="#e31a1c" stroke-width="1.1" fill="none" opacity="0.85"/>
+<path d="M553.0,378.1 L1053.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M609.8,378.1 L1099.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M629.8,378.1 L1145.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M646.5,378.1 L1191.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M967.7,378.1 L1237.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M924.3,378.1 L1283.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M683.5,378.1 L1329.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1241.0,378.1 L1375.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M669.4,378.1 L1421.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<path d="M1276.6,378.1 L1467.0,385.0" stroke="#c7cedb" stroke-width="0.6" fill="none" opacity="0.55"/>
+<circle cx="770.0" cy="376.1" r="2.4" fill="#4e79a7" stroke="#2e4864" stroke-width="0.6"/>
+<circle cx="1336.4" cy="376.1" r="2.4" fill="#9467bd" stroke="#583d71" stroke-width="0.6"/>
+<circle cx="1267.9" cy="376.1" r="2.4" fill="#59a14f" stroke="#35602f" stroke-width="0.6"/>
+<circle cx="1182.2" cy="376.1" r="2.4" fill="#b07aa1" stroke="#694960" stroke-width="0.6"/>
+<circle cx="1467.0" cy="376.1" r="2.4" fill="#76b7b2" stroke="#466d6a" stroke-width="0.6"/>
+<circle cx="841.0" cy="376.1" r="2.4" fill="#edc948" stroke="#8e782b" stroke-width="0.6"/>
+<circle cx="714.8" cy="376.1" r="2.4" fill="#17becf" stroke="#0d727c" stroke-width="0.6"/>
+<circle cx="1229.6" cy="376.1" r="2.4" fill="#9c755f" stroke="#5d4639" stroke-width="0.6"/>
+<circle cx="723.8" cy="376.1" r="2.4" fill="#86bcb6" stroke="#50706d" stroke-width="0.6"/>
+<circle cx="730.8" cy="376.1" r="2.4" fill="#393b79" stroke="#222348" stroke-width="0.6"/>
+<circle cx="553.0" cy="376.1" r="2.4" fill="#8cd17d" stroke="#547d4b" stroke-width="0.6"/>
+<circle cx="609.8" cy="376.1" r="2.4" fill="#499894" stroke="#2b5b58" stroke-width="0.6"/>
+<circle cx="629.8" cy="376.1" r="2.4" fill="#d4a6c8" stroke="#7f6378" stroke-width="0.6"/>
+<circle cx="646.5" cy="376.1" r="2.4" fill="#a0cbe8" stroke="#60798b" stroke-width="0.6"/>
+<circle cx="967.7" cy="376.1" r="2.4" fill="#bcbd22" stroke="#707114" stroke-width="0.6"/>
+<circle cx="924.3" cy="376.1" r="2.4" fill="#637939" stroke="#3b4822" stroke-width="0.6"/>
+<circle cx="683.5" cy="376.1" r="2.4" fill="#5254a3" stroke="#313261" stroke-width="0.6"/>
+<circle cx="1241.0" cy="376.1" r="2.4" fill="#b6992d" stroke="#6d5b1b" stroke-width="0.6"/>
+<circle cx="669.4" cy="376.1" r="2.4" fill="#7b848f" stroke="#494f55" stroke-width="0.6"/>
+<circle cx="1276.6" cy="376.1" r="2.4" fill="#f1ce63" stroke="#907b3b" stroke-width="0.6"/>
+<circle cx="527.0" cy="376.1" r="3.4" fill="#e31a1c" stroke="#8b0000" stroke-width="0.9"/>
+<g class="acell"><title>LOC116521719 in Pogona vitticeps (Pogona_genome) — identity 58.8%, inverted, 3× copies</title><path d="M511.0,394.0 L532.7,394.0 L546.0,403.0 L532.7,412.0 L511.0,412.0 Q508.0,412.0 508.0,409.0 L508.0,397.0 Q508.0,394.0 511.0,394.0 Z" fill="#81a0c0" stroke="#324e6c" stroke-width="1" opacity="1.00"/><text x="527.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">59</text><text x="546.0" y="392.0" text-anchor="end" font-size="8.5" fill="#2a425b" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×3</text></g>
+<g class="acell"><title>LOC116521722 in Pogona vitticeps (Pogona_genome) — identity 48.0%, inverted, 2× copies</title><path d="M557.0,394.0 L578.7,394.0 L592.0,403.0 L578.7,412.0 L557.0,412.0 Q554.0,412.0 554.0,409.0 L554.0,397.0 Q554.0,394.0 557.0,394.0 Z" fill="#bb9ed5" stroke="#60427a" stroke-width="1" opacity="1.00"/><text x="573.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">48</text><text x="592.0" y="392.0" text-anchor="end" font-size="8.5" fill="#513867" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521723 in Pogona vitticeps (Pogona_genome) — identity 44.7%</title><path d="M600.0,403.0 L613.3,394.0 L635.0,394.0 Q638.0,394.0 638.0,397.0 L638.0,409.0 Q638.0,412.0 635.0,412.0 L613.3,412.0 Z" fill="#99c593" stroke="#396833" stroke-width="1" opacity="1.00"/><text x="619.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">45</text></g>
+<g class="acell"><title>LOC116521724 in Pogona vitticeps (Pogona_genome) — identity 47.9%</title><path d="M646.0,403.0 L659.3,394.0 L681.0,394.0 Q684.0,394.0 684.0,397.0 L684.0,409.0 Q684.0,412.0 681.0,412.0 L659.3,412.0 Z" fill="#cdabc3" stroke="#724f68" stroke-width="1" opacity="1.00"/><text x="665.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">48</text></g>
+<g class="acell"><title>LOC116521725 in Pogona vitticeps (Pogona_genome) — identity 48.8%, 2× copies</title><path d="M692.0,403.0 L705.3,394.0 L727.0,394.0 Q730.0,394.0 730.0,397.0 L730.0,409.0 Q730.0,412.0 727.0,412.0 L705.3,412.0 Z" fill="#a7d1ce" stroke="#4c7673" stroke-width="1" opacity="1.00"/><text x="711.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">49</text><text x="730.0" y="392.0" text-anchor="end" font-size="8.5" fill="#406461" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521727 in Pogona vitticeps (Pogona_genome) — identity 64.7%, 3× copies</title><path d="M738.0,403.0 L751.3,394.0 L773.0,394.0 Q776.0,394.0 776.0,397.0 L776.0,409.0 Q776.0,412.0 773.0,412.0 L751.3,412.0 Z" fill="#f1d675" stroke="#9a822e" stroke-width="1" opacity="1.00"/><text x="757.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">65</text><text x="776.0" y="392.0" text-anchor="end" font-size="8.5" fill="#826e27" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×3</text></g>
+<g class="acell"><title>LOC116521728 in Pogona vitticeps (Pogona_genome) — identity 60.0%, 2× copies</title><path d="M784.0,403.0 L797.3,394.0 L819.0,394.0 Q822.0,394.0 822.0,397.0 L822.0,409.0 Q822.0,412.0 819.0,412.0 L797.3,412.0 Z" fill="#58d0dc" stroke="#0e7b86" stroke-width="1" opacity="1.00"/><text x="803.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">60</text><text x="822.0" y="392.0" text-anchor="end" font-size="8.5" fill="#0c6871" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521730 in Pogona vitticeps (Pogona_genome) — identity 49.6%, inverted</title><path d="M833.0,394.0 L854.7,394.0 L868.0,403.0 L854.7,412.0 L833.0,412.0 Q830.0,412.0 830.0,409.0 L830.0,397.0 Q830.0,394.0 833.0,394.0 Z" fill="#bfa697" stroke="#654c3d" stroke-width="1" opacity="1.00"/><text x="849.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">50</text></g>
+<g class="acell"><title>LOC116521731 in Pogona vitticeps (Pogona_genome) — identity 58.5%, 2× copies</title><path d="M876.0,403.0 L889.3,394.0 L911.0,394.0 Q914.0,394.0 914.0,397.0 L914.0,409.0 Q914.0,412.0 911.0,412.0 L889.3,412.0 Z" fill="#a9cfcb" stroke="#577a76" stroke-width="1" opacity="1.00"/><text x="895.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">58</text><text x="914.0" y="392.0" text-anchor="end" font-size="8.5" fill="#496764" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116522722 in Pogona vitticeps (Pogona_genome) — identity 60.2%, 2× copies</title><path d="M922.0,403.0 L935.3,394.0 L957.0,394.0 Q960.0,394.0 960.0,397.0 L960.0,409.0 Q960.0,412.0 957.0,412.0 L935.3,412.0 Z" fill="#70729e" stroke="#25264e" stroke-width="1" opacity="1.00"/><text x="941.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">60</text><text x="960.0" y="392.0" text-anchor="end" font-size="8.5" fill="#1f2042" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>NFATC4 in Pogona vitticeps (Pogona_genome) — identity 83.8%, 3× copies</title><path d="M971.0,394.0 L1011.6,394.0 L1026.0,403.0 L1011.6,412.0 L971.0,412.0 Q968.0,412.0 968.0,409.0 L968.0,397.0 Q968.0,394.0 971.0,394.0 Z" fill="#e63436" stroke="#931012" stroke-width="1" opacity="1.00"/><text x="997.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">84</text><text x="1026.0" y="392.0" text-anchor="end" font-size="8.5" fill="#7c0e0f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×3</text></g>
+<g class="acell"><title>RIPK3 in Pogona vitticeps (Pogona_genome) — identity 63.9%</title><path d="M1037.0,394.0 L1058.7,394.0 L1072.0,403.0 L1058.7,412.0 L1037.0,412.0 Q1034.0,412.0 1034.0,409.0 L1034.0,397.0 Q1034.0,394.0 1037.0,394.0 Z" fill="#a9dd9e" stroke="#5b8751" stroke-width="1" opacity="1.00"/><text x="1053.0" y="406.0" text-anchor="middle" font-size="7.9" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">64 (62)</text></g>
+<g class="acell"><title>ADCY4 in Pogona vitticeps (Pogona_genome) — identity 86.1%</title><path d="M1083.0,394.0 L1104.7,394.0 L1118.0,403.0 L1104.7,412.0 L1083.0,412.0 Q1080.0,412.0 1080.0,409.0 L1080.0,397.0 Q1080.0,394.0 1083.0,394.0 Z" fill="#5ba29e" stroke="#2f6260" stroke-width="1" opacity="1.00"/><text x="1099.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">86</text></g>
+<g class="acell"><title>LTB4R in Pogona vitticeps (Pogona_genome) — identity 69.6%</title><path d="M1126.0,403.0 L1139.3,394.0 L1161.0,394.0 Q1164.0,394.0 1164.0,397.0 L1164.0,409.0 Q1164.0,412.0 1161.0,412.0 L1139.3,412.0 Z" fill="#ddb9d4" stroke="#896b82" stroke-width="1" opacity="1.00"/><text x="1145.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">70</text></g>
+<g class="acell"><title>LOC116520433 in Pogona vitticeps (Pogona_genome) — identity 80.4%</title><path d="M1172.0,403.0 L1185.3,394.0 L1207.0,394.0 Q1210.0,394.0 1210.0,397.0 L1210.0,409.0 Q1210.0,412.0 1207.0,412.0 L1185.3,412.0 Z" fill="#add2eb" stroke="#688396" stroke-width="1" opacity="1.00"/><text x="1191.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">80</text></g>
+<g class="acell"><title>LOC116521735 in Pogona vitticeps (Pogona_genome) — identity 56.8%, inverted, 2× copies</title><path d="M1221.0,394.0 L1242.7,394.0 L1256.0,403.0 L1242.7,412.0 L1221.0,412.0 Q1218.0,412.0 1218.0,409.0 L1218.0,397.0 Q1218.0,394.0 1221.0,394.0 Z" fill="#d0d165" stroke="#7a7a16" stroke-width="1" opacity="1.00"/><text x="1237.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">57</text><text x="1256.0" y="392.0" text-anchor="end" font-size="8.5" fill="#676712" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521736 in Pogona vitticeps (Pogona_genome) — identity 56.5%, inverted, 2× copies</title><path d="M1267.0,394.0 L1288.7,394.0 L1302.0,403.0 L1288.7,412.0 L1267.0,412.0 Q1264.0,412.0 1264.0,409.0 L1264.0,397.0 Q1264.0,394.0 1267.0,394.0 Z" fill="#93a275" stroke="#404e25" stroke-width="1" opacity="1.00"/><text x="1283.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">56</text><text x="1302.0" y="392.0" text-anchor="end" font-size="8.5" fill="#36421f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116520679 in Pogona vitticeps (Pogona_genome) — identity 58.4%, 3× copies</title><path d="M1313.0,394.0 L1334.7,394.0 L1348.0,403.0 L1334.7,412.0 L1313.0,412.0 Q1310.0,412.0 1310.0,409.0 L1310.0,397.0 Q1310.0,394.0 1313.0,394.0 Z" fill="#8486be" stroke="#353669" stroke-width="1" opacity="1.00"/><text x="1329.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">58</text><text x="1348.0" y="392.0" text-anchor="end" font-size="8.5" fill="#2d2e59" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×3</text></g>
+<g class="acell"><title>LOC116521737 in Pogona vitticeps (Pogona_genome) — identity 50.5%, 2× copies</title><path d="M1359.0,394.0 L1380.7,394.0 L1394.0,403.0 L1380.7,412.0 L1359.0,412.0 Q1356.0,412.0 1356.0,409.0 L1356.0,397.0 Q1356.0,394.0 1359.0,394.0 Z" fill="#cfbc76" stroke="#76631d" stroke-width="1" opacity="1.00"/><text x="1375.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">50</text><text x="1394.0" y="392.0" text-anchor="end" font-size="8.5" fill="#645418" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×2</text></g>
+<g class="acell"><title>LOC116521738 in Pogona vitticeps (Pogona_genome) — identity 56.8%, 3× copies</title><path d="M1405.0,394.0 L1426.7,394.0 L1440.0,403.0 L1426.7,412.0 L1405.0,412.0 Q1402.0,412.0 1402.0,409.0 L1402.0,397.0 Q1402.0,394.0 1405.0,394.0 Z" fill="#a3a9b1" stroke="#4f555c" stroke-width="1" opacity="1.00"/><text x="1421.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">57</text><text x="1440.0" y="392.0" text-anchor="end" font-size="8.5" fill="#43484e" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.8">×3</text></g>
+<g class="acell"><title>LOC116521740 in Pogona vitticeps (Pogona_genome) — identity 49.4%</title><path d="M1448.0,403.0 L1461.3,394.0 L1483.0,394.0 Q1486.0,394.0 1486.0,397.0 L1486.0,409.0 Q1486.0,412.0 1483.0,412.0 L1461.3,412.0 Z" fill="#f6df9a" stroke="#9c8540" stroke-width="1" opacity="1.00"/><text x="1467.0" y="406.0" text-anchor="middle" font-size="10.0" fill="#15181f" font-weight="700" pointer-events="none" style="paint-order:stroke;stroke:#ffffff;stroke-width:1.4">49</text></g>
+<text x="152.0" y="394.0" font-size="12" fill="#1a1d26" font-weight="600">Pogona vitticeps (Pogona_genome)</text>
+<text x="1500.0" y="379.1" font-size="9" fill="#6b7280">NC_135788.1: 115.36-116.42 Mb</text>
+<g class="grid-tree" fill="none">
+<line x1="12.0" y1="210.0" x2="12.0" y2="390.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="210.0" x2="138.0" y2="210.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="270.0" x2="138.0" y2="270.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="330.0" x2="138.0" y2="330.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="390.0" x2="138.0" y2="390.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+</g>
+<text x="72.0" y="171.0" text-anchor="middle" font-size="9.5" fill="#6b7280" font-style="italic">Species tree</text>
+<rect x="504.0" y="180.0" width="986.0" height="240.0" fill="none" stroke="#d8dee8" stroke-width="1"/>
+<text x="504.0" y="438.0" font-size="10.5" fill="#8c95a6">Columns = home gene order   ·   dots above each row = TRUE gene positions, leaders drop to the aligned column   ·   arrow points in coding strand</text>
+<text x="504.0" y="465.0" font-size="10" font-weight="700" fill="#42495a">Confidence:</text>
+<path d="M578.8,454.0 L592.9,454.0 L602.0,461.0 L592.9,468.0 L578.8,468.0 Q576.0,468.0 576.0,465.2 L576.0,456.8 Q576.0,454.0 578.8,454.0 Z" fill="#547eaa" stroke="#324e6c" stroke-width="1"/>
+<text x="611.0" y="465.0" font-size="10" fill="#42495a">HIGH</text>
+<path d="M665.8,454.0 L679.9,454.0 L689.0,461.0 L679.9,468.0 L665.8,468.0 Q663.0,468.0 663.0,465.2 L663.0,456.8 Q663.0,454.0 665.8,454.0 Z" fill="#98b1cc" stroke="#324e6c" stroke-width="1" stroke-dasharray="3.5,2"/>
+<text x="698.0" y="465.0" font-size="10" fill="#42495a">MEDIUM</text>
+<path d="M766.8,454.0 L780.9,454.0 L790.0,461.0 L780.9,468.0 L766.8,468.0 Q764.0,468.0 764.0,465.2 L764.0,456.8 Q764.0,454.0 766.8,454.0 Z" fill="#b8c9dc" stroke="#324e6c" stroke-width="1" stroke-dasharray="2,2"/>
+<text x="799.0" y="465.0" font-size="10" fill="#42495a">LOW</text>
+<path d="M858.8,454.0 L872.9,454.0 L882.0,461.0 L872.9,468.0 L858.8,468.0 Q856.0,468.0 856.0,465.2 L856.0,456.8 Q856.0,454.0 858.8,454.0 Z" fill="#e42224" stroke="#8b0000" stroke-width="1"/>
+<text x="891.0" y="465.0" font-size="10" fill="#42495a">GOI</text>
+<circle cx="940.0" cy="459.0" r="2.6" fill="#4e79a7"/>
+<text x="951.6" y="463.0" font-size="10" fill="#42495a">true position (dot) → aligned column</text>
+<text x="504.0" y="487.0" font-size="10" fill="#8c95a6">number = % identity &#183; (n) = % coverage when &lt; 80% &#183; shade = % identity &#183; per-row dots normalised to that genome</text></svg>

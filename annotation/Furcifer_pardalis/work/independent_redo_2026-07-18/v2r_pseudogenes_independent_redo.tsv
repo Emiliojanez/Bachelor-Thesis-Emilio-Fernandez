@@ -1,0 +1,27 @@
+locus_id	scaffold	start	end	strand	model_id	n_stops	protein_len	note	candidate_id
+Furpar_V2R_CP126890.1_314755195	CP126890.1	314755195	314764989	-	MP001179	1	606	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0002
+Furpar_V2R_CP126897.1_6715127	CP126897.1	6715127	6718083	-	MP013000	3	64	3 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0015
+Furpar_V2R_CP126897.1_6716984	CP126897.1	6716984	6731208	-	MP015177	1	782	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0016
+Furpar_V2R_CP126897.1_6742245	CP126897.1	6742245	6754990	-	MP015181	6	798	6 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0018
+Furpar_V2R_CP126897.1_6749390	CP126897.1	6749390	6783205	-	MP012190	6	64	6 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0019
+Furpar_V2R_CP126897.1_6898110	CP126897.1	6898110	6918729	-	MP010620	10	1099	10 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0025
+Furpar_V2R_CP126897.1_6937948	CP126897.1	6937948	6940319	-	MP004731	2	64	2 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0027
+Furpar_V2R_CP126897.1_6961297	CP126897.1	6961297	6973920	-	MP015172	1	780	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0028
+Furpar_V2R_CP126897.1_6968155	CP126897.1	6968155	6992740	-	MP012186	6	64	6 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0029
+Furpar_V2R_CP126897.1_6991963	CP126897.1	6991963	7018246	-	MP012179	9	1063	9 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0030
+Furpar_V2R_CP126897.1_7010727	CP126897.1	7010727	7044910	-	MP003941	2	1201	2 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0031
+Furpar_V2R_CP126897.1_7033903	CP126897.1	7033903	7065760	-	MP002504	8	680	8 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0032
+Furpar_V2R_CP126897.1_7061006	CP126897.1	7061006	7095429	-	MP012427	8	1142	8 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0033
+Furpar_V2R_CP126897.1_7080435	CP126897.1	7080435	7112316	-	MP015229	4	1403	4 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0034
+Furpar_V2R_CP126897.1_7305102	CP126897.1	7305102	7317496	-	MP003060	1	871	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0036
+Furpar_V2R_CP126897.1_7337041	CP126897.1	7337041	7344790	-	MP015534	1	799	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0039
+Furpar_V2R_CP126897.1_7351683	CP126897.1	7351683	7383935	-	MP008483	5	1384	5 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0041
+Furpar_V2R_CP126897.1_8392713	CP126897.1	8392713	8393581	+	MP000521	8	289	8 stop(s), single-exon model (no junction to reinvestigate)	Furcifer_pardalis_cand_0044
+Furpar_V2R_CP126897.1_15772923	CP126897.1	15772923	15796920	-	MP004199	1	1248	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0045
+Furpar_V2R_CP126897.1_15790571	CP126897.1	15790571	15803346	-	MP013814	0	361	0 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0046
+Furpar_V2R_CP126897.1_15918268	CP126897.1	15918268	15920154	-	MP015702	2	64	2 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0049
+Furpar_V2R_CP126897.1_16643676	CP126897.1	16643676	16658333	-	MP016224	5	725	5 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0059
+Furpar_V2R_CP126897.1_16683357	CP126897.1	16683357	16700504	-	MP013851	1	430	1 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0061
+Furpar_V2R_CP126898.1_48358650	CP126898.1	48358650	48359548	+	MP005111	6	298	6 stop(s), single-exon model (no junction to reinvestigate)	Furcifer_pardalis_cand_0063
+Furpar_V2R_CP126898.1_48382946	CP126898.1	48382946	48412839	+	MP011382	5	577	5 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0064
+Furpar_V2R_CP126898.1_48411995	CP126898.1	48411995	48439352	+	MP011381	3	64	3 disruptive stop(s) after boundary reinvestigation (best effort)	Furcifer_pardalis_cand_0065

@@ -1,0 +1,53 @@
+[
+{
+  "genome": "Pogona_genome.fna",
+  "n50": 266210064,
+  "l50": 3,
+  "total_len": 1752831175,
+  "num_contigs": 90,
+  "status": "PASS",
+  "msg": "OK",
+  "thresholds": {
+    "min_n50": 5000,
+    "max_contigs": 500000
+  }
+},
+{
+  "genome": "Anolis_genome.fna",
+  "n50": 288964324,
+  "l50": 3,
+  "total_len": 1850740401,
+  "num_contigs": 211,
+  "status": "PASS",
+  "msg": "OK",
+  "thresholds": {
+    "min_n50": 5000,
+    "max_contigs": 500000
+  }
+},
+{
+  "genome": "Heloderma_genome.fna",
+  "n50": 316556348,
+  "l50": 4,
+  "total_len": 2499252685,
+  "num_contigs": 19,
+  "status": "PASS",
+  "msg": "OK",
+  "thresholds": {
+    "min_n50": 5000,
+    "max_contigs": 500000
+  }
+},
+{
+  "genome": "Furcifer_genome.fna",
+  "n50": 184669281,
+  "l50": 4,
+  "total_len": 1609777135,
+  "num_contigs": 11,
+  "status": "PASS",
+  "msg": "OK",
+  "thresholds": {
+    "min_n50": 5000,
+    "max_contigs": 500000
+  }
+}]

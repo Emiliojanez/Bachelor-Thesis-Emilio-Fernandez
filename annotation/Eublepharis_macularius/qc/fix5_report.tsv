@@ -1,0 +1,209 @@
+locus_id	cands	result	detail	new_start	model_id
+Eubmac_V2R_NC_072793.1_159464077	cand_0003	FIXED	+16aa -> 881aa	159477747	MP017819
+Eubmac_V2R_NC_072793.1_159530780	cand_0005	FIXED	+16aa -> 871aa	159564470	MP017820
+Eubmac_V2R_NC_072793.1_161912413	cand_0010	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_161970506	cand_0012	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_162116585	cand_0015	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_162174258	cand_0017	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_162312026	cand_0021	FIXED	+3aa -> 859aa	162326523	MP011530
+Eubmac_V2R_NC_072793.1_162344793	cand_0023	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_162432521	cand_0025	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_162557047	cand_0028	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_166683397	cand_0033	FIXED	+25aa -> 871aa	166683323	MP018393
+Eubmac_V2R_NC_072793.1_168642133	cand_0036	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_168774175	cand_0041	FIXED	+14aa -> 890aa	168795971	MP017818
+Eubmac_V2R_NC_072793.1_174439194	cand_0044	FIXED	+4aa -> 864aa	174450683	MP010372
+Eubmac_V2R_NC_072793.1_174947095	cand_0046	FIXED	+23aa -> 864aa	174970445	MP018380
+Eubmac_V2R_NC_072793.1_175010024	cand_0048	FIXED	+3aa -> 862aa	175029268	MP011548
+Eubmac_V2R_NC_072793.1_175032452	cand_0049	FIXED	+17aa -> 861aa	175046504	MP018383
+Eubmac_V2R_NC_072793.1_175126801	cand_0054	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_175235244	cand_0059	FIXED	+5aa -> 877aa	175249310	MP010334
+Eubmac_V2R_NC_072793.1_175385142	cand_0067	FIXED	+5aa -> 776aa	175401089	MP005846
+Eubmac_V2R_NC_072793.1_175439179	cand_0069	FIXED	+3aa -> 867aa	175456785	MP010363
+Eubmac_V2R_NC_072793.1_175468706	cand_0070	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_176212562	cand_0079	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_176695625	cand_0080	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_176854184	cand_0083	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_176864940	cand_0084	FIXED	+13aa -> 791aa	176864902	MP010263
+Eubmac_V2R_NC_072793.1_176922773	cand_0087	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_176974724	cand_0089	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177028816	cand_0091	FIXED	+16aa -> 850aa	177028769	MP019849
+Eubmac_V2R_NC_072793.1_177109351	cand_0096	FIXED	+17aa -> 902aa	177109301	MP022047
+Eubmac_V2R_NC_072793.1_177127004	cand_0098	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177257671	cand_0102	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177370750	cand_0105	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177386519	cand_0106	FIXED	+37aa -> 833aa	177398379	MP020483
+Eubmac_V2R_NC_072793.1_177397977	cand_0107	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177408282	cand_0108	FIXED	+42aa -> 841aa	177430873	MP007382
+Eubmac_V2R_NC_072793.1_177436462	cand_0109	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177453295	cand_0110	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177485296	cand_0111	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177524330	cand_0112	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177593558	cand_0114	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177643555	cand_0116	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177661220	cand_0117	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177687585	cand_0118	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177743381	cand_0120	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177768037	cand_0121	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177873449	cand_0124	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_177910427	cand_0125	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178031325	cand_0128	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178050271	cand_0129	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178081632	cand_0130	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178195685	cand_0133	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178236198	cand_0135	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178257752	cand_0136	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178279382	cand_0137	FIXED	+16aa -> 883aa	178297651	MP000898
+Eubmac_V2R_NC_072793.1_178308221	cand_0138	FIXED	+40aa -> 832aa	178322720	MP013876
+Eubmac_V2R_NC_072793.1_178515458	cand_0145	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178555596	cand_0146	FIXED	+25aa -> 838aa	178555522	MP020454
+Eubmac_V2R_NC_072793.1_178695198	cand_0149	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178741140	cand_0150	FIXED	+11aa -> 881aa	178741108	MP004283
+Eubmac_V2R_NC_072793.1_178799179	cand_0151	FIXED	+23aa -> 823aa	178799111	MP020695
+Eubmac_V2R_NC_072793.1_178837285	cand_0153	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178859457	cand_0154	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178917656	cand_0156	FIXED	+17aa -> 813aa	178917606	MP013878
+Eubmac_V2R_NC_072793.1_178934097	cand_0157	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_178984167	cand_0158	FIXED	+17aa -> 813aa	178984117	MP013873
+Eubmac_V2R_NC_072793.1_179059912	cand_0160	FIXED	+14aa -> 810aa	179059871	MP013861
+Eubmac_V2R_NC_072793.1_179081606	cand_0161	FIXED	+17aa -> 815aa	179081556	MP020519
+Eubmac_V2R_NC_072793.1_179124748	cand_0162	FIXED	+27aa -> 902aa	179124668	MP000891
+Eubmac_V2R_NC_072793.1_179157098	cand_0163	FIXED	+24aa -> 902aa	179157027	MP005322
+Eubmac_V2R_NC_072793.1_179175456	cand_0164	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179284342	cand_0168	FIXED	+23aa -> 858aa	179284274	MP020485
+Eubmac_V2R_NC_072793.1_179318566	cand_0169	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179337255	cand_0170	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179414316	cand_0172	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179432201	cand_0173	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179489323	cand_0174	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179517440	cand_0175	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179536948	cand_0176	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179587918	cand_0177	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179614667	cand_0178	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_179709891	cand_0181	FIXED	+9aa -> 889aa	179719769	MP021330
+Eubmac_V2R_NC_072793.1_181747784	cand_0183	FIXED	+47aa -> 917aa	181747644	MP017993
+Eubmac_V2R_NC_072793.1_183165824	cand_0184	FIXED	+20aa -> 869aa	183165765	MP018390
+Eubmac_V2R_NC_072793.1_183378144	cand_0185	FIXED	+20aa -> 869aa	183388476	MP018387
+Eubmac_V2R_NC_072793.1_183496847	cand_0186	FIXED	+20aa -> 869aa	183496788	MP018388
+Eubmac_V2R_NC_072793.1_184293372	cand_0192	FIXED	+18aa -> 858aa	184293319	MP018384
+Eubmac_V2R_NC_072793.1_184452031	cand_0198	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_187590054	cand_0201	FIXED	+31aa -> 867aa	187589962	MP006852
+Eubmac_V2R_NC_072794.1_15040524	cand_0204	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_15072834	cand_0205	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_18804825	cand_0208	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_19031054	cand_0220	FIXED	+13aa -> 873aa	19031016	MP019085
+Eubmac_V2R_NC_072794.1_19081125	cand_0224	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_19231678	cand_0231	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_19703228	cand_0234	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_19723960	cand_0235	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072794.1_19734943	cand_0236	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_49938351	cand_0247	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_51075440	cand_0251	FIXED	+1aa -> 799aa	51075438	MP007378
+Eubmac_V2R_NC_072801.1_52685162	cand_0258	FIXED	+23aa -> 892aa	52704507	MP021420
+Eubmac_V2R_NC_072801.1_55235896	cand_0262	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55333884	cand_0266	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55407363	cand_0271	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55426616	cand_0272	FIXED	+27aa -> 849aa	55446340	MP006842
+Eubmac_V2R_NC_072801.1_55487781	cand_0276	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55526071	cand_0278	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55544973	cand_0279	FIXED	+27aa -> 818aa	55552575	MP015359
+Eubmac_V2R_NC_072801.1_55549849	cand_0280	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55650103	cand_0285	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55675623	cand_0286	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55728886	cand_0290	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55751404	cand_0291	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55767435	cand_0292	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55785566	cand_0293	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55858445	cand_0296	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_55943697	cand_0298	FIXED	+23aa -> 790aa	55951124	MP010134
+Eubmac_V2R_NC_072801.1_55958417	cand_0299	FIXED	+3aa -> 902aa	55958409	MP015405
+Eubmac_V2R_NC_072801.1_55983271	cand_0300	FIXED	+48aa -> 885aa	55983128	MP014090
+Eubmac_V2R_NC_072801.1_56007211	cand_0301	FIXED	+19aa -> 885aa	56018951	MP007673
+Eubmac_V2R_NC_072801.1_56026501	cand_0302	FIXED	+1aa -> 867aa	56040084	MP007674
+Eubmac_V2R_NC_072801.1_56048310	cand_0304	FIXED	+46aa -> 902aa	56048173	MP007669
+Eubmac_V2R_NC_072801.1_56092309	cand_0306	FIXED	+29aa -> 901aa	56092223	MP020242
+Eubmac_V2R_NC_072801.1_56152022	cand_0308	FIXED	+38aa -> 884aa	56161362	MP007671
+Eubmac_V2R_NC_072801.1_56911091	cand_0323	FIXED	+2aa -> 878aa	56911086	MP020801
+Eubmac_V2R_NC_072801.1_56970270	cand_0329	FIXED	+2aa -> 878aa	56981936	MP020802
+Eubmac_V2R_NC_072801.1_57069454	cand_0331	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_65925018	cand_0337	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_66128171	cand_0343	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_66190857	cand_0344	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_66208161	cand_0345	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_66641030	cand_0358	FIXED	+3aa -> 805aa	66641022	MP020460
+Eubmac_V2R_NC_072801.1_67410371	cand_0360	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_67457537	cand_0361	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_68172448	cand_0362	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69084953	cand_0372	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69098663	cand_0373	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69290134	cand_0381	FIXED	+15aa -> 801aa	69300867	MP007726
+Eubmac_V2R_NC_072801.1_69374187	cand_0386	FIXED	+3aa -> 813aa	69389074	MP020476
+Eubmac_V2R_NC_072801.1_69413411	cand_0387	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69535095	cand_0393	FIXED	+16aa -> 826aa	69535048	MP020468
+Eubmac_V2R_NC_072801.1_69554726	cand_0394	FIXED	+14aa -> 818aa	69554685	MP020449
+Eubmac_V2R_NC_072801.1_69610193	cand_0399	FIXED	+49aa -> 897aa	69610047	MP007776
+Eubmac_V2R_NC_072801.1_69678795	cand_0405	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69697830	cand_0406	FIXED	+16aa -> 875aa	69697783	MP021427
+Eubmac_V2R_NC_072801.1_69720984	cand_0407	FIXED	+4aa -> 883aa	69720973	MP003794
+Eubmac_V2R_NC_072801.1_69743038	cand_0408	FIXED	+6aa -> 884aa	69743021	MP022050
+Eubmac_V2R_NC_072801.1_69816278	cand_0410	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69877117	cand_0414	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69911425	cand_0416	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69929156	cand_0417	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_69964505	cand_0419	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_70007798	cand_0421	FIXED	+39aa -> 888aa	70015172	MP007757
+Eubmac_V2R_NC_072801.1_70047545	cand_0423	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_70157893	cand_0429	FIXED	+11aa -> 880aa	70157861	MP021329
+Eubmac_V2R_NC_072801.1_70170449	cand_0430	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_70297859	cand_0437	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_70433360	cand_0443	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_70466376	cand_0446	FIXED	+6aa -> 885aa	70475469	MP003793
+Eubmac_V2R_NC_072801.1_70479819	cand_0447	FIXED	+24aa -> 897aa	70493355	MP022052
+Eubmac_V2R_NC_072801.1_70577805	cand_0457	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_70726892	cand_0465	FIXED	+3aa -> 878aa	70726884	MP003788
+Eubmac_V2R_NC_072801.1_70830380	cand_0471	FIXED	+55aa -> 928aa	70830216	MP007787
+Eubmac_V2R_NC_072801.1_71960160	cand_0474	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_72735125	cand_0476	FIXED	+18aa -> 879aa	72735072	MP007792
+Eubmac_V2R_NC_072801.1_72758870	cand_0478	FIXED	+2aa -> 879aa	72758865	MP019051
+Eubmac_V2R_NC_072801.1_72805362	cand_0480	FIXED	+60aa -> 944aa	72816737	MP018682
+Eubmac_V2R_NC_072801.1_72819158	cand_0481	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_72872215	cand_0484	FIXED	+7aa -> 880aa	72887695	MP019023
+Eubmac_V2R_NC_072801.1_72886418	cand_0485	FIXED	+3aa -> 904aa	72899761	MP002579
+Eubmac_V2R_NC_072801.1_72896156	cand_0486	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_72926050	cand_0487	FIXED	+4aa -> 874aa	72926039	MP019061
+Eubmac_V2R_NC_072801.1_72977463	cand_0490	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_72993761	cand_0492	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_73017019	cand_0493	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_73035044	cand_0494	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_73096067	cand_0497	FIXED	+4aa -> 885aa	73096056	MP019032
+Eubmac_V2R_NC_072801.1_73114998	cand_0499	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_73157794	cand_0501	FIXED	+4aa -> 885aa	73157783	MP019019
+Eubmac_V2R_NC_072801.1_73175692	cand_0503	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_73845610	cand_0508	FIXED	+13aa -> 903aa	73845572	MP004099
+Eubmac_V2R_NC_072801.1_74137037	cand_0510	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74299631	cand_0517	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74339409	cand_0519	FIXED	+1aa -> 798aa	74365680	MP000405
+Eubmac_V2R_NC_072801.1_74477561	cand_0522	FIXED	+5aa -> 872aa	74489792	MP022068
+Eubmac_V2R_NC_072801.1_74494081	cand_0523	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74524511	cand_0524	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74529329	cand_0525	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74542429	cand_0526	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74775591	cand_0538	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74791369	cand_0539	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_74997598	cand_0551	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_75009276	cand_0552	FIXED	+4aa -> 870aa	75036872	MP004128
+Eubmac_V2R_NC_072801.1_75028226	cand_0553	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_75210620	cand_0556	FIXED	+8aa -> 806aa	75217899	MP018639
+Eubmac_V2R_NC_072801.1_75377506	cand_0565	FIXED	+4aa -> 864aa	75377495	MP019034
+Eubmac_V2R_NC_072801.1_75546068	cand_0570	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072801.1_75588651	cand_0573	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072802.1_72849713	cand_0575	residual	no clean upstream ATG in window		
+Eubmac_V2R_NW_026559739.1_33139	cand_0576	residual	no clean upstream ATG in window		
+Eubmac_V2R_NW_026559739.1_57157	cand_0577	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_161883127	cand_0009	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_162322032	cand_0022	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_174426548	cand_0043	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_175040938	cand_0050	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_175188299	cand_0057	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_175310131	cand_0063	residual	no clean upstream ATG in window		
+Eubmac_V2R_NC_072793.1_184285291	cand_0191	residual	no clean upstream ATG in window		

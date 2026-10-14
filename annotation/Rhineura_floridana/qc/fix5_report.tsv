@@ -1,0 +1,267 @@
+locus_id	cands	result	detail	new_start	model_id
+Rhiflo_V2R_NC_084482.1_194542664	cand_0003	FIXED	+30aa -> 871aa	194562823	MP021775
+Rhiflo_V2R_NC_084482.1_194578788	cand_0004	FIXED	+4aa -> 840aa	194588227	MP021558
+Rhiflo_V2R_NC_084482.1_194612870	cand_0005	FIXED	+4aa -> 837aa	194612859	MP021560
+Rhiflo_V2R_NC_084482.1_207440886	cand_0020	FIXED	+23aa -> 809aa	207440818	MP007246
+Rhiflo_V2R_NC_084482.1_207459887	cand_0021	FIXED	+4aa -> 836aa	207474433	MP021556
+Rhiflo_V2R_NC_084482.1_207488655	cand_0022	FIXED	+29aa -> 859aa	207488569	MP021960
+Rhiflo_V2R_NC_084482.1_208022241	cand_0028	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_208039419	cand_0029	FIXED	+51aa -> 913aa	208039267	MP013454
+Rhiflo_V2R_NC_084482.1_216799942	cand_0033	FIXED	+31aa -> 860aa	216799850	MP021982
+Rhiflo_V2R_NC_084482.1_216880651	cand_0035	FIXED	+6aa -> 858aa	216880634	MP021369
+Rhiflo_V2R_NC_084482.1_216912362	cand_0036	FIXED	+4aa -> 832aa	216912351	MP021580
+Rhiflo_V2R_NC_084482.1_217000744	cand_0039	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_217049129	cand_0041	FIXED	+58aa -> 903aa	217072430	MP021777
+Rhiflo_V2R_NC_084482.1_217342051	cand_0042	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_217552773	cand_0045	FIXED	+19aa -> 857aa	217552717	MP012431
+Rhiflo_V2R_NC_084482.1_217921754	cand_0051	FIXED	+29aa -> 858aa	217931189	MP021970
+Rhiflo_V2R_NC_084482.1_218035139	cand_0056	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_218127835	cand_0058	FIXED	+5aa -> 776aa	218127821	MP006373
+Rhiflo_V2R_NC_084482.1_218506254	cand_0060	FIXED	+34aa -> 863aa	218506153	MP021979
+Rhiflo_V2R_NC_084482.1_218765370	cand_0066	FIXED	+20aa -> 841aa	218777322	MP021983
+Rhiflo_V2R_NC_084482.1_218805506	cand_0067	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_218884007	cand_0069	FIXED	+54aa -> 833aa	218883846	MP007234
+Rhiflo_V2R_NC_084482.1_218909824	cand_0070	FIXED	+25aa -> 857aa	218909750	MP012439
+Rhiflo_V2R_NC_084482.1_219029291	cand_0075	FIXED	+9aa -> 872aa	219029265	MP013470
+Rhiflo_V2R_NC_084482.1_219150193	cand_0079	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_219215975	cand_0080	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_219578682	cand_0081	FIXED	+32aa -> 945aa	219593103	MP012154
+Rhiflo_V2R_NC_084482.1_219610893	cand_0083	FIXED	+54aa -> 889aa	219624087	MP021553
+Rhiflo_V2R_NC_084482.1_219665432	cand_0085	FIXED	+27aa -> 857aa	219665352	MP021972
+Rhiflo_V2R_NC_084482.1_219711500	cand_0086	FIXED	+4aa -> 836aa	219711489	MP021575
+Rhiflo_V2R_NC_084482.1_219851321	cand_0089	FIXED	+54aa -> 889aa	219851160	MP021552
+Rhiflo_V2R_NC_084482.1_219867088	cand_0090	FIXED	+4aa -> 836aa	219881764	MP021563
+Rhiflo_V2R_NC_084482.1_219892271	cand_0091	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_222218995	cand_0097	FIXED	+17aa -> 858aa	222218945	MP021763
+Rhiflo_V2R_NC_084482.1_222310772	cand_0100	FIXED	+8aa -> 797aa	222310749	MP019958
+Rhiflo_V2R_NC_084482.1_222356396	cand_0102	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_222572051	cand_0108	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_222606298	cand_0109	FIXED	+8aa -> 794aa	222638215	MP019960
+Rhiflo_V2R_NC_084482.1_222714583	cand_0111	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_222770613	cand_0112	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_223189256	cand_0122	FIXED	+22aa -> 899aa	223215357	MP013685
+Rhiflo_V2R_NC_084482.1_223654133	cand_0129	FIXED	+4aa -> 835aa	223670664	MP021551
+Rhiflo_V2R_NC_084482.1_223844439	cand_0132	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_223926073	cand_0135	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_223985781	cand_0137	FIXED	+13aa -> 759aa	223997125	MP013154
+Rhiflo_V2R_NC_084482.1_224257459	cand_0141	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_224287760	cand_0143	FIXED	+4aa -> 785aa	224302790	MP021639
+Rhiflo_V2R_NC_084482.1_224392528	cand_0144	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_224451410	cand_0146	FIXED	+52aa -> 899aa	224451255	MP014557
+Rhiflo_V2R_NC_084482.1_224605640	cand_0148	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_224632090	cand_0149	FIXED	+1aa -> 868aa	224656394	MP013496
+Rhiflo_V2R_NC_084482.1_224665439	cand_0152	FIXED	+4aa -> 874aa	224665428	MP013480
+Rhiflo_V2R_NC_084482.1_225921602	cand_0159	FIXED	+3aa -> 834aa	225931000	MP021571
+Rhiflo_V2R_NC_084482.1_225954551	cand_0161	FIXED	+3aa -> 834aa	225965344	MP021569
+Rhiflo_V2R_NC_084482.1_225988165	cand_0162	FIXED	+3aa -> 834aa	225997591	MP021565
+Rhiflo_V2R_NC_084482.1_226021142	cand_0163	FIXED	+3aa -> 834aa	226031935	MP021568
+Rhiflo_V2R_NC_084482.1_226054760	cand_0164	FIXED	+3aa -> 834aa	226063892	MP021567
+Rhiflo_V2R_NC_084482.1_226099038	cand_0165	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_226206429	cand_0166	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_226689521	cand_0172	FIXED	+5aa -> 863aa	226703895	MP021364
+Rhiflo_V2R_NC_084482.1_226909671	cand_0179	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_228963937	cand_0184	FIXED	+3aa -> 858aa	228998029	MP013478
+Rhiflo_V2R_NC_084490.1_6511774	cand_0185	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6538406	cand_0186	FIXED	+14aa -> 870aa	6548582	MP004165
+Rhiflo_V2R_NC_084490.1_6578081	cand_0189	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6618427	cand_0192	FIXED	+45aa -> 919aa	6648065	MP022415
+Rhiflo_V2R_NC_084490.1_6654897	cand_0193	FIXED	+16aa -> 891aa	6654850	MP022565
+Rhiflo_V2R_NC_084490.1_6716057	cand_0195	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6806090	cand_0199	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6826643	cand_0200	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6846818	cand_0201	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6882194	cand_0203	FIXED	+1aa -> 871aa	6890873	MP022297
+Rhiflo_V2R_NC_084490.1_6956677	cand_0206	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_6968484	cand_0207	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_7228640	cand_0208	FIXED	+15aa -> 891aa	7228596	MP022571
+Rhiflo_V2R_NC_084490.1_7315033	cand_0214	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_7351563	cand_0216	FIXED	+14aa -> 888aa	7351522	MP022563
+Rhiflo_V2R_NC_084490.1_7402837	cand_0217	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_7417011	cand_0218	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_7430940	cand_0219	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_9378491	cand_0225	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_9394249	cand_0226	FIXED	+10aa -> 889aa	9405248	MP003793
+Rhiflo_V2R_NC_084490.1_9432107	cand_0229	FIXED	+7aa -> 883aa	9432087	MP003801
+Rhiflo_V2R_NC_084490.1_9484920	cand_0231	FIXED	+3aa -> 878aa	9484912	MP003794
+Rhiflo_V2R_NC_084490.1_9522654	cand_0232	FIXED	+11aa -> 888aa	9522622	MP003802
+Rhiflo_V2R_NC_084490.1_9531134	cand_0233	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_9540109	cand_0234	FIXED	+20aa -> 900aa	9540050	MP003792
+Rhiflo_V2R_NC_084490.1_9627351	cand_0240	FIXED	+2aa -> 878aa	9642092	MP003800
+Rhiflo_V2R_NC_084490.1_9645015	cand_0241	FIXED	+20aa -> 886aa	9656727	MP010788
+Rhiflo_V2R_NC_084490.1_9699803	cand_0246	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_9888914	cand_0257	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10005521	cand_0263	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10046954	cand_0265	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10159494	cand_0270	FIXED	+47aa -> 873aa	10172066	MP011868
+Rhiflo_V2R_NC_084490.1_10254829	cand_0273	FIXED	+50aa -> 867aa	10275384	MP007327
+Rhiflo_V2R_NC_084490.1_10383617	cand_0278	FIXED	+30aa -> 855aa	10414385	MP007475
+Rhiflo_V2R_NC_084490.1_10447999	cand_0280	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10521848	cand_0283	FIXED	+9aa -> 829aa	10533025	MP023043
+Rhiflo_V2R_NC_084490.1_10544375	cand_0284	FIXED	+34aa -> 902aa	10544274	MP023147
+Rhiflo_V2R_NC_084490.1_10569468	cand_0285	FIXED	+38aa -> 860aa	10587393	MP007472
+Rhiflo_V2R_NC_084490.1_10616031	cand_0286	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10742362	cand_0290	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10843460	cand_0294	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10861236	cand_0296	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10890051	cand_0298	FIXED	+45aa -> 909aa	10921527	MP004071
+Rhiflo_V2R_NC_084490.1_10909958	cand_0299	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_10935707	cand_0300	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_11270685	cand_0303	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_11297956	cand_0305	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_11356273	cand_0307	FIXED	+46aa -> 878aa	11356136	MP023301
+Rhiflo_V2R_NC_084490.1_11397442	cand_0309	FIXED	+32aa -> 893aa	11397347	MP023199
+Rhiflo_V2R_NC_084490.1_11952355	cand_0310	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_13327975	cand_0311	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_13761713	cand_0312	FIXED	+17aa -> 842aa	13761663	MP016924
+Rhiflo_V2R_NC_084490.1_13780313	cand_0313	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_13817222	cand_0315	FIXED	+6aa -> 874aa	13837640	MP005855
+Rhiflo_V2R_NC_084490.1_13951445	cand_0321	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_13968208	cand_0322	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14038017	cand_0325	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14061023	cand_0326	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14108759	cand_0327	FIXED	+49aa -> 881aa	14119476	MP000891
+Rhiflo_V2R_NC_084490.1_14128645	cand_0328	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14156910	cand_0329	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14288468	cand_0334	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14302056	cand_0335	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14342447	cand_0336	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14365156	cand_0337	FIXED	+14aa -> 801aa	14365115	MP023547
+Rhiflo_V2R_NC_084490.1_14388504	cand_0338	FIXED	+3aa -> 791aa	14388496	MP023532
+Rhiflo_V2R_NC_084490.1_14441913	cand_0340	FIXED	+33aa -> 823aa	14441815	MP023535
+Rhiflo_V2R_NC_084490.1_14508454	cand_0343	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14529911	cand_0344	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14543611	cand_0345	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14565300	cand_0346	FIXED	+11aa -> 807aa	14565268	MP023590
+Rhiflo_V2R_NC_084490.1_14711540	cand_0351	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_14814292	cand_0354	FIXED	+29aa -> 829aa	14814206	MP023619
+Rhiflo_V2R_NC_084490.1_14866390	cand_0356	FIXED	+51aa -> 900aa	14866238	MP004829
+Rhiflo_V2R_NC_084490.1_14958200	cand_0359	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15031054	cand_0362	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15096288	cand_0365	FIXED	+9aa -> 809aa	15116508	MP023602
+Rhiflo_V2R_NC_084490.1_15108011	cand_0366	FIXED	+27aa -> 811aa	15139565	MP016911
+Rhiflo_V2R_NC_084490.1_15145842	cand_0367	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15179379	cand_0368	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15210997	cand_0370	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15263877	cand_0373	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15316009	cand_0377	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15348639	cand_0379	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15381202	cand_0381	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15409482	cand_0383	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_15433285	cand_0384	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24184763	cand_0386	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24249416	cand_0389	FIXED	+14aa -> 881aa	24266425	MP024505
+Rhiflo_V2R_NC_084490.1_24270724	cand_0390	FIXED	+37aa -> 893aa	24290193	MP017713
+Rhiflo_V2R_NC_084490.1_24333936	cand_0392	FIXED	+52aa -> 920aa	24351987	MP024506
+Rhiflo_V2R_NC_084490.1_24356589	cand_0393	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24423163	cand_0395	FIXED	+14aa -> 880aa	24439167	MP024509
+Rhiflo_V2R_NC_084490.1_24450297	cand_0396	FIXED	+2aa -> 877aa	24462324	MP023362
+Rhiflo_V2R_NC_084490.1_24468351	cand_0397	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24497878	cand_0398	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24539528	cand_0399	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24554707	cand_0400	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24590837	cand_0401	FIXED	+2aa -> 871aa	24608833	MP023859
+Rhiflo_V2R_NC_084490.1_24704300	cand_0404	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24751875	cand_0406	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24792724	cand_0408	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24810953	cand_0409	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_24830102	cand_0410	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25024150	cand_0412	FIXED	+14aa -> 888aa	25024109	MP023354
+Rhiflo_V2R_NC_084490.1_25051584	cand_0413	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25105512	cand_0415	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25140311	cand_0416	FIXED	+3aa -> 874aa	25140303	MP023637
+Rhiflo_V2R_NC_084490.1_25173772	cand_0417	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25210569	cand_0418	FIXED	+2aa -> 820aa	25210564	MP023909
+Rhiflo_V2R_NC_084490.1_25255723	cand_0420	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25296542	cand_0422	FIXED	+21aa -> 890aa	25296480	MP024479
+Rhiflo_V2R_NC_084490.1_25322814	cand_0423	FIXED	+7aa -> 800aa	25322794	MP024453
+Rhiflo_V2R_NC_084490.1_25365676	cand_0425	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25379157	cand_0426	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25498459	cand_0430	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25565239	cand_0432	FIXED	+49aa -> 861aa	25579849	MP017119
+Rhiflo_V2R_NC_084490.1_25588175	cand_0434	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25608419	cand_0435	FIXED	+48aa -> 842aa	25637718	MP024003
+Rhiflo_V2R_NC_084490.1_25668490	cand_0437	FIXED	+50aa -> 870aa	25679620	MP017121
+Rhiflo_V2R_NC_084490.1_25772543	cand_0441	FIXED	+18aa -> 871aa	25772490	MP005321
+Rhiflo_V2R_NC_084490.1_25828466	cand_0443	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25860694	cand_0444	FIXED	+2aa -> 833aa	25860689	MP001352
+Rhiflo_V2R_NC_084490.1_25905216	cand_0445	FIXED	+15aa -> 828aa	25918217	MP024230
+Rhiflo_V2R_NC_084490.1_25926219	cand_0446	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_25942695	cand_0447	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26000485	cand_0450	FIXED	+13aa -> 814aa	26018132	MP024229
+Rhiflo_V2R_NC_084490.1_26048615	cand_0453	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26132860	cand_0455	FIXED	+24aa -> 893aa	26144971	MP024183
+Rhiflo_V2R_NC_084490.1_26184571	cand_0456	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26226368	cand_0458	FIXED	+5aa -> 809aa	26252743	MP018110
+Rhiflo_V2R_NC_084490.1_26246185	cand_0459	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26260386	cand_0460	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26321629	cand_0462	FIXED	+3aa -> 872aa	26332102	MP008741
+Rhiflo_V2R_NC_084490.1_26396397	cand_0465	FIXED	+5aa -> 810aa	26409675	MP024217
+Rhiflo_V2R_NC_084490.1_26418467	cand_0466	FIXED	+3aa -> 882aa	26430639	MP010436
+Rhiflo_V2R_NC_084490.1_26487801	cand_0469	FIXED	+7aa -> 860aa	26505780	MP008806
+Rhiflo_V2R_NC_084490.1_26555227	cand_0471	FIXED	+3aa -> 882aa	26565421	MP010432
+Rhiflo_V2R_NC_084490.1_26626482	cand_0474	FIXED	+10aa -> 886aa	26626453	MP010459
+Rhiflo_V2R_NC_084490.1_26641249	cand_0475	FIXED	+5aa -> 871aa	26650627	MP010461
+Rhiflo_V2R_NC_084490.1_26657967	cand_0476	FIXED	+6aa -> 871aa	26667143	MP010458
+Rhiflo_V2R_NC_084490.1_26684704	cand_0477	FIXED	+10aa -> 888aa	26705899	MP010423
+Rhiflo_V2R_NC_084490.1_26745539	cand_0480	FIXED	+52aa -> 884aa	26745384	MP000544
+Rhiflo_V2R_NC_084490.1_26787501	cand_0482	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26808759	cand_0484	FIXED	+6aa -> 889aa	26837159	MP024289
+Rhiflo_V2R_NC_084490.1_26847188	cand_0485	FIXED	+6aa -> 888aa	26847171	MP024282
+Rhiflo_V2R_NC_084490.1_26873523	cand_0486	FIXED	+6aa -> 888aa	26873506	MP024276
+Rhiflo_V2R_NC_084490.1_26905669	cand_0487	FIXED	+6aa -> 888aa	26905652	MP024269
+Rhiflo_V2R_NC_084490.1_26948341	cand_0488	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_26969198	cand_0489	FIXED	+17aa -> 897aa	26969148	MP024285
+Rhiflo_V2R_NC_084490.1_27002764	cand_0490	FIXED	+5aa -> 894aa	27002750	MP008736
+Rhiflo_V2R_NC_084490.1_27026513	cand_0491	FIXED	+33aa -> 880aa	27026415	MP007386
+Rhiflo_V2R_NC_084490.1_27048640	cand_0492	FIXED	+8aa -> 893aa	27048617	MP024283
+Rhiflo_V2R_NC_084490.1_27079910	cand_0493	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_27100750	cand_0494	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_27129832	cand_0495	FIXED	+6aa -> 890aa	27129815	MP024280
+Rhiflo_V2R_NC_084490.1_27148011	cand_0496	FIXED	+10aa -> 897aa	27147982	MP010470
+Rhiflo_V2R_NC_084490.1_27182285	cand_0497	FIXED	+6aa -> 894aa	27182268	MP008733
+Rhiflo_V2R_NC_084490.1_27208553	cand_0498	FIXED	+28aa -> 933aa	27208470	MP024288
+Rhiflo_V2R_NC_084490.1_27224334	cand_0499	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_27278418	cand_0501	FIXED	+31aa -> 825aa	27278326	MP018381
+Rhiflo_V2R_NC_084490.1_27352376	cand_0504	FIXED	+6aa -> 894aa	27352359	MP024281
+Rhiflo_V2R_NC_084490.1_27385426	cand_0506	FIXED	+9aa -> 889aa	27385400	MP008744
+Rhiflo_V2R_NC_084490.1_27415044	cand_0507	FIXED	+18aa -> 825aa	27414991	MP000462
+Rhiflo_V2R_NC_084490.1_27442844	cand_0508	FIXED	+58aa -> 848aa	27442671	MP018376
+Rhiflo_V2R_NC_084490.1_27473955	cand_0510	FIXED	+17aa -> 824aa	27473905	MP000465
+Rhiflo_V2R_NC_084490.1_27487772	cand_0511	FIXED	+41aa -> 886aa	27487650	MP009087
+Rhiflo_V2R_NC_084490.1_27532149	cand_0513	FIXED	+6aa -> 887aa	27532132	MP024273
+Rhiflo_V2R_NC_084490.1_27556114	cand_0514	FIXED	+3aa -> 889aa	27556106	MP024262
+Rhiflo_V2R_NC_084490.1_27662099	cand_0519	FIXED	+10aa -> 886aa	27662070	MP010460
+Rhiflo_V2R_NC_084490.1_27689707	cand_0520	FIXED	+45aa -> 899aa	27689573	MP010267
+Rhiflo_V2R_NC_084490.1_28173023	cand_0521	FIXED	+22aa -> 867aa	28187304	MP009006
+Rhiflo_V2R_NC_084490.1_28194210	cand_0522	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_29317488	cand_0524	FIXED	+41aa -> 828aa	29330104	MP008542
+Rhiflo_V2R_NC_084490.1_29433956	cand_0526	FIXED	+49aa -> 879aa	29453196	MP024539
+Rhiflo_V2R_NC_084490.1_29715378	cand_0527	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_29738727	cand_0528	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_29751851	cand_0529	FIXED	+25aa -> 870aa	29751777	MP012665
+Rhiflo_V2R_NC_084490.1_29772119	cand_0530	FIXED	+16aa -> 884aa	29772072	MP024360
+Rhiflo_V2R_NC_084490.1_29805335	cand_0532	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_31058083	cand_0533	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_31098926	cand_0535	FIXED	+49aa -> 879aa	31098780	MP024540
+Rhiflo_V2R_NC_084490.1_31177018	cand_0537	FIXED	+41aa -> 828aa	31176896	MP008545
+Rhiflo_V2R_NC_084490.1_31234636	cand_0538	FIXED	+50aa -> 880aa	31234487	MP024541
+Rhiflo_V2R_NC_084490.1_31299137	cand_0540	FIXED	+41aa -> 828aa	31299015	MP008543
+Rhiflo_V2R_NC_084490.1_32407109	cand_0541	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_36046144	cand_0544	FIXED	+32aa -> 879aa	36056493	MP024395
+Rhiflo_V2R_NC_084490.1_36060185	cand_0545	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_36626125	cand_0547	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_36710906	cand_0550	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_36751894	cand_0552	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_36817261	cand_0554	FIXED	+19aa -> 820aa	36831834	MP017766
+Rhiflo_V2R_NC_084490.1_36882842	cand_0555	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084490.1_38386290	cand_0557	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084497.1_5901553	cand_0561	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084497.1_5921004	cand_0562	FIXED	+19aa -> 831aa	5920948	MP007822
+Rhiflo_V2R_NW_026902517.1_20853	cand_0564	FIXED	+4aa -> 832aa	42879	MP021576
+Rhiflo_V2R_NW_026902537.1_20926	cand_0568	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_194634505	cand_0006	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_194721877	cand_0009	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_216715977	cand_0030	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_219016575	cand_0074	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_222336323	cand_0101	residual	no clean upstream ATG in window		
+Rhiflo_V2R_NC_084482.1_224271398	cand_0142	residual	no clean upstream ATG in window		

@@ -1,0 +1,8 @@
+locus_id	scaffold	start	end	strand	model_id	protein_len	note	candidate_id
+Furpar_V2R_CP126893.1_156858822	CP126893.1	156858822	156889855	+	MP013968	241	short (<350aa), clean ORF	Furcifer_pardalis_cand_0003
+Furpar_V2R_CP126893.1_160394758	CP126893.1	160394758	160398396	+	MP004128	167	no in-frame stop found within search window	Furcifer_pardalis_cand_0004
+Furpar_V2R_CP126894.1_159977601	CP126894.1	159977601	159980250	-	MP012602	203	short (<350aa), clean ORF	Furcifer_pardalis_cand_0010
+Furpar_V2R_CP126897.1_6730911	CP126897.1	6730911	6743148	-	MP001322	401	no in-frame stop found within search window	Furcifer_pardalis_cand_0017
+Furpar_V2R_CP126897.1_7117236	CP126897.1	7117236	7121320	+	MP013673	235	short (<350aa), clean ORF	Furcifer_pardalis_cand_0035
+Furpar_V2R_CP126897.1_15970462	CP126897.1	15970462	15973873	+	MP012331	367	no in-frame stop found within search window	Furcifer_pardalis_cand_0053
+Furpar_V2R_CP126897.1_15986018	CP126897.1	15986018	15988648	+	MP015039	171	short (<350aa), clean ORF	Furcifer_pardalis_cand_0055

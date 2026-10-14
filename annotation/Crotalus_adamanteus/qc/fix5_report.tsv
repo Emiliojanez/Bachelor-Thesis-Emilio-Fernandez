@@ -1,0 +1,255 @@
+locus_id	cands	result	detail	new_start	model_id
+Croada_V2R_CM077918.1_863230	cand_0003	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_913442	cand_0007	FIXED	+3aa -> 854aa	913434	MP011003
+Croada_V2R_CM077918.1_944772	cand_0009	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_960561	cand_0011	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_972897	cand_0012	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_986428	cand_0013	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_1035975	cand_0016	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_2468224	cand_0022	FIXED	+3aa -> 853aa	2483275	MP011075
+Croada_V2R_CM077918.1_2648029	cand_0032	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_2729044	cand_0035	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_2965243	cand_0040	FIXED	+1aa -> 833aa	2965241	MP011752
+Croada_V2R_CM077918.1_3052162	cand_0044	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_3104148	cand_0047	FIXED	+15aa -> 878aa	3104104	MP013033
+Croada_V2R_CM077918.1_3224356	cand_0051	residual	no clean upstream ATG in window		
+Croada_V2R_CM077918.1_3341522	cand_0058	FIXED	+4aa -> 871aa	3341511	MP010321
+Croada_V2R_CM077919.1_138369	cand_0060	FIXED	+2aa -> 847aa	138364	MP010997
+Croada_V2R_CM077919.1_590053	cand_0062	FIXED	+4aa -> 825aa	590042	MP011132
+Croada_V2R_CM077919.1_636532	cand_0064	FIXED	+1aa -> 845aa	651250	MP010996
+Croada_V2R_CM077919.1_773410	cand_0070	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1098621	cand_0073	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1256393	cand_0078	FIXED	+3aa -> 851aa	1266956	MP010981
+Croada_V2R_CM077919.1_1463881	cand_0086	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1577399	cand_0089	FIXED	+2aa -> 775aa	1577394	MP011131
+Croada_V2R_CM077919.1_1824636	cand_0097	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1872759	cand_0099	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1975485	cand_0105	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_2664148	cand_0117	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_2885590	cand_0124	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_2957695	cand_0126	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_3036528	cand_0127	FIXED	+2aa -> 771aa	3036523	MP011144
+Croada_V2R_CM077919.1_3118146	cand_0131	FIXED	+3aa -> 847aa	3118138	MP010986
+Croada_V2R_CM077919.1_3297517	cand_0137	FIXED	+3aa -> 847aa	3316749	MP010988
+Croada_V2R_CM077919.1_3577611	cand_0143	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_3600226	cand_0145	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_3847900	cand_0149	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_4100702	cand_0158	FIXED	+3aa -> 849aa	4100694	MP010978
+Croada_V2R_CM077919.1_4228418	cand_0161	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_4262767	cand_0162	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_4277702	cand_0163	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_5780350	cand_0168	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_5896170	cand_0176	FIXED	+1aa -> 841aa	5904459	MP010969
+Croada_V2R_CM077919.1_5958563	cand_0180	FIXED	+37aa -> 818aa	5958453	MP010925
+Croada_V2R_CM077919.1_5982167	cand_0181	FIXED	+11aa -> 849aa	5997385	MP011034
+Croada_V2R_CM077919.1_6028684	cand_0183	FIXED	+1aa -> 848aa	6028682	MP010974
+Croada_V2R_CM077919.1_6085808	cand_0185	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_6127909	cand_0187	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_6258261	cand_0193	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_6276988	cand_0194	FIXED	+14aa -> 803aa	6288638	MP016380
+Croada_V2R_CM077919.1_6294355	cand_0195	FIXED	+19aa -> 847aa	6307684	MP018020
+Croada_V2R_CM077919.1_7080686	cand_0201	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7112054	cand_0203	FIXED	+14aa -> 795aa	7130017	MP005237
+Croada_V2R_CM077919.1_7215948	cand_0210	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7239806	cand_0211	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7480064	cand_0224	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7556774	cand_0227	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7573149	cand_0228	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7621251	cand_0229	FIXED	+2aa -> 795aa	7631361	MP011146
+Croada_V2R_CM077919.1_7641623	cand_0230	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_7933100	cand_0231	FIXED	+5aa -> 867aa	7946915	MP010963
+Croada_V2R_CM077919.1_7965468	cand_0232	FIXED	+5aa -> 867aa	7965454	MP010962
+Croada_V2R_CM077919.1_9475486	cand_0233	FIXED	+27aa -> 865aa	9475406	MP010457
+Croada_V2R_CM077919.1_9832631	cand_0238	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_9853174	cand_0239	FIXED	+13aa -> 859aa	9853136	MP010985
+Croada_V2R_CM077919.1_9898301	cand_0241	FIXED	+11aa -> 851aa	9898269	MP011032
+Croada_V2R_CM077919.1_10057807	cand_0248	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10144428	cand_0252	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10233774	cand_0255	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10328097	cand_0259	FIXED	+18aa -> 788aa	10328044	MP010917
+Croada_V2R_CM077919.1_10402348	cand_0262	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10506155	cand_0265	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10588103	cand_0268	FIXED	+1aa -> 850aa	10601034	MP011068
+Croada_V2R_CM077919.1_10915134	cand_0271	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10983529	cand_0274	FIXED	+9aa -> 844aa	10983503	MP011033
+Croada_V2R_CM077919.1_11128202	cand_0280	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11206047	cand_0283	FIXED	+1aa -> 852aa	11206045	MP010971
+Croada_V2R_CM077919.1_11291602	cand_0287	FIXED	+11aa -> 845aa	11291570	MP011043
+Croada_V2R_CM077919.1_11445042	cand_0292	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11458830	cand_0293	FIXED	+43aa -> 828aa	11470416	MP011104
+Croada_V2R_CM077919.1_11615828	cand_0300	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11687813	cand_0304	FIXED	+3aa -> 852aa	11687805	MP011069
+Croada_V2R_CM077919.1_11756165	cand_0306	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11774412	cand_0307	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11788772	cand_0308	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11806657	cand_0309	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11823790	cand_0310	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11846759	cand_0311	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11864711	cand_0312	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11893536	cand_0313	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11972865	cand_0318	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_11991802	cand_0319	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_12049840	cand_0323	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_12075629	cand_0324	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_14911515	cand_0326	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_14932156	cand_0327	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_14993843	cand_0328	FIXED	+1aa -> 848aa	15009075	MP010976
+Croada_V2R_CM077919.1_15141959	cand_0331	FIXED	+2aa -> 848aa	15141954	MP010975
+Croada_V2R_CM077919.1_19578196	cand_0336	FIXED	+16aa -> 861aa	19578149	MP017996
+Croada_V2R_CM077919.1_19780069	cand_0340	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_21751300	cand_0348	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_21777380	cand_0349	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_21802671	cand_0350	FIXED	+19aa -> 809aa	21802615	MP005702
+Croada_V2R_CM077919.1_21824758	cand_0351	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_21846625	cand_0352	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_21911911	cand_0356	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_22093279	cand_0366	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_22170932	cand_0367	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_22196780	cand_0368	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_22216973	cand_0369	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_22235638	cand_0370	residual	no clean upstream ATG in window		
+Croada_V2R_CM077931.1_12264928	cand_0384	FIXED	+11aa -> 864aa	12288120	MP011046
+Croada_V2R_CM077932.1_1362836	cand_0389	residual	no clean upstream ATG in window		
+Croada_V2R_CM077932.1_1757159	cand_0391	residual	no clean upstream ATG in window		
+Croada_V2R_CM077932.1_2184008	cand_0394	residual	no clean upstream ATG in window		
+Croada_V2R_CM077932.1_6034611	cand_0412	FIXED	+16aa -> 835aa	6034564	MP011055
+Croada_V2R_CM077936.1_113454897	cand_0433	FIXED	+6aa -> 808aa	113463020	MP014527
+Croada_V2R_CM077936.1_114888291	cand_0434	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_114969414	cand_0436	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_115043861	cand_0437	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_115773032	cand_0443	FIXED	+42aa -> 859aa	115772907	MP021191
+Croada_V2R_CM077936.1_118657411	cand_0452	FIXED	+18aa -> 784aa	118676624	MP010897
+Croada_V2R_CM077936.1_119107530	cand_0467	FIXED	+13aa -> 811aa	119107492	MP001291
+Croada_V2R_CM077936.1_119219575	cand_0472	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_119242147	cand_0473	FIXED	+17aa -> 866aa	119242097	MP007624
+Croada_V2R_CM077936.1_119274988	cand_0474	FIXED	+50aa -> 872aa	119274839	MP015354
+Croada_V2R_CM077936.1_119427150	cand_0478	FIXED	+15aa -> 809aa	119427106	MP001740
+Croada_V2R_CM077936.1_119711295	cand_0486	FIXED	+5aa -> 874aa	119730829	MP004301
+Croada_V2R_CM077936.1_119752938	cand_0488	FIXED	+29aa -> 896aa	119769622	MP004300
+Croada_V2R_CM077936.1_119985936	cand_0493	FIXED	+59aa -> 846aa	119985760	MP012033
+Croada_V2R_CM077936.1_120036994	cand_0495	FIXED	+27aa -> 816aa	120036914	MP012032
+Croada_V2R_CM077936.1_120083125	cand_0497	FIXED	+7aa -> 809aa	120083105	MP004288
+Croada_V2R_CM077936.1_129083769	cand_0507	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129151673	cand_0513	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129166749	cand_0514	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129279311	cand_0522	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129401174	cand_0530	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129453277	cand_0533	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129537279	cand_0538	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129612842	cand_0543	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129679121	cand_0547	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129761601	cand_0553	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129784337	cand_0554	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_129898926	cand_0560	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_130060807	cand_0566	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_130102291	cand_0568	FIXED	+4aa -> 886aa	130102280	MP004251
+Croada_V2R_CM077936.1_131635191	cand_0573	FIXED	+12aa -> 875aa	131644488	MP010714
+Croada_V2R_CM077936.1_131651746	cand_0574	FIXED	+23aa -> 859aa	131659830	MP012383
+Croada_V2R_CM077936.1_131688530	cand_0577	FIXED	+5aa -> 883aa	131706949	MP004244
+Croada_V2R_CM077936.1_131974415	cand_0578	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_131991453	cand_0579	FIXED	+29aa -> 878aa	131991367	MP000660
+Croada_V2R_CM077936.1_132019344	cand_0580	FIXED	+7aa -> 906aa	132019324	MP010093
+Croada_V2R_CM077936.1_132040574	cand_0581	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132072060	cand_0584	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132135311	cand_0586	FIXED	+5aa -> 800aa	132135297	MP001309
+Croada_V2R_CM077936.1_132176690	cand_0589	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132199637	cand_0590	FIXED	+7aa -> 910aa	132199617	MP010078
+Croada_V2R_CM077936.1_132261378	cand_0592	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132381000	cand_0599	FIXED	+3aa -> 837aa	132393421	MP009596
+Croada_V2R_CM077936.1_132484674	cand_0602	FIXED	+33aa -> 880aa	132501344	MP019874
+Croada_V2R_CM077936.1_132514754	cand_0603	FIXED	+21aa -> 751aa	132521194	MP011246
+Croada_V2R_CM077936.1_132554502	cand_0605	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132573631	cand_0606	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132590387	cand_0607	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132609618	cand_0608	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132730074	cand_0613	FIXED	+26aa -> 896aa	132740623	MP003627
+Croada_V2R_CM077936.1_132757733	cand_0615	FIXED	+17aa -> 841aa	132766528	MP006243
+Croada_V2R_CM077936.1_132874092	cand_0620	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_132893218	cand_0621	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133018030	cand_0626	FIXED	+26aa -> 896aa	133033253	MP003626
+Croada_V2R_CM077936.1_133090295	cand_0629	FIXED	+33aa -> 880aa	133106948	MP019873
+Croada_V2R_CM077936.1_133120358	cand_0630	FIXED	+21aa -> 751aa	133126798	MP011243
+Croada_V2R_CM077936.1_133160106	cand_0632	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133179221	cand_0633	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133214719	cand_0634	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133245930	cand_0636	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133428230	cand_0646	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133493226	cand_0649	FIXED	+11aa -> 901aa	133493194	MP010103
+Croada_V2R_CM077936.1_133528020	cand_0651	FIXED	+33aa -> 887aa	133527922	MP003631
+Croada_V2R_CM077936.1_133599669	cand_0655	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133615421	cand_0656	FIXED	+26aa -> 887aa	133615344	MP003625
+Croada_V2R_CM077936.1_133661194	cand_0659	FIXED	+4aa -> 838aa	133661183	MP012380
+Croada_V2R_CM077936.1_133718943	cand_0664	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133772822	cand_0667	FIXED	+58aa -> 910aa	133781789	MP006037
+Croada_V2R_CM077936.1_133836217	cand_0670	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_133901404	cand_0673	FIXED	+21aa -> 751aa	133901342	MP011256
+Croada_V2R_CM077936.1_133935592	cand_0674	FIXED	+21aa -> 750aa	133935530	MP011251
+Croada_V2R_CM077936.1_133966850	cand_0675	FIXED	+21aa -> 752aa	133966788	MP011247
+Croada_V2R_CM077936.1_133994565	cand_0676	FIXED	+21aa -> 750aa	133994503	MP011239
+Croada_V2R_CM077936.1_134020402	cand_0677	FIXED	+21aa -> 750aa	134020340	MP011253
+Croada_V2R_CM077936.1_134036275	cand_0678	FIXED	+21aa -> 750aa	134036213	MP011245
+Croada_V2R_CM077936.1_134089145	cand_0680	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134107346	cand_0681	FIXED	+21aa -> 750aa	134107284	MP011240
+Croada_V2R_CM077936.1_134162187	cand_0682	FIXED	+12aa -> 852aa	134162152	MP015898
+Croada_V2R_CM077936.1_134239562	cand_0684	FIXED	+21aa -> 750aa	134239500	MP011252
+Croada_V2R_CM077936.1_134330900	cand_0688	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134357405	cand_0689	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134489601	cand_0698	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134546024	cand_0700	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134582410	cand_0702	FIXED	+50aa -> 889aa	134582261	MP019376
+Croada_V2R_CM077936.1_134598417	cand_0703	FIXED	+51aa -> 897aa	134598265	MP019377
+Croada_V2R_CM077936.1_134648533	cand_0706	FIXED	+19aa -> 896aa	134648477	MP003601
+Croada_V2R_CM077936.1_134662916	cand_0708	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134721516	cand_0710	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134732895	cand_0711	FIXED	+8aa -> 822aa	134732872	MP014098
+Croada_V2R_CM077936.1_134742187	cand_0712	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_134750135	cand_0713	FIXED	+12aa -> 877aa	134750100	MP021189
+Croada_V2R_CM077936.1_135979988	cand_0717	FIXED	+32aa -> 915aa	135995513	MP010099
+Croada_V2R_CM077936.1_136036309	cand_0719	FIXED	+15aa -> 827aa	136046126	MP019457
+Croada_V2R_CM077936.1_136061583	cand_0721	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_136131849	cand_0725	FIXED	+9aa -> 909aa	136163782	MP010090
+Croada_V2R_CM077936.1_136934280	cand_0728	FIXED	+22aa -> 831aa	136934215	MP006253
+Croada_V2R_CM077936.1_136968567	cand_0731	FIXED	+7aa -> 909aa	136968547	MP010087
+Croada_V2R_CM077936.1_136991848	cand_0732	FIXED	+7aa -> 910aa	136991828	MP010083
+Croada_V2R_CM077936.1_137016588	cand_0733	FIXED	+9aa -> 910aa	137016562	MP010089
+Croada_V2R_CM077936.1_137040664	cand_0734	FIXED	+7aa -> 801aa	137040644	MP006079
+Croada_V2R_CM077936.1_137081237	cand_0738	FIXED	+7aa -> 910aa	137081217	MP010086
+Croada_V2R_CM077936.1_137125914	cand_0740	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_137134178	cand_0741	FIXED	+7aa -> 925aa	137134158	MP010088
+Croada_V2R_CM077936.1_137162183	cand_0743	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_137407984	cand_0747	FIXED	+25aa -> 853aa	137434940	MP002683
+Croada_V2R_CM077936.1_137445487	cand_0749	FIXED	+25aa -> 853aa	137472946	MP002685
+Croada_V2R_CM077936.1_137482728	cand_0751	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138042834	cand_0759	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138210079	cand_0768	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138256033	cand_0770	FIXED	+11aa -> 837aa	138277822	MP009937
+Croada_V2R_CM077936.1_138270659	cand_0771	FIXED	+1aa -> 885aa	138300193	MP006897
+Croada_V2R_CM077936.1_138311005	cand_0772	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138341262	cand_0773	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138352732	cand_0774	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138417949	cand_0778	FIXED	+1aa -> 870aa	138425908	MP018665
+Croada_V2R_CM077936.1_138441423	cand_0780	FIXED	+32aa -> 893aa	138441328	MP018461
+Croada_V2R_CM077936.1_138472147	cand_0782	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138491075	cand_0783	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138522601	cand_0784	FIXED	+20aa -> 868aa	138522542	MP009510
+Croada_V2R_CM077936.1_138534336	cand_0786	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138704441	cand_0797	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_138848619	cand_0814	FIXED	+7aa -> 867aa	138848599	MP018460
+Croada_V2R_CM077936.1_139173142	cand_0835	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139195297	cand_0836	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139403978	cand_0847	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139435063	cand_0849	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139455194	cand_0851	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139495218	cand_0852	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139665292	cand_0866	FIXED	+33aa -> 841aa	139665194	MP011991
+Croada_V2R_CM077936.1_139802983	cand_0878	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139872530	cand_0885	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_139962864	cand_0891	residual	no clean upstream ATG in window		
+Croada_V2R_CM077936.1_140043657	cand_0898	FIXED	+4aa -> 878aa	140043646	MP009572
+Croada_V2R_CM077918.1_2619742	cand_0030	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1132675	cand_0074	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1357734	cand_0084	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_1669308	cand_0093	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_2023078	cand_0108	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_3168862	cand_0134	residual	no clean upstream ATG in window		
+Croada_V2R_CM077919.1_10596187	cand_0269	residual	no clean upstream ATG in window		

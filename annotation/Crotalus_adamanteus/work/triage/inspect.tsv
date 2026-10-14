@@ -1,0 +1,575 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Croada_V2R_CM077918.1_837933	CM077918.1	837933	856455	+	MP010667	intact	1385	11	1	2	1	no	yes	0	cand_0001	suspect	INSPECT	len 1385	
+Croada_V2R_CM077918.1_863230	CM077918.1	863230	885179	+	MP013034	intact	862	9	1	2	2	no	no	0	cand_0003	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_913442	CM077918.1	913442	928062	+	MP011003	intact	851	6	1	1	0	no	no	0	cand_0007	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_944772	CM077918.1	944772	952976	-	MP005715	intact	762	4	1	1	0	no	no	0	cand_0009	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_952790	CM077918.1	952790	967468	-	MP016253	intact	950	9	1	2	1	no	yes	0	cand_0010	suspect	INSPECT	len 950	
+Croada_V2R_CM077918.1_960561	CM077918.1	960561	979635	-	MP010662	intact	1383	11	1	2	1	no	no	0	cand_0011	suspect	INSPECT	len 1383; no M-start	
+Croada_V2R_CM077918.1_972897	CM077918.1	972897	992548	-	MP010660	intact	1397	11	1	2	1	no	no	0	cand_0012	suspect	INSPECT	len 1397; no M-start	
+Croada_V2R_CM077918.1_986428	CM077918.1	986428	1019260	-	MP010665	intact	1387	11	1	2	1	no	no	0	cand_0013	suspect	INSPECT	len 1387; no M-start	
+Croada_V2R_CM077918.1_1023508	CM077918.1	1023508	1037749	-	MP014795	intact	374	3	1	0	1	no	no	0	cand_0015	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 374; no M-start	
+Croada_V2R_CM077918.1_1035975	CM077918.1	1035975	1045074	-	MP005716	intact	762	4	1	1	0	no	no	0	cand_0016	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_1113200	CM077918.1	1113200	1127423	+	MP006777	intact	417	3	1	0	1	no	no	0	cand_0019	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 417; no M-start	
+Croada_V2R_CM077918.1_2468224	CM077918.1	2468224	2483266	-	MP011075	intact	850	6	1	1	1	no	no	0	cand_0022	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_2482309	CM077918.1	2482309	2494726	-	MP016213	intact	511	4	1	0	1	no	yes	0	cand_0023	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 511	
+Croada_V2R_CM077918.1_2515062	CM077918.1	2515062	2545152	-	MP016252	intact	974	9	1	3	1	no	yes	0	cand_0025	suspect	INSPECT	len 974	
+Croada_V2R_CM077918.1_2648029	CM077918.1	2648029	2663810	+	MP011724	intact	856	6	1	1	1	no	no	0	cand_0032	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_2723471	CM077918.1	2723471	2733279	-	MP002877	intact	366	3	1	0	1	no	no	0	cand_0034	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 366; no M-start	
+Croada_V2R_CM077918.1_2729044	CM077918.1	2729044	2746414	-	MP005720	intact	760	4	1	1	0	no	no	0	cand_0035	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_2965243	CM077918.1	2965243	2981878	+	MP011752	intact	832	6	1	1	1	no	no	0	cand_0040	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_3028333	CM077918.1	3028333	3058459	+	MP006772	intact	430	3	1	0	1	no	no	0	cand_0043	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 430; no M-start	
+Croada_V2R_CM077918.1_3052162	CM077918.1	3052162	3070234	+	MP005717	intact	775	4	1	1	0	no	no	0	cand_0044	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_3077485	CM077918.1	3077485	3096103	+	MP010650	intact	1386	11	1	2	1	no	yes	0	cand_0045	suspect	INSPECT	len 1386	
+Croada_V2R_CM077918.1_3104148	CM077918.1	3104148	3131075	+	MP013033	intact	863	10	1	2	2	no	no	0	cand_0047	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077918.1_3169049	CM077918.1	3169049	3189882	-	MP016261	intact	947	9	1	3	1	no	yes	0	cand_0049	suspect	INSPECT	len 947	
+Croada_V2R_CM077918.1_3224356	CM077918.1	3224356	3248025	+	MP010653	intact	1393	11	1	2	1	no	no	0	cand_0051	suspect	INSPECT	len 1393; no M-start	
+Croada_V2R_CM077918.1_3247285	CM077918.1	3247285	3249717	+	MP002870	intact	367	3	1	0	1	no	no	0	cand_0052	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 367; no M-start	
+Croada_V2R_CM077918.1_3299582	CM077918.1	3299582	3314235	+	MP006776	intact	419	3	1	0	1	no	no	0	cand_0055	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 419; no M-start	
+Croada_V2R_CM077918.1_3341522	CM077918.1	3341522	3358153	+	MP010321	intact	867	6	1	1	1	no	no	0	cand_0058	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_120456	CM077919.1	120456	129064	-	MP017860	intact	364	2	0	1	0	no	no	0	cand_0059	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 364; no M-start	
+Croada_V2R_CM077919.1_138369	CM077919.1	138369	170216	+	MP010997	intact	845	7	1	1	1	no	no	0	cand_0060	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_590053	CM077919.1	590053	603464	+	MP011132	intact	821	6	1	1	0	no	no	0	cand_0062	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_636532	CM077919.1	636532	651247	-	MP010996	intact	844	6	1	1	1	no	no	0	cand_0064	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_672448	CM077919.1	672448	678342	-	MP017989	intact	400	3	1	0	1	no	no	0	cand_0065	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 400; no M-start	
+Croada_V2R_CM077919.1_706216	CM077919.1	706216	731111	+	MP010436	intact	440	5	1	0	1	no	no	0	cand_0066	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 440; no M-start	
+Croada_V2R_CM077919.1_736225	CM077919.1	736225	739945	+	MP011419	intact	466	3	0	1	0	no	no	0	cand_0067	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 466; no M-start	
+Croada_V2R_CM077919.1_739144	CM077919.1	739144	746906	+	MP005684	intact	685	4	1	1	1	no	yes	0	cand_0068	suspect	INSPECT	len 685	
+Croada_V2R_CM077919.1_773410	CM077919.1	773410	795913	+	MP003290	intact	767	5	1	1	1	no	no	0	cand_0070	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1098621	CM077919.1	1098621	1114662	-	MP012697	intact	661	4	1	1	1	no	no	0	cand_0073	suspect	INSPECT	len 661; no M-start	
+Croada_V2R_CM077919.1_1256393	CM077919.1	1256393	1266947	-	MP010981	intact	848	6	1	1	1	no	no	0	cand_0078	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1394991	CM077919.1	1394991	1410709	+	MP010255	intact	426	3	1	0	0	no	no	0	cand_0085	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 426; no M-start	
+Croada_V2R_CM077919.1_1463881	CM077919.1	1463881	1479188	-	MP005061	intact	490	4	1	1	1	no	no	0	cand_0086	suspect	INSPECT	len 490; no M-start	
+Croada_V2R_CM077919.1_1539810	CM077919.1	1539810	1553490	-	MP012845	intact	490	4	1	0	1	no	yes	0	cand_0088	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 490	
+Croada_V2R_CM077919.1_1577399	CM077919.1	1577399	1596302	+	MP011131	intact	773	6	1	1	0	no	no	0	cand_0089	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1824636	CM077919.1	1824636	1832025	-	MP009848	intact	660	4	1	1	1	no	no	0	cand_0097	suspect	INSPECT	len 660; no M-start	
+Croada_V2R_CM077919.1_1872759	CM077919.1	1872759	1879476	-	MP010411	intact	804	5	1	1	1	no	no	0	cand_0099	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1975485	CM077919.1	1975485	1991049	+	MP006765	intact	631	5	1	1	1	no	no	0	cand_0105	suspect	INSPECT	len 631; no M-start	
+Croada_V2R_CM077919.1_2275082	CM077919.1	2275082	2284887	-	MP010234	intact	452	3	1	0	0	no	no	0	cand_0110	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 452; no M-start	
+Croada_V2R_CM077919.1_2619764	CM077919.1	2619764	2630114	-	MP015780	intact	356	2	1	0	0	no	no	0	cand_0115	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 356; no M-start	
+Croada_V2R_CM077919.1_2664148	CM077919.1	2664148	2670869	-	MP010410	intact	804	5	1	1	1	no	no	0	cand_0117	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_2676024	CM077919.1	2676024	2697305	-	MP010640	intact	534	5	1	0	1	no	no	0	cand_0118	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 534; no M-start	
+Croada_V2R_CM077919.1_2701278	CM077919.1	2701278	2715585	-	MP010252	intact	439	3	1	0	0	no	no	0	cand_0119	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 439; no M-start	
+Croada_V2R_CM077919.1_2885590	CM077919.1	2885590	2903214	+	MP010473	intact	716	6	1	1	0	no	no	0	cand_0124	suspect	INSPECT	len 716; no M-start	
+Croada_V2R_CM077919.1_2957695	CM077919.1	2957695	2967455	+	MP003277	intact	772	5	1	1	1	no	no	0	cand_0126	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3036528	CM077919.1	3036528	3050502	+	MP011144	intact	769	6	1	1	0	no	no	0	cand_0127	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3070326	CM077919.1	3070326	3085127	-	MP015689	intact	382	3	1	0	1	no	no	0	cand_0129	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 382; no M-start	
+Croada_V2R_CM077919.1_3118146	CM077919.1	3118146	3132405	+	MP010986	intact	844	6	1	1	1	no	no	0	cand_0131	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3297517	CM077919.1	3297517	3316740	-	MP010988	intact	844	6	1	1	1	no	no	0	cand_0137	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3328814	CM077919.1	3328814	3343557	+	MP006430	intact	645	6	1	1	1	no	yes	0	cand_0138	suspect	INSPECT	len 645	
+Croada_V2R_CM077919.1_3560271	CM077919.1	3560271	3568799	-	MP011098	intact	743	6	1	1	1	no	yes	0	cand_0142	suspect	INSPECT	len 743	
+Croada_V2R_CM077919.1_3577611	CM077919.1	3577611	3584311	+	MP010409	intact	796	5	1	1	1	no	no	0	cand_0143	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3600226	CM077919.1	3600226	3610043	-	MP003288	intact	770	5	1	1	1	no	no	0	cand_0145	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3847900	CM077919.1	3847900	3860628	-	MP005073	intact	491	4	1	1	1	no	no	0	cand_0149	suspect	INSPECT	len 491; no M-start	
+Croada_V2R_CM077919.1_4100702	CM077919.1	4100702	4111978	+	MP010978	intact	846	6	1	1	1	no	no	0	cand_0158	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_4228418	CM077919.1	4228418	4243389	-	MP016378	intact	455	3	1	1	0	no	no	0	cand_0161	suspect	INSPECT	len 455; no M-start	
+Croada_V2R_CM077919.1_4262767	CM077919.1	4262767	4271946	+	MP009843	intact	663	4	1	1	1	no	no	0	cand_0162	suspect	INSPECT	len 663; no M-start	
+Croada_V2R_CM077919.1_4277702	CM077919.1	4277702	4285338	-	MP009851	intact	665	4	1	1	1	no	no	0	cand_0163	suspect	INSPECT	len 665; no M-start	
+Croada_V2R_CM077919.1_5780350	CM077919.1	5780350	5788510	-	MP009838	intact	642	4	1	1	0	no	no	0	cand_0168	suspect	INSPECT	len 642; no M-start	
+Croada_V2R_CM077919.1_5786099	CM077919.1	5786099	5801028	-	MP003307	intact	551	4	0	1	0	no	yes	0	cand_0169	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 551	
+Croada_V2R_CM077919.1_5896170	CM077919.1	5896170	5904456	-	MP010969	intact	840	6	1	1	1	no	no	0	cand_0176	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_5958563	CM077919.1	5958563	5975679	+	MP010925	intact	781	5	1	1	0	no	no	0	cand_0180	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_5982167	CM077919.1	5982167	5997352	-	MP011034	intact	838	6	1	1	1	no	no	0	cand_0181	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_6028684	CM077919.1	6028684	6060880	+	MP010974	intact	847	6	1	1	1	no	no	0	cand_0183	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_6063661	CM077919.1	6063661	6075042	+	MP010613	intact	539	5	1	0	1	no	no	0	cand_0184	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 539; no M-start	
+Croada_V2R_CM077919.1_6085808	CM077919.1	6085808	6107515	+	MP003276	intact	811	7	1	1	1	no	no	0	cand_0185	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_6127909	CM077919.1	6127909	6153083	-	MP009863	intact	661	4	1	1	1	no	no	0	cand_0187	suspect	INSPECT	len 661; no M-start	
+Croada_V2R_CM077919.1_6174080	CM077919.1	6174080	6183175	-	MP005275	intact	615	4	1	0	1	no	yes	0	cand_0189	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 615	
+Croada_V2R_CM077919.1_6197950	CM077919.1	6197950	6228151	-	MP010621	intact	541	5	1	0	1	no	no	0	cand_0190	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 541; no M-start	
+Croada_V2R_CM077919.1_6258261	CM077919.1	6258261	6265852	-	MP010851	intact	736	5	1	1	1	no	no	0	cand_0193	suspect	INSPECT	len 736; no M-start	
+Croada_V2R_CM077919.1_6276988	CM077919.1	6276988	6288596	-	MP016380	intact	789	5	1	1	1	no	no	0	cand_0194	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_6294355	CM077919.1	6294355	6307627	-	MP018020	intact	828	6	1	1	1	no	no	0	cand_0195	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_7080686	CM077919.1	7080686	7091874	-	MP011430	intact	583	5	1	1	1	no	no	0	cand_0201	suspect	INSPECT	len 583; no M-start	
+Croada_V2R_CM077919.1_7094671	CM077919.1	7094671	7105910	-	MP012285	intact	596	3	1	1	1	no	yes	0	cand_0202	suspect	INSPECT	len 596	
+Croada_V2R_CM077919.1_7112054	CM077919.1	7112054	7129975	-	MP005237	intact	781	6	1	1	1	no	no	0	cand_0203	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_7202781	CM077919.1	7202781	7221335	+	MP017845	intact	355	2	0	1	0	no	no	0	cand_0209	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 355; no M-start	
+Croada_V2R_CM077919.1_7215948	CM077919.1	7215948	7227686	+	MP011286	intact	592	5	1	1	1	no	no	0	cand_0210	suspect	INSPECT	len 592; no M-start	
+Croada_V2R_CM077919.1_7239806	CM077919.1	7239806	7248704	+	MP011487	intact	768	7	1	1	1	no	no	0	cand_0211	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_7463234	CM077919.1	7463234	7469413	+	MP005446	intact	601	5	1	0	1	no	no	0	cand_0222	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 601; no M-start	
+Croada_V2R_CM077919.1_7480064	CM077919.1	7480064	7489914	+	MP011108	intact	786	5	1	1	1	no	no	0	cand_0224	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_7556774	CM077919.1	7556774	7564710	-	MP004493	intact	568	5	1	1	1	no	no	0	cand_0227	suspect	INSPECT	len 568; no M-start	
+Croada_V2R_CM077919.1_7573149	CM077919.1	7573149	7583769	+	MP004491	intact	606	6	1	1	1	no	no	0	cand_0228	suspect	INSPECT	len 606; no M-start	
+Croada_V2R_CM077919.1_7621251	CM077919.1	7621251	7631355	-	MP011146	intact	793	6	1	1	0	no	no	0	cand_0229	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_7641623	CM077919.1	7641623	7649054	+	MP004492	intact	624	6	1	1	1	no	no	0	cand_0230	suspect	INSPECT	len 624; no M-start	
+Croada_V2R_CM077919.1_7933100	CM077919.1	7933100	7946900	-	MP010963	intact	862	6	1	1	1	no	no	0	cand_0231	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_7965468	CM077919.1	7965468	7979652	+	MP010962	intact	862	6	1	1	1	no	no	0	cand_0232	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_9475486	CM077919.1	9475486	9490539	+	MP010457	intact	838	6	1	1	1	no	no	0	cand_0233	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_9494554	CM077919.1	9494554	9500034	-	MP010960	intact	423	3	1	0	1	no	no	0	cand_0234	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 423; no M-start	
+Croada_V2R_CM077919.1_9832631	CM077919.1	9832631	9839505	-	MP010850	intact	734	5	1	1	1	no	no	0	cand_0238	suspect	INSPECT	len 734; no M-start	
+Croada_V2R_CM077919.1_9853174	CM077919.1	9853174	9866727	+	MP010985	intact	846	6	1	1	1	no	no	0	cand_0239	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_9898301	CM077919.1	9898301	9908468	+	MP011032	intact	840	6	1	1	1	no	no	0	cand_0241	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10020350	CM077919.1	10020350	10023929	-	MP012321	intact	482	3	0	1	0	no	no	0	cand_0246	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 482; no M-start	
+Croada_V2R_CM077919.1_10057807	CM077919.1	10057807	10067559	+	MP010927	intact	787	5	1	1	0	no	no	0	cand_0248	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10144428	CM077919.1	10144428	10171580	-	MP021066	intact	767	5	1	1	1	no	no	0	cand_0252	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10216036	CM077919.1	10216036	10221130	+	MP010849	intact	736	5	1	1	1	no	yes	0	cand_0254	suspect	INSPECT	len 736	
+Croada_V2R_CM077919.1_10233774	CM077919.1	10233774	10244406	+	MP009864	intact	663	4	1	1	1	no	no	0	cand_0255	suspect	INSPECT	len 663; no M-start	
+Croada_V2R_CM077919.1_10261680	CM077919.1	10261680	10274257	-	MP005148	intact	570	4	1	0	1	no	yes	0	cand_0256	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 570	
+Croada_V2R_CM077919.1_10303976	CM077919.1	10303976	10316606	-	MP011387	intact	426	4	0	1	1	no	yes	0	cand_0258	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 426	
+Croada_V2R_CM077919.1_10328097	CM077919.1	10328097	10342244	+	MP010917	intact	770	5	1	1	0	no	no	0	cand_0259	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10402348	CM077919.1	10402348	10411456	+	MP010931	intact	775	5	1	1	0	no	no	0	cand_0262	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10506155	CM077919.1	10506155	10518552	+	MP005667	intact	595	5	1	1	1	no	no	0	cand_0265	suspect	INSPECT	len 595; no M-start	
+Croada_V2R_CM077919.1_10559013	CM077919.1	10559013	10569390	+	MP010178	intact	408	2	1	0	0	no	no	0	cand_0267	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 408; no M-start	
+Croada_V2R_CM077919.1_10588103	CM077919.1	10588103	10601031	-	MP011068	intact	849	6	1	1	1	no	no	0	cand_0268	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10915134	CM077919.1	10915134	10946581	-	MP010754	intact	882	6	1	1	0	no	no	0	cand_0271	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_10944430	CM077919.1	10944430	10950283	-	MP010847	intact	742	5	1	1	1	no	yes	0	cand_0272	suspect	INSPECT	len 742	
+Croada_V2R_CM077919.1_10964159	CM077919.1	10964159	10969579	+	MP010848	intact	742	5	1	1	1	no	yes	0	cand_0273	suspect	INSPECT	len 742	
+Croada_V2R_CM077919.1_10983529	CM077919.1	10983529	10996697	+	MP011033	intact	835	6	1	1	1	no	no	0	cand_0274	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_11096337	CM077919.1	11096337	11107048	-	MP005643	intact	623	6	1	1	1	no	yes	0	cand_0278	suspect	INSPECT	len 623	
+Croada_V2R_CM077919.1_11128202	CM077919.1	11128202	11140997	-	MP009854	intact	646	5	1	1	1	no	no	0	cand_0280	suspect	INSPECT	len 646; no M-start	
+Croada_V2R_CM077919.1_11206047	CM077919.1	11206047	11213939	+	MP010971	intact	851	6	1	1	1	no	no	0	cand_0283	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_11291602	CM077919.1	11291602	11305748	+	MP011043	intact	834	6	1	1	1	no	no	0	cand_0287	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_11341935	CM077919.1	11341935	11353595	+	MP010555	intact	666	6	1	0	1	no	no	0	cand_0289	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 666; no M-start	
+Croada_V2R_CM077919.1_11445042	CM077919.1	11445042	11454589	+	MP010915	intact	794	5	1	1	0	no	no	0	cand_0292	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_11458830	CM077919.1	11458830	11470287	-	MP011104	intact	785	5	1	1	1	no	no	0	cand_0293	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_11596889	CM077919.1	11596889	11616737	+	MP005655	intact	598	5	1	1	1	no	yes	0	cand_0299	suspect	INSPECT	len 598	
+Croada_V2R_CM077919.1_11615828	CM077919.1	11615828	11641107	+	MP002303	intact	401	2	1	1	0	no	no	0	cand_0300	suspect	INSPECT	len 401; no M-start	
+Croada_V2R_CM077919.1_11687813	CM077919.1	11687813	11706962	+	MP011069	intact	849	6	1	1	1	no	no	0	cand_0304	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_11756165	CM077919.1	11756165	11763474	+	MP010277	intact	579	5	1	1	1	no	no	0	cand_0306	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11774412	CM077919.1	11774412	11780743	+	MP010275	intact	579	5	1	1	1	no	no	0	cand_0307	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11788772	CM077919.1	11788772	11795721	+	MP010279	intact	579	5	1	1	1	no	no	0	cand_0308	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11806657	CM077919.1	11806657	11813507	+	MP010276	intact	579	5	1	1	1	no	no	0	cand_0309	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11823790	CM077919.1	11823790	11838762	+	MP010272	intact	579	5	1	1	1	no	no	0	cand_0310	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11846759	CM077919.1	11846759	11853707	+	MP010281	intact	579	5	1	1	1	no	no	0	cand_0311	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11864711	CM077919.1	11864711	11883182	+	MP010278	intact	579	5	1	1	1	no	no	0	cand_0312	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11893536	CM077919.1	11893536	11908962	+	MP010273	intact	579	5	1	1	1	no	no	0	cand_0313	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11906687	CM077919.1	11906687	11921441	+	MP012366	intact	410	3	1	0	1	no	no	0	cand_0314	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 410; no M-start	
+Croada_V2R_CM077919.1_11972865	CM077919.1	11972865	11980955	+	MP010280	intact	579	5	1	1	1	no	no	0	cand_0318	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_11991802	CM077919.1	11991802	11998788	+	MP010274	intact	579	5	1	1	1	no	no	0	cand_0319	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_12049840	CM077919.1	12049840	12056789	-	MP010271	intact	579	5	1	1	1	no	no	0	cand_0323	suspect	INSPECT	len 579; no M-start	
+Croada_V2R_CM077919.1_12075629	CM077919.1	12075629	12083924	-	MP011174	intact	816	5	1	1	1	no	no	0	cand_0324	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_14911515	CM077919.1	14911515	14928398	-	MP010998	intact	763	5	1	1	1	no	no	0	cand_0326	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_14932156	CM077919.1	14932156	14944134	-	MP009845	intact	664	4	1	1	1	no	no	0	cand_0327	suspect	INSPECT	len 664; no M-start	
+Croada_V2R_CM077919.1_14993843	CM077919.1	14993843	15009072	-	MP010976	intact	847	6	1	1	1	no	no	0	cand_0328	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_15078079	CM077919.1	15078079	15092942	+	MP003322	intact	532	4	0	1	0	no	yes	0	cand_0330	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 532	
+Croada_V2R_CM077919.1_15141959	CM077919.1	15141959	15173481	+	MP010975	intact	846	6	1	1	1	no	no	0	cand_0331	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_19517544	CM077919.1	19517544	19552309	+	MP005515	intact	439	4	1	0	1	no	yes	0	cand_0335	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 439	
+Croada_V2R_CM077919.1_19578196	CM077919.1	19578196	19592183	+	MP017996	intact	845	6	1	1	1	no	no	0	cand_0336	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_19605674	CM077919.1	19605674	19630895	+	MP017846	intact	393	2	0	1	0	no	no	0	cand_0337	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 393; no M-start	
+Croada_V2R_CM077919.1_19724853	CM077919.1	19724853	19734755	+	MP002195	intact	496	5	1	0	1	no	no	0	cand_0338	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 496; no M-start	
+Croada_V2R_CM077919.1_19747815	CM077919.1	19747815	19750700	+	MP017672	intact	394	2	0	1	0	no	no	0	cand_0339	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 394; no M-start	
+Croada_V2R_CM077919.1_19780069	CM077919.1	19780069	19790776	+	MP013645	intact	565	4	1	1	0	no	no	0	cand_0340	suspect	INSPECT	len 565; no M-start	
+Croada_V2R_CM077919.1_21709702	CM077919.1	21709702	21735869	-	MP010601	intact	713	6	2	1	1	no	yes	0	cand_0346	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Croada_V2R_CM077919.1_21735563	CM077919.1	21735563	21739561	-	MP016410	intact	403	3	1	0	1	no	yes	0	cand_0347	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 403	
+Croada_V2R_CM077919.1_21751300	CM077919.1	21751300	21762741	+	MP011534	intact	878	6	1	1	1	no	no	0	cand_0348	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_21777380	CM077919.1	21777380	21790503	+	MP011536	intact	875	6	1	1	1	no	no	0	cand_0349	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_21802671	CM077919.1	21802671	21816647	+	MP005702	intact	790	5	1	1	1	no	no	0	cand_0350	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_21824758	CM077919.1	21824758	21837969	+	MP011537	intact	878	6	1	1	1	no	no	0	cand_0351	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_21846625	CM077919.1	21846625	21859952	+	MP011532	intact	878	6	1	1	1	no	no	0	cand_0352	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_21859631	CM077919.1	21859631	21885997	+	MP010583	intact	699	6	2	1	1	no	yes	0	cand_0353	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Croada_V2R_CM077919.1_21911911	CM077919.1	21911911	21923098	-	MP011539	intact	863	6	1	1	1	no	no	0	cand_0356	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_22076427	CM077919.1	22076427	22086227	+	MP005461	intact	623	5	1	0	1	no	yes	0	cand_0365	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 623	
+Croada_V2R_CM077919.1_22093279	CM077919.1	22093279	22100473	-	MP004532	intact	498	5	1	1	1	no	no	0	cand_0366	suspect	INSPECT	len 498; no M-start	
+Croada_V2R_CM077919.1_22170932	CM077919.1	22170932	22193752	-	MP011530	intact	880	6	1	1	1	no	no	0	cand_0367	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_22196780	CM077919.1	22196780	22208363	-	MP011529	intact	866	6	1	1	1	no	no	0	cand_0368	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_22216973	CM077919.1	22216973	22232483	-	MP011528	intact	866	6	1	1	1	no	no	0	cand_0369	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_22235638	CM077919.1	22235638	22246011	-	MP011531	intact	866	6	1	1	1	no	no	0	cand_0370	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_24068172	CM077919.1	24068172	24083357	-	MP009944	intact	703	7	1	1	1	no	yes	0	cand_0372	suspect	INSPECT	len 703	
+Croada_V2R_CM077922.1_80507374	CM077922.1	80507374	80540079	+	MP016465	intact	920	6	1	1	1	no	yes	0	cand_0373	suspect	INSPECT	len 920	
+Croada_V2R_CM077931.1_12264928	CM077931.1	12264928	12288087	-	MP011046	intact	853	6	1	1	1	no	no	0	cand_0384	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077932.1_1362836	CM077932.1	1362836	1372953	-	MP006421	intact	664	6	1	1	1	no	no	0	cand_0389	suspect	INSPECT	len 664; no M-start	
+Croada_V2R_CM077932.1_1757159	CM077932.1	1757159	1764880	-	MP018116	intact	672	4	1	1	1	no	no	0	cand_0391	suspect	INSPECT	len 672; no M-start	
+Croada_V2R_CM077932.1_2184008	CM077932.1	2184008	2194117	-	MP006422	intact	664	6	1	1	1	no	no	0	cand_0394	suspect	INSPECT	len 664; no M-start	
+Croada_V2R_CM077932.1_2490927	CM077932.1	2490927	2493279	-	MP010507	intact	402	3	1	0	1	no	no	0	cand_0397	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 402; no M-start	
+Croada_V2R_CM077932.1_2492519	CM077932.1	2492519	2507698	-	MP009815	intact	476	4	0	1	1	no	no	0	cand_0398	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 476; no M-start	
+Croada_V2R_CM077932.1_2630321	CM077932.1	2630321	2639381	-	MP009818	intact	476	4	0	1	1	no	no	0	cand_0400	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 476; no M-start	
+Croada_V2R_CM077932.1_2718088	CM077932.1	2718088	2724029	-	MP011365	intact	530	3	1	0	1	no	no	0	cand_0401	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 530; no M-start	
+Croada_V2R_CM077932.1_2892319	CM077932.1	2892319	2902131	-	MP009714	intact	463	5	0	1	1	no	no	0	cand_0403	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 463; no M-start	
+Croada_V2R_CM077932.1_3224591	CM077932.1	3224591	3230543	-	MP011366	intact	530	3	1	0	1	no	no	0	cand_0405	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 530; no M-start	
+Croada_V2R_CM077932.1_4178340	CM077932.1	4178340	4187869	-	MP009820	intact	476	4	0	1	1	no	no	0	cand_0409	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 476; no M-start	
+Croada_V2R_CM077932.1_6034611	CM077932.1	6034611	6044988	+	MP011055	intact	819	6	1	1	1	no	no	0	cand_0412	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_113454897	CM077936.1	113454897	113463002	-	MP014527	intact	802	5	1	1	1	no	no	0	cand_0433	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_114888291	CM077936.1	114888291	114899367	-	MP014188	intact	800	5	1	1	1	no	no	0	cand_0434	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_114969414	CM077936.1	114969414	114975699	+	MP014189	intact	796	5	1	1	1	no	no	0	cand_0436	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_115043861	CM077936.1	115043861	115048966	+	MP014190	intact	795	5	1	1	1	no	no	0	cand_0437	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_115070817	CM077936.1	115070817	115081283	+	MP010828	intact	700	4	1	1	1	no	yes	0	cand_0438	suspect	INSPECT	len 700	
+Croada_V2R_CM077936.1_115119051	CM077936.1	115119051	115128705	+	MP010829	intact	699	4	1	1	1	no	yes	0	cand_0440	suspect	INSPECT	len 699	
+Croada_V2R_CM077936.1_115773032	CM077936.1	115773032	115791737	+	MP021191	intact	817	6	1	1	1	no	no	0	cand_0443	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_116626992	CM077936.1	116626992	116628641	+	MP021438	intact	386	2	0	1	0	no	no	0	cand_0446	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 386; no M-start	
+Croada_V2R_CM077936.1_116627849	CM077936.1	116627849	116634566	+	MP004714	intact	683	4	1	1	1	no	yes	0	cand_0447	suspect	INSPECT	len 683	
+Croada_V2R_CM077936.1_118611468	CM077936.1	118611468	118615599	-	MP016382	intact	696	4	1	1	1	no	yes	0	cand_0449	suspect	INSPECT	len 696	
+Croada_V2R_CM077936.1_118657411	CM077936.1	118657411	118676570	-	MP010897	intact	766	6	1	1	1	no	no	0	cand_0452	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_118787440	CM077936.1	118787440	118795937	+	MP004601	intact	716	5	1	1	1	no	yes	0	cand_0456	suspect	INSPECT	len 716	
+Croada_V2R_CM077936.1_119068144	CM077936.1	119068144	119086920	+	MP004367	intact	727	6	1	1	0	no	yes	0	cand_0465	suspect	INSPECT	len 727	
+Croada_V2R_CM077936.1_119107530	CM077936.1	119107530	119116702	+	MP001291	intact	798	5	1	1	1	no	no	0	cand_0467	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119219575	CM077936.1	119219575	119230177	+	MP015397	intact	796	5	1	1	1	no	no	0	cand_0472	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119242147	CM077936.1	119242147	119251224	+	MP007624	intact	849	6	1	1	1	no	no	0	cand_0473	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119274988	CM077936.1	119274988	119286633	+	MP015354	intact	822	6	1	1	1	no	no	0	cand_0474	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119310725	CM077936.1	119310725	119324342	+	MP010708	intact	584	5	1	0	1	no	no	0	cand_0475	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 584; no M-start	
+Croada_V2R_CM077936.1_119427150	CM077936.1	119427150	119438058	+	MP001740	intact	794	5	1	1	1	no	no	0	cand_0478	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119541899	CM077936.1	119541899	119560442	-	MP012618	intact	714	6	1	1	1	no	yes	0	cand_0483	suspect	INSPECT	len 714	
+Croada_V2R_CM077936.1_119711295	CM077936.1	119711295	119730814	-	MP004301	intact	869	6	1	1	1	no	no	0	cand_0486	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119752938	CM077936.1	119752938	119769535	-	MP004300	intact	867	6	1	1	1	no	no	0	cand_0488	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_119985936	CM077936.1	119985936	119994310	+	MP012033	intact	787	5	1	1	1	no	no	0	cand_0493	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_120036994	CM077936.1	120036994	120056122	+	MP012032	intact	789	5	1	1	1	no	no	0	cand_0495	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_120083125	CM077936.1	120083125	120093036	+	MP004288	intact	802	5	1	1	1	no	no	0	cand_0497	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_128949324	CM077936.1	128949324	128958502	+	MP004277	intact	911	6	1	1	1	no	yes	0	cand_0502	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129083769	CM077936.1	129083769	129089179	-	MP020080	intact	801	5	1	1	1	no	no	0	cand_0507	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129105848	CM077936.1	129105848	129111811	-	MP016306	intact	544	5	1	1	0	no	yes	0	cand_0509	suspect	INSPECT	len 544	
+Croada_V2R_CM077936.1_129114763	CM077936.1	129114763	129133456	+	MP004264	intact	911	6	1	1	1	no	yes	0	cand_0510	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129132595	CM077936.1	129132595	129159894	+	MP013819	intact	620	4	2	0	1	no	no	0	cand_0511	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Croada_V2R_CM077936.1_129140791	CM077936.1	129140791	129147289	-	MP016280	intact	565	6	1	1	1	no	yes	0	cand_0512	suspect	INSPECT	len 565	
+Croada_V2R_CM077936.1_129151673	CM077936.1	129151673	129177214	+	MP013852	intact	585	4	1	2	1	no	no	0	cand_0513	suspect	INSPECT	len 585; no M-start	
+Croada_V2R_CM077936.1_129166749	CM077936.1	129166749	129172194	-	MP020074	intact	801	5	1	1	1	no	no	0	cand_0514	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129175658	CM077936.1	129175658	129185504	+	MP004266	intact	911	6	1	1	1	no	yes	0	cand_0515	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129205675	CM077936.1	129205675	129214460	+	MP004270	intact	901	6	1	1	1	no	yes	0	cand_0517	suspect	INSPECT	len 901	
+Croada_V2R_CM077936.1_129235633	CM077936.1	129235633	129245207	+	MP004282	intact	911	6	1	1	1	no	yes	0	cand_0519	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129248691	CM077936.1	129248691	129280196	-	MP013795	intact	614	4	2	0	1	no	no	0	cand_0520	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Croada_V2R_CM077936.1_129279311	CM077936.1	129279311	129284757	-	MP020079	intact	801	5	1	1	1	no	no	0	cand_0522	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129288216	CM077936.1	129288216	129298072	+	MP004267	intact	911	6	1	1	1	no	yes	0	cand_0523	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129376629	CM077936.1	129376629	129393274	+	MP009966	intact	533	5	1	0	1	no	yes	0	cand_0529	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 533	
+Croada_V2R_CM077936.1_129401174	CM077936.1	129401174	129406627	-	MP020088	intact	755	5	1	1	1	no	no	0	cand_0530	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129428272	CM077936.1	129428272	129445332	+	MP004276	intact	911	6	1	1	1	no	yes	0	cand_0532	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129453277	CM077936.1	129453277	129458763	-	MP020076	intact	755	5	1	1	1	no	no	0	cand_0533	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129478516	CM077936.1	129478516	129491476	-	MP016283	intact	548	6	1	1	1	no	yes	0	cand_0535	suspect	INSPECT	len 548	
+Croada_V2R_CM077936.1_129493674	CM077936.1	129493674	129503197	+	MP004283	intact	911	6	1	1	1	no	yes	0	cand_0536	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129537279	CM077936.1	129537279	129542727	-	MP020078	intact	801	5	1	1	1	no	no	0	cand_0538	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129546185	CM077936.1	129546185	129556024	+	MP004269	intact	911	6	1	1	1	no	yes	0	cand_0539	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129612842	CM077936.1	129612842	129623585	+	MP020085	intact	807	5	1	1	1	no	no	0	cand_0543	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129679121	CM077936.1	129679121	129690827	-	MP020071	intact	801	5	1	1	1	no	no	0	cand_0547	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129695358	CM077936.1	129695358	129703874	+	MP009975	intact	526	5	1	0	1	no	no	0	cand_0548	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 526; no M-start	
+Croada_V2R_CM077936.1_129702989	CM077936.1	129702989	129717043	+	MP013823	intact	630	4	2	0	1	no	no	0	cand_0549	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Croada_V2R_CM077936.1_129720320	CM077936.1	129720320	129728879	+	MP004280	intact	911	6	1	1	1	no	yes	0	cand_0550	suspect	INSPECT	len 911	
+Croada_V2R_CM077936.1_129761601	CM077936.1	129761601	129767598	-	MP020072	intact	801	5	1	1	1	no	no	0	cand_0553	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129784337	CM077936.1	129784337	129789664	+	MP020070	intact	801	5	1	1	1	no	no	0	cand_0554	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129813586	CM077936.1	129813586	129820162	+	MP016282	intact	565	6	1	1	1	no	yes	0	cand_0556	suspect	INSPECT	len 565	
+Croada_V2R_CM077936.1_129898926	CM077936.1	129898926	129904267	+	MP020073	intact	801	5	1	1	1	no	no	0	cand_0560	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_129935524	CM077936.1	129935524	129953200	-	MP009962	intact	533	5	1	0	1	no	yes	0	cand_0562	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 533	
+Croada_V2R_CM077936.1_130060807	CM077936.1	130060807	130066190	+	MP020040	intact	812	5	1	1	1	no	no	0	cand_0566	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_130102291	CM077936.1	130102291	130111514	+	MP004251	intact	882	6	1	1	1	no	no	0	cand_0568	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_131578602	CM077936.1	131578602	131600733	-	MP010713	intact	1216	8	1	2	1	no	yes	0	cand_0570	suspect	INSPECT	len 1216	
+Croada_V2R_CM077936.1_131611036	CM077936.1	131611036	131636641	-	MP012638	intact	1170	9	2	1	2	no	no	0	cand_0572	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Croada_V2R_CM077936.1_131635191	CM077936.1	131635191	131644452	-	MP010714	intact	863	6	1	1	1	no	no	0	cand_0573	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_131651746	CM077936.1	131651746	131659761	-	MP012383	intact	836	6	1	1	1	no	no	0	cand_0574	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_131688530	CM077936.1	131688530	131706934	-	MP004244	intact	878	6	1	1	1	no	no	0	cand_0577	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_131974415	CM077936.1	131974415	131984208	+	MP010081	intact	899	6	1	1	1	no	no	0	cand_0578	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_131991453	CM077936.1	131991453	132002097	+	MP000660	intact	849	6	1	1	1	no	no	0	cand_0579	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132019344	CM077936.1	132019344	132034773	+	MP010093	intact	899	6	1	1	1	no	no	0	cand_0580	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132040574	CM077936.1	132040574	132046400	-	MP003604	intact	798	5	1	1	1	no	no	0	cand_0581	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132072060	CM077936.1	132072060	132089299	+	MP009269	intact	743	6	1	1	1	no	no	0	cand_0584	suspect	INSPECT	len 743; no M-start	
+Croada_V2R_CM077936.1_132135311	CM077936.1	132135311	132150363	+	MP001309	intact	795	5	1	1	1	no	no	0	cand_0586	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132145813	CM077936.1	132145813	132161858	+	MP009984	intact	540	5	1	1	1	no	yes	0	cand_0587	suspect	INSPECT	len 540	
+Croada_V2R_CM077936.1_132176690	CM077936.1	132176690	132195397	+	MP010085	intact	902	6	1	1	1	no	no	0	cand_0589	suspect	INSPECT	len 902; no M-start	
+Croada_V2R_CM077936.1_132199637	CM077936.1	132199637	132211968	+	MP010078	intact	903	6	1	1	1	no	no	0	cand_0590	suspect	INSPECT	len 903; no M-start	
+Croada_V2R_CM077936.1_132261378	CM077936.1	132261378	132272518	-	MP010408	intact	794	5	1	1	1	no	no	0	cand_0592	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132296581	CM077936.1	132296581	132303295	-	MP003142	intact	687	4	1	1	1	no	yes	0	cand_0594	suspect	INSPECT	len 687	
+Croada_V2R_CM077936.1_132302494	CM077936.1	132302494	132310469	-	MP011418	intact	473	3	0	1	0	no	yes	0	cand_0595	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 473	
+Croada_V2R_CM077936.1_132318738	CM077936.1	132318738	132326298	-	MP003141	intact	687	4	1	1	1	no	yes	0	cand_0596	suspect	INSPECT	len 687	
+Croada_V2R_CM077936.1_132325560	CM077936.1	132325560	132347781	-	MP003144	intact	1215	8	1	2	1	no	yes	0	cand_0597	suspect	INSPECT	len 1215	
+Croada_V2R_CM077936.1_132381000	CM077936.1	132381000	132393412	-	MP009596	intact	834	6	1	1	1	no	no	0	cand_0599	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132484674	CM077936.1	132484674	132501245	-	MP019874	intact	847	6	1	1	1	no	no	0	cand_0602	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132514754	CM077936.1	132514754	132521131	-	MP011246	intact	730	5	1	1	1	no	no	0	cand_0603	suspect	INSPECT	len 730; no M-start	
+Croada_V2R_CM077936.1_132554502	CM077936.1	132554502	132566578	-	MP011234	intact	727	5	1	1	1	no	no	0	cand_0605	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_132573631	CM077936.1	132573631	132590489	-	MP011230	intact	727	5	1	1	1	no	no	0	cand_0606	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_132590387	CM077936.1	132590387	132602758	-	MP002305	intact	424	2	1	1	0	no	no	0	cand_0607	suspect	INSPECT	len 424; no M-start	
+Croada_V2R_CM077936.1_132609618	CM077936.1	132609618	132623198	-	MP011232	intact	727	5	1	1	1	no	no	0	cand_0608	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_132629705	CM077936.1	132629705	132635676	-	MP011226	intact	730	5	1	1	1	no	yes	0	cand_0609	suspect	INSPECT	len 730	
+Croada_V2R_CM077936.1_132671123	CM077936.1	132671123	132682248	+	MP009804	intact	748	5	1	1	1	no	yes	0	cand_0611	suspect	INSPECT	len 748	
+Croada_V2R_CM077936.1_132708772	CM077936.1	132708772	132719144	-	MP009799	intact	748	5	1	1	1	no	yes	0	cand_0612	suspect	INSPECT	len 748	
+Croada_V2R_CM077936.1_132730074	CM077936.1	132730074	132740545	-	MP003627	intact	870	6	1	1	1	no	no	0	cand_0613	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132757733	CM077936.1	132757733	132766477	-	MP006243	intact	824	6	1	1	1	no	no	0	cand_0615	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_132874092	CM077936.1	132874092	132886164	-	MP011229	intact	727	5	1	1	1	no	no	0	cand_0620	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_132893218	CM077936.1	132893218	132906801	-	MP011235	intact	727	5	1	1	1	no	no	0	cand_0621	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_132913312	CM077936.1	132913312	132919250	-	MP011227	intact	730	5	1	1	1	no	yes	0	cand_0622	suspect	INSPECT	len 730	
+Croada_V2R_CM077936.1_132961560	CM077936.1	132961560	132970838	+	MP009805	intact	748	5	1	1	1	no	yes	0	cand_0624	suspect	INSPECT	len 748	
+Croada_V2R_CM077936.1_132996677	CM077936.1	132996677	133007094	-	MP009798	intact	748	5	1	1	1	no	yes	0	cand_0625	suspect	INSPECT	len 748	
+Croada_V2R_CM077936.1_133018030	CM077936.1	133018030	133033175	-	MP003626	intact	870	6	1	1	1	no	no	0	cand_0626	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133090295	CM077936.1	133090295	133106849	-	MP019873	intact	847	6	1	1	1	no	no	0	cand_0629	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133120358	CM077936.1	133120358	133126735	-	MP011243	intact	730	5	1	1	1	no	no	0	cand_0630	suspect	INSPECT	len 730; no M-start	
+Croada_V2R_CM077936.1_133160106	CM077936.1	133160106	133172168	-	MP011236	intact	727	5	1	1	1	no	no	0	cand_0632	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_133179221	CM077936.1	133179221	133196081	-	MP011231	intact	727	5	1	1	1	no	no	0	cand_0633	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_133214719	CM077936.1	133214719	133226791	-	MP011237	intact	727	5	1	1	1	no	no	0	cand_0634	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_133245930	CM077936.1	133245930	133259535	-	MP011233	intact	727	5	1	1	1	no	no	0	cand_0636	suspect	INSPECT	len 727; no M-start	
+Croada_V2R_CM077936.1_133266041	CM077936.1	133266041	133272027	-	MP011228	intact	730	5	1	1	1	no	yes	0	cand_0637	suspect	INSPECT	len 730	
+Croada_V2R_CM077936.1_133304602	CM077936.1	133304602	133313877	+	MP009803	intact	748	5	1	1	1	no	yes	0	cand_0639	suspect	INSPECT	len 748	
+Croada_V2R_CM077936.1_133334398	CM077936.1	133334398	133344770	-	MP009797	intact	748	5	1	1	1	no	yes	0	cand_0640	suspect	INSPECT	len 748	
+Croada_V2R_CM077936.1_133428230	CM077936.1	133428230	133439639	-	MP001397	intact	871	7	1	1	1	no	no	0	cand_0646	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133493226	CM077936.1	133493226	133505013	+	MP010103	intact	890	6	1	1	1	no	no	0	cand_0649	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133528020	CM077936.1	133528020	133540579	+	MP003631	intact	854	6	1	1	1	no	no	0	cand_0651	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133599669	CM077936.1	133599669	133606930	+	MP011188	intact	843	5	1	1	1	no	no	0	cand_0655	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133615421	CM077936.1	133615421	133624767	+	MP003625	intact	861	6	1	1	1	no	no	0	cand_0656	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133661194	CM077936.1	133661194	133672450	+	MP012380	intact	834	6	1	1	1	no	no	0	cand_0659	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133698374	CM077936.1	133698374	133703278	+	MP012606	intact	472	3	0	1	0	no	no	0	cand_0662	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 472; no M-start	
+Croada_V2R_CM077936.1_133702447	CM077936.1	133702447	133712182	+	MP011224	intact	692	4	1	1	1	no	yes	0	cand_0663	suspect	INSPECT	len 692	
+Croada_V2R_CM077936.1_133718943	CM077936.1	133718943	133725588	+	MP001279	intact	803	5	1	1	1	no	no	0	cand_0664	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133772822	CM077936.1	133772822	133781615	-	MP006037	intact	852	6	1	1	1	no	no	0	cand_0667	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_133836217	CM077936.1	133836217	133864035	-	MP012063	intact	1072	7	1	2	1	no	no	0	cand_0670	suspect	INSPECT	len 1072; no M-start	
+Croada_V2R_CM077936.1_133901404	CM077936.1	133901404	133931008	+	MP011256	intact	730	5	1	1	1	no	no	0	cand_0673	suspect	INSPECT	len 730; no M-start	
+Croada_V2R_CM077936.1_133935592	CM077936.1	133935592	133943589	+	MP011251	intact	729	5	1	1	1	no	no	0	cand_0674	suspect	INSPECT	len 729; no M-start	
+Croada_V2R_CM077936.1_133966850	CM077936.1	133966850	133986785	+	MP011247	intact	731	5	1	1	1	no	no	0	cand_0675	suspect	INSPECT	len 731; no M-start	
+Croada_V2R_CM077936.1_133994565	CM077936.1	133994565	134012242	+	MP011239	intact	729	5	1	1	1	no	no	0	cand_0676	suspect	INSPECT	len 729; no M-start	
+Croada_V2R_CM077936.1_134020402	CM077936.1	134020402	134029055	+	MP011253	intact	729	5	1	1	1	no	no	0	cand_0677	suspect	INSPECT	len 729; no M-start	
+Croada_V2R_CM077936.1_134036275	CM077936.1	134036275	134045471	+	MP011245	intact	729	5	1	1	1	no	no	0	cand_0678	suspect	INSPECT	len 729; no M-start	
+Croada_V2R_CM077936.1_134089145	CM077936.1	134089145	134099209	+	MP019960	intact	797	5	1	1	1	no	no	0	cand_0680	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134107346	CM077936.1	134107346	134134451	+	MP011240	intact	729	5	1	1	1	no	no	0	cand_0681	suspect	INSPECT	len 729; no M-start	
+Croada_V2R_CM077936.1_134162187	CM077936.1	134162187	134189628	+	MP015898	intact	840	6	1	1	1	no	no	0	cand_0682	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134239562	CM077936.1	134239562	134248647	+	MP011252	intact	729	5	1	1	1	no	no	0	cand_0684	suspect	INSPECT	len 729; no M-start	
+Croada_V2R_CM077936.1_134330900	CM077936.1	134330900	134361214	+	MP003145	intact	1206	8	1	2	1	no	no	0	cand_0688	suspect	INSPECT	len 1206; no M-start	
+Croada_V2R_CM077936.1_134357405	CM077936.1	134357405	134366641	+	MP010155	intact	748	5	1	1	1	no	no	0	cand_0689	suspect	INSPECT	len 748; no M-start	
+Croada_V2R_CM077936.1_134418448	CM077936.1	134418448	134426818	+	MP009617	intact	697	4	1	1	1	no	yes	0	cand_0692	suspect	INSPECT	len 697	
+Croada_V2R_CM077936.1_134475990	CM077936.1	134475990	134491252	+	MP014909	intact	1080	6	1	2	1	no	yes	0	cand_0697	suspect	INSPECT	len 1080	
+Croada_V2R_CM077936.1_134489601	CM077936.1	134489601	134504024	+	MP003603	intact	804	5	1	1	1	no	no	0	cand_0698	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134546024	CM077936.1	134546024	134554188	+	MP003602	intact	804	5	1	1	1	no	no	0	cand_0700	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134582410	CM077936.1	134582410	134595381	+	MP019376	intact	839	6	1	1	1	no	no	0	cand_0702	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134598417	CM077936.1	134598417	134605654	+	MP019377	intact	846	6	1	1	1	no	no	0	cand_0703	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134648533	CM077936.1	134648533	134658897	+	MP003601	intact	877	6	1	1	1	no	no	0	cand_0706	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134662916	CM077936.1	134662916	134670470	+	MP011422	intact	813	5	1	1	1	no	no	0	cand_0708	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134721516	CM077936.1	134721516	134726943	+	MP021535	intact	520	4	1	1	1	no	no	0	cand_0710	suspect	INSPECT	len 520; no M-start	
+Croada_V2R_CM077936.1_134732895	CM077936.1	134732895	134738753	+	MP014098	intact	814	5	1	1	1	no	no	0	cand_0711	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134742187	CM077936.1	134742187	134748127	+	MP015570	intact	808	5	1	1	1	no	no	0	cand_0712	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_134750135	CM077936.1	134750135	134770691	+	MP021189	intact	865	6	1	1	1	no	no	0	cand_0713	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_135979988	CM077936.1	135979988	135995417	-	MP010099	intact	883	6	1	1	1	no	no	0	cand_0717	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_136036309	CM077936.1	136036309	136046081	-	MP019457	intact	812	6	1	1	1	no	no	0	cand_0719	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_136061583	CM077936.1	136061583	136080845	-	MP001411	intact	836	6	1	1	1	no	no	0	cand_0721	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_136079495	CM077936.1	136079495	136101420	-	MP010002	intact	534	5	1	1	1	no	yes	0	cand_0722	suspect	INSPECT	len 534	
+Croada_V2R_CM077936.1_136131849	CM077936.1	136131849	136163755	-	MP010090	intact	900	6	1	1	1	no	no	0	cand_0725	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_136934280	CM077936.1	136934280	136947605	+	MP006253	intact	809	6	1	1	1	no	no	0	cand_0728	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_136968567	CM077936.1	136968567	136985481	+	MP010087	intact	902	6	1	1	1	no	no	0	cand_0731	suspect	INSPECT	len 902; no M-start	
+Croada_V2R_CM077936.1_136991848	CM077936.1	136991848	136999247	+	MP010083	intact	903	6	1	1	1	no	no	0	cand_0732	suspect	INSPECT	len 903; no M-start	
+Croada_V2R_CM077936.1_137016588	CM077936.1	137016588	137025466	+	MP010089	intact	901	6	1	1	1	no	no	0	cand_0733	suspect	INSPECT	len 901; no M-start	
+Croada_V2R_CM077936.1_137040664	CM077936.1	137040664	137049146	+	MP006079	intact	794	5	1	1	1	no	no	0	cand_0734	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_137081237	CM077936.1	137081237	137105331	+	MP010086	intact	903	6	1	1	1	no	no	0	cand_0738	suspect	INSPECT	len 903; no M-start	
+Croada_V2R_CM077936.1_137100373	CM077936.1	137100373	137117196	+	MP009993	intact	540	5	1	1	1	no	yes	0	cand_0739	suspect	INSPECT	len 540	
+Croada_V2R_CM077936.1_137125914	CM077936.1	137125914	137131793	+	MP001270	intact	798	5	1	1	1	no	no	0	cand_0740	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_137134178	CM077936.1	137134178	137155339	+	MP010088	intact	918	7	1	1	1	no	no	0	cand_0741	suspect	INSPECT	len 918; no M-start	
+Croada_V2R_CM077936.1_137148253	CM077936.1	137148253	137165505	+	MP009988	intact	535	5	1	1	1	no	yes	0	cand_0742	suspect	INSPECT	len 535	
+Croada_V2R_CM077936.1_137162183	CM077936.1	137162183	137181151	+	MP010080	intact	960	7	1	1	1	no	no	0	cand_0743	suspect	INSPECT	len 960; no M-start	
+Croada_V2R_CM077936.1_137407984	CM077936.1	137407984	137434865	-	MP002683	intact	828	5	1	2	1	no	no	0	cand_0747	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_137445487	CM077936.1	137445487	137472871	-	MP002685	intact	828	5	1	2	1	no	no	0	cand_0749	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_137482728	CM077936.1	137482728	137498284	-	MP002300	intact	450	2	1	1	0	no	no	0	cand_0751	suspect	INSPECT	len 450; no M-start	
+Croada_V2R_CM077936.1_137970527	CM077936.1	137970527	137974290	-	MP011421	intact	684	4	1	1	1	no	yes	0	cand_0753	suspect	INSPECT	len 684	
+Croada_V2R_CM077936.1_137976214	CM077936.1	137976214	137979259	-	MP005377	intact	365	2	1	0	0	no	no	0	cand_0754	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 365; no M-start	
+Croada_V2R_CM077936.1_138042834	CM077936.1	138042834	138057715	-	MP009873	intact	806	5	1	1	1	no	no	0	cand_0759	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138148901	CM077936.1	138148901	138156626	+	MP009926	intact	725	4	1	1	1	no	yes	0	cand_0761	suspect	INSPECT	len 725	
+Croada_V2R_CM077936.1_138179669	CM077936.1	138179669	138190700	+	MP009928	intact	725	4	1	1	1	no	yes	0	cand_0764	suspect	INSPECT	len 725	
+Croada_V2R_CM077936.1_138198281	CM077936.1	138198281	138205603	+	MP009925	intact	725	4	1	1	1	no	yes	0	cand_0766	suspect	INSPECT	len 725	
+Croada_V2R_CM077936.1_138200295	CM077936.1	138200295	138218200	-	MP006891	intact	915	9	1	1	1	no	yes	0	cand_0767	suspect	INSPECT	len 915	
+Croada_V2R_CM077936.1_138210079	CM077936.1	138210079	138240568	-	MP018515	intact	1268	8	1	2	1	no	no	0	cand_0768	suspect	INSPECT	len 1268; no M-start	
+Croada_V2R_CM077936.1_138234568	CM077936.1	138234568	138259143	-	MP003504	intact	402	3	1	0	1	no	no	0	cand_0769	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 402; no M-start	
+Croada_V2R_CM077936.1_138256033	CM077936.1	138256033	138277789	-	MP009937	intact	826	6	1	1	1	no	no	0	cand_0770	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138270659	CM077936.1	138270659	138300190	-	MP006897	intact	884	7	1	1	1	no	no	0	cand_0771	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138311005	CM077936.1	138311005	138318478	-	MP009941	intact	812	6	1	1	1	no	no	0	cand_0772	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138341262	CM077936.1	138341262	138350347	+	MP009935	intact	820	6	1	2	1	no	no	0	cand_0773	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138352732	CM077936.1	138352732	138360041	+	MP018490	intact	843	6	1	1	0	no	no	0	cand_0774	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138417949	CM077936.1	138417949	138425905	-	MP018665	intact	869	6	1	1	1	no	no	0	cand_0778	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138441423	CM077936.1	138441423	138449438	+	MP018461	intact	861	6	1	1	1	no	no	0	cand_0780	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138472147	CM077936.1	138472147	138479518	-	MP009938	intact	815	6	1	1	1	no	no	0	cand_0782	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138491075	CM077936.1	138491075	138498678	-	MP009942	intact	796	6	1	1	0	no	no	0	cand_0783	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138522601	CM077936.1	138522601	138531439	+	MP009510	intact	848	6	1	1	1	no	no	0	cand_0784	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138527102	CM077936.1	138527102	138540992	+	MP003500	intact	409	3	1	0	1	no	no	0	cand_0785	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 409; no M-start	
+Croada_V2R_CM077936.1_138534336	CM077936.1	138534336	138554015	+	MP020036	intact	805	5	1	1	1	no	no	0	cand_0786	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138646573	CM077936.1	138646573	138651368	+	MP011427	intact	685	4	1	1	1	no	yes	0	cand_0794	suspect	INSPECT	len 685	
+Croada_V2R_CM077936.1_138704441	CM077936.1	138704441	138709798	-	MP018266	intact	798	5	1	1	1	no	no	0	cand_0797	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_138767899	CM077936.1	138767899	138771803	-	MP011423	intact	678	4	1	1	1	no	yes	0	cand_0805	suspect	INSPECT	len 678	
+Croada_V2R_CM077936.1_138807950	CM077936.1	138807950	138811958	-	MP009697	intact	744	5	1	1	1	no	yes	0	cand_0809	suspect	INSPECT	len 744	
+Croada_V2R_CM077936.1_138816805	CM077936.1	138816805	138820710	-	MP011424	intact	678	4	1	1	1	no	yes	0	cand_0811	suspect	INSPECT	len 678	
+Croada_V2R_CM077936.1_138848619	CM077936.1	138848619	138866539	+	MP018460	intact	860	6	1	1	1	no	no	0	cand_0814	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_139145707	CM077936.1	139145707	139177426	+	MP003547	intact	711	7	1	1	1	no	yes	0	cand_0834	suspect	INSPECT	len 711	
+Croada_V2R_CM077936.1_139173142	CM077936.1	139173142	139198133	+	MP018532	intact	1271	9	1	2	1	no	no	0	cand_0835	suspect	INSPECT	len 1271; no M-start	
+Croada_V2R_CM077936.1_139195297	CM077936.1	139195297	139215709	+	MP018534	intact	1267	8	1	2	1	no	no	0	cand_0836	suspect	INSPECT	len 1267; no M-start	
+Croada_V2R_CM077936.1_139236276	CM077936.1	139236276	139242643	-	MP002712	intact	684	4	1	1	1	no	yes	0	cand_0839	suspect	INSPECT	len 684	
+Croada_V2R_CM077936.1_139267784	CM077936.1	139267784	139272663	-	MP003460	intact	678	4	1	1	1	no	yes	0	cand_0840	suspect	INSPECT	len 678	
+Croada_V2R_CM077936.1_139285026	CM077936.1	139285026	139288810	-	MP004897	intact	682	4	1	1	1	no	yes	0	cand_0841	suspect	INSPECT	len 682	
+Croada_V2R_CM077936.1_139357644	CM077936.1	139357644	139367566	+	MP011979	intact	743	7	1	1	0	no	yes	0	cand_0844	suspect	INSPECT	len 743	
+Croada_V2R_CM077936.1_139403978	CM077936.1	139403978	139424567	+	MP018526	intact	1288	8	1	2	1	no	no	0	cand_0847	suspect	INSPECT	len 1288; no M-start	
+Croada_V2R_CM077936.1_139435063	CM077936.1	139435063	139463470	+	MP003566	intact	880	7	1	1	1	no	no	0	cand_0849	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_139453433	CM077936.1	139453433	139455326	-	MP018423	intact	386	3	1	0	1	no	no	0	cand_0850	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 386; no M-start	
+Croada_V2R_CM077936.1_139455194	CM077936.1	139455194	139484396	-	MP018539	intact	1271	8	1	2	1	no	no	0	cand_0851	suspect	INSPECT	len 1271; no M-start	
+Croada_V2R_CM077936.1_139495218	CM077936.1	139495218	139503236	+	MP009934	intact	811	6	1	2	1	no	no	0	cand_0852	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_139580067	CM077936.1	139580067	139587383	+	MP003382	intact	639	3	1	1	0	no	yes	0	cand_0860	suspect	INSPECT	len 639	
+Croada_V2R_CM077936.1_139665292	CM077936.1	139665292	139675796	+	MP011991	intact	808	7	1	1	1	no	no	0	cand_0866	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_139802983	CM077936.1	139802983	139809549	+	MP003371	intact	641	3	1	1	0	no	no	0	cand_0878	suspect	INSPECT	len 641; no M-start	
+Croada_V2R_CM077936.1_139872530	CM077936.1	139872530	139880072	+	MP009700	intact	753	5	1	1	1	no	no	0	cand_0885	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_139883035	CM077936.1	139883035	139893782	-	MP012828	intact	679	4	1	1	1	no	yes	0	cand_0886	suspect	INSPECT	len 679	
+Croada_V2R_CM077936.1_139962864	CM077936.1	139962864	139975423	+	MP010151	intact	755	5	1	1	1	no	no	0	cand_0891	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_140043657	CM077936.1	140043657	140059827	+	MP009572	intact	874	6	1	1	1	no	no	0	cand_0898	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077936.1_140096947	CM077936.1	140096947	140109841	-	MP005682	intact	979	8	1	1	1	no	yes	0	cand_0901	suspect	INSPECT	len 979	
+Croada_V2R_CM077918.1_906913	CM077918.1	906913	914215	+	MP016211	fragment	470		1	0	1	no	yes	0	cand_0006	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 470	
+Croada_V2R_CM077918.1_2582746	CM077918.1	2582746	2583646	+	MP006797	fragment	302		1	0	0	no	no	0	cand_0028	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 302; no M-start	
+Croada_V2R_CM077918.1_2619742	CM077918.1	2619742	2626679	-	MP002293	fragment	403		1	1	0	no	no	0	cand_0030	suspect	INSPECT	len 403; no M-start	
+Croada_V2R_CM077918.1_3330662	CM077918.1	3330662	3331547	+	MP020946	fragment	297		1	0	0	no	no	0	cand_0057	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Croada_V2R_CM077919.1_1132675	CM077919.1	1132675	1158340	+	MP021487	fragment	856		1	1	1	no	no	0	cand_0074	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1165952	CM077919.1	1165952	1166501	-	MP002389	fragment	254		1	0	0	no	no	0	cand_0076	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 254; no M-start	
+Croada_V2R_CM077919.1_1357734	CM077919.1	1357734	1385427	-	MP021485	fragment	880		1	2	1	no	no	0	cand_0084	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1669308	CM077919.1	1669308	1691989	-	MP021482	fragment	886		1	2	1	no	no	0	cand_0093	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_1773914	CM077919.1	1773914	1774391	+	MP015556	fragment	218		1	0	0	no	no	0	cand_0095	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 218; no M-start	
+Croada_V2R_CM077919.1_1909865	CM077919.1	1909865	1910753	-	MP009742	fragment	295		1	0	0	no	no	0	cand_0101	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 295; no M-start	
+Croada_V2R_CM077919.1_1927601	CM077919.1	1927601	1928183	+	MP013624	fragment	197		1	0	0	no	no	0	cand_0102	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 197; no M-start	
+Croada_V2R_CM077919.1_2023078	CM077919.1	2023078	2053196	-	MP021486	fragment	875		1	2	1	no	no	0	cand_0108	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_2424298	CM077919.1	2424298	2424775	+	MP015560	fragment	218		1	0	0	no	no	0	cand_0114	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 218; no M-start	
+Croada_V2R_CM077919.1_2861830	CM077919.1	2861830	2862718	-	MP009764	fragment	295		1	0	0	no	no	0	cand_0123	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 295; no M-start	
+Croada_V2R_CM077919.1_3168862	CM077919.1	3168862	3196513	-	MP021476	fragment	891		1	2	1	no	no	0	cand_0134	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_3449268	CM077919.1	3449268	3449841	+	MP013634	fragment	200		1	0	0	no	no	0	cand_0140	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 200; no M-start	
+Croada_V2R_CM077919.1_3597056	CM077919.1	3597056	3600913	-	MP006288	fragment	262		1	0	0	no	no	0	cand_0144	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 262; no M-start	
+Croada_V2R_CM077919.1_5879765	CM077919.1	5879765	5880665	-	MP017291	fragment	300		1	0	0	no	no	0	cand_0174	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 300; no M-start	
+Croada_V2R_CM077919.1_5889219	CM077919.1	5889219	5889993	-	MP018138	fragment	278		0	1	0	no	no	0	cand_0175	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 278; no M-start	
+Croada_V2R_CM077919.1_5902219	CM077919.1	5902219	5915360	-	MP017946	fragment	322		0	1	0	no	no	0	cand_0177	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 322; no M-start	
+Croada_V2R_CM077919.1_6162560	CM077919.1	6162560	6174956	-	MP001994	fragment	326		1	0	0	no	no	0	cand_0188	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 326; no M-start	
+Croada_V2R_CM077919.1_6233009	CM077919.1	6233009	6259161	-	MP017275	fragment	300		1	0	0	no	no	0	cand_0192	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 300; no M-start	
+Croada_V2R_CM077919.1_7358605	CM077919.1	7358605	7359133	+	MP006308	fragment	214		1	0	0	no	no	0	cand_0215	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 214; no M-start	
+Croada_V2R_CM077919.1_7474219	CM077919.1	7474219	7474774	-	MP002381	fragment	240		1	0	0	no	yes	0	cand_0223	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 240	
+Croada_V2R_CM077919.1_10596187	CM077919.1	10596187	10621327	-	MP021498	fragment	870		1	2	1	no	no	0	cand_0269	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Croada_V2R_CM077919.1_12033920	CM077919.1	12033920	12050740	-	MP002136	fragment	294		1	0	0	no	no	0	cand_0322	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 294; no M-start	
+Croada_V2R_CM077919.1_21888006	CM077919.1	21888006	21899503	+	MP006341	fragment	170		0	1	0	no	no	0	cand_0354	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 170; no M-start	
+Croada_V2R_CM077931.1_11185547	CM077931.1	11185547	11189539	-	MP016413	fragment	337		1	0	1	no	no	0	cand_0374	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 337; no M-start	
+Croada_V2R_CM077931.1_12128032	CM077931.1	12128032	12129355	-	MP006398	fragment	344		1	0	1	no	no	0	cand_0382	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 344; no M-start	
+Croada_V2R_CM077932.1_2628725	CM077932.1	2628725	2629184	-	MP015017	fragment	158		1	0	0	no	no	0	cand_0399	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Croada_V2R_CM077932.1_2891570	CM077932.1	2891570	2892029	-	MP015022	fragment	158		1	0	0	no	no	0	cand_0402	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Croada_V2R_CM077935.1_2681580	CM077935.1	2681580	2682474	-	MP000614	fragment	299		1	0	0	no	no	0	cand_0426	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Croada_V2R_CM077935.1_2871237	CM077935.1	2871237	2872666	-	MP006645	fragment	344		1	0	1	no	no	0	cand_0428	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 344; no M-start	
+Croada_V2R_CM077936.1_116625729	CM077936.1	116625729	116627301	+	MP018981	fragment	175		0	1	0	no	yes	0	cand_0445	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 175	
+Croada_V2R_CM077936.1_129021472	CM077936.1	129021472	129022381	+	MP008256	fragment	307		1	0	0	no	no	0	cand_0504	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 307; no M-start	
+Croada_V2R_CM077936.1_129271543	CM077936.1	129271543	129272446	+	MP008267	fragment	305		1	0	0	no	no	0	cand_0521	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 305; no M-start	
+Croada_V2R_CM077936.1_129342954	CM077936.1	129342954	129372332	-	MP000955	fragment	349		0	1	0	no	no	0	cand_0527	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 349; no M-start	
+Croada_V2R_CM077936.1_129529537	CM077936.1	129529537	129530440	+	MP008268	fragment	305		1	0	0	no	no	0	cand_0537	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 305; no M-start	
+Croada_V2R_CM077936.1_129600951	CM077936.1	129600951	129627020	-	MP000957	fragment	347		0	1	0	no	no	0	cand_0542	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 347; no M-start	
+Croada_V2R_CM077936.1_129727487	CM077936.1	129727487	129754740	+	MP002107	fragment	332		1	0	1	no	no	0	cand_0551	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 332; no M-start	
+Croada_V2R_CM077936.1_132065264	CM077936.1	132065264	132067990	-	MP019026	fragment	185		0	1	0	no	no	0	cand_0583	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 185; no M-start	
+Croada_V2R_CM077936.1_133049121	CM077936.1	133049121	133050018	-	MP005735	fragment	299		1	0	0	no	no	0	cand_0628	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Croada_V2R_CM077936.1_133238128	CM077936.1	133238128	133239022	-	MP005744	fragment	298		1	0	0	no	no	0	cand_0635	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298; no M-start	
+Croada_V2R_CM077936.1_133376985	CM077936.1	133376985	133391845	-	MP019687	fragment	349		0	1	0	no	no	0	cand_0643	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 349; no M-start	
+Croada_V2R_CM077936.1_133519354	CM077936.1	133519354	133523537	-	MP019672	fragment	344		1	0	1	no	no	0	cand_0650	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 344; no M-start	
+Croada_V2R_CM077936.1_134302568	CM077936.1	134302568	134304716	-	MP016814	fragment	341		1	0	1	no	no	0	cand_0686	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 341; no M-start	
+Croada_V2R_CM077936.1_134425918	CM077936.1	134425918	134438160	+	MP019013	fragment	314		1	0	0	no	no	0	cand_0693	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 314; no M-start	
+Croada_V2R_CM077936.1_134661613	CM077936.1	134661613	134663240	+	MP016597	fragment	177		0	1	0	no	no	0	cand_0707	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 177; no M-start	
+Croada_V2R_CM077936.1_137056788	CM077936.1	137056788	137063656	+	MP009566	fragment	298		1	0	0	no	yes	0	cand_0736	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298	
+Croada_V2R_CM077936.1_137183664	CM077936.1	137183664	137192285	+	MP005780	fragment	187		0	1	0	no	no	0	cand_0744	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 187; no M-start	
+Croada_V2R_CM077936.1_138148199	CM077936.1	138148199	138149195	+	MP019035	fragment	160		0	1	0	no	yes	0	cand_0760	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 160	
+Croada_V2R_CM077936.1_138178893	CM077936.1	138178893	138179963	+	MP019031	fragment	160		0	1	0	no	yes	0	cand_0763	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 160	
+Croada_V2R_CM077936.1_138197505	CM077936.1	138197505	138198575	+	MP019036	fragment	160		0	1	0	no	yes	0	cand_0765	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 160	
+Croada_V2R_CM077936.1_138430158	CM077936.1	138430158	138444047	+	MP005912	fragment	186		0	1	0	no	no	0	cand_0779	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 186; no M-start	
+Croada_V2R_CM077936.1_138577292	CM077936.1	138577292	138578186	-	MP017396	fragment	299		1	0	0	no	yes	0	cand_0788	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Croada_V2R_CM077936.1_138596796	CM077936.1	138596796	138597690	-	MP017397	fragment	299		1	0	0	no	yes	0	cand_0790	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Croada_V2R_CM077936.1_138709471	CM077936.1	138709471	138710530	-	MP005911	fragment	205		0	1	0	no	no	0	cand_0798	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 205; no M-start	
+Croada_V2R_CM077936.1_138717886	CM077936.1	138717886	138726621	-	MP015155	fragment	364		0	1	0	no	no	0	cand_0800	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 364; no M-start	
+Croada_V2R_CM077936.1_138762885	CM077936.1	138762885	138763944	-	MP019067	fragment	175		0	1	0	no	no	0	cand_0804	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 175; no M-start	
+Croada_V2R_CM077936.1_138811754	CM077936.1	138811754	138812867	-	MP005917	fragment	181		0	1	0	no	yes	0	cand_0810	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 181	
+Croada_V2R_CM077936.1_138957134	CM077936.1	138957134	138961263	+	MP003449	fragment	342		1	0	1	no	no	0	cand_0819	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 342; no M-start	
+Croada_V2R_CM077936.1_138992552	CM077936.1	138992552	138993600	+	MP018988	fragment	187		0	1	0	no	yes	0	cand_0822	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 187	
+Croada_V2R_CM077936.1_139046108	CM077936.1	139046108	139047156	+	MP018990	fragment	177		0	1	0	no	yes	0	cand_0825	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 177	
+Croada_V2R_CM077936.1_139066423	CM077936.1	139066423	139067471	+	MP018991	fragment	177		0	1	0	no	yes	0	cand_0828	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 177	
+Croada_V2R_CM077936.1_139098157	CM077936.1	139098157	139100573	+	MP015161	fragment	330		0	1	0	no	no	0	cand_0830	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 330; no M-start	
+Croada_V2R_CM077936.1_139403184	CM077936.1	139403184	139404275	+	MP018979	fragment	171		0	1	0	no	no	0	cand_0846	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 171; no M-start	
+Croada_V2R_CM077936.1_139425029	CM077936.1	139425029	139427200	+	MP003458	fragment	341		1	0	1	no	no	0	cand_0848	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 341; no M-start	
+Croada_V2R_CM077936.1_139513650	CM077936.1	139513650	139513941	+	MP016590	fragment	113		0	1	0	no	no	0	cand_0853	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 113; no M-start	
+Croada_V2R_CM077936.1_139527334	CM077936.1	139527334	139528446	+	MP018964	fragment	182		0	1	0	no	no	0	cand_0855	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 182; no M-start	
+Croada_V2R_CM077936.1_139625454	CM077936.1	139625454	139626564	+	MP018966	fragment	182		0	1	0	no	no	0	cand_0862	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 182; no M-start	
+Croada_V2R_CM077936.1_139643934	CM077936.1	139643934	139645044	+	MP018962	fragment	190		0	1	0	no	no	0	cand_0864	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 190; no M-start	
+Croada_V2R_CM077936.1_139699148	CM077936.1	139699148	139702727	+	MP018968	fragment	205		0	1	0	no	no	0	cand_0868	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 205; no M-start	
+Croada_V2R_CM077936.1_139745923	CM077936.1	139745923	139747058	+	MP018963	fragment	190		0	1	0	no	no	0	cand_0872	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 190; no M-start	
+Croada_V2R_CM077936.1_139775103	CM077936.1	139775103	139778918	+	MP005915	fragment	182		0	1	0	no	no	0	cand_0875	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 182; no M-start	
+Croada_V2R_CM077936.1_139802111	CM077936.1	139802111	139803148	+	MP018976	fragment	164		0	1	0	no	no	0	cand_0877	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 164; no M-start	
+Croada_V2R_CM077936.1_139835855	CM077936.1	139835855	139837132	+	MP019053	fragment	158		0	1	0	no	no	0	cand_0880	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 158; no M-start	
+Croada_V2R_CM077936.1_139862099	CM077936.1	139862099	139863366	+	MP019057	fragment	162		0	1	0	no	no	0	cand_0883	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 162; no M-start	
+Croada_V2R_CM077918.1_850544	CM077918.1	850544	869392	+	MP011680	pseudogene	848		1	1	1	yes	yes	2	cand_0002	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 91 of 848
+Croada_V2R_CM077918.1_900683	CM077918.1	900683	908449	+	MP011682	pseudogene	848		1	1	1	yes	yes	2	cand_0005	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 91 of 848
+Croada_V2R_CM077918.1_1062211	CM077918.1	1062211	1095708	+	MP010656	pseudogene	1387		1	2	1	yes	no	1	cand_0017	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 293 of 1387
+Croada_V2R_CM077918.1_1133232	CM077918.1	1133232	1149633	-	MP011002	pseudogene	864		1	1	0	yes	no	1	cand_0020	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 561 of 864
+Croada_V2R_CM077918.1_2454560	CM077918.1	2454560	2465953	+	MP011009	pseudogene	851		1	1	0	yes	no	1	cand_0021	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 317 of 851
+Croada_V2R_CM077918.1_2547810	CM077918.1	2547810	2577427	-	MP003337	pseudogene	903		1	1	0	yes	no	2	cand_0026	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 8 of 903
+Croada_V2R_CM077918.1_2612121	CM077918.1	2612121	2620057	-	MP005719	pseudogene	757		1	1	0	yes	no	1	cand_0029	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 298 of 757
+Croada_V2R_CM077918.1_2670525	CM077918.1	2670525	2695956	-	MP010673	pseudogene	1390		1	2	1	yes	yes	1	cand_0033	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 846 of 1390
+Croada_V2R_CM077918.1_2931905	CM077918.1	2931905	2951829	+	MP016259	pseudogene	888		1	2	1	yes	no	1	cand_0038	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 800 of 888
+Croada_V2R_CM077918.1_3276069	CM077918.1	3276069	3300472	+	MP010805	pseudogene	1104		1	2	0	yes	no	2	cand_0054	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 293 of 1104
+Croada_V2R_CM077918.1_3309366	CM077918.1	3309366	3329826	+	MP010808	pseudogene	1097		1	2	0	yes	no	2	cand_0056	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 280 of 1097
+Croada_V2R_CM077919.1_1298988	CM077919.1	1298988	1313260	+	MP011140	pseudogene	810		1	1	0	yes	no	1	cand_0080	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 461 of 810
+Croada_V2R_CM077919.1_1498826	CM077919.1	1498826	1518675	+	MP011017	pseudogene	810		1	1	0	yes	no	1	cand_0087	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 139 of 810
+Croada_V2R_CM077919.1_1658593	CM077919.1	1658593	1670178	-	MP011105	pseudogene	797		1	1	1	yes	yes	1	cand_0092	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 535 of 797
+Croada_V2R_CM077919.1_1738550	CM077919.1	1738550	1750708	+	MP011126	pseudogene	818		1	1	0	yes	no	2	cand_0094	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 463 of 818
+Croada_V2R_CM077919.1_1799398	CM077919.1	1799398	1813270	-	MP009855	pseudogene	660		1	1	1	yes	no	1	cand_0096	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 268 of 660
+Croada_V2R_CM077919.1_1849642	CM077919.1	1849642	1866522	+	MP011130	pseudogene	789		1	1	0	yes	no	1	cand_0098	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 440 of 789
+Croada_V2R_CM077919.1_1884403	CM077919.1	1884403	1905869	-	MP011145	pseudogene	804		1	1	0	yes	yes	2	cand_0100	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 425 of 804
+Croada_V2R_CM077919.1_2308966	CM077919.1	2308966	2320546	-	MP011107	pseudogene	797		1	1	1	yes	yes	1	cand_0111	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 535 of 797
+Croada_V2R_CM077919.1_2388923	CM077919.1	2388923	2401084	+	MP011128	pseudogene	818		1	1	0	yes	no	2	cand_0113	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 463 of 818
+Croada_V2R_CM077919.1_2643418	CM077919.1	2643418	2657989	+	MP011129	pseudogene	789		1	1	0	yes	no	1	cand_0116	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 440 of 789
+Croada_V2R_CM077919.1_2818242	CM077919.1	2818242	2838110	-	MP011019	pseudogene	810		1	1	0	yes	no	1	cand_0122	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 139 of 810
+Croada_V2R_CM077919.1_3146815	CM077919.1	3146815	3159976	+	MP011064	pseudogene	845		1	1	1	yes	yes	1	cand_0132	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 247 of 845
+Croada_V2R_CM077919.1_3246555	CM077919.1	3246555	3273108	-	MP011152	pseudogene	772		1	1	0	yes	yes	1	cand_0136	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 423 of 772
+Croada_V2R_CM077919.1_3787976	CM077919.1	3787976	3803165	-	MP011133	pseudogene	805		1	1	0	yes	yes	1	cand_0148	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 456 of 805
+Croada_V2R_CM077919.1_3878180	CM077919.1	3878180	3893234	-	MP010995	pseudogene	840		1	1	1	yes	no	1	cand_0150	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 707 of 840
+Croada_V2R_CM077919.1_3985482	CM077919.1	3985482	3997632	-	MP011127	pseudogene	818		1	1	0	yes	no	2	cand_0153	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 463 of 818
+Croada_V2R_CM077919.1_4066002	CM077919.1	4066002	4077586	+	MP011106	pseudogene	797		1	1	1	yes	yes	1	cand_0156	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 535 of 797
+Croada_V2R_CM077919.1_4080250	CM077919.1	4080250	4090406	-	MP013482	pseudogene	621		1	1	1	yes	no	1	cand_0157	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 335 of 621
+Croada_V2R_CM077919.1_5009203	CM077919.1	5009203	5015532	-	MP003263	pseudogene	720		1	1	1	yes	yes	1	cand_0165	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 562 of 720
+Croada_V2R_CM077919.1_5909407	CM077919.1	5909407	5928394	-	MP012681	pseudogene	661		1	1	1	yes	yes	2	cand_0178	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 522 of 661
+Croada_V2R_CM077919.1_6215986	CM077919.1	6215986	6245536	-	MP011010	pseudogene	815		1	1	0	yes	yes	2	cand_0191	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 128 of 815
+Croada_V2R_CM077919.1_7141108	CM077919.1	7141108	7151516	-	MP011156	pseudogene	798		1	1	1	yes	no	1	cand_0205	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 164 of 798
+Croada_V2R_CM077919.1_7293836	CM077919.1	7293836	7304884	+	MP010353	pseudogene	913		1	1	1	yes	yes	1	cand_0213	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 560 of 913
+Croada_V2R_CM077919.1_7423482	CM077919.1	7423482	7437865	+	MP011169	pseudogene	856		1	1	1	yes	yes	2	cand_0220	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 338 of 856
+Croada_V2R_CM077919.1_7501220	CM077919.1	7501220	7521223	+	MP010465	pseudogene	659		1	1	0	yes	no	1	cand_0225	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 421 of 659
+Croada_V2R_CM077919.1_7527187	CM077919.1	7527187	7537890	+	MP010347	pseudogene	909		1	1	1	yes	no	1	cand_0226	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 516 of 909
+Croada_V2R_CM077919.1_9986742	CM077919.1	9986742	10003928	+	MP011072	pseudogene	846		1	1	1	yes	no	1	cand_0245	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 20 of 846
+Croada_V2R_CM077919.1_11066432	CM077919.1	11066432	11082571	+	MP009862	pseudogene	660		1	1	1	yes	no	1	cand_0277	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 652 of 660
+Croada_V2R_CM077919.1_11153099	CM077919.1	11153099	11163543	-	MP011030	pseudogene	823		1	1	1	yes	yes	2	cand_0281	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 744 of 823
+Croada_V2R_CM077919.1_11914269	CM077919.1	11914269	11939520	+	MP005241	pseudogene	1011		1	2	1	yes	no	1	cand_0315	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 354 of 1011
+Croada_V2R_CM077919.1_11931623	CM077919.1	11931623	11966003	+	MP002197	pseudogene	493		2	0	1	yes	no	4	cand_0316	chimera	INSPECT	fused/chimeric (2x 7TM)	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 367 of 493
+Croada_V2R_CM077919.1_12018707	CM077919.1	12018707	12041582	-	MP005240	pseudogene	1011		1	2	1	yes	no	1	cand_0321	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 354 of 1011
+Croada_V2R_CM077919.1_15208819	CM077919.1	15208819	15240890	+	MP010913	pseudogene	802		1	1	0	yes	no	1	cand_0333	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 29 of 802
+Croada_V2R_CM077919.1_21660846	CM077919.1	21660846	21681141	-	MP010600	pseudogene	692		2	1	1	yes	yes	1	cand_0344	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 106 of 692
+Croada_V2R_CM077919.1_21894595	CM077919.1	21894595	21909195	+	MP011535	pseudogene	878		1	1	1	yes	no	1	cand_0355	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 13 of 878
+Croada_V2R_CM077919.1_21948818	CM077919.1	21948818	21956485	-	MP011514	pseudogene	760		1	1	0	yes	yes	1	cand_0358	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 445 of 760
+Croada_V2R_CM077931.1_11247816	CM077931.1	11247816	11261898	+	MP005672	pseudogene	616		1	1	1	yes	yes	1	cand_0375	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 157 of 616
+Croada_V2R_CM077931.1_12236984	CM077931.1	12236984	12258651	-	MP018184	pseudogene	769		1	1	1	yes	no	1	cand_0383	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 448 of 769
+Croada_V2R_CM077932.1_943486	CM077932.1	943486	955349	+	MP021555	pseudogene	429		1	1	1	yes	yes	1	cand_0388	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 220 of 429
+Croada_V2R_CM077932.1_1487698	CM077932.1	1487698	1513309	+	MP005671	pseudogene	596		1	1	1	yes	yes	1	cand_0390	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 16 of 596
+Croada_V2R_CM077932.1_1900636	CM077932.1	1900636	1912487	+	MP021554	pseudogene	429		1	1	1	yes	yes	1	cand_0393	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 220 of 429
+Croada_V2R_CM077935.1_2765575	CM077935.1	2765575	2787028	-	MP014138	pseudogene	694		1	1	0	yes	no	2	cand_0427	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 8 recut(s) accepted); first lesion at residue 110 of 694
+Croada_V2R_CM077936.1_115688330	CM077936.1	115688330	115702796	-	MP015353	pseudogene	817		1	1	1	yes	yes	1	cand_0442	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 444 of 817
+Croada_V2R_CM077936.1_118625763	CM077936.1	118625763	118632929	-	MP016384	pseudogene	727		1	1	1	yes	yes	1	cand_0450	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 723 of 727
+Croada_V2R_CM077936.1_118689553	CM077936.1	118689553	118703186	+	MP010895	pseudogene	722		1	1	1	yes	no	1	cand_0453	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 68 of 722
+Croada_V2R_CM077936.1_118709254	CM077936.1	118709254	118737720	+	MP004604	pseudogene	716		1	1	1	yes	yes	1	cand_0454	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 60 of 716
+Croada_V2R_CM077936.1_119007897	CM077936.1	119007897	119021425	-	MP020641	pseudogene	861		1	1	1	yes	yes	1	cand_0463	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 360 of 861
+Croada_V2R_CM077936.1_119123298	CM077936.1	119123298	119135818	+	MP004368	pseudogene	697		1	1	0	yes	no	1	cand_0468	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 443 of 697
+Croada_V2R_CM077936.1_119183139	CM077936.1	119183139	119206249	+	MP010832	pseudogene	1077		1	1	0	yes	no	2	cand_0471	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 460 of 1077
+Croada_V2R_CM077936.1_119392910	CM077936.1	119392910	119426162	+	MP010845	pseudogene	1051		2	0	1	yes	yes	12	cand_0477	chimera	INSPECT	fused/chimeric (2x 7TM)	12 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 472 of 1051
+Croada_V2R_CM077936.1_119453797	CM077936.1	119453797	119466433	+	MP004366	pseudogene	764		1	1	1	yes	no	1	cand_0479	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 758 of 764
+Croada_V2R_CM077936.1_119482950	CM077936.1	119482950	119492013	-	MP010841	pseudogene	858		1	1	1	yes	yes	1	cand_0481	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 133 of 858
+Croada_V2R_CM077936.1_119502678	CM077936.1	119502678	119522058	-	MP012620	pseudogene	719		1	1	1	yes	no	2	cand_0482	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 706 of 719
+Croada_V2R_CM077936.1_119599997	CM077936.1	119599997	119612070	-	MP010842	pseudogene	878		1	1	1	yes	no	2	cand_0484	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 447 of 878
+Croada_V2R_CM077936.1_119896580	CM077936.1	119896580	119910643	-	MP011455	pseudogene	854		1	1	1	yes	no	1	cand_0489	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 272 of 854
+Croada_V2R_CM077936.1_119967652	CM077936.1	119967652	119973159	+	MP011453	pseudogene	572		1	1	1	yes	no	1	cand_0491	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 417 of 572
+Croada_V2R_CM077936.1_119972259	CM077936.1	119972259	119986260	+	MP002299	pseudogene	404		1	1	0	yes	no	1	cand_0492	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 145 of 404
+Croada_V2R_CM077936.1_129009869	CM077936.1	129009869	129015231	-	MP000860	pseudogene	639		1	1	0	yes	no	2	cand_0503	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 2 of 639
+Croada_V2R_CM077936.1_129049961	CM077936.1	129049961	129055873	-	MP020046	pseudogene	814		1	1	1	yes	no	1	cand_0506	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 352 of 814
+Croada_V2R_CM077936.1_129189184	CM077936.1	129189184	129193985	-	MP020093	pseudogene	770		1	1	1	yes	no	1	cand_0516	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 273 of 770
+Croada_V2R_CM077936.1_129301758	CM077936.1	129301758	129310499	-	MP000910	pseudogene	797		1	1	1	yes	no	1	cand_0524	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 302 of 797
+Croada_V2R_CM077936.1_129630017	CM077936.1	129630017	129645773	+	MP004278	pseudogene	897		1	1	1	yes	yes	1	cand_0544	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 156 of 897
+Croada_V2R_CM077936.1_129915513	CM077936.1	129915513	129925953	-	MP004285	pseudogene	837		1	1	0	yes	yes	1	cand_0561	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 550 of 837
+Croada_V2R_CM077936.1_129973936	CM077936.1	129973936	129979295	+	MP020081	pseudogene	801		1	1	1	yes	no	1	cand_0563	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 341 of 801
+Croada_V2R_CM077936.1_131600511	CM077936.1	131600511	131618223	-	MP012637	pseudogene	1162		2	1	2	yes	no	1	cand_0571	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 12 of 1162
+Croada_V2R_CM077936.1_132160718	CM077936.1	132160718	132172209	+	MP010084	pseudogene	903		1	1	1	yes	no	1	cand_0588	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 527 of 903
+Croada_V2R_CM077936.1_132233355	CM077936.1	132233355	132239922	+	MP009991	pseudogene	510		1	1	1	yes	yes	2	cand_0591	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 226 of 510
+Croada_V2R_CM077936.1_132524860	CM077936.1	132524860	132555396	-	MP013251	pseudogene	1292		2	1	1	yes	no	5	cand_0604	chimera	INSPECT	fused/chimeric (2x 7TM)	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 356 of 1292
+Croada_V2R_CM077936.1_132810950	CM077936.1	132810950	132824041	-	MP019879	pseudogene	847		1	1	1	yes	no	1	cand_0617	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 456 of 847
+Croada_V2R_CM077936.1_132847637	CM077936.1	132847637	132874986	-	MP013252	pseudogene	1299		2	1	1	yes	no	5	cand_0619	chimera	INSPECT	fused/chimeric (2x 7TM)	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 356 of 1299
+Croada_V2R_CM077936.1_133130467	CM077936.1	133130467	133161000	-	MP013250	pseudogene	1292		2	1	1	yes	no	5	cand_0631	chimera	INSPECT	fused/chimeric (2x 7TM)	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 356 of 1292
+Croada_V2R_CM077936.1_133355691	CM077936.1	133355691	133366164	-	MP003628	pseudogene	860		1	1	1	yes	no	1	cand_0641	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 583 of 860
+Croada_V2R_CM077936.1_133395874	CM077936.1	133395874	133410652	-	MP008374	pseudogene	804		1	1	1	yes	no	1	cand_0644	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 206 of 804
+Croada_V2R_CM077936.1_134307960	CM077936.1	134307960	134316601	+	MP012622	pseudogene	895		1	1	1	yes	no	2	cand_0687	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 21 of 895
+Croada_V2R_CM077936.1_134373408	CM077936.1	134373408	134379160	+	MP012381	pseudogene	826		1	1	1	yes	no	2	cand_0690	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 116 of 826
+Croada_V2R_CM077936.1_134439882	CM077936.1	134439882	134451610	+	MP011420	pseudogene	797		1	1	1	yes	yes	1	cand_0694	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 790 of 797
+Croada_V2R_CM077936.1_134512882	CM077936.1	134512882	134520447	-	MP009595	pseudogene	847		1	1	1	yes	no	2	cand_0699	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 837 of 847
+Croada_V2R_CM077936.1_134563183	CM077936.1	134563183	134570764	-	MP009594	pseudogene	847		1	1	1	yes	no	2	cand_0701	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 837 of 847
+Croada_V2R_CM077936.1_134621533	CM077936.1	134621533	134631821	+	MP021543	pseudogene	879		1	1	1	yes	yes	1	cand_0705	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 777 of 879
+Croada_V2R_CM077936.1_135927326	CM077936.1	135927326	135935085	-	MP010091	pseudogene	900		1	1	1	yes	no	2	cand_0715	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 1 of 900
+Croada_V2R_CM077936.1_136049140	CM077936.1	136049140	136055507	-	MP010104	pseudogene	898		1	1	1	yes	no	1	cand_0720	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 27 of 898
+Croada_V2R_CM077936.1_136909346	CM077936.1	136909346	136916710	+	MP010100	pseudogene	898		1	1	1	yes	no	1	cand_0726	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 29 of 898
+Croada_V2R_CM077936.1_136920506	CM077936.1	136920506	136930502	+	MP010096	pseudogene	898		1	1	1	yes	no	1	cand_0727	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 29 of 898
+Croada_V2R_CM077936.1_136951262	CM077936.1	136951262	136958861	+	MP010101	pseudogene	900		1	1	1	yes	no	1	cand_0729	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 31 of 900
+Croada_V2R_CM077936.1_138618466	CM077936.1	138618466	138626423	-	MP018672	pseudogene	869		1	1	1	yes	no	1	cand_0792	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 673 of 869
+Croada_V2R_CM077936.1_138729697	CM077936.1	138729697	138737745	-	MP012484	pseudogene	676		1	1	1	yes	yes	1	cand_0801	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 160 of 676
+Croada_V2R_CM077936.1_138749661	CM077936.1	138749661	138756079	-	MP011987	pseudogene	730		1	2	1	yes	no	2	cand_0802	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 140 of 730
+Croada_V2R_CM077936.1_138778583	CM077936.1	138778583	138792743	-	MP009337	pseudogene	798		1	1	1	yes	no	1	cand_0807	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 281 of 798
+Croada_V2R_CM077936.1_138798607	CM077936.1	138798607	138805025	-	MP011988	pseudogene	730		1	2	1	yes	no	2	cand_0808	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 140 of 730
+Croada_V2R_CM077936.1_138881571	CM077936.1	138881571	138885855	+	MP009688	pseudogene	759		1	1	1	yes	yes	1	cand_0815	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 563 of 759
+Croada_V2R_CM077936.1_138896351	CM077936.1	138896351	138900636	+	MP009689	pseudogene	759		1	1	1	yes	yes	1	cand_0816	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 563 of 759
+Croada_V2R_CM077936.1_138982130	CM077936.1	138982130	138986416	+	MP009696	pseudogene	758		1	1	1	yes	yes	1	cand_0821	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 530 of 758
+Croada_V2R_CM077936.1_139035532	CM077936.1	139035532	139039977	+	MP016514	pseudogene	821		1	1	1	yes	no	1	cand_0824	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 593 of 821
+Croada_V2R_CM077936.1_139126286	CM077936.1	139126286	139131462	+	MP018502	pseudogene	819		1	1	1	yes	yes	2	cand_0833	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 69 of 819
+Croada_V2R_CM077936.1_139320214	CM077936.1	139320214	139347144	+	MP011984	pseudogene	804		1	1	1	yes	yes	1	cand_0843	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 29 of 804
+Croada_V2R_CM077936.1_139514445	CM077936.1	139514445	139519670	+	MP004898	pseudogene	682		1	1	1	yes	yes	1	cand_0854	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 220 of 682
+Croada_V2R_CM077936.1_139599012	CM077936.1	139599012	139620617	+	MP018257	pseudogene	801		1	1	1	yes	no	1	cand_0861	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 65 of 801
+Croada_V2R_CM077936.1_139777845	CM077936.1	139777845	139793615	+	MP011981	pseudogene	802		1	1	1	yes	yes	1	cand_0876	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 690 of 802
+Croada_V2R_CM077936.1_139836967	CM077936.1	139836967	139844515	+	MP009702	pseudogene	708		1	1	1	yes	no	2	cand_0881	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 60 of 708
+Croada_V2R_CM077936.1_139863069	CM077936.1	139863069	139876120	+	MP018543	pseudogene	1216		1	2	1	yes	no	2	cand_0884	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 405 of 1216
+Croada_V2R_CM077936.1_139903074	CM077936.1	139903074	139916809	+	MP009598	pseudogene	847		1	1	1	yes	yes	2	cand_0887	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 696 of 847
+Croada_V2R_CM077936.1_139970457	CM077936.1	139970457	139982137	+	MP014930	pseudogene	1033		1	2	0	yes	no	1	cand_0892	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 638 of 1033
+Croada_V2R_CM077936.1_140080925	CM077936.1	140080925	140090117	+	MP009609	pseudogene	833		1	1	1	yes	no	1	cand_0900	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 50 of 833

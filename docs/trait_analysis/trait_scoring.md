@@ -21,8 +21,8 @@ Four components, each scored 0–3 from primary literature. Sum to 0–12. Discr
 | Score | Description |
 |---|---|
 | 3 | Active, wide-foraging; relies on searching and tracking prey |
-| 2 | Mixed strategy / intermediate |
-| 1 | Ambush, sit-and-wait predator |
+| 2 | Mixed forager but has a chemo component
+| 1 | Ambush, sit-and-wait predator and mixed forager without chemo reliance
 | 0 | Non-predatory or non-applicable (e.g., herbivore, scavenger) |
 
 Reference frame: Schwenk 1993, 1995; Cooper 1994a,b and successive papers; reviews in *Lizards: Windows to the Evolution of Diversity* (Pianka & Vitt 2003).

@@ -1,0 +1,678 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Rhilal_V2R_CM169541.1_378382618	CM169541.1	378382618	378389545	-	MP006652	intact	758	5	1	1	0	no	no	0	cand_0001	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378424385	CM169541.1	378424385	378436289	-	MP007896	intact	807	5	1	1	1	no	no	0	cand_0002	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378431281	CM169541.1	378431281	378455936	-	MP012091	intact	1463	11	1	2	2	no	no	0	cand_0003	suspect	INSPECT	len 1463; no M-start	
+Rhilal_V2R_CM169541.1_378501611	CM169541.1	378501611	378515147	+	MP006638	intact	764	4	1	1	0	no	no	0	cand_0004	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378540231	CM169541.1	378540231	378550879	+	MP013868	intact	873	6	1	1	1	no	no	0	cand_0005	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378590048	CM169541.1	378590048	378599120	+	MP013392	intact	698	3	1	1	0	no	no	0	cand_0006	suspect	INSPECT	len 698; no M-start	
+Rhilal_V2R_CM169541.1_378649403	CM169541.1	378649403	378681230	+	MP016874	intact	1016	8	1	2	1	no	no	0	cand_0007	suspect	INSPECT	len 1016; no M-start	
+Rhilal_V2R_CM169541.1_378717204	CM169541.1	378717204	378744384	+	MP006651	intact	765	4	1	1	0	no	no	0	cand_0008	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378774176	CM169541.1	378774176	378782613	+	MP013383	intact	726	4	1	1	0	no	no	0	cand_0009	suspect	INSPECT	len 726; no M-start	
+Rhilal_V2R_CM169541.1_378817522	CM169541.1	378817522	378827994	+	MP006650	intact	765	4	1	1	0	no	no	0	cand_0010	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378866243	CM169541.1	378866243	378877923	+	MP007899	intact	798	5	1	1	1	no	no	0	cand_0011	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378876660	CM169541.1	378876660	378904681	+	MP018457	intact	489	4	1	1	1	no	no	0	cand_0012	suspect	INSPECT	len 489; no M-start	
+Rhilal_V2R_CM169541.1_378903201	CM169541.1	378903201	378914115	+	MP014020	intact	863	6	1	1	0	no	no	0	cand_0013	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378948148	CM169541.1	378948148	378957198	+	MP006647	intact	765	4	1	1	0	no	no	0	cand_0014	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_378998732	CM169541.1	378998732	379012678	+	MP006641	intact	770	4	1	1	0	no	no	0	cand_0015	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379011772	CM169541.1	379011772	379026025	+	MP002261	intact	400	2	1	1	0	no	no	0	cand_0016	suspect	INSPECT	len 400; no M-start	
+Rhilal_V2R_CM169541.1_379065127	CM169541.1	379065127	379086032	+	MP018540	intact	933	9	1	2	1	no	no	0	cand_0018	suspect	INSPECT	len 933; no M-start	
+Rhilal_V2R_CM169541.1_379085846	CM169541.1	379085846	379092457	+	MP006640	intact	763	4	1	1	0	no	no	0	cand_0019	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379091551	CM169541.1	379091551	379121938	+	MP002260	intact	400	2	1	1	0	no	no	0	cand_0020	suspect	INSPECT	len 400; no M-start	
+Rhilal_V2R_CM169541.1_379121641	CM169541.1	379121641	379129576	+	MP006649	intact	755	4	1	1	0	no	no	0	cand_0021	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379208927	CM169541.1	379208927	379216919	+	MP006644	intact	763	4	1	1	0	no	no	0	cand_0023	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379216013	CM169541.1	379216013	379232692	+	MP002263	intact	400	2	1	1	0	no	no	0	cand_0024	suspect	INSPECT	len 400; no M-start	
+Rhilal_V2R_CM169541.1_379232395	CM169541.1	379232395	379242697	+	MP006653	intact	750	4	1	1	0	no	no	0	cand_0025	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379265721	CM169541.1	379265721	379276283	+	MP006637	intact	758	4	1	1	0	no	no	0	cand_0026	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379273003	CM169541.1	379273003	379294306	+	MP002078	intact	388	3	1	0	1	no	no	0	cand_0027	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 388; no M-start	
+Rhilal_V2R_CM169541.1_379332099	CM169541.1	379332099	379337763	+	MP006636	intact	758	4	1	1	0	no	no	0	cand_0028	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_380421786	CM169541.1	380421786	380432646	-	MP013856	intact	880	6	1	1	1	no	no	0	cand_0029	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_380467540	CM169541.1	380467540	380501066	-	MP018529	intact	967	9	1	1	1	no	yes	0	cand_0031	suspect	INSPECT	len 967	
+Rhilal_V2R_CM169542.1_1307126	CM169542.1	1307126	1322130	-	MP005574	intact	706	6	1	1	1	no	no	0	cand_0035	suspect	INSPECT	len 706; no M-start	
+Rhilal_V2R_CM169542.1_1332410	CM169542.1	1332410	1345405	-	MP012467	intact	749	5	1	1	1	no	no	0	cand_0036	suspect	INSPECT	len 749; no M-start	
+Rhilal_V2R_CM169542.1_1377687	CM169542.1	1377687	1387381	+	MP011508	intact	591	5	1	1	1	no	no	0	cand_0037	suspect	INSPECT	len 591; no M-start	
+Rhilal_V2R_CM169542.1_1688948	CM169542.1	1688948	1708053	+	MP012742	intact	861	6	1	1	1	no	no	0	cand_0038	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_1712776	CM169542.1	1712776	1725825	+	MP012750	intact	862	6	1	1	1	no	no	0	cand_0039	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_1733881	CM169542.1	1733881	1748737	+	MP007346	intact	694	6	1	1	1	no	no	0	cand_0040	suspect	INSPECT	len 694; no M-start	
+Rhilal_V2R_CM169542.1_1782365	CM169542.1	1782365	1791350	+	MP015021	intact	675	4	1	1	1	no	no	0	cand_0041	suspect	INSPECT	len 675; no M-start	
+Rhilal_V2R_CM169542.1_1808068	CM169542.1	1808068	1816899	+	MP005393	intact	615	5	1	1	1	no	no	0	cand_0042	suspect	INSPECT	len 615; no M-start	
+Rhilal_V2R_CM169542.1_1825581	CM169542.1	1825581	1837570	-	MP018677	intact	797	5	1	1	1	no	no	0	cand_0043	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_1852206	CM169542.1	1852206	1865961	+	MP005397	intact	615	5	1	1	1	no	no	0	cand_0044	suspect	INSPECT	len 615; no M-start	
+Rhilal_V2R_CM169542.1_1878916	CM169542.1	1878916	1890889	-	MP018676	intact	797	5	1	1	1	no	no	0	cand_0045	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_2026980	CM169542.1	2026980	2051518	+	MP007359	intact	680	6	1	1	1	no	no	0	cand_0046	suspect	INSPECT	len 680; no M-start	
+Rhilal_V2R_CM169542.1_2076228	CM169542.1	2076228	2091251	+	MP007348	intact	670	6	1	1	1	no	no	0	cand_0047	suspect	INSPECT	len 670; no M-start	
+Rhilal_V2R_CM169542.1_2098197	CM169542.1	2098197	2106839	-	MP012952	intact	834	7	1	1	0	no	no	0	cand_0048	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_2508554	CM169542.1	2508554	2528612	+	MP005383	intact	598	5	1	1	1	no	no	0	cand_0049	suspect	INSPECT	len 598; no M-start	
+Rhilal_V2R_CM169542.1_2576047	CM169542.1	2576047	2604584	-	MP005852	intact	540	4	1	0	0	no	no	0	cand_0052	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 540; no M-start	
+Rhilal_V2R_CM169542.1_2622731	CM169542.1	2622731	2638910	-	MP005589	intact	709	6	1	1	1	no	no	0	cand_0053	suspect	INSPECT	len 709; no M-start	
+Rhilal_V2R_CM169542.1_2646670	CM169542.1	2646670	2677950	-	MP005591	intact	688	6	1	1	1	no	no	0	cand_0054	suspect	INSPECT	len 688; no M-start	
+Rhilal_V2R_CM169542.1_2715050	CM169542.1	2715050	2737456	-	MP005625	intact	629	6	1	0	0	no	no	0	cand_0056	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629; no M-start	
+Rhilal_V2R_CM169542.1_2782558	CM169542.1	2782558	2793033	-	MP012733	intact	861	6	1	1	1	no	no	0	cand_0058	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_2989610	CM169542.1	2989610	2991659	-	MP020253	intact	421	2	0	1	0	no	no	0	cand_0059	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 421; no M-start	
+Rhilal_V2R_CM169542.1_3118034	CM169542.1	3118034	3128350	+	MP012744	intact	856	6	1	1	1	no	no	0	cand_0060	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_3391325	CM169542.1	3391325	3399166	+	MP014599	intact	536	4	1	0	1	no	no	0	cand_0061	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 536; no M-start	
+Rhilal_V2R_CM169542.1_3407957	CM169542.1	3407957	3416562	+	MP012751	intact	863	6	1	1	1	no	no	0	cand_0062	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_3438018	CM169542.1	3438018	3458757	+	MP011981	intact	639	6	1	1	1	no	no	0	cand_0063	suspect	INSPECT	len 639; no M-start	
+Rhilal_V2R_CM169542.1_3468819	CM169542.1	3468819	3502269	+	MP005844	intact	511	4	1	2	0	no	no	0	cand_0064	suspect	INSPECT	len 511; no M-start	
+Rhilal_V2R_CM169542.1_3501996	CM169542.1	3501996	3525112	+	MP007352	intact	672	6	1	1	1	no	no	0	cand_0065	suspect	INSPECT	len 672; no M-start	
+Rhilal_V2R_CM169542.1_3560357	CM169542.1	3560357	3589794	+	MP005622	intact	638	5	1	2	0	no	no	0	cand_0066	suspect	INSPECT	len 638; no M-start	
+Rhilal_V2R_CM169542.1_3617548	CM169542.1	3617548	3629543	+	MP012758	intact	873	6	1	1	1	no	no	0	cand_0067	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_3651360	CM169542.1	3651360	3665141	-	MP011512	intact	583	5	1	1	1	no	no	0	cand_0068	suspect	INSPECT	len 583; no M-start	
+Rhilal_V2R_CM169542.1_3765416	CM169542.1	3765416	3778491	+	MP011987	intact	641	6	1	1	1	no	no	0	cand_0070	suspect	INSPECT	len 641; no M-start	
+Rhilal_V2R_CM169542.1_3801181	CM169542.1	3801181	3822440	+	MP005388	intact	618	5	1	1	1	no	no	0	cand_0071	suspect	INSPECT	len 618; no M-start	
+Rhilal_V2R_CM169542.1_3963496	CM169542.1	3963496	3976121	-	MP012761	intact	866	6	1	1	1	no	no	0	cand_0073	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4000588	CM169542.1	4000588	4011538	+	MP012766	intact	873	6	1	1	1	no	no	0	cand_0074	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4161701	CM169542.1	4161701	4172221	-	MP012764	intact	866	6	1	1	1	no	no	0	cand_0075	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4272430	CM169542.1	4272430	4287516	+	MP013506	intact	802	7	1	1	1	no	no	0	cand_0076	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4552687	CM169542.1	4552687	4568486	+	MP012770	intact	873	6	1	1	1	no	no	0	cand_0079	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4586449	CM169542.1	4586449	4594185	-	MP020043	intact	887	6	1	1	1	no	no	0	cand_0080	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4609724	CM169542.1	4609724	4621521	-	MP013500	intact	798	7	1	1	1	no	no	0	cand_0081	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4644946	CM169542.1	4644946	4659521	+	MP013516	intact	797	7	1	1	1	no	no	0	cand_0082	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4677982	CM169542.1	4677982	4693794	+	MP013508	intact	796	7	1	1	1	no	no	0	cand_0083	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4717271	CM169542.1	4717271	4729685	+	MP007351	intact	678	6	1	1	1	no	no	0	cand_0084	suspect	INSPECT	len 678; no M-start	
+Rhilal_V2R_CM169542.1_4814713	CM169542.1	4814713	4817295	+	MP020266	intact	372	2	0	1	0	no	no	0	cand_0086	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 372; no M-start	
+Rhilal_V2R_CM169542.1_4862370	CM169542.1	4862370	4872878	+	MP017884	intact	427	3	1	0	1	no	no	0	cand_0087	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 427; no M-start	
+Rhilal_V2R_CM169542.1_4879221	CM169542.1	4879221	4894045	+	MP020053	intact	853	6	1	1	1	no	no	0	cand_0088	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_4926359	CM169542.1	4926359	4955005	+	MP005841	intact	516	5	1	2	0	no	no	0	cand_0090	suspect	INSPECT	len 516; no M-start	
+Rhilal_V2R_CM169542.1_4954750	CM169542.1	4954750	4956634	+	MP018814	intact	358	2	0	1	0	no	no	0	cand_0091	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 358; no M-start	
+Rhilal_V2R_CM169542.1_5015680	CM169542.1	5015680	5038948	+	MP012743	intact	872	6	1	1	1	no	no	0	cand_0092	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_5095386	CM169542.1	5095386	5107354	+	MP007340	intact	701	7	1	1	1	no	no	0	cand_0093	suspect	INSPECT	len 701; no M-start	
+Rhilal_V2R_CM169542.1_5139264	CM169542.1	5139264	5153899	+	MP013186	intact	599	3	1	0	1	no	yes	0	cand_0094	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 599	
+Rhilal_V2R_CM169542.1_5165240	CM169542.1	5165240	5179390	+	MP011505	intact	588	5	1	1	1	no	no	0	cand_0095	suspect	INSPECT	len 588; no M-start	
+Rhilal_V2R_CM169542.1_5213423	CM169542.1	5213423	5215387	+	MP020087	intact	359	2	0	1	0	no	no	0	cand_0097	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 359; no M-start	
+Rhilal_V2R_CM169542.1_5248366	CM169542.1	5248366	5263490	+	MP005579	intact	699	6	1	1	1	no	no	0	cand_0098	suspect	INSPECT	len 699; no M-start	
+Rhilal_V2R_CM169542.1_5421787	CM169542.1	5421787	5428470	+	MP007344	intact	672	6	1	1	1	no	no	0	cand_0101	suspect	INSPECT	len 672; no M-start	
+Rhilal_V2R_CM169542.1_5487829	CM169542.1	5487829	5496588	+	MP011989	intact	615	5	1	0	1	no	no	0	cand_0103	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 615; no M-start	
+Rhilal_V2R_CM169542.1_5522801	CM169542.1	5522801	5535718	-	MP005576	intact	729	6	1	1	0	no	no	0	cand_0105	suspect	INSPECT	len 729; no M-start	
+Rhilal_V2R_CM169542.1_5543527	CM169542.1	5543527	5559247	+	MP012771	intact	869	6	1	1	1	no	no	0	cand_0106	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_5647514	CM169542.1	5647514	5671446	+	MP012769	intact	874	6	1	1	1	no	no	0	cand_0107	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_5747036	CM169542.1	5747036	5766078	+	MP012767	intact	859	6	1	1	1	no	no	0	cand_0109	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_5814488	CM169542.1	5814488	5823524	-	MP007353	intact	645	6	1	1	1	no	no	0	cand_0111	suspect	INSPECT	len 645; no M-start	
+Rhilal_V2R_CM169542.1_5837531	CM169542.1	5837531	5846510	-	MP005398	intact	582	5	1	0	1	no	no	0	cand_0112	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 582; no M-start	
+Rhilal_V2R_CM169542.1_5878025	CM169542.1	5878025	5888228	-	MP012765	intact	866	6	1	1	1	no	no	0	cand_0113	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_5988467	CM169542.1	5988467	6007805	-	MP005619	intact	650	6	1	2	0	no	no	0	cand_0116	suspect	INSPECT	len 650; no M-start	
+Rhilal_V2R_CM169542.1_6027829	CM169542.1	6027829	6052387	-	MP005616	intact	645	6	1	2	0	no	no	0	cand_0117	suspect	INSPECT	len 645; no M-start	
+Rhilal_V2R_CM169542.1_6088551	CM169542.1	6088551	6090199	-	MP018817	intact	418	2	0	1	0	no	no	0	cand_0118	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 418; no M-start	
+Rhilal_V2R_CM169542.1_6103336	CM169542.1	6103336	6132440	-	MP012748	intact	865	6	1	1	1	no	no	0	cand_0119	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6131419	CM169542.1	6131419	6156471	-	MP005845	intact	508	5	1	2	0	no	no	0	cand_0120	suspect	INSPECT	len 508; no M-start	
+Rhilal_V2R_CM169542.1_6177707	CM169542.1	6177707	6190014	-	MP020050	intact	860	6	1	1	1	no	no	0	cand_0121	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6204176	CM169542.1	6204176	6216890	-	MP005392	intact	601	5	1	1	1	no	no	0	cand_0122	suspect	INSPECT	len 601; no M-start	
+Rhilal_V2R_CM169542.1_6230097	CM169542.1	6230097	6242402	-	MP012745	intact	872	6	1	1	1	no	no	0	cand_0123	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6429254	CM169542.1	6429254	6445894	-	MP005572	intact	711	6	1	1	1	no	no	0	cand_0124	suspect	INSPECT	len 711; no M-start	
+Rhilal_V2R_CM169542.1_6638134	CM169542.1	6638134	6648267	-	MP012695	intact	861	6	1	1	1	no	no	0	cand_0125	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6660511	CM169542.1	6660511	6672277	+	MP018684	intact	785	5	1	1	1	no	no	0	cand_0126	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6675823	CM169542.1	6675823	6693251	-	MP020413	intact	846	6	1	1	1	no	no	0	cand_0127	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6740869	CM169542.1	6740869	6757662	+	MP005854	intact	768	6	1	1	1	no	no	0	cand_0129	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6762547	CM169542.1	6762547	6780299	+	MP003333	intact	743	7	1	1	1	no	yes	0	cand_0130	suspect	INSPECT	len 743	
+Rhilal_V2R_CM169542.1_6803585	CM169542.1	6803585	6820701	+	MP015715	intact	660	4	1	1	1	no	yes	0	cand_0131	suspect	INSPECT	len 660	
+Rhilal_V2R_CM169542.1_6838481	CM169542.1	6838481	6862685	+	MP005916	intact	1015	8	1	2	1	no	no	0	cand_0132	suspect	INSPECT	len 1015; no M-start	
+Rhilal_V2R_CM169542.1_6868983	CM169542.1	6868983	6901818	+	MP012632	intact	730	5	1	1	0	no	no	0	cand_0134	suspect	INSPECT	len 730; no M-start	
+Rhilal_V2R_CM169542.1_6892180	CM169542.1	6892180	6919098	+	MP005915	intact	1015	8	1	2	1	no	no	0	cand_0135	suspect	INSPECT	len 1015; no M-start	
+Rhilal_V2R_CM169542.1_6961528	CM169542.1	6961528	6980183	+	MP012927	intact	781	5	1	1	1	no	no	0	cand_0137	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_6987884	CM169542.1	6987884	6997068	+	MP012753	intact	867	6	1	1	1	no	no	0	cand_0138	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7027983	CM169542.1	7027983	7062749	+	MP015042	intact	399	3	1	0	0	no	no	0	cand_0140	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 399; no M-start	
+Rhilal_V2R_CM169542.1_7126463	CM169542.1	7126463	7137967	+	MP011595	intact	910	6	1	1	1	no	no	0	cand_0144	suspect	INSPECT	len 910; no M-start	
+Rhilal_V2R_CM169542.1_7180948	CM169542.1	7180948	7190845	+	MP020439	intact	842	6	1	1	1	no	no	0	cand_0146	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7239195	CM169542.1	7239195	7266302	-	MP005894	intact	1270	9	1	2	1	no	no	0	cand_0148	suspect	INSPECT	len 1270; no M-start	
+Rhilal_V2R_CM169542.1_7286434	CM169542.1	7286434	7297945	-	MP012919	intact	736	6	1	1	1	no	no	0	cand_0149	suspect	INSPECT	len 736; no M-start	
+Rhilal_V2R_CM169542.1_7352480	CM169542.1	7352480	7362042	-	MP012648	intact	725	4	1	1	0	no	no	0	cand_0150	suspect	INSPECT	len 725; no M-start	
+Rhilal_V2R_CM169542.1_7372774	CM169542.1	7372774	7385915	-	MP005862	intact	771	5	1	1	1	no	no	0	cand_0151	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7465626	CM169542.1	7465626	7474689	-	MP006516	intact	591	5	1	1	1	no	no	0	cand_0155	suspect	INSPECT	len 591; no M-start	
+Rhilal_V2R_CM169542.1_7498948	CM169542.1	7498948	7507670	+	MP005873	intact	771	5	1	1	1	no	no	0	cand_0156	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7541046	CM169542.1	7541046	7549229	-	MP003379	intact	780	5	1	1	1	no	no	0	cand_0158	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7558155	CM169542.1	7558155	7573611	-	MP003340	intact	747	7	1	1	1	no	no	0	cand_0159	suspect	INSPECT	len 747; no M-start	
+Rhilal_V2R_CM169542.1_7614877	CM169542.1	7614877	7647066	+	MP005923	intact	1015	8	1	2	1	no	no	0	cand_0161	suspect	INSPECT	len 1015; no M-start	
+Rhilal_V2R_CM169542.1_7662651	CM169542.1	7662651	7681365	+	MP020605	intact	829	6	1	1	1	no	no	0	cand_0163	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7700913	CM169542.1	7700913	7730455	-	MP005944	intact	1015	8	1	2	1	no	no	0	cand_0164	suspect	INSPECT	len 1015; no M-start	
+Rhilal_V2R_CM169542.1_7754218	CM169542.1	7754218	7783445	-	MP005803	intact	1057	8	2	2	1	no	no	0	cand_0165	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_7927529	CM169542.1	7927529	7941536	+	MP012662	intact	783	5	1	1	1	no	no	0	cand_0169	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_7994952	CM169542.1	7994952	8005770	-	MP005875	intact	767	5	1	1	1	no	no	0	cand_0171	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_8002140	CM169542.1	8002140	8034687	-	MP010490	intact	878	8	1	1	1	no	no	0	cand_0172	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_8063635	CM169542.1	8063635	8095525	+	MP019937	intact	870	9	2	1	1	no	no	0	cand_0174	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_8119365	CM169542.1	8119365	8132481	-	MP014277	intact	497	4	1	0	1	no	no	0	cand_0175	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 497; no M-start	
+Rhilal_V2R_CM169542.1_8147737	CM169542.1	8147737	8177248	-	MP005914	intact	1243	9	2	2	1	no	no	0	cand_0176	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_8254806	CM169542.1	8254806	8265741	+	MP005871	intact	767	5	1	1	1	no	no	0	cand_0179	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_8321946	CM169542.1	8321946	8335758	-	MP003326	intact	745	7	1	1	1	no	no	0	cand_0181	suspect	INSPECT	len 745; no M-start	
+Rhilal_V2R_CM169542.1_8332075	CM169542.1	8332075	8356930	-	MP010509	intact	853	9	1	1	0	no	no	0	cand_0182	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_8406827	CM169542.1	8406827	8414578	-	MP011418	intact	652	6	1	1	1	no	no	0	cand_0185	suspect	INSPECT	len 652; no M-start	
+Rhilal_V2R_CM169542.1_8419511	CM169542.1	8419511	8431670	-	MP012633	intact	741	4	1	1	0	no	yes	0	cand_0186	suspect	INSPECT	len 741	
+Rhilal_V2R_CM169542.1_8442297	CM169542.1	8442297	8447651	-	MP015137	intact	590	3	1	1	1	no	yes	0	cand_0187	suspect	INSPECT	len 590	
+Rhilal_V2R_CM169542.1_8463441	CM169542.1	8463441	8470989	-	MP013162	intact	585	5	1	1	1	no	yes	0	cand_0188	suspect	INSPECT	len 585	
+Rhilal_V2R_CM169542.1_8538291	CM169542.1	8538291	8545953	-	MP007677	intact	747	7	1	1	1	no	no	0	cand_0192	suspect	INSPECT	len 747; no M-start	
+Rhilal_V2R_CM169542.1_8554139	CM169542.1	8554139	8560324	-	MP005761	intact	564	4	1	1	1	no	yes	0	cand_0193	suspect	INSPECT	len 564	
+Rhilal_V2R_CM169542.1_8558914	CM169542.1	8558914	8581296	-	MP003311	intact	455	3	0	1	0	no	no	0	cand_0194	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 455; no M-start	
+Rhilal_V2R_CM169542.1_8678572	CM169542.1	8678572	8697486	+	MP005938	intact	1027	8	1	2	1	no	no	0	cand_0200	suspect	INSPECT	len 1027; no M-start	
+Rhilal_V2R_CM169542.1_8768094	CM169542.1	8768094	8775480	-	MP011589	intact	894	6	1	1	1	no	no	0	cand_0203	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_8780230	CM169542.1	8780230	8813129	-	MP005908	intact	1269	9	1	2	1	no	no	0	cand_0204	suspect	INSPECT	len 1269; no M-start	
+Rhilal_V2R_CM169542.1_8906198	CM169542.1	8906198	8914377	-	MP011855	intact	678	4	1	1	0	no	yes	0	cand_0206	suspect	INSPECT	len 678	
+Rhilal_V2R_CM169542.1_8937991	CM169542.1	8937991	8962689	-	MP012685	intact	812	7	1	1	1	no	no	0	cand_0208	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_8977877	CM169542.1	8977877	8988724	-	MP015236	intact	601	6	1	1	1	no	no	0	cand_0209	suspect	INSPECT	len 601; no M-start	
+Rhilal_V2R_CM169542.1_9008490	CM169542.1	9008490	9015311	-	MP002789	intact	591	6	1	1	0	no	no	0	cand_0210	suspect	INSPECT	len 591; no M-start	
+Rhilal_V2R_CM169542.1_9043271	CM169542.1	9043271	9058563	-	MP011598	intact	932	6	1	1	1	no	yes	0	cand_0211	suspect	INSPECT	len 932	
+Rhilal_V2R_CM169542.1_9112852	CM169542.1	9112852	9117929	-	MP005749	intact	568	4	1	0	1	no	yes	0	cand_0212	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 568	
+Rhilal_V2R_CM169542.1_9140038	CM169542.1	9140038	9151113	-	MP020210	intact	736	5	1	1	1	no	no	0	cand_0213	suspect	INSPECT	len 736; no M-start	
+Rhilal_V2R_CM169542.1_9218857	CM169542.1	9218857	9227682	+	MP013674	intact	782	7	1	1	1	no	no	0	cand_0217	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_9249183	CM169542.1	9249183	9273857	-	MP016099	intact	618	4	2	0	1	no	no	0	cand_0218	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_9317858	CM169542.1	9317858	9335045	-	MP012681	intact	860	6	1	1	1	no	no	0	cand_0220	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_9396958	CM169542.1	9396958	9404040	-	MP013680	intact	791	7	1	1	1	no	no	0	cand_0222	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_9573300	CM169542.1	9573300	9576592	-	MP013330	intact	437	4	0	1	1	no	no	0	cand_0224	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 437; no M-start	
+Rhilal_V2R_CM169542.1_9660817	CM169542.1	9660817	9672664	-	MP006230	intact	608	6	1	0	1	no	no	0	cand_0228	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 608; no M-start	
+Rhilal_V2R_CM169542.1_9789505	CM169542.1	9789505	9814182	+	MP003328	intact	749	7	1	1	1	no	no	0	cand_0233	suspect	INSPECT	len 749; no M-start	
+Rhilal_V2R_CM169542.1_9807577	CM169542.1	9807577	9834973	+	MP010489	intact	872	8	1	1	1	no	no	0	cand_0234	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_9855626	CM169542.1	9855626	9875957	+	MP005888	intact	1262	9	1	2	1	no	no	0	cand_0235	suspect	INSPECT	len 1262; no M-start	
+Rhilal_V2R_CM169542.1_9886005	CM169542.1	9886005	9897135	-	MP007659	intact	753	7	1	1	1	no	no	0	cand_0236	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_9973892	CM169542.1	9973892	9984783	+	MP015215	intact	630	6	1	1	1	no	no	0	cand_0239	suspect	INSPECT	len 630; no M-start	
+Rhilal_V2R_CM169542.1_10007888	CM169542.1	10007888	10015123	+	MP015008	intact	665	4	1	1	1	no	yes	0	cand_0240	suspect	INSPECT	len 665	
+Rhilal_V2R_CM169542.1_10055293	CM169542.1	10055293	10061864	+	MP015012	intact	665	4	1	1	1	no	yes	0	cand_0241	suspect	INSPECT	len 665	
+Rhilal_V2R_CM169542.1_10108453	CM169542.1	10108453	10120305	+	MP007650	intact	755	7	1	1	1	no	no	0	cand_0242	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_10228517	CM169542.1	10228517	10239622	+	MP005877	intact	767	5	1	1	1	no	no	0	cand_0244	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_10333744	CM169542.1	10333744	10347392	+	MP005679	intact	539	5	1	1	1	no	no	0	cand_0247	suspect	INSPECT	len 539; no M-start	
+Rhilal_V2R_CM169542.1_10494841	CM169542.1	10494841	10501733	+	MP002785	intact	595	5	1	1	0	no	no	0	cand_0250	suspect	INSPECT	len 595; no M-start	
+Rhilal_V2R_CM169542.1_10579636	CM169542.1	10579636	10612999	+	MP005893	intact	1268	9	1	2	1	no	no	0	cand_0253	suspect	INSPECT	len 1268; no M-start	
+Rhilal_V2R_CM169542.1_10605617	CM169542.1	10605617	10639034	+	MP012470	intact	482	7	1	1	1	no	no	0	cand_0254	suspect	INSPECT	len 482; no M-start	
+Rhilal_V2R_CM169542.1_10716249	CM169542.1	10716249	10730496	+	MP012760	intact	863	6	1	1	1	no	no	0	cand_0257	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_10748172	CM169542.1	10748172	10753532	+	MP020013	intact	390	4	0	1	1	no	yes	0	cand_0258	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 390	
+Rhilal_V2R_CM169542.1_10751954	CM169542.1	10751954	10757661	+	MP018791	intact	413	3	1	0	1	no	yes	0	cand_0259	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 413	
+Rhilal_V2R_CM169542.1_10770489	CM169542.1	10770489	10771687	+	MP007431	intact	417	2	0	1	0	no	no	0	cand_0260	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 417; no M-start	
+Rhilal_V2R_CM169542.1_10795311	CM169542.1	10795311	10811039	+	MP003343	intact	746	7	1	1	1	no	no	0	cand_0262	suspect	INSPECT	len 746; no M-start	
+Rhilal_V2R_CM169542.1_10924277	CM169542.1	10924277	10930613	+	MP005879	intact	767	5	1	1	1	no	no	0	cand_0265	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_10975344	CM169542.1	10975344	10991074	-	MP012970	intact	843	6	1	1	0	no	no	0	cand_0268	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_10997765	CM169542.1	10997765	11008526	-	MP020054	intact	858	6	1	1	1	no	no	0	cand_0269	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11025196	CM169542.1	11025196	11051670	+	MP002881	intact	690	6	1	1	1	no	no	0	cand_0270	suspect	INSPECT	len 690; no M-start	
+Rhilal_V2R_CM169542.1_11043137	CM169542.1	11043137	11071774	+	MP005933	intact	1016	8	1	2	1	no	no	0	cand_0271	suspect	INSPECT	len 1016; no M-start	
+Rhilal_V2R_CM169542.1_11074120	CM169542.1	11074120	11108830	-	MP005889	intact	1271	9	1	2	1	no	no	0	cand_0272	suspect	INSPECT	len 1271; no M-start	
+Rhilal_V2R_CM169542.1_11119799	CM169542.1	11119799	11145491	+	MP003331	intact	743	7	1	1	1	no	no	0	cand_0273	suspect	INSPECT	len 743; no M-start	
+Rhilal_V2R_CM169542.1_11214567	CM169542.1	11214567	11224725	-	MP018062	intact	614	5	1	0	1	no	no	0	cand_0275	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 614; no M-start	
+Rhilal_V2R_CM169542.1_11292323	CM169542.1	11292323	11302750	-	MP018800	intact	406	3	1	0	1	no	no	0	cand_0278	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 406; no M-start	
+Rhilal_V2R_CM169542.1_11343358	CM169542.1	11343358	11357603	-	MP003349	intact	750	7	1	1	1	no	no	0	cand_0281	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11402287	CM169542.1	11402287	11420987	-	MP003342	intact	751	7	1	1	1	no	no	0	cand_0283	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11431917	CM169542.1	11431917	11444496	-	MP013669	intact	785	7	1	1	1	no	no	0	cand_0284	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11494428	CM169542.1	11494428	11501740	-	MP011584	intact	836	6	1	1	1	no	no	0	cand_0286	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11506683	CM169542.1	11506683	11516167	+	MP012963	intact	856	6	1	1	1	no	no	0	cand_0287	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11599407	CM169542.1	11599407	11627617	+	MP005943	intact	1022	8	1	2	1	no	no	0	cand_0289	suspect	INSPECT	len 1022; no M-start	
+Rhilal_V2R_CM169542.1_11619104	CM169542.1	11619104	11643404	+	MP006295	intact	613	6	1	2	0	no	no	0	cand_0290	suspect	INSPECT	len 613; no M-start	
+Rhilal_V2R_CM169542.1_11755117	CM169542.1	11755117	11764188	+	MP003329	intact	753	7	1	1	1	no	no	0	cand_0292	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_11805079	CM169542.1	11805079	11812126	+	MP014500	intact	588	3	1	1	1	no	yes	0	cand_0293	suspect	INSPECT	len 588	
+Rhilal_V2R_CM169542.1_11845733	CM169542.1	11845733	11853883	+	MP012460	intact	729	5	1	1	1	no	no	0	cand_0294	suspect	INSPECT	len 729; no M-start	
+Rhilal_V2R_CM169542.1_11932876	CM169542.1	11932876	11949361	+	MP005039	intact	621	6	1	0	1	no	no	0	cand_0297	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 621; no M-start	
+Rhilal_V2R_CM169542.1_11960425	CM169542.1	11960425	11988212	-	MP005896	intact	1262	9	1	2	1	no	no	0	cand_0298	suspect	INSPECT	len 1262; no M-start	
+Rhilal_V2R_CM169542.1_11999642	CM169542.1	11999642	12016810	+	MP020436	intact	847	6	1	1	1	no	no	0	cand_0299	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_12083146	CM169542.1	12083146	12115348	-	MP012683	intact	862	6	1	1	1	no	no	0	cand_0301	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_12121145	CM169542.1	12121145	12152956	-	MP012736	intact	874	6	1	1	1	no	no	0	cand_0302	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_12164608	CM169542.1	12164608	12196805	-	MP002867	intact	702	6	1	1	1	no	no	0	cand_0303	suspect	INSPECT	len 702; no M-start	
+Rhilal_V2R_CM169542.1_12278062	CM169542.1	12278062	12292462	-	MP020208	intact	734	5	1	1	1	no	no	0	cand_0308	suspect	INSPECT	len 734; no M-start	
+Rhilal_V2R_CM169542.1_12319151	CM169542.1	12319151	12334273	-	MP012463	intact	745	5	1	1	1	no	yes	0	cand_0309	suspect	INSPECT	len 745	
+Rhilal_V2R_CM169542.1_13345382	CM169542.1	13345382	13347092	+	MP020249	intact	369	2	0	1	0	no	no	0	cand_0310	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 369; no M-start	
+Rhilal_V2R_CM169542.1_13346264	CM169542.1	13346264	13355582	+	MP005185	intact	613	3	1	1	1	no	no	0	cand_0311	suspect	INSPECT	len 613; no M-start	
+Rhilal_V2R_CM169542.1_19857922	CM169542.1	19857922	19887162	+	MP020417	intact	851	6	1	1	1	no	no	0	cand_0312	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_19886262	CM169542.1	19886262	19892134	+	MP002272	intact	399	2	1	1	0	no	no	0	cand_0313	suspect	INSPECT	len 399; no M-start	
+Rhilal_V2R_CM169542.1_19895052	CM169542.1	19895052	19902422	+	MP006406	intact	420	3	1	0	1	no	no	0	cand_0315	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 420; no M-start	
+Rhilal_V2R_CM169542.1_19918259	CM169542.1	19918259	19933566	+	MP012019	intact	696	6	2	1	1	no	yes	0	cand_0317	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_19932681	CM169542.1	19932681	19954944	+	MP002270	intact	417	2	1	0	0	no	no	0	cand_0318	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 417; no M-start	
+Rhilal_V2R_CM169542.1_19974989	CM169542.1	19974989	19983004	+	MP002919	intact	540	5	1	1	1	no	no	0	cand_0319	suspect	INSPECT	len 540; no M-start	
+Rhilal_V2R_CM169542.1_20009539	CM169542.1	20009539	20019274	+	MP007360	intact	668	6	1	1	1	no	no	0	cand_0320	suspect	INSPECT	len 668; no M-start	
+Rhilal_V2R_CM169542.1_20046132	CM169542.1	20046132	20079329	+	MP002704	intact	726	8	1	2	1	no	no	0	cand_0321	suspect	INSPECT	len 726; no M-start	
+Rhilal_V2R_CM169542.1_20078423	CM169542.1	20078423	20104017	+	MP002268	intact	404	2	1	0	0	no	no	0	cand_0322	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 404; no M-start	
+Rhilal_V2R_CM169542.1_20102228	CM169542.1	20102228	20117345	+	MP002895	intact	592	5	1	1	1	no	no	0	cand_0323	suspect	INSPECT	len 592; no M-start	
+Rhilal_V2R_CM169542.1_20116451	CM169542.1	20116451	20137333	+	MP002274	intact	408	2	1	1	0	no	no	0	cand_0324	suspect	INSPECT	len 408; no M-start	
+Rhilal_V2R_CM169542.1_20135586	CM169542.1	20135586	20150642	+	MP002129	intact	508	4	1	0	1	no	no	0	cand_0325	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 508; no M-start	
+Rhilal_V2R_CM169542.1_20149742	CM169542.1	20149742	20179540	+	MP002271	intact	407	2	1	0	0	no	no	0	cand_0326	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 407; no M-start	
+Rhilal_V2R_CM169542.1_20179240	CM169542.1	20179240	20198612	+	MP002924	intact	540	5	1	1	1	no	no	0	cand_0327	suspect	INSPECT	len 540; no M-start	
+Rhilal_V2R_CM169542.1_20197712	CM169542.1	20197712	20206929	+	MP002278	intact	404	2	1	1	0	no	no	0	cand_0328	suspect	INSPECT	len 404; no M-start	
+Rhilal_V2R_CM169542.1_20205061	CM169542.1	20205061	20232385	+	MP002130	intact	508	4	1	0	1	no	no	0	cand_0329	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 508; no M-start	
+Rhilal_V2R_CM169542.1_20261984	CM169542.1	20261984	20270256	+	MP006411	intact	420	3	1	0	1	no	no	0	cand_0330	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 420; no M-start	
+Rhilal_V2R_CM169542.1_20269362	CM169542.1	20269362	20285351	+	MP002273	intact	407	2	1	0	0	no	no	0	cand_0331	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 407; no M-start	
+Rhilal_V2R_CM169542.1_20285051	CM169542.1	20285051	20300188	+	MP002920	intact	540	5	1	1	1	no	no	0	cand_0332	suspect	INSPECT	len 540; no M-start	
+Rhilal_V2R_CM169542.1_20299288	CM169542.1	20299288	20329092	+	MP002269	intact	409	2	1	1	0	no	no	0	cand_0333	suspect	INSPECT	len 409; no M-start	
+Rhilal_V2R_CM169542.1_20333215	CM169542.1	20333215	20347258	+	MP013359	intact	553	4	1	1	1	no	no	0	cand_0334	suspect	INSPECT	len 553; no M-start	
+Rhilal_V2R_CM169542.1_20385178	CM169542.1	20385178	20397744	+	MP016622	intact	636	5	1	0	1	no	no	0	cand_0335	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 636; no M-start	
+Rhilal_V2R_CM169542.1_21837588	CM169542.1	21837588	21853338	-	MP013747	intact	869	6	1	1	1	no	no	0	cand_0338	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_21871291	CM169542.1	21871291	21886709	-	MP013761	intact	861	6	1	1	1	no	no	0	cand_0340	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_21906965	CM169542.1	21906965	21914080	-	MP018638	intact	559	4	1	0	1	no	no	0	cand_0341	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 559; no M-start	
+Rhilal_V2R_CM169542.1_22001088	CM169542.1	22001088	22018390	-	MP006276	intact	604	5	1	1	1	no	no	0	cand_0344	suspect	INSPECT	len 604; no M-start	
+Rhilal_V2R_CM169542.1_22172232	CM169542.1	22172232	22194237	-	MP006279	intact	604	5	1	0	1	no	no	0	cand_0349	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 604; no M-start	
+Rhilal_V2R_CM169542.1_22232510	CM169542.1	22232510	22247175	-	MP013771	intact	862	6	1	1	1	no	no	0	cand_0351	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22259739	CM169542.1	22259739	22274844	-	MP013772	intact	862	6	1	1	1	no	no	0	cand_0352	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22314439	CM169542.1	22314439	22330588	-	MP013700	intact	841	6	1	1	1	no	no	0	cand_0354	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22335309	CM169542.1	22335309	22359161	-	MP012012	intact	699	6	2	1	1	no	yes	0	cand_0355	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_22405714	CM169542.1	22405714	22426722	-	MP013710	intact	841	6	1	1	1	no	no	0	cand_0357	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22445429	CM169542.1	22445429	22469416	-	MP013770	intact	863	6	1	1	1	no	no	0	cand_0358	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22538303	CM169542.1	22538303	22558226	+	MP013696	intact	838	6	1	1	1	no	no	0	cand_0360	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22603632	CM169542.1	22603632	22617668	+	MP013744	intact	730	4	1	1	0	no	no	0	cand_0361	suspect	INSPECT	len 730; no M-start	
+Rhilal_V2R_CM169542.1_22682098	CM169542.1	22682098	22696956	+	MP005520	intact	572	4	1	1	1	no	no	0	cand_0363	suspect	INSPECT	len 572; no M-start	
+Rhilal_V2R_CM169542.1_22791360	CM169542.1	22791360	22813564	+	MP006635	intact	782	5	1	1	1	no	no	0	cand_0364	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22859081	CM169542.1	22859081	22874757	-	MP013768	intact	864	6	1	1	1	no	no	0	cand_0365	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22899623	CM169542.1	22899623	22917337	-	MP013776	intact	864	6	1	1	1	no	no	0	cand_0367	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_22983966	CM169542.1	22983966	23000571	-	MP005079	intact	496	5	1	1	1	no	no	0	cand_0370	suspect	INSPECT	len 496; no M-start	
+Rhilal_V2R_CM169542.1_23007618	CM169542.1	23007618	23030222	-	MP013755	intact	862	6	1	1	1	no	no	0	cand_0372	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23117472	CM169542.1	23117472	23143505	-	MP006274	intact	604	5	1	0	1	no	no	0	cand_0375	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 604; no M-start	
+Rhilal_V2R_CM169542.1_23160791	CM169542.1	23160791	23190688	-	MP013750	intact	864	6	1	1	1	no	no	0	cand_0376	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23234491	CM169542.1	23234491	23251212	-	MP013759	intact	864	6	1	1	1	no	no	0	cand_0377	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23334502	CM169542.1	23334502	23353171	-	MP013764	intact	864	6	1	1	1	no	no	0	cand_0378	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23377031	CM169542.1	23377031	23411196	-	MP012018	intact	698	6	2	1	1	no	yes	0	cand_0380	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169542.1_23433089	CM169542.1	23433089	23447865	-	MP018635	intact	565	4	1	0	1	no	no	0	cand_0381	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 565; no M-start	
+Rhilal_V2R_CM169542.1_23440825	CM169542.1	23440825	23458638	-	MP020562	intact	408	3	0	1	0	no	yes	0	cand_0382	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 408	
+Rhilal_V2R_CM169542.1_23485348	CM169542.1	23485348	23503428	-	MP013701	intact	841	6	1	1	1	no	no	0	cand_0383	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23593262	CM169542.1	23593262	23616201	-	MP013749	intact	863	6	1	1	1	no	no	0	cand_0387	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23637306	CM169542.1	23637306	23654124	-	MP013775	intact	861	6	1	1	1	no	no	0	cand_0388	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23672808	CM169542.1	23672808	23687276	-	MP006620	intact	781	5	1	1	1	no	no	0	cand_0389	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23696713	CM169542.1	23696713	23709353	+	MP013762	intact	863	6	1	1	1	no	no	0	cand_0390	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23708612	CM169542.1	23708612	23720052	+	MP011458	intact	467	5	1	1	0	no	no	0	cand_0391	suspect	INSPECT	len 467; no M-start	
+Rhilal_V2R_CM169542.1_23715785	CM169542.1	23715785	23725424	+	MP013751	intact	863	6	1	1	1	no	no	0	cand_0392	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23724683	CM169542.1	23724683	23741767	+	MP011459	intact	467	5	1	1	0	no	no	0	cand_0393	suspect	INSPECT	len 467; no M-start	
+Rhilal_V2R_CM169542.1_23737863	CM169542.1	23737863	23747994	+	MP013753	intact	863	6	1	1	1	no	no	0	cand_0394	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_23761433	CM169542.1	23761433	23773123	-	MP013773	intact	867	6	1	1	1	no	no	0	cand_0395	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169542.1_25207102	CM169542.1	25207102	25233605	-	MP005492	intact	678	4	1	1	1	no	yes	0	cand_0396	suspect	INSPECT	len 678	
+Rhilal_V2R_CM169544.1_96174745	CM169544.1	96174745	96183642	-	MP012617	intact	867	6	1	1	1	no	no	0	cand_0399	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_96842118	CM169544.1	96842118	96849110	+	MP000138	intact	741	5	1	1	1	no	no	0	cand_0400	suspect	INSPECT	len 741; no M-start	
+Rhilal_V2R_CM169544.1_97352167	CM169544.1	97352167	97363289	+	MP023527	intact	829	6	1	1	1	no	no	0	cand_0401	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_100901498	CM169544.1	100901498	100910174	+	MP023223	intact	879	6	1	1	1	no	no	0	cand_0403	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_100919836	CM169544.1	100919836	100926919	-	MP012374	intact	784	5	1	1	1	no	no	0	cand_0404	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_100946712	CM169544.1	100946712	100966581	+	MP023012	intact	848	6	1	1	1	no	no	0	cand_0405	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_100978665	CM169544.1	100978665	100987105	-	MP022981	intact	859	6	1	1	1	no	no	0	cand_0406	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101009640	CM169544.1	101009640	101038870	+	MP012407	intact	1109	8	2	1	1	no	no	0	cand_0409	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_101048263	CM169544.1	101048263	101080495	+	MP012408	intact	1105	8	2	1	1	no	no	0	cand_0411	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_101084317	CM169544.1	101084317	101096859	+	MP013073	intact	691	4	1	1	1	no	no	0	cand_0413	suspect	INSPECT	len 691; no M-start	
+Rhilal_V2R_CM169544.1_101103470	CM169544.1	101103470	101115792	-	MP004868	intact	753	6	1	1	1	no	no	0	cand_0414	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101139710	CM169544.1	101139710	101150496	+	MP008541	intact	845	7	1	1	1	no	no	0	cand_0415	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101160629	CM169544.1	101160629	101172047	-	MP004867	intact	870	6	1	1	1	no	no	0	cand_0416	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101167260	CM169544.1	101167260	101193600	-	MP014331	intact	404	2	0	1	0	no	no	0	cand_0417	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 404; no M-start	
+Rhilal_V2R_CM169544.1_101182242	CM169544.1	101182242	101213748	-	MP022266	intact	1273	9	1	2	1	no	no	0	cand_0418	suspect	INSPECT	len 1273; no M-start	
+Rhilal_V2R_CM169544.1_101230111	CM169544.1	101230111	101256865	-	MP006161	intact	1287	9	1	2	1	no	no	0	cand_0419	suspect	INSPECT	len 1287; no M-start	
+Rhilal_V2R_CM169544.1_101275548	CM169544.1	101275548	101291419	-	MP009599	intact	815	5	1	1	1	no	no	0	cand_0420	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101285270	CM169544.1	101285270	101320110	-	MP020962	intact	1277	9	1	2	1	no	no	0	cand_0421	suspect	INSPECT	len 1277; no M-start	
+Rhilal_V2R_CM169544.1_101336343	CM169544.1	101336343	101354217	-	MP018769	intact	868	6	1	1	1	no	no	0	cand_0422	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101359605	CM169544.1	101359605	101368672	-	MP018768	intact	874	6	1	1	1	no	no	0	cand_0423	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101371445	CM169544.1	101371445	101383640	-	MP001877	intact	458	3	1	0	0	no	no	0	cand_0424	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 458; no M-start	
+Rhilal_V2R_CM169544.1_101418310	CM169544.1	101418310	101431114	-	MP004775	intact	869	6	1	1	1	no	no	0	cand_0425	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101450345	CM169544.1	101450345	101465965	-	MP009786	intact	801	5	1	1	1	no	no	0	cand_0426	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101495394	CM169544.1	101495394	101504010	-	MP022645	intact	777	5	1	1	1	no	no	0	cand_0427	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101534425	CM169544.1	101534425	101548562	-	MP004774	intact	869	6	1	1	1	no	no	0	cand_0428	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101556304	CM169544.1	101556304	101579325	-	MP004773	intact	698	5	1	1	0	no	no	0	cand_0429	suspect	INSPECT	len 698; no M-start	
+Rhilal_V2R_CM169544.1_101593311	CM169544.1	101593311	101608604	-	MP004783	intact	865	6	1	1	1	no	no	0	cand_0430	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101648879	CM169544.1	101648879	101661098	-	MP014823	intact	771	5	1	1	1	no	no	0	cand_0432	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101688023	CM169544.1	101688023	101701435	-	MP004801	intact	861	6	1	1	1	no	no	0	cand_0433	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101733979	CM169544.1	101733979	101750052	-	MP004752	intact	812	5	1	1	0	no	no	0	cand_0435	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101757592	CM169544.1	101757592	101772849	-	MP004797	intact	869	6	1	1	1	no	no	0	cand_0436	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101796833	CM169544.1	101796833	101808870	-	MP004796	intact	865	6	1	1	1	no	no	0	cand_0437	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101847839	CM169544.1	101847839	101858908	-	MP022717	intact	871	6	1	1	1	no	no	0	cand_0439	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101862567	CM169544.1	101862567	101871913	-	MP019369	intact	684	4	1	1	1	no	yes	0	cand_0440	suspect	INSPECT	len 684	
+Rhilal_V2R_CM169544.1_101885836	CM169544.1	101885836	101895001	-	MP004786	intact	876	6	1	1	1	no	no	0	cand_0441	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101944355	CM169544.1	101944355	101959201	-	MP022585	intact	860	6	1	1	1	no	no	0	cand_0443	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_101971769	CM169544.1	101971769	101985962	-	MP015844	intact	797	5	1	1	1	no	no	0	cand_0444	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102001598	CM169544.1	102001598	102013846	-	MP011282	intact	439	3	1	0	1	no	no	0	cand_0445	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 439; no M-start	
+Rhilal_V2R_CM169544.1_102037714	CM169544.1	102037714	102044340	-	MP000696	intact	704	4	1	1	1	no	no	0	cand_0446	suspect	INSPECT	len 704; no M-start	
+Rhilal_V2R_CM169544.1_102075571	CM169544.1	102075571	102082524	-	MP017545	intact	700	4	1	1	1	no	no	0	cand_0447	suspect	INSPECT	len 700; no M-start	
+Rhilal_V2R_CM169544.1_102094320	CM169544.1	102094320	102106913	-	MP004798	intact	869	6	1	1	1	no	no	0	cand_0448	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102132677	CM169544.1	102132677	102145224	-	MP004800	intact	869	6	1	1	1	no	no	0	cand_0450	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102153680	CM169544.1	102153680	102186042	-	MP006173	intact	1255	8	1	2	1	no	no	0	cand_0451	suspect	INSPECT	len 1255; no M-start	
+Rhilal_V2R_CM169544.1_102175063	CM169544.1	102175063	102205695	-	MP017599	intact	1017	6	1	2	1	no	yes	0	cand_0452	suspect	INSPECT	len 1017	
+Rhilal_V2R_CM169544.1_102236805	CM169544.1	102236805	102264994	-	MP003005	intact	747	5	1	1	1	no	yes	0	cand_0454	suspect	INSPECT	len 747	
+Rhilal_V2R_CM169544.1_102260693	CM169544.1	102260693	102271599	-	MP004794	intact	876	6	1	1	1	no	no	0	cand_0455	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102360620	CM169544.1	102360620	102376839	-	MP022583	intact	860	6	1	1	1	no	no	0	cand_0457	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102402826	CM169544.1	102402826	102420038	-	MP009827	intact	852	7	1	1	1	no	no	0	cand_0458	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102461800	CM169544.1	102461800	102476538	-	MP004792	intact	869	6	1	1	1	no	no	0	cand_0459	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102493765	CM169544.1	102493765	102503624	-	MP016817	intact	802	5	1	1	1	no	no	0	cand_0460	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102528528	CM169544.1	102528528	102547449	-	MP022711	intact	873	6	1	1	1	no	no	0	cand_0461	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102640759	CM169544.1	102640759	102652010	-	MP004778	intact	869	6	1	1	1	no	no	0	cand_0463	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102716788	CM169544.1	102716788	102727868	-	MP022707	intact	872	6	1	1	1	no	no	0	cand_0465	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102781560	CM169544.1	102781560	102792609	-	MP000759	intact	710	5	1	1	1	no	no	0	cand_0467	suspect	INSPECT	len 710; no M-start	
+Rhilal_V2R_CM169544.1_102820718	CM169544.1	102820718	102834127	-	MP004802	intact	861	6	1	1	1	no	no	0	cand_0468	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102877398	CM169544.1	102877398	102899878	-	MP013228	intact	447	4	1	0	1	no	no	0	cand_0470	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 447; no M-start	
+Rhilal_V2R_CM169544.1_102951668	CM169544.1	102951668	102961887	-	MP000580	intact	804	5	1	1	1	no	no	0	cand_0472	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_102980349	CM169544.1	102980349	102989020	-	MP004791	intact	876	6	1	1	1	no	no	0	cand_0473	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103034610	CM169544.1	103034610	103049089	-	MP022778	intact	794	6	1	1	1	no	no	0	cand_0474	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103062543	CM169544.1	103062543	103082947	-	MP015845	intact	797	5	1	1	1	no	no	0	cand_0475	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103096987	CM169544.1	103096987	103107829	-	MP001845	intact	684	4	1	1	1	no	yes	0	cand_0476	suspect	INSPECT	len 684	
+Rhilal_V2R_CM169544.1_103171656	CM169544.1	103171656	103183847	-	MP022725	intact	873	6	1	1	1	no	no	0	cand_0478	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103213362	CM169544.1	103213362	103226573	-	MP000718	intact	840	6	1	1	1	no	no	0	cand_0480	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103245081	CM169544.1	103245081	103261686	-	MP022152	intact	874	6	1	1	1	no	no	0	cand_0481	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103300384	CM169544.1	103300384	103309542	+	MP004661	intact	801	5	1	1	1	no	no	0	cand_0482	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103386021	CM169544.1	103386021	103399956	-	MP018251	intact	805	6	1	1	1	no	no	0	cand_0485	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103402236	CM169544.1	103402236	103416459	-	MP004776	intact	879	6	1	1	1	no	no	0	cand_0486	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103507765	CM169544.1	103507765	103531383	-	MP015829	intact	791	5	1	1	1	no	no	0	cand_0489	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103539305	CM169544.1	103539305	103548522	-	MP004789	intact	886	6	1	1	1	no	no	0	cand_0490	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103581074	CM169544.1	103581074	103610788	-	MP004795	intact	869	6	1	1	1	no	no	0	cand_0492	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103662266	CM169544.1	103662266	103686708	-	MP004788	intact	869	6	1	1	1	no	no	0	cand_0494	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103697170	CM169544.1	103697170	103715604	-	MP004785	intact	869	6	1	1	1	no	no	0	cand_0495	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103726365	CM169544.1	103726365	103744542	-	MP004787	intact	869	6	1	1	1	no	no	0	cand_0496	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103792683	CM169544.1	103792683	103814328	-	MP004804	intact	868	6	1	1	1	no	no	0	cand_0498	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103823673	CM169544.1	103823673	103843022	-	MP022555	intact	812	6	1	1	1	no	no	0	cand_0499	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103850712	CM169544.1	103850712	103866841	-	MP004784	intact	869	6	1	1	1	no	no	0	cand_0500	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103911470	CM169544.1	103911470	103926558	-	MP004793	intact	869	6	1	1	1	no	no	0	cand_0502	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_103952791	CM169544.1	103952791	103967423	-	MP022713	intact	867	6	1	1	1	no	no	0	cand_0503	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104018840	CM169544.1	104018840	104034443	-	MP004782	intact	868	6	1	1	1	no	no	0	cand_0506	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104235413	CM169544.1	104235413	104249845	+	MP023503	intact	870	6	1	1	1	no	no	0	cand_0509	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104260723	CM169544.1	104260723	104270230	+	MP004717	intact	813	6	1	1	1	no	no	0	cand_0510	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104297270	CM169544.1	104297270	104307734	+	MP013593	intact	852	6	1	1	1	no	no	0	cand_0511	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104329285	CM169544.1	104329285	104335530	+	MP022634	intact	805	5	1	1	1	no	no	0	cand_0512	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104353029	CM169544.1	104353029	104356287	+	MP013563	intact	571	4	1	1	1	no	no	0	cand_0513	suspect	INSPECT	len 571; no M-start	
+Rhilal_V2R_CM169544.1_104390703	CM169544.1	104390703	104404503	+	MP022452	intact	878	6	1	1	1	no	no	0	cand_0515	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104409970	CM169544.1	104409970	104420513	+	MP023500	intact	878	6	1	1	1	no	no	0	cand_0516	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104434325	CM169544.1	104434325	104450424	+	MP004716	intact	814	6	1	1	1	no	no	0	cand_0517	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104456378	CM169544.1	104456378	104470112	+	MP014173	intact	791	5	1	1	1	no	no	0	cand_0518	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104507228	CM169544.1	104507228	104519636	+	MP018503	intact	859	6	1	1	1	no	no	0	cand_0520	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104524242	CM169544.1	104524242	104533256	+	MP009809	intact	844	6	1	1	1	no	no	0	cand_0521	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104542400	CM169544.1	104542400	104553519	+	MP018505	intact	855	6	1	1	1	no	no	0	cand_0522	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_104567576	CM169544.1	104567576	104578754	+	MP018504	intact	855	6	1	1	1	no	no	0	cand_0523	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112132161	CM169544.1	112132161	112142946	-	MP005441	intact	895	6	1	1	1	no	no	0	cand_0525	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112149832	CM169544.1	112149832	112156357	+	MP004697	intact	904	6	1	1	1	no	no	0	cand_0526	suspect	INSPECT	len 904; no M-start	
+Rhilal_V2R_CM169544.1_112191015	CM169544.1	112191015	112204389	+	MP004665	intact	802	5	1	1	1	no	no	0	cand_0527	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112217244	CM169544.1	112217244	112232975	+	MP005436	intact	885	6	1	1	1	no	no	0	cand_0528	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112236856	CM169544.1	112236856	112252712	-	MP003717	intact	870	6	1	1	1	no	no	0	cand_0529	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112277745	CM169544.1	112277745	112285662	-	MP000443	intact	683	4	1	1	1	no	yes	0	cand_0530	suspect	INSPECT	len 683	
+Rhilal_V2R_CM169544.1_112310820	CM169544.1	112310820	112332569	+	MP014156	intact	738	4	1	1	1	no	yes	0	cand_0532	suspect	INSPECT	len 738	
+Rhilal_V2R_CM169544.1_112354497	CM169544.1	112354497	112370228	-	MP003716	intact	870	6	1	1	1	no	no	0	cand_0533	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112384916	CM169544.1	112384916	112397409	+	MP005435	intact	885	6	1	1	1	no	no	0	cand_0534	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112409436	CM169544.1	112409436	112416296	-	MP005437	intact	887	6	1	1	1	no	no	0	cand_0535	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112463043	CM169544.1	112463043	112495094	+	MP005157	intact	695	5	1	1	1	no	no	0	cand_0538	suspect	INSPECT	len 695; no M-start	
+Rhilal_V2R_CM169544.1_112506237	CM169544.1	112506237	112515646	+	MP005144	intact	694	5	1	1	1	no	no	0	cand_0539	suspect	INSPECT	len 694; no M-start	
+Rhilal_V2R_CM169544.1_112604430	CM169544.1	112604430	112616282	+	MP004687	intact	884	6	1	1	1	no	no	0	cand_0543	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112639235	CM169544.1	112639235	112645013	+	MP005296	intact	465	4	1	1	1	no	yes	0	cand_0545	suspect	INSPECT	len 465	
+Rhilal_V2R_CM169544.1_112673273	CM169544.1	112673273	112687331	+	MP011769	intact	695	4	1	1	1	no	no	0	cand_0546	suspect	INSPECT	len 695; no M-start	
+Rhilal_V2R_CM169544.1_112695202	CM169544.1	112695202	112723498	+	MP004650	intact	788	5	1	1	1	no	no	0	cand_0547	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112763874	CM169544.1	112763874	112775139	+	MP004675	intact	886	6	1	1	1	no	no	0	cand_0548	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_112923706	CM169544.1	112923706	112932698	+	MP018394	intact	641	4	1	1	1	no	no	0	cand_0555	suspect	INSPECT	len 641; no M-start	
+Rhilal_V2R_CM169544.1_113007836	CM169544.1	113007836	113019005	+	MP003694	intact	864	6	1	1	1	no	no	0	cand_0558	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113035136	CM169544.1	113035136	113049126	+	MP014141	intact	722	4	1	1	1	no	no	0	cand_0559	suspect	INSPECT	len 722; no M-start	
+Rhilal_V2R_CM169544.1_113117462	CM169544.1	113117462	113130900	+	MP018402	intact	645	4	1	1	1	no	no	0	cand_0560	suspect	INSPECT	len 645; no M-start	
+Rhilal_V2R_CM169544.1_113140878	CM169544.1	113140878	113159352	+	MP004658	intact	811	5	1	1	1	no	no	0	cand_0561	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113158467	CM169544.1	113158467	113178084	+	MP016090	intact	613	4	2	0	1	no	no	0	cand_0562	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_113197582	CM169544.1	113197582	113209944	+	MP016601	intact	653	5	1	1	1	no	no	0	cand_0563	suspect	INSPECT	len 653; no M-start	
+Rhilal_V2R_CM169544.1_113218656	CM169544.1	113218656	113229903	+	MP014153	intact	741	5	1	1	1	no	no	0	cand_0564	suspect	INSPECT	len 741; no M-start	
+Rhilal_V2R_CM169544.1_113270808	CM169544.1	113270808	113279405	+	MP015619	intact	812	5	1	1	1	no	no	0	cand_0566	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113304327	CM169544.1	113304327	113336243	+	MP004662	intact	803	5	1	1	1	no	no	0	cand_0567	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113394258	CM169544.1	113394258	113405092	-	MP004692	intact	892	6	1	1	1	no	no	0	cand_0569	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113458359	CM169544.1	113458359	113460397	+	MP000964	intact	374	2	0	1	0	no	no	0	cand_0571	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 374; no M-start	
+Rhilal_V2R_CM169544.1_113459878	CM169544.1	113459878	113476068	+	MP009046	intact	590	4	1	1	1	no	no	0	cand_0572	suspect	INSPECT	len 590; no M-start	
+Rhilal_V2R_CM169544.1_113475192	CM169544.1	113475192	113493431	+	MP016082	intact	602	4	2	0	1	no	no	0	cand_0573	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_113515257	CM169544.1	113515257	113522686	+	MP004657	intact	797	5	1	1	1	no	no	0	cand_0574	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113560659	CM169544.1	113560659	113571406	+	MP022357	intact	809	5	1	1	1	no	no	0	cand_0575	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113585282	CM169544.1	113585282	113594044	+	MP022356	intact	814	6	1	1	1	no	no	0	cand_0576	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113635381	CM169544.1	113635381	113646109	+	MP022359	intact	809	5	1	1	1	no	no	0	cand_0578	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113713878	CM169544.1	113713878	113730411	+	MP000897	intact	837	6	1	1	1	no	no	0	cand_0581	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113868931	CM169544.1	113868931	113881592	-	MP003704	intact	879	7	1	1	1	no	no	0	cand_0588	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_113885875	CM169544.1	113885875	113901379	-	MP000935	intact	491	5	1	1	1	no	no	0	cand_0589	suspect	INSPECT	len 491; no M-start	
+Rhilal_V2R_CM169544.1_113935578	CM169544.1	113935578	113968439	-	MP001016	intact	368	3	1	0	1	no	yes	0	cand_0591	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 368	
+Rhilal_V2R_CM169544.1_115368142	CM169544.1	115368142	115377062	-	MP012186	intact	864	6	1	1	1	no	no	0	cand_0593	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_115592924	CM169544.1	115592924	115597771	-	MP011175	intact	684	4	1	1	1	no	yes	0	cand_0594	suspect	INSPECT	len 684	
+Rhilal_V2R_CM169544.1_115613649	CM169544.1	115613649	115616797	+	MP011174	intact	682	4	1	1	1	no	yes	0	cand_0597	suspect	INSPECT	len 682	
+Rhilal_V2R_CM169544.1_115651385	CM169544.1	115651385	115682504	+	MP015532	intact	1253	7	3	1	1	no	yes	0	cand_0599	chimera	INSPECT	fused/chimeric (3x 7TM)	
+Rhilal_V2R_CM169544.1_115680927	CM169544.1	115680927	115708577	+	MP014939	intact	1141	9	2	1	2	no	no	0	cand_0600	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_115709217	CM169544.1	115709217	115736764	+	MP014048	intact	1042	8	1	2	1	no	no	0	cand_0601	suspect	INSPECT	len 1042; no M-start	
+Rhilal_V2R_CM169544.1_115729136	CM169544.1	115729136	115753863	+	MP014186	intact	1081	6	1	2	1	no	no	0	cand_0602	suspect	INSPECT	len 1081; no M-start	
+Rhilal_V2R_CM169544.1_115743685	CM169544.1	115743685	115764487	+	MP019272	intact	766	5	1	1	1	no	no	0	cand_0603	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_115780953	CM169544.1	115780953	115806170	+	MP022212	intact	849	6	1	1	1	no	no	0	cand_0604	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_115820955	CM169544.1	115820955	115831570	+	MP022131	intact	729	4	1	1	1	no	no	0	cand_0605	suspect	INSPECT	len 729; no M-start	
+Rhilal_V2R_CM169544.1_115868688	CM169544.1	115868688	115879330	+	MP022311	intact	804	5	1	1	1	no	no	0	cand_0606	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_115917793	CM169544.1	115917793	115925518	+	MP011333	intact	832	6	1	1	1	no	no	0	cand_0607	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_115948536	CM169544.1	115948536	115977307	+	MP015076	intact	718	4	1	1	1	no	no	0	cand_0608	suspect	INSPECT	len 718; no M-start	
+Rhilal_V2R_CM169544.1_116038086	CM169544.1	116038086	116056978	+	MP014200	intact	1077	6	1	2	1	no	no	0	cand_0610	suspect	INSPECT	len 1077; no M-start	
+Rhilal_V2R_CM169544.1_116056537	CM169544.1	116056537	116067197	+	MP005259	intact	487	3	1	0	1	no	no	0	cand_0611	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 487; no M-start	
+Rhilal_V2R_CM169544.1_116138832	CM169544.1	116138832	116149293	+	MP011711	intact	647	5	1	1	1	no	no	0	cand_0613	suspect	INSPECT	len 647; no M-start	
+Rhilal_V2R_CM169544.1_116171266	CM169544.1	116171266	116183038	+	MP000513	intact	845	6	1	1	1	no	no	0	cand_0614	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_116454465	CM169544.1	116454465	116461658	+	MP001231	intact	820	5	1	1	1	no	no	0	cand_0621	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_116488106	CM169544.1	116488106	116499653	+	MP022320	intact	717	5	1	1	0	no	no	0	cand_0622	suspect	INSPECT	len 717; no M-start	
+Rhilal_V2R_CM169544.1_116580183	CM169544.1	116580183	116592835	+	MP004617	intact	781	5	1	1	1	no	no	0	cand_0625	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_116630027	CM169544.1	116630027	116633165	+	MP019288	intact	428	2	0	1	0	no	no	0	cand_0626	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 428; no M-start	
+Rhilal_V2R_CM169544.1_116632355	CM169544.1	116632355	116639943	+	MP004155	intact	689	4	1	1	1	no	yes	0	cand_0627	suspect	INSPECT	len 689	
+Rhilal_V2R_CM169544.1_116672336	CM169544.1	116672336	116684189	+	MP007941	intact	797	5	1	1	1	no	no	0	cand_0628	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_116713333	CM169544.1	116713333	116723739	+	MP011718	intact	627	5	1	0	1	no	yes	0	cand_0629	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 627	
+Rhilal_V2R_CM169544.1_116745249	CM169544.1	116745249	116767040	-	MP003921	intact	855	6	1	1	1	no	no	0	cand_0630	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_116915587	CM169544.1	116915587	116925987	+	MP011712	intact	636	5	1	1	1	no	no	0	cand_0634	suspect	INSPECT	len 636; no M-start	
+Rhilal_V2R_CM169544.1_117024286	CM169544.1	117024286	117033135	+	MP018734	intact	701	4	1	1	1	no	no	0	cand_0637	suspect	INSPECT	len 701; no M-start	
+Rhilal_V2R_CM169544.1_117062407	CM169544.1	117062407	117096490	+	MP014201	intact	1077	6	1	2	1	no	no	0	cand_0638	suspect	INSPECT	len 1077; no M-start	
+Rhilal_V2R_CM169544.1_117269997	CM169544.1	117269997	117278750	+	MP022308	intact	805	5	1	1	1	no	no	0	cand_0643	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_117314051	CM169544.1	117314051	117340794	+	MP001286	intact	805	5	1	1	1	no	no	0	cand_0645	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_117392927	CM169544.1	117392927	117405228	+	MP004962	intact	729	4	1	1	1	no	no	0	cand_0647	suspect	INSPECT	len 729; no M-start	
+Rhilal_V2R_CM169544.1_117600512	CM169544.1	117600512	117615998	+	MP001515	intact	800	5	1	1	1	no	no	0	cand_0652	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_117922068	CM169544.1	117922068	117937548	+	MP021827	intact	798	5	1	1	1	no	no	0	cand_0660	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_117985624	CM169544.1	117985624	117996791	+	MP001292	intact	805	5	1	1	1	no	no	0	cand_0662	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118052972	CM169544.1	118052972	118062025	+	MP011340	intact	832	6	1	1	1	no	no	0	cand_0663	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118119441	CM169544.1	118119441	118134539	+	MP022315	intact	801	5	1	1	1	no	no	0	cand_0665	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118147816	CM169544.1	118147816	118167716	+	MP003920	intact	858	6	1	1	1	no	no	0	cand_0666	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118250474	CM169544.1	118250474	118262228	+	MP006994	intact	832	6	1	1	1	no	no	0	cand_0667	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118307557	CM169544.1	118307557	118319924	+	MP021818	intact	803	5	1	1	1	no	no	0	cand_0668	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118386326	CM169544.1	118386326	118399398	-	MP006990	intact	832	6	1	1	1	no	no	0	cand_0671	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118569502	CM169544.1	118569502	118584193	-	MP011635	intact	878	6	1	1	1	no	no	0	cand_0678	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118590668	CM169544.1	118590668	118606288	-	MP003884	intact	863	6	1	1	1	no	no	0	cand_0679	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118643067	CM169544.1	118643067	118651499	-	MP010745	intact	441	4	0	1	0	no	no	0	cand_0681	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 441; no M-start	
+Rhilal_V2R_CM169544.1_118672246	CM169544.1	118672246	118685670	-	MP022214	intact	852	6	1	1	1	no	no	0	cand_0682	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118709544	CM169544.1	118709544	118720949	+	MP014571	intact	835	6	1	1	1	no	no	0	cand_0683	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118743071	CM169544.1	118743071	118753029	+	MP014577	intact	834	6	1	1	1	no	no	0	cand_0686	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118786697	CM169544.1	118786697	118798585	+	MP014580	intact	834	6	1	1	1	no	no	0	cand_0688	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118812593	CM169544.1	118812593	118822984	+	MP018188	intact	720	5	1	1	1	no	yes	0	cand_0689	suspect	INSPECT	len 720	
+Rhilal_V2R_CM169544.1_118841263	CM169544.1	118841263	118858574	+	MP014581	intact	844	6	1	1	1	no	no	0	cand_0690	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118873226	CM169544.1	118873226	118881041	+	MP012994	intact	805	5	1	1	1	no	no	0	cand_0691	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118894580	CM169544.1	118894580	118902731	+	MP011771	intact	695	4	1	1	1	no	no	0	cand_0692	suspect	INSPECT	len 695; no M-start	
+Rhilal_V2R_CM169544.1_118911869	CM169544.1	118911869	118922256	-	MP014775	intact	872	6	1	1	1	no	no	0	cand_0693	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_118941327	CM169544.1	118941327	118972505	+	MP022273	intact	1295	9	1	2	1	no	no	0	cand_0694	suspect	INSPECT	len 1295; no M-start	
+Rhilal_V2R_CM169544.1_118965062	CM169544.1	118965062	118995271	+	MP014158	intact	669	6	0	2	1	no	no	0	cand_0695	suspect	INSPECT	missing domain (7TM=0 ANF=2); len 669; no M-start	
+Rhilal_V2R_CM169544.1_118993586	CM169544.1	118993586	118999478	+	MP010828	intact	745	5	1	1	1	no	yes	0	cand_0696	suspect	INSPECT	len 745	
+Rhilal_V2R_CM169544.1_119004458	CM169544.1	119004458	119032226	-	MP009388	intact	794	6	1	1	1	no	no	0	cand_0697	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119098161	CM169544.1	119098161	119114831	-	MP001295	intact	802	5	1	1	1	no	no	0	cand_0698	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119128917	CM169544.1	119128917	119140142	-	MP003819	intact	872	6	1	1	1	no	no	0	cand_0699	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119151912	CM169544.1	119151912	119165593	-	MP004572	intact	837	6	1	1	1	no	no	0	cand_0700	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119220976	CM169544.1	119220976	119228256	-	MP003821	intact	866	6	1	1	1	no	no	0	cand_0702	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119228049	CM169544.1	119228049	119252206	-	MP012420	intact	1111	8	2	1	1	no	yes	0	cand_0703	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_119251309	CM169544.1	119251309	119279604	-	MP021895	intact	1425	12	1	2	2	no	no	0	cand_0704	suspect	INSPECT	len 1425; no M-start	
+Rhilal_V2R_CM169544.1_119273701	CM169544.1	119273701	119290127	-	MP017205	intact	1068	6	1	2	1	no	yes	0	cand_0705	suspect	INSPECT	len 1068	
+Rhilal_V2R_CM169544.1_119297285	CM169544.1	119297285	119329277	-	MP003226	intact	419	3	1	0	1	no	no	0	cand_0707	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 419; no M-start	
+Rhilal_V2R_CM169544.1_119346945	CM169544.1	119346945	119379080	+	MP003137	intact	1183	8	1	2	1	no	no	0	cand_0709	suspect	INSPECT	len 1183; no M-start	
+Rhilal_V2R_CM169544.1_119375793	CM169544.1	119375793	119409470	+	MP022274	intact	1280	9	1	2	1	no	no	0	cand_0710	suspect	INSPECT	len 1280; no M-start	
+Rhilal_V2R_CM169544.1_119399811	CM169544.1	119399811	119433727	+	MP017579	intact	1173	9	2	2	1	no	no	0	cand_0711	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_119435513	CM169544.1	119435513	119439596	+	MP014416	intact	491	3	0	1	0	no	no	0	cand_0712	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 491; no M-start	
+Rhilal_V2R_CM169544.1_119437725	CM169544.1	119437725	119455314	+	MP005734	intact	1030	8	1	1	0	no	no	0	cand_0713	suspect	INSPECT	len 1030; no M-start	
+Rhilal_V2R_CM169544.1_119459326	CM169544.1	119459326	119488029	+	MP022293	intact	796	5	1	1	1	no	no	0	cand_0714	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119493214	CM169544.1	119493214	119515512	+	MP014531	intact	509	5	0	2	0	no	no	0	cand_0715	suspect	INSPECT	missing domain (7TM=0 ANF=2); len 509; no M-start	
+Rhilal_V2R_CM169544.1_119511608	CM169544.1	119511608	119525897	+	MP013075	intact	730	5	1	1	1	no	no	0	cand_0716	suspect	INSPECT	len 730; no M-start	
+Rhilal_V2R_CM169544.1_119536751	CM169544.1	119536751	119550422	-	MP014778	intact	867	6	1	1	1	no	no	0	cand_0717	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119578949	CM169544.1	119578949	119598558	+	MP003138	intact	1175	8	1	2	1	no	yes	0	cand_0718	suspect	INSPECT	len 1175	
+Rhilal_V2R_CM169544.1_119595527	CM169544.1	119595527	119625741	+	MP021917	intact	1392	11	1	2	1	no	no	0	cand_0719	suspect	INSPECT	len 1392; no M-start	
+Rhilal_V2R_CM169544.1_119712317	CM169544.1	119712317	119732241	+	MP003127	intact	1207	8	1	2	1	no	no	0	cand_0722	suspect	INSPECT	len 1207; no M-start	
+Rhilal_V2R_CM169544.1_119728811	CM169544.1	119728811	119740364	+	MP014717	intact	856	6	1	1	1	no	no	0	cand_0723	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119766878	CM169544.1	119766878	119781072	+	MP010551	intact	829	8	1	1	1	no	no	0	cand_0725	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119784461	CM169544.1	119784461	119796912	+	MP010462	intact	874	6	1	1	1	no	no	0	cand_0726	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119809118	CM169544.1	119809118	119820400	+	MP010461	intact	876	6	1	1	1	no	no	0	cand_0727	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119828901	CM169544.1	119828901	119850172	+	MP014905	intact	876	6	1	1	1	no	no	0	cand_0728	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119858750	CM169544.1	119858750	119869664	+	MP010464	intact	875	6	1	1	1	no	no	0	cand_0729	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119916838	CM169544.1	119916838	119933287	+	MP010467	intact	875	6	1	1	1	no	no	0	cand_0732	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119942012	CM169544.1	119942012	119962526	+	MP010460	intact	872	6	1	1	1	no	no	0	cand_0733	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_119967629	CM169544.1	119967629	119976077	+	MP015053	intact	707	4	1	1	1	no	no	0	cand_0734	suspect	INSPECT	len 707; no M-start	
+Rhilal_V2R_CM169544.1_119985905	CM169544.1	119985905	120015307	+	MP001248	intact	816	6	1	1	1	no	no	0	cand_0735	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120007069	CM169544.1	120007069	120038914	+	MP023089	intact	1452	10	1	2	1	no	no	0	cand_0736	suspect	INSPECT	len 1452; no M-start	
+Rhilal_V2R_CM169544.1_120036555	CM169544.1	120036555	120043596	+	MP006553	intact	682	4	1	1	1	no	yes	0	cand_0737	suspect	INSPECT	len 682	
+Rhilal_V2R_CM169544.1_120062482	CM169544.1	120062482	120067622	+	MP013401	intact	462	3	0	1	0	no	no	0	cand_0738	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 462; no M-start	
+Rhilal_V2R_CM169544.1_120066827	CM169544.1	120066827	120096207	+	MP017190	intact	1060	7	1	2	1	no	yes	0	cand_0739	suspect	INSPECT	len 1060	
+Rhilal_V2R_CM169544.1_120094445	CM169544.1	120094445	120103607	+	MP003744	intact	798	5	1	1	1	no	no	0	cand_0740	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120112352	CM169544.1	120112352	120126061	-	MP011640	intact	809	5	1	1	1	no	no	0	cand_0741	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120151423	CM169544.1	120151423	120159542	-	MP013085	intact	730	5	1	1	1	no	no	0	cand_0742	suspect	INSPECT	len 730; no M-start	
+Rhilal_V2R_CM169544.1_120163080	CM169544.1	120163080	120170379	-	MP003745	intact	797	5	1	1	1	no	no	0	cand_0744	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120269877	CM169544.1	120269877	120277540	-	MP003747	intact	797	5	1	1	1	no	no	0	cand_0749	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120320337	CM169544.1	120320337	120341898	+	MP017210	intact	1014	5	1	2	0	no	no	0	cand_0751	suspect	INSPECT	len 1014; no M-start	
+Rhilal_V2R_CM169544.1_120337600	CM169544.1	120337600	120349840	+	MP003753	intact	803	5	1	1	1	no	no	0	cand_0752	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120348201	CM169544.1	120348201	120370042	+	MP014753	intact	496	4	2	0	2	no	no	0	cand_0753	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_120362250	CM169544.1	120362250	120378201	+	MP017198	intact	1063	6	1	2	1	no	yes	0	cand_0754	suspect	INSPECT	len 1063	
+Rhilal_V2R_CM169544.1_120377412	CM169544.1	120377412	120397993	+	MP017196	intact	1062	6	1	2	1	no	yes	0	cand_0755	suspect	INSPECT	len 1062	
+Rhilal_V2R_CM169544.1_120397204	CM169544.1	120397204	120424363	+	MP017195	intact	1062	6	1	2	1	no	yes	0	cand_0756	suspect	INSPECT	len 1062	
+Rhilal_V2R_CM169544.1_120423574	CM169544.1	120423574	120438061	+	MP017197	intact	1061	6	1	2	1	no	yes	0	cand_0757	suspect	INSPECT	len 1061	
+Rhilal_V2R_CM169544.1_120436333	CM169544.1	120436333	120450748	+	MP015486	intact	840	5	1	2	1	no	no	0	cand_0758	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120451021	CM169544.1	120451021	120464111	+	MP017191	intact	1060	6	1	2	1	no	yes	0	cand_0759	suspect	INSPECT	len 1060	
+Rhilal_V2R_CM169544.1_120482345	CM169544.1	120482345	120494207	+	MP003743	intact	798	5	1	1	1	no	no	0	cand_0761	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120497669	CM169544.1	120497669	120524987	-	MP015530	intact	1241	9	2	1	1	no	yes	0	cand_0762	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhilal_V2R_CM169544.1_120524087	CM169544.1	120524087	120532004	-	MP011639	intact	797	5	1	1	1	no	no	0	cand_0763	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120574670	CM169544.1	120574670	120601756	+	MP015254	intact	813	6	1	1	1	no	no	0	cand_0765	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120593657	CM169544.1	120593657	120615660	+	MP015259	intact	813	6	1	1	1	no	no	0	cand_0766	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120620064	CM169544.1	120620064	120625867	+	MP015253	intact	813	6	1	1	1	no	no	0	cand_0767	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120644825	CM169544.1	120644825	120653431	+	MP015256	intact	813	6	1	1	1	no	no	0	cand_0769	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120667739	CM169544.1	120667739	120672176	-	MP003759	intact	800	5	1	1	1	no	no	0	cand_0770	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120670811	CM169544.1	120670811	120685858	-	MP017188	intact	1075	6	1	2	1	no	yes	0	cand_0771	suspect	INSPECT	len 1075	
+Rhilal_V2R_CM169544.1_120694207	CM169544.1	120694207	120696985	+	MP013403	intact	474	3	0	1	0	no	no	0	cand_0773	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 474; no M-start	
+Rhilal_V2R_CM169544.1_120696193	CM169544.1	120696193	120708828	+	MP019127	intact	682	4	1	1	1	no	yes	0	cand_0774	suspect	INSPECT	len 682	
+Rhilal_V2R_CM169544.1_120735635	CM169544.1	120735635	120749348	+	MP021730	intact	846	6	1	1	1	no	no	0	cand_0776	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120769998	CM169544.1	120769998	120782452	+	MP009527	intact	886	6	1	1	1	no	no	0	cand_0778	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120815752	CM169544.1	120815752	120826593	+	MP003738	intact	864	6	1	1	1	no	no	0	cand_0780	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120861477	CM169544.1	120861477	120873204	+	MP021564	intact	757	6	1	1	1	no	no	0	cand_0782	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120877253	CM169544.1	120877253	120887629	+	MP021060	intact	866	6	1	1	1	no	no	0	cand_0783	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120903991	CM169544.1	120903991	120907736	+	MP021447	intact	685	4	1	1	1	no	yes	0	cand_0784	suspect	INSPECT	len 685	
+Rhilal_V2R_CM169544.1_120944233	CM169544.1	120944233	120949871	+	MP003739	intact	868	6	1	1	1	no	no	0	cand_0787	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120958224	CM169544.1	120958224	120968217	+	MP003734	intact	879	6	1	1	1	no	no	0	cand_0788	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_120984697	CM169544.1	120984697	120995095	+	MP003733	intact	879	6	1	1	1	no	no	0	cand_0789	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_121008724	CM169544.1	121008724	121017960	+	MP003737	intact	879	6	1	1	1	no	no	0	cand_0791	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_121050386	CM169544.1	121050386	121069308	-	MP003735	intact	881	6	1	1	1	no	no	0	cand_0794	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_121085082	CM169544.1	121085082	121108771	+	MP020957	intact	1293	8	1	2	1	no	no	0	cand_0796	suspect	INSPECT	len 1293; no M-start	
+Rhilal_V2R_CM169544.1_121104196	CM169544.1	121104196	121115230	+	MP013436	intact	810	5	1	1	1	no	no	0	cand_0797	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_121137508	CM169544.1	121137508	121151165	+	MP017830	intact	797	5	1	1	1	no	no	0	cand_0800	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_121183221	CM169544.1	121183221	121204404	+	MP020959	intact	1284	8	1	2	1	no	no	0	cand_0803	suspect	INSPECT	len 1284; no M-start	
+Rhilal_V2R_CM169544.1_122507791	CM169544.1	122507791	122515802	-	MP005408	intact	748	5	1	1	1	no	yes	0	cand_0805	suspect	INSPECT	len 748	
+Rhilal_V2R_CM169544.1_122555244	CM169544.1	122555244	122570157	-	MP021051	intact	870	6	1	1	1	no	no	0	cand_0807	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_122564772	CM169544.1	122564772	122583315	-	MP020954	intact	1315	8	1	2	1	no	yes	0	cand_0808	suspect	INSPECT	len 1315	
+Rhilal_V2R_CM169544.1_122587158	CM169544.1	122587158	122590836	-	MP006092	intact	369	2	1	0	0	no	no	0	cand_0809	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 369; no M-start	
+Rhilal_V2R_CM169544.1_122766371	CM169544.1	122766371	122797095	-	MP009810	intact	849	6	1	1	1	no	no	0	cand_0814	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_122801840	CM169544.1	122801840	122810995	-	MP011046	intact	814	6	1	2	1	no	no	0	cand_0815	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_122815481	CM169544.1	122815481	122834350	-	MP021153	intact	872	6	1	1	1	no	no	0	cand_0816	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_122909341	CM169544.1	122909341	122932549	-	MP021081	intact	869	6	1	1	1	no	no	0	cand_0821	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_122924222	CM169544.1	122924222	122946325	-	MP019801	intact	518	5	1	1	1	no	no	0	cand_0822	suspect	INSPECT	len 518; no M-start	
+Rhilal_V2R_CM169544.1_122944699	CM169544.1	122944699	122950668	-	MP020681	intact	801	6	1	1	1	no	no	0	cand_0823	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_122989655	CM169544.1	122989655	122997178	-	MP021148	intact	869	6	1	1	1	no	no	0	cand_0825	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_123005549	CM169544.1	123005549	123018699	-	MP020679	intact	803	5	1	1	1	no	no	0	cand_0826	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_123064705	CM169544.1	123064705	123077258	-	MP021086	intact	870	6	1	1	1	no	no	0	cand_0829	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_123073869	CM169544.1	123073869	123104363	-	MP020945	intact	1292	8	1	2	1	no	no	0	cand_0830	suspect	INSPECT	len 1292; no M-start	
+Rhilal_V2R_CM169544.1_123097478	CM169544.1	123097478	123127254	-	MP017323	intact	782	5	1	1	1	no	no	0	cand_0831	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_123189485	CM169544.1	123189485	123206688	+	MP013451	intact	687	5	1	1	1	no	no	0	cand_0836	suspect	INSPECT	len 687; no M-start	
+Rhilal_V2R_CM169544.1_124418290	CM169544.1	124418290	124425216	-	MP010227	intact	807	5	1	1	1	no	no	0	cand_0846	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_124422361	CM169544.1	124422361	124450767	-	MP020950	intact	1313	8	1	2	1	no	no	0	cand_0847	suspect	INSPECT	len 1313; no M-start	
+Rhilal_V2R_CM169544.1_124457257	CM169544.1	124457257	124470757	-	MP002518	intact	877	6	1	1	1	no	no	0	cand_0849	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169544.1_124466694	CM169544.1	124466694	124500330	-	MP020949	intact	1285	8	1	2	1	no	no	0	cand_0850	suspect	INSPECT	len 1285; no M-start	
+Rhilal_V2R_CM169544.1_124505550	CM169544.1	124505550	124516265	-	MP006538	intact	1075	8	1	1	1	no	no	0	cand_0852	suspect	INSPECT	len 1075; no M-start	
+Rhilal_V2R_JBXIVC010000026.1_15498	JBXIVC010000026.1	15498	33799	-	MP018471	intact	503	4	1	1	1	no	no	0	cand_0855	suspect	INSPECT	len 503; no M-start	
+Rhilal_V2R_JBXIVC010000026.1_32292	JBXIVC010000026.1	32292	39844	-	MP016602	intact	654	5	1	1	1	no	no	0	cand_0856	suspect	INSPECT	len 654; no M-start	
+Rhilal_V2R_JBXIVC010000026.1_50567	JBXIVC010000026.1	50567	58111	-	MP016600	intact	646	5	1	1	1	no	no	0	cand_0857	suspect	INSPECT	len 646; no M-start	
+Rhilal_V2R_JBXIVC010000026.1_79910	JBXIVC010000026.1	79910	113058	-	MP004646	intact	797	5	1	1	1	no	no	0	cand_0858	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_JBXIVC010000026.1_165190	JBXIVC010000026.1	165190	174450	+	MP005162	intact	698	5	1	1	1	no	no	0	cand_0860	suspect	INSPECT	len 698; no M-start	
+Rhilal_V2R_JBXIVC010000037.1_13723	JBXIVC010000037.1	13723	24752	+	MP022657	intact	786	5	1	1	1	no	no	0	cand_0864	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_JBXIVC010000037.1_28380	JBXIVC010000037.1	28380	39266	+	MP022716	intact	871	6	1	1	1	no	no	0	cand_0865	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_JBXIVC010000037.1_78095	JBXIVC010000037.1	78095	90156	+	MP004799	intact	850	6	1	1	1	no	no	0	cand_0867	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_JBXIVC010000037.1_134233	JBXIVC010000037.1	134233	150154	+	MP013606	intact	853	6	1	1	1	no	no	0	cand_0869	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_JBXIVC010000043.1_41335	JBXIVC010000043.1	41335	43558	+	MP020089	intact	368	2	0	1	0	no	no	0	cand_0871	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 368; no M-start	
+Rhilal_V2R_JBXIVC010000043.1_115983	JBXIVC010000043.1	115983	124308	-	MP012762	intact	864	6	1	1	1	no	no	0	cand_0873	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhilal_V2R_CM169541.1_379164130	CM169541.1	379164130	379198133	+	MP002082	fragment	294		1	0	0	no	no	0	cand_0022	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 294; no M-start	
+Rhilal_V2R_CM169542.1_5180940	CM169542.1	5180940	5181537	+	MP015907	fragment	204		1	0	0	no	yes	0	cand_0096	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 204	
+Rhilal_V2R_CM169542.1_5318192	CM169542.1	5318192	5318741	+	MP002369	fragment	261		1	0	0	no	no	0	cand_0099	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 261; no M-start	
+Rhilal_V2R_CM169542.1_5512747	CM169542.1	5512747	5513206	+	MP017387	fragment	217		1	0	0	no	no	0	cand_0104	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 217; no M-start	
+Rhilal_V2R_CM169542.1_5700229	CM169542.1	5700229	5700778	+	MP002364	fragment	261		1	0	0	no	no	0	cand_0108	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 261; no M-start	
+Rhilal_V2R_CM169542.1_8502713	CM169542.1	8502713	8503190	-	MP017827	fragment	213		1	0	0	no	no	0	cand_0190	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 213; no M-start	
+Rhilal_V2R_CM169542.1_8651678	CM169542.1	8651678	8652590	+	MP007400	fragment	304		1	0	0	no	no	0	cand_0198	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 304; no M-start	
+Rhilal_V2R_CM169542.1_9206971	CM169542.1	9206971	9212224	+	MP013313	fragment	345		1	0	1	no	no	0	cand_0216	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 345; no M-start	
+Rhilal_V2R_CM169542.1_9521844	CM169542.1	9521844	9553750	-	MP016934	fragment	347		1	1	0	no	yes	0	cand_0223	suspect	INSPECT	len 347	
+Rhilal_V2R_CM169542.1_9649003	CM169542.1	9649003	9652543	-	MP007250	fragment	190		0	1	0	no	no	0	cand_0227	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 190; no M-start	
+Rhilal_V2R_CM169542.1_9707389	CM169542.1	9707389	9708304	+	MP018801	fragment	311		1	0	0	no	no	0	cand_0230	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 311; no M-start	
+Rhilal_V2R_CM169542.1_10297166	CM169542.1	10297166	10298081	+	MP023300	fragment	304		1	0	0	no	no	0	cand_0245	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 304; no M-start	
+Rhilal_V2R_CM169542.1_10378010	CM169542.1	10378010	10387139	+	MP013036	fragment	549		1	1	1	no	no	0	cand_0248	suspect	INSPECT	len 549; no M-start	
+Rhilal_V2R_CM169542.1_10787049	CM169542.1	10787049	10787890	+	MP002217	fragment	282		1	0	0	no	no	0	cand_0261	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 282; no M-start	
+Rhilal_V2R_CM169542.1_10946321	CM169542.1	10946321	10970503	+	MP002209	fragment	305		1	0	0	no	no	0	cand_0267	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 305; no M-start	
+Rhilal_V2R_CM169542.1_12070135	CM169542.1	12070135	12070612	-	MP017814	fragment	215		1	0	0	no	no	0	cand_0300	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 215; no M-start	
+Rhilal_V2R_CM169542.1_12207281	CM169542.1	12207281	12207740	-	MP017391	fragment	209		1	0	0	no	no	0	cand_0304	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 209; no M-start	
+Rhilal_V2R_CM169542.1_12240801	CM169542.1	12240801	12241350	-	MP002359	fragment	253		1	0	0	no	no	0	cand_0305	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 253; no M-start	
+Rhilal_V2R_CM169542.1_12265258	CM169542.1	12265258	12266131	-	MP002110	fragment	292		1	0	0	no	no	0	cand_0306	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 292; no M-start	
+Rhilal_V2R_CM169542.1_12269187	CM169542.1	12269187	12270054	-	MP020368	fragment	289		0	1	0	no	no	0	cand_0307	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 289; no M-start	
+Rhilal_V2R_CM169542.1_19893248	CM169542.1	19893248	19894148	+	MP020364	fragment	339		0	1	0	no	no	0	cand_0314	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 339; no M-start	
+Rhilal_V2R_CM169542.1_21856862	CM169542.1	21856862	21857757	-	MP016670	fragment	298		1	0	0	no	no	0	cand_0339	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298; no M-start	
+Rhilal_V2R_CM169542.1_22100068	CM169542.1	22100068	22100974	-	MP000083	fragment	307		1	0	0	no	no	0	cand_0347	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 307; no M-start	
+Rhilal_V2R_CM169542.1_22661320	CM169542.1	22661320	22662229	-	MP000084	fragment	308		1	0	0	no	no	0	cand_0362	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 308; no M-start	
+Rhilal_V2R_CM169542.1_22869342	CM169542.1	22869342	22900364	-	MP011472	fragment	427		1	1	0	no	no	0	cand_0366	suspect	INSPECT	len 427; no M-start	
+Rhilal_V2R_CM169542.1_22994155	CM169542.1	22994155	23008359	-	MP011468	fragment	445		1	1	0	no	no	0	cand_0371	suspect	INSPECT	len 445; no M-start	
+Rhilal_V2R_CM169542.1_23345233	CM169542.1	23345233	23377772	-	MP011471	fragment	405		1	1	0	no	no	0	cand_0379	suspect	INSPECT	len 405; no M-start	
+Rhilal_V2R_CM169542.1_23495456	CM169542.1	23495456	23526747	-	MP011463	fragment	411		1	1	0	no	no	0	cand_0384	suspect	INSPECT	len 411; no M-start	
+Rhilal_V2R_CM169544.1_100996960	CM169544.1	100996960	100998670	+	MP018987	fragment	192		0	1	0	no	no	0	cand_0407	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Rhilal_V2R_CM169544.1_103557623	CM169544.1	103557623	103558556	-	MP023706	fragment	310		1	0	0	no	no	0	cand_0491	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 310; no M-start	
+Rhilal_V2R_CM169544.1_103647937	CM169544.1	103647937	103648804	-	MP000770	fragment	296		0	1	0	no	no	0	cand_0493	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 296; no M-start	
+Rhilal_V2R_CM169544.1_103888003	CM169544.1	103888003	103888873	-	MP019062	fragment	294		0	1	0	no	no	0	cand_0501	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 294; no M-start	
+Rhilal_V2R_CM169544.1_112566145	CM169544.1	112566145	112567027	+	MP019665	fragment	299		1	0	0	no	no	0	cand_0541	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Rhilal_V2R_CM169544.1_112774233	CM169544.1	112774233	112784361	+	MP009167	fragment	323		1	0	0	no	no	0	cand_0549	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 323; no M-start	
+Rhilal_V2R_CM169544.1_112961554	CM169544.1	112961554	112968450	+	MP000954	fragment	345		0	1	0	no	yes	0	cand_0556	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 345	
+Rhilal_V2R_CM169544.1_112971509	CM169544.1	112971509	112972403	+	MP009173	fragment	300		1	0	0	no	no	0	cand_0557	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 300; no M-start	
+Rhilal_V2R_CM169544.1_113367799	CM169544.1	113367799	113368681	+	MP019776	fragment	299		1	0	0	no	no	0	cand_0568	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Rhilal_V2R_CM169544.1_115597249	CM169544.1	115597249	115602635	-	MP017426	fragment	361		0	1	0	no	no	0	cand_0595	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 361; no M-start	
+Rhilal_V2R_CM169544.1_115609835	CM169544.1	115609835	115612766	+	MP021401	fragment	174		0	1	0	no	yes	0	cand_0596	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 174	
+Rhilal_V2R_CM169544.1_116989773	CM169544.1	116989773	116990679	+	MP019223	fragment	304		1	0	0	no	no	0	cand_0636	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 304; no M-start	
+Rhilal_V2R_CM169544.1_119185883	CM169544.1	119185883	119189575	-	MP021313	fragment	269		0	1	0	no	yes	0	cand_0701	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 269	
+Rhilal_V2R_CM169544.1_120159458	CM169544.1	120159458	120163488	-	MP006690	fragment	223		1	1	0	no	yes	0	cand_0743	suspect	INSPECT	len 223	
+Rhilal_V2R_CM169544.1_120685066	CM169544.1	120685066	120687094	-	MP015045	fragment	340		0	1	0	no	yes	0	cand_0772	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 340	
+Rhilal_V2R_CM169544.1_121025422	CM169544.1	121025422	121025713	+	MP018956	fragment	111		0	1	0	no	no	0	cand_0792	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 111; no M-start	
+Rhilal_V2R_CM169544.1_121042669	CM169544.1	121042669	121042960	-	MP018955	fragment	111		0	1	0	no	no	0	cand_0793	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 111; no M-start	
+Rhilal_V2R_CM169544.1_121082593	CM169544.1	121082593	121085412	+	MP021391	fragment	194		0	1	0	no	no	0	cand_0795	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 194; no M-start	
+Rhilal_V2R_CM169544.1_121135344	CM169544.1	121135344	121137802	+	MP021651	fragment	190		0	1	0	no	no	0	cand_0799	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 190; no M-start	
+Rhilal_V2R_CM169544.1_121176334	CM169544.1	121176334	121182376	+	MP006097	fragment	347		1	0	0	no	no	0	cand_0802	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 347; no M-start	
+Rhilal_V2R_CM169544.1_122515637	CM169544.1	122515637	122517005	-	MP021354	fragment	180		0	1	0	no	no	0	cand_0806	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 180; no M-start	
+Rhilal_V2R_CM169544.1_123131150	CM169544.1	123131150	123132035	+	MP003506	fragment	296		1	0	0	no	no	0	cand_0832	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 296; no M-start	
+Rhilal_V2R_CM169544.1_123710251	CM169544.1	123710251	123712073	-	MP021427	fragment	159		0	1	0	no	no	0	cand_0840	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 159; no M-start	
+Rhilal_V2R_CM169544.1_124384896	CM169544.1	124384896	124386624	-	MP006847	fragment	172		0	1	0	no	no	0	cand_0845	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 172; no M-start	
+Rhilal_V2R_CM169544.1_124450461	CM169544.1	124450461	124452662	-	MP021431	fragment	173		0	1	0	no	no	0	cand_0848	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 173; no M-start	
+Rhilal_V2R_CM169544.1_124492862	CM169544.1	124492862	124508879	-	MP018332	fragment	340		1	0	1	no	no	0	cand_0851	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 340; no M-start	
+Rhilal_V2R_JBXIVC010000026.1_200533	JBXIVC010000026.1	200533	201415	-	MP019652	fragment	299		1	0	0	no	no	0	cand_0861	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Rhilal_V2R_JBXIVC010000037.1_573	JBXIVC010000037.1	573	1476	+	MP022826	fragment	307		1	0	0	no	no	0	cand_0863	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 307; no M-start	
+Rhilal_V2R_JBXIVC010000043.1_14361	JBXIVC010000043.1	14361	16797	+	MP017887	fragment	346		1	0	1	no	no	0	cand_0870	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 346; no M-start	
+Rhilal_V2R_JBXIVC010000043.1_69244	JBXIVC010000043.1	69244	74202	-	MP017886	fragment	347		1	0	1	no	no	0	cand_0872	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 347; no M-start	
+Rhilal_V2R_CM169542.1_4320668	CM169542.1	4320668	4328770	-	MP020247	pseudogene	775		1	1	1	yes	yes	2	cand_0077	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 329 of 775
+Rhilal_V2R_CM169542.1_4765132	CM169542.1	4765132	4780920	+	MP005581	pseudogene	705		1	1	1	yes	no	1	cand_0085	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 392 of 705
+Rhilal_V2R_CM169542.1_6712635	CM169542.1	6712635	6724516	+	MP012939	pseudogene	853		1	1	0	yes	yes	1	cand_0128	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 472 of 853
+Rhilal_V2R_CM169542.1_7145471	CM169542.1	7145471	7170410	+	MP005782	pseudogene	1096		1	2	1	yes	no	1	cand_0145	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 463 of 1096
+Rhilal_V2R_CM169542.1_7395796	CM169542.1	7395796	7430460	-	MP005778	pseudogene	1102		1	2	1	yes	no	1	cand_0153	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 460 of 1102
+Rhilal_V2R_CM169542.1_7838687	CM169542.1	7838687	7851856	-	MP011597	pseudogene	922		1	1	1	yes	no	1	cand_0167	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 537 of 922
+Rhilal_V2R_CM169542.1_8574586	CM169542.1	8574586	8596978	-	MP005816	pseudogene	1013		2	1	1	yes	no	1	cand_0195	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 58 of 1013
+Rhilal_V2R_CM169542.1_8660777	CM169542.1	8660777	8682810	+	MP005811	pseudogene	1003		2	2	1	yes	no	2	cand_0199	chimera	INSPECT	fused/chimeric (2x 7TM)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 306 of 1003
+Rhilal_V2R_CM169542.1_8708587	CM169542.1	8708587	8716489	+	MP011577	pseudogene	927		1	1	0	yes	yes	2	cand_0201	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 557 of 927
+Rhilal_V2R_CM169542.1_9624182	CM169542.1	9624182	9650650	-	MP005819	pseudogene	1043		2	2	1	yes	no	5	cand_0226	chimera	INSPECT	fused/chimeric (2x 7TM)	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 295 of 1043
+Rhilal_V2R_CM169542.1_10437260	CM169542.1	10437260	10465046	+	MP005776	pseudogene	1079		1	1	1	yes	no	1	cand_0249	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 448 of 1079
+Rhilal_V2R_CM169542.1_10840546	CM169542.1	10840546	10870361	+	MP005787	pseudogene	1079		1	1	1	yes	no	1	cand_0263	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 463 of 1079
+Rhilal_V2R_CM169542.1_10890538	CM169542.1	10890538	10903954	+	MP011586	pseudogene	917		1	1	1	yes	no	1	cand_0264	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 538 of 917
+Rhilal_V2R_CM169542.1_11377041	CM169542.1	11377041	11392959	-	MP005789	pseudogene	1069		1	1	1	yes	no	1	cand_0282	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 644 of 1069
+Rhilal_V2R_CM169542.1_11642628	CM169542.1	11642628	11676205	+	MP020060	pseudogene	851		1	1	1	yes	no	1	cand_0291	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 210 of 851
+Rhilal_V2R_CM169542.1_21920740	CM169542.1	21920740	21942747	-	MP013709	pseudogene	741		1	1	1	yes	no	2	cand_0342	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 9 recut(s) accepted); first lesion at residue 329 of 741
+Rhilal_V2R_CM169542.1_22043336	CM169542.1	22043336	22066573	-	MP012017	pseudogene	694		2	1	1	yes	yes	1	cand_0345	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 110 of 694
+Rhilal_V2R_CM169542.1_22066255	CM169542.1	22066255	22090504	-	MP013746	pseudogene	749		1	1	0	yes	yes	1	cand_0346	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 173 of 749
+Rhilal_V2R_CM169542.1_22284149	CM169542.1	22284149	22297774	-	MP013774	pseudogene	817		1	1	1	yes	no	1	cand_0353	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 148 of 817
+Rhilal_V2R_CM169542.1_23044661	CM169542.1	23044661	23077036	-	MP011991	pseudogene	704		2	1	1	yes	yes	1	cand_0373	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 110 of 704
+Rhilal_V2R_CM169542.1_23076706	CM169542.1	23076706	23104760	-	MP013765	pseudogene	862		1	1	1	yes	no	1	cand_0374	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 62 of 862
+Rhilal_V2R_CM169544.1_101622356	CM169544.1	101622356	101633389	-	MP022731	pseudogene	814		1	1	0	yes	no	2	cand_0431	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 449 of 814
+Rhilal_V2R_CM169544.1_101709988	CM169544.1	101709988	101721300	-	MP004772	pseudogene	815		1	1	0	yes	no	1	cand_0434	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 90 of 815
+Rhilal_V2R_CM169544.1_101912785	CM169544.1	101912785	101932275	-	MP003657	pseudogene	818		1	1	1	yes	no	1	cand_0442	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 324 of 818
+Rhilal_V2R_CM169544.1_102215881	CM169544.1	102215881	102233153	-	MP022160	pseudogene	849		1	1	1	yes	yes	1	cand_0453	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 131 of 849
+Rhilal_V2R_CM169544.1_102550554	CM169544.1	102550554	102563673	-	MP014354	pseudogene	723		1	1	0	yes	no	1	cand_0462	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 521 of 723
+Rhilal_V2R_CM169544.1_102746014	CM169544.1	102746014	102761727	-	MP004769	pseudogene	805		1	1	0	yes	no	1	cand_0466	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 132 of 805
+Rhilal_V2R_CM169544.1_102842678	CM169544.1	102842678	102853152	-	MP014684	pseudogene	698		1	1	0	yes	no	1	cand_0469	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 31 of 698
+Rhilal_V2R_CM169544.1_102917525	CM169544.1	102917525	102926457	-	MP022526	pseudogene	800		1	1	1	yes	no	2	cand_0471	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 10 of 800
+Rhilal_V2R_CM169544.1_103358810	CM169544.1	103358810	103392964	-	MP022283	pseudogene	1211		1	2	0	yes	no	1	cand_0484	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 1015 of 1211
+Rhilal_V2R_CM169544.1_104198728	CM169544.1	104198728	104209692	+	MP013595	pseudogene	852		1	1	1	yes	no	1	cand_0508	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 717 of 852
+Rhilal_V2R_CM169544.1_104365151	CM169544.1	104365151	104379463	-	MP013597	pseudogene	762		1	1	0	yes	no	1	cand_0514	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 472 of 762
+Rhilal_V2R_CM169544.1_112103382	CM169544.1	112103382	112110516	+	MP005440	pseudogene	877		1	1	1	yes	yes	1	cand_0524	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 448 of 877
+Rhilal_V2R_CM169544.1_112286477	CM169544.1	112286477	112295364	+	MP009439	pseudogene	806		1	1	1	yes	no	1	cand_0531	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 387 of 806
+Rhilal_V2R_CM169544.1_112792946	CM169544.1	112792946	112802914	+	MP009058	pseudogene	562		1	1	1	yes	yes	1	cand_0550	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 405 of 562
+Rhilal_V2R_CM169544.1_112802038	CM169544.1	112802038	112819873	+	MP016089	pseudogene	606		2	0	1	yes	no	1	cand_0551	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 135 of 606
+Rhilal_V2R_CM169544.1_112813410	CM169544.1	112813410	112843221	+	MP009055	pseudogene	584		1	1	1	yes	yes	1	cand_0552	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 427 of 584
+Rhilal_V2R_CM169544.1_112850116	CM169544.1	112850116	112871994	+	MP005168	pseudogene	692		1	1	1	yes	no	1	cand_0553	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 437 of 692
+Rhilal_V2R_CM169544.1_113758573	CM169544.1	113758573	113771691	+	MP004688	pseudogene	859		1	1	1	yes	yes	1	cand_0583	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 301 of 859
+Rhilal_V2R_CM169544.1_116008786	CM169544.1	116008786	116028905	+	MP003933	pseudogene	855		1	1	1	yes	yes	1	cand_0609	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 301 of 855
+Rhilal_V2R_CM169544.1_116232841	CM169544.1	116232841	116243274	+	MP003940	pseudogene	856		1	1	1	yes	yes	1	cand_0616	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 353 of 856
+Rhilal_V2R_CM169544.1_116419680	CM169544.1	116419680	116433581	+	MP003928	pseudogene	856		1	1	1	yes	yes	1	cand_0620	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 697 of 856
+Rhilal_V2R_CM169544.1_116552367	CM169544.1	116552367	116558855	+	MP001293	pseudogene	786		1	1	1	yes	no	1	cand_0624	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 367 of 786
+Rhilal_V2R_CM169544.1_116796769	CM169544.1	116796769	116808690	+	MP022228	pseudogene	775		1	1	1	yes	no	2	cand_0631	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 343 of 775
+Rhilal_V2R_CM169544.1_116862816	CM169544.1	116862816	116885678	+	MP003942	pseudogene	870		1	1	1	yes	yes	2	cand_0633	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 53 of 870
+Rhilal_V2R_CM169544.1_117090267	CM169544.1	117090267	117123790	+	MP008279	pseudogene	695		1	1	1	yes	no	1	cand_0639	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 252 of 695
+Rhilal_V2R_CM169544.1_117152609	CM169544.1	117152609	117167112	+	MP022224	pseudogene	827		1	1	1	yes	no	1	cand_0640	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 684 of 827
+Rhilal_V2R_CM169544.1_117641468	CM169544.1	117641468	117649948	+	MP011717	pseudogene	578		1	1	1	yes	no	1	cand_0653	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 45 of 578
+Rhilal_V2R_CM169544.1_117682380	CM169544.1	117682380	117694098	+	MP003943	pseudogene	856		1	1	1	yes	no	1	cand_0654	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 577 of 856
+Rhilal_V2R_CM169544.1_117961677	CM169544.1	117961677	117987773	+	MP014208	pseudogene	988		1	2	1	yes	no	1	cand_0661	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 101 of 988
+Rhilal_V2R_CM169544.1_118092617	CM169544.1	118092617	118123751	+	MP014197	pseudogene	1088		1	2	1	yes	no	2	cand_0664	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 650 of 1088
+Rhilal_V2R_CM169544.1_118535742	CM169544.1	118535742	118565682	+	MP004589	pseudogene	868		1	1	1	yes	no	1	cand_0677	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 851 of 868
+Rhilal_V2R_CM169544.1_119877077	CM169544.1	119877077	119886585	+	MP010550	pseudogene	837		1	1	1	yes	no	1	cand_0730	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 335 of 837
+Rhilal_V2R_CM169544.1_120190600	CM169544.1	120190600	120212096	-	MP006873	pseudogene	798		1	1	1	yes	no	1	cand_0745	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 424 of 798
+Rhilal_V2R_CM169544.1_120239340	CM169544.1	120239340	120270762	-	MP016100	pseudogene	597		2	0	0	yes	no	2	cand_0748	chimera	INSPECT	fused/chimeric (2x 7TM)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 532 of 597
+Rhilal_V2R_CM169544.1_120293217	CM169544.1	120293217	120313525	-	MP021913	pseudogene	1396		1	2	2	yes	no	2	cand_0750	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 963 of 1396
+Rhilal_V2R_CM169544.1_120462816	CM169544.1	120462816	120477680	+	MP009306	pseudogene	808		1	1	1	yes	no	1	cand_0760	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 105 of 808
+Rhilal_V2R_CM169544.1_120632654	CM169544.1	120632654	120641172	+	MP015258	pseudogene	810		1	1	1	yes	no	1	cand_0768	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 671 of 810
+Rhilal_V2R_CM169544.1_120836341	CM169544.1	120836341	120857071	+	MP003741	pseudogene	798		1	1	1	yes	no	2	cand_0781	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 106 of 798
+Rhilal_V2R_CM169544.1_121122570	CM169544.1	121122570	121134163	+	MP010253	pseudogene	804		1	1	1	yes	no	1	cand_0798	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 94 of 804
+Rhilal_V2R_CM169544.1_123018405	CM169544.1	123018405	123041161	-	MP002650	pseudogene	790		1	2	1	yes	yes	1	cand_0827	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 686 of 790
+Rhilal_V2R_CM169544.1_123684460	CM169544.1	123684460	123710551	-	MP020943	pseudogene	1271		1	2	1	yes	no	2	cand_0839	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 803 of 1271
+Rhilal_V2R_CM169544.1_124333734	CM169544.1	124333734	124358852	+	MP020941	pseudogene	1271		1	2	1	yes	no	1	cand_0843	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 803 of 1271

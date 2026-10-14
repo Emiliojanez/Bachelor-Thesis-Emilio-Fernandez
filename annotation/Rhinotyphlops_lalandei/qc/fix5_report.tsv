@@ -1,0 +1,447 @@
+locus_id	cands	result	detail	new_start	model_id
+Rhilal_V2R_CM169541.1_378382618	cand_0001	FIXED	+48aa -> 806aa	378389689	MP006652
+Rhilal_V2R_CM169541.1_378424385	cand_0002	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378431281	cand_0003	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378501611	cand_0004	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378540231	cand_0005	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378590048	cand_0006	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378649403	cand_0007	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378717204	cand_0008	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378774176	cand_0009	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378817522	cand_0010	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378866243	cand_0011	FIXED	+20aa -> 818aa	378866184	MP007899
+Rhilal_V2R_CM169541.1_378876660	cand_0012	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378903201	cand_0013	FIXED	+21aa -> 884aa	378903139	MP014020
+Rhilal_V2R_CM169541.1_378948148	cand_0014	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_378998732	cand_0015	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379011772	cand_0016	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379065127	cand_0018	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379085846	cand_0019	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379091551	cand_0020	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379121641	cand_0021	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379208927	cand_0023	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379216013	cand_0024	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379232395	cand_0025	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379265721	cand_0026	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_379332099	cand_0028	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169541.1_380421786	cand_0029	FIXED	+19aa -> 899aa	380432703	MP013856
+Rhilal_V2R_CM169542.1_1307126	cand_0035	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1332410	cand_0036	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1377687	cand_0037	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1688948	cand_0038	FIXED	+58aa -> 919aa	1688775	MP012742
+Rhilal_V2R_CM169542.1_1712776	cand_0039	FIXED	+15aa -> 877aa	1712732	MP012750
+Rhilal_V2R_CM169542.1_1733881	cand_0040	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1782365	cand_0041	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1808068	cand_0042	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1825581	cand_0043	FIXED	+11aa -> 808aa	1837603	MP018677
+Rhilal_V2R_CM169542.1_1852206	cand_0044	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_1878916	cand_0045	FIXED	+11aa -> 808aa	1890922	MP018676
+Rhilal_V2R_CM169542.1_2026980	cand_0046	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_2076228	cand_0047	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_2098197	cand_0048	FIXED	+12aa -> 846aa	2106875	MP012952
+Rhilal_V2R_CM169542.1_2508554	cand_0049	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_2622731	cand_0053	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_2646670	cand_0054	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_2782558	cand_0058	FIXED	+2aa -> 863aa	2793039	MP012733
+Rhilal_V2R_CM169542.1_3118034	cand_0060	FIXED	+16aa -> 872aa	3117987	MP012744
+Rhilal_V2R_CM169542.1_3407957	cand_0062	FIXED	+56aa -> 919aa	3407790	MP012751
+Rhilal_V2R_CM169542.1_3438018	cand_0063	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3468819	cand_0064	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3501996	cand_0065	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3560357	cand_0066	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3617548	cand_0067	FIXED	+5aa -> 878aa	3617534	MP012758
+Rhilal_V2R_CM169542.1_3651360	cand_0068	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3765416	cand_0070	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3801181	cand_0071	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_3963496	cand_0073	FIXED	+18aa -> 884aa	3976175	MP012761
+Rhilal_V2R_CM169542.1_4000588	cand_0074	FIXED	+11aa -> 884aa	4000556	MP012766
+Rhilal_V2R_CM169542.1_4161701	cand_0075	FIXED	+18aa -> 884aa	4172275	MP012764
+Rhilal_V2R_CM169542.1_4272430	cand_0076	FIXED	+26aa -> 828aa	4272353	MP013506
+Rhilal_V2R_CM169542.1_4552687	cand_0079	FIXED	+11aa -> 884aa	4552655	MP012770
+Rhilal_V2R_CM169542.1_4586449	cand_0080	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_4609724	cand_0081	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_4644946	cand_0082	FIXED	+6aa -> 803aa	4644929	MP013516
+Rhilal_V2R_CM169542.1_4677982	cand_0083	FIXED	+21aa -> 817aa	4677920	MP013508
+Rhilal_V2R_CM169542.1_4717271	cand_0084	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_4879221	cand_0088	FIXED	+24aa -> 877aa	4879150	MP020053
+Rhilal_V2R_CM169542.1_4926359	cand_0090	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_5015680	cand_0092	FIXED	+5aa -> 877aa	5015666	MP012743
+Rhilal_V2R_CM169542.1_5095386	cand_0093	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_5165240	cand_0095	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_5248366	cand_0098	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_5421787	cand_0101	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_5522801	cand_0105	FIXED	+38aa -> 767aa	5535832	MP005576
+Rhilal_V2R_CM169542.1_5543527	cand_0106	FIXED	+21aa -> 890aa	5543465	MP012771
+Rhilal_V2R_CM169542.1_5647514	cand_0107	FIXED	+21aa -> 895aa	5647452	MP012769
+Rhilal_V2R_CM169542.1_5747036	cand_0109	FIXED	+43aa -> 902aa	5746908	MP012767
+Rhilal_V2R_CM169542.1_5814488	cand_0111	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_5878025	cand_0113	FIXED	+18aa -> 884aa	5888282	MP012765
+Rhilal_V2R_CM169542.1_5988467	cand_0116	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6027829	cand_0117	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6103336	cand_0119	FIXED	+4aa -> 869aa	6132452	MP012748
+Rhilal_V2R_CM169542.1_6131419	cand_0120	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6177707	cand_0121	FIXED	+44aa -> 904aa	6190146	MP020050
+Rhilal_V2R_CM169542.1_6204176	cand_0122	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6230097	cand_0123	FIXED	+2aa -> 874aa	6242408	MP012745
+Rhilal_V2R_CM169542.1_6429254	cand_0124	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6638134	cand_0125	FIXED	+3aa -> 864aa	6648276	MP012695
+Rhilal_V2R_CM169542.1_6660511	cand_0126	FIXED	+16aa -> 801aa	6660464	MP018684
+Rhilal_V2R_CM169542.1_6675823	cand_0127	FIXED	+18aa -> 864aa	6693305	MP020413
+Rhilal_V2R_CM169542.1_6740869	cand_0129	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6838481	cand_0132	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6868983	cand_0134	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6892180	cand_0135	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6961528	cand_0137	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_6987884	cand_0138	FIXED	+2aa -> 869aa	6987879	MP012753
+Rhilal_V2R_CM169542.1_7126463	cand_0144	FIXED	+2aa -> 912aa	7126458	MP011595
+Rhilal_V2R_CM169542.1_7180948	cand_0146	FIXED	+18aa -> 860aa	7180895	MP020439
+Rhilal_V2R_CM169542.1_7239195	cand_0148	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7286434	cand_0149	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7352480	cand_0150	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7372774	cand_0151	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7465626	cand_0155	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7498948	cand_0156	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7541046	cand_0158	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7558155	cand_0159	FIXED	+3aa -> 750aa	7573620	MP003340
+Rhilal_V2R_CM169542.1_7614877	cand_0161	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7662651	cand_0163	FIXED	+25aa -> 854aa	7662577	MP020605
+Rhilal_V2R_CM169542.1_7700913	cand_0164	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7927529	cand_0169	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_7994952	cand_0171	FIXED	+9aa -> 776aa	8005797	MP005875
+Rhilal_V2R_CM169542.1_8002140	cand_0172	FIXED	+44aa -> 922aa	8034819	MP010490
+Rhilal_V2R_CM169542.1_8254806	cand_0179	FIXED	+9aa -> 776aa	8254780	MP005871
+Rhilal_V2R_CM169542.1_8321946	cand_0181	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_8332075	cand_0182	FIXED	+44aa -> 897aa	8357062	MP010509
+Rhilal_V2R_CM169542.1_8406827	cand_0185	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_8538291	cand_0192	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_8678572	cand_0200	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_8768094	cand_0203	FIXED	+1aa -> 895aa	8775483	MP011589
+Rhilal_V2R_CM169542.1_8780230	cand_0204	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_8937991	cand_0208	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_8977877	cand_0209	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_9008490	cand_0210	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_9140038	cand_0213	FIXED	+58aa -> 794aa	9151287	MP020210
+Rhilal_V2R_CM169542.1_9218857	cand_0217	FIXED	+3aa -> 785aa	9218849	MP013674
+Rhilal_V2R_CM169542.1_9317858	cand_0220	FIXED	+11aa -> 871aa	9335078	MP012681
+Rhilal_V2R_CM169542.1_9396958	cand_0222	FIXED	+3aa -> 794aa	9404049	MP013680
+Rhilal_V2R_CM169542.1_9789505	cand_0233	FIXED	+3aa -> 752aa	9789497	MP003328
+Rhilal_V2R_CM169542.1_9807577	cand_0234	FIXED	+3aa -> 875aa	9807569	MP010489
+Rhilal_V2R_CM169542.1_9855626	cand_0235	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_9886005	cand_0236	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_9973892	cand_0239	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10108453	cand_0242	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10228517	cand_0244	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10333744	cand_0247	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10494841	cand_0250	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10579636	cand_0253	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10605617	cand_0254	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10716249	cand_0257	FIXED	+21aa -> 884aa	10716187	MP012760
+Rhilal_V2R_CM169542.1_10795311	cand_0262	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10924277	cand_0265	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_10975344	cand_0268	FIXED	+11aa -> 854aa	10991107	MP012970
+Rhilal_V2R_CM169542.1_10997765	cand_0269	FIXED	+39aa -> 897aa	11008643	MP020054
+Rhilal_V2R_CM169542.1_11025196	cand_0270	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11043137	cand_0271	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11074120	cand_0272	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11119799	cand_0273	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11343358	cand_0281	FIXED	+3aa -> 753aa	11357612	MP003349
+Rhilal_V2R_CM169542.1_11402287	cand_0283	FIXED	+3aa -> 754aa	11420996	MP003342
+Rhilal_V2R_CM169542.1_11431917	cand_0284	FIXED	+3aa -> 788aa	11444505	MP013669
+Rhilal_V2R_CM169542.1_11494428	cand_0286	FIXED	+21aa -> 857aa	11501803	MP011584
+Rhilal_V2R_CM169542.1_11506683	cand_0287	FIXED	+10aa -> 866aa	11506654	MP012963
+Rhilal_V2R_CM169542.1_11599407	cand_0289	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11619104	cand_0290	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11755117	cand_0292	FIXED	+3aa -> 756aa	11755109	MP003329
+Rhilal_V2R_CM169542.1_11845733	cand_0294	FIXED	+35aa -> 764aa	11845629	MP012460
+Rhilal_V2R_CM169542.1_11960425	cand_0298	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_11999642	cand_0299	FIXED	+32aa -> 879aa	11999547	MP020436
+Rhilal_V2R_CM169542.1_12083146	cand_0301	FIXED	+60aa -> 922aa	12115528	MP012683
+Rhilal_V2R_CM169542.1_12121145	cand_0302	FIXED	+19aa -> 893aa	12153013	MP012736
+Rhilal_V2R_CM169542.1_12164608	cand_0303	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_12278062	cand_0308	FIXED	+58aa -> 792aa	12292636	MP020208
+Rhilal_V2R_CM169542.1_13346264	cand_0311	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_19857922	cand_0312	FIXED	+17aa -> 868aa	19857872	MP020417
+Rhilal_V2R_CM169542.1_19886262	cand_0313	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_19974989	cand_0319	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20009539	cand_0320	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20046132	cand_0321	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20102228	cand_0323	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20116451	cand_0324	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20179240	cand_0327	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20197712	cand_0328	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20285051	cand_0332	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20299288	cand_0333	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_20333215	cand_0334	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_21837588	cand_0338	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_21871291	cand_0340	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22001088	cand_0344	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22232510	cand_0351	FIXED	+8aa -> 870aa	22247199	MP013771
+Rhilal_V2R_CM169542.1_22259739	cand_0352	FIXED	+8aa -> 870aa	22274868	MP013772
+Rhilal_V2R_CM169542.1_22314439	cand_0354	FIXED	+20aa -> 861aa	22330648	MP013700
+Rhilal_V2R_CM169542.1_22405714	cand_0357	FIXED	+20aa -> 861aa	22426782	MP013710
+Rhilal_V2R_CM169542.1_22445429	cand_0358	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22538303	cand_0360	FIXED	+20aa -> 858aa	22538244	MP013696
+Rhilal_V2R_CM169542.1_22603632	cand_0361	FIXED	+43aa -> 773aa	22603504	MP013744
+Rhilal_V2R_CM169542.1_22682098	cand_0363	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22791360	cand_0364	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22859081	cand_0365	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22899623	cand_0367	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22983966	cand_0370	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23007618	cand_0372	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23160791	cand_0376	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23234491	cand_0377	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23334502	cand_0378	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23485348	cand_0383	FIXED	+16aa -> 857aa	23503476	MP013701
+Rhilal_V2R_CM169542.1_23593262	cand_0387	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23637306	cand_0388	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23672808	cand_0389	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23696713	cand_0390	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23708612	cand_0391	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23715785	cand_0392	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23724683	cand_0393	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23737863	cand_0394	FIXED	+25aa -> 888aa	23737789	MP013753
+Rhilal_V2R_CM169542.1_23761433	cand_0395	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_96174745	cand_0399	FIXED	+16aa -> 883aa	96183690	MP012617
+Rhilal_V2R_CM169544.1_96842118	cand_0400	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_97352167	cand_0401	FIXED	+34aa -> 863aa	97352066	MP023527
+Rhilal_V2R_CM169544.1_100901498	cand_0403	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_100919836	cand_0404	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_100946712	cand_0405	FIXED	+30aa -> 878aa	100946623	MP023012
+Rhilal_V2R_CM169544.1_100978665	cand_0406	FIXED	+15aa -> 874aa	100987150	MP022981
+Rhilal_V2R_CM169544.1_101084317	cand_0413	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101103470	cand_0414	FIXED	+34aa -> 787aa	101115894	MP004868
+Rhilal_V2R_CM169544.1_101139710	cand_0415	FIXED	+32aa -> 877aa	101139615	MP008541
+Rhilal_V2R_CM169544.1_101160629	cand_0416	FIXED	+37aa -> 907aa	101172158	MP004867
+Rhilal_V2R_CM169544.1_101182242	cand_0418	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101230111	cand_0419	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101275548	cand_0420	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101285270	cand_0421	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101336343	cand_0422	FIXED	+3aa -> 871aa	101354226	MP018769
+Rhilal_V2R_CM169544.1_101359605	cand_0423	FIXED	+35aa -> 909aa	101368777	MP018768
+Rhilal_V2R_CM169544.1_101418310	cand_0425	FIXED	+11aa -> 880aa	101431147	MP004775
+Rhilal_V2R_CM169544.1_101450345	cand_0426	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101495394	cand_0427	FIXED	+13aa -> 790aa	101504049	MP022645
+Rhilal_V2R_CM169544.1_101534425	cand_0428	FIXED	+11aa -> 880aa	101548595	MP004774
+Rhilal_V2R_CM169544.1_101556304	cand_0429	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_101593311	cand_0430	FIXED	+6aa -> 871aa	101608622	MP004783
+Rhilal_V2R_CM169544.1_101648879	cand_0432	FIXED	+22aa -> 793aa	101661164	MP014823
+Rhilal_V2R_CM169544.1_101688023	cand_0433	FIXED	+6aa -> 867aa	101701453	MP004801
+Rhilal_V2R_CM169544.1_101733979	cand_0435	FIXED	+15aa -> 827aa	101750097	MP004752
+Rhilal_V2R_CM169544.1_101757592	cand_0436	FIXED	+20aa -> 889aa	101772909	MP004797
+Rhilal_V2R_CM169544.1_101796833	cand_0437	FIXED	+26aa -> 891aa	101808948	MP004796
+Rhilal_V2R_CM169544.1_101847839	cand_0439	FIXED	+21aa -> 892aa	101858971	MP022717
+Rhilal_V2R_CM169544.1_101885836	cand_0441	FIXED	+19aa -> 895aa	101895058	MP004786
+Rhilal_V2R_CM169544.1_101944355	cand_0443	FIXED	+28aa -> 888aa	101959285	MP022585
+Rhilal_V2R_CM169544.1_101971769	cand_0444	FIXED	+40aa -> 837aa	101986082	MP015844
+Rhilal_V2R_CM169544.1_102037714	cand_0446	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102075571	cand_0447	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102094320	cand_0448	FIXED	+26aa -> 895aa	102106991	MP004798
+Rhilal_V2R_CM169544.1_102132677	cand_0450	FIXED	+26aa -> 895aa	102145302	MP004800
+Rhilal_V2R_CM169544.1_102153680	cand_0451	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102260693	cand_0455	FIXED	+39aa -> 915aa	102271716	MP004794
+Rhilal_V2R_CM169544.1_102360620	cand_0457	FIXED	+58aa -> 918aa	102377013	MP022583
+Rhilal_V2R_CM169544.1_102402826	cand_0458	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102461800	cand_0459	FIXED	+19aa -> 888aa	102476595	MP004792
+Rhilal_V2R_CM169544.1_102493765	cand_0460	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102528528	cand_0461	FIXED	+12aa -> 885aa	102547485	MP022711
+Rhilal_V2R_CM169544.1_102640759	cand_0463	FIXED	+16aa -> 885aa	102652058	MP004778
+Rhilal_V2R_CM169544.1_102716788	cand_0465	FIXED	+8aa -> 880aa	102727892	MP022707
+Rhilal_V2R_CM169544.1_102781560	cand_0467	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102820718	cand_0468	FIXED	+6aa -> 867aa	102834145	MP004802
+Rhilal_V2R_CM169544.1_102951668	cand_0472	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_102980349	cand_0473	FIXED	+19aa -> 895aa	102989077	MP004791
+Rhilal_V2R_CM169544.1_103034610	cand_0474	FIXED	+23aa -> 817aa	103049158	MP022778
+Rhilal_V2R_CM169544.1_103062543	cand_0475	FIXED	+11aa -> 808aa	103082980	MP015845
+Rhilal_V2R_CM169544.1_103171656	cand_0478	FIXED	+15aa -> 888aa	103183892	MP022725
+Rhilal_V2R_CM169544.1_103213362	cand_0480	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_103245081	cand_0481	FIXED	+11aa -> 885aa	103261719	MP022152
+Rhilal_V2R_CM169544.1_103300384	cand_0482	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_103386021	cand_0485	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_103402236	cand_0486	FIXED	+5aa -> 884aa	103416474	MP004776
+Rhilal_V2R_CM169544.1_103507765	cand_0489	FIXED	+1aa -> 792aa	103531386	MP015829
+Rhilal_V2R_CM169544.1_103539305	cand_0490	FIXED	+6aa -> 892aa	103548540	MP004789
+Rhilal_V2R_CM169544.1_103581074	cand_0492	FIXED	+6aa -> 875aa	103610806	MP004795
+Rhilal_V2R_CM169544.1_103662266	cand_0494	FIXED	+6aa -> 875aa	103686726	MP004788
+Rhilal_V2R_CM169544.1_103697170	cand_0495	FIXED	+6aa -> 875aa	103715622	MP004785
+Rhilal_V2R_CM169544.1_103726365	cand_0496	FIXED	+6aa -> 875aa	103744560	MP004787
+Rhilal_V2R_CM169544.1_103792683	cand_0498	FIXED	+6aa -> 874aa	103814346	MP004804
+Rhilal_V2R_CM169544.1_103823673	cand_0499	FIXED	+1aa -> 813aa	103843025	MP022555
+Rhilal_V2R_CM169544.1_103850712	cand_0500	FIXED	+6aa -> 875aa	103866859	MP004784
+Rhilal_V2R_CM169544.1_103911470	cand_0502	FIXED	+6aa -> 875aa	103926576	MP004793
+Rhilal_V2R_CM169544.1_103952791	cand_0503	FIXED	+16aa -> 883aa	103967471	MP022713
+Rhilal_V2R_CM169544.1_104018840	cand_0506	FIXED	+5aa -> 873aa	104034458	MP004782
+Rhilal_V2R_CM169544.1_104235413	cand_0509	FIXED	+21aa -> 891aa	104235351	MP023503
+Rhilal_V2R_CM169544.1_104260723	cand_0510	FIXED	+41aa -> 854aa	104260601	MP004717
+Rhilal_V2R_CM169544.1_104297270	cand_0511	FIXED	+31aa -> 883aa	104297178	MP013593
+Rhilal_V2R_CM169544.1_104329285	cand_0512	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_104353029	cand_0513	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_104390703	cand_0515	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_104409970	cand_0516	FIXED	+17aa -> 895aa	104409920	MP023500
+Rhilal_V2R_CM169544.1_104434325	cand_0517	FIXED	+59aa -> 873aa	104434149	MP004716
+Rhilal_V2R_CM169544.1_104456378	cand_0518	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_104507228	cand_0520	FIXED	+14aa -> 873aa	104507187	MP018503
+Rhilal_V2R_CM169544.1_104524242	cand_0521	FIXED	+27aa -> 871aa	104524162	MP009809
+Rhilal_V2R_CM169544.1_104542400	cand_0522	FIXED	+14aa -> 869aa	104542359	MP018505
+Rhilal_V2R_CM169544.1_104567576	cand_0523	FIXED	+14aa -> 869aa	104567535	MP018504
+Rhilal_V2R_CM169544.1_112132161	cand_0525	FIXED	+2aa -> 897aa	112142952	MP005441
+Rhilal_V2R_CM169544.1_112149832	cand_0526	FIXED	+2aa -> 906aa	112149827	MP004697
+Rhilal_V2R_CM169544.1_112191015	cand_0527	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_112217244	cand_0528	FIXED	+2aa -> 887aa	112217239	MP005436
+Rhilal_V2R_CM169544.1_112236856	cand_0529	FIXED	+41aa -> 911aa	112252835	MP003717
+Rhilal_V2R_CM169544.1_112354497	cand_0533	FIXED	+41aa -> 911aa	112370351	MP003716
+Rhilal_V2R_CM169544.1_112384916	cand_0534	FIXED	+2aa -> 887aa	112384911	MP005435
+Rhilal_V2R_CM169544.1_112409436	cand_0535	FIXED	+2aa -> 889aa	112416302	MP005437
+Rhilal_V2R_CM169544.1_112463043	cand_0538	FIXED	+56aa -> 751aa	112462876	MP005157
+Rhilal_V2R_CM169544.1_112506237	cand_0539	FIXED	+58aa -> 752aa	112506064	MP005144
+Rhilal_V2R_CM169544.1_112604430	cand_0543	FIXED	+13aa -> 897aa	112604392	MP004687
+Rhilal_V2R_CM169544.1_112673273	cand_0546	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_112695202	cand_0547	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_112763874	cand_0548	FIXED	+13aa -> 899aa	112763836	MP004675
+Rhilal_V2R_CM169544.1_112923706	cand_0555	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113007836	cand_0558	FIXED	+33aa -> 897aa	113007738	MP003694
+Rhilal_V2R_CM169544.1_113035136	cand_0559	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113117462	cand_0560	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113140878	cand_0561	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113197582	cand_0563	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113218656	cand_0564	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113270808	cand_0566	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113304327	cand_0567	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113394258	cand_0569	FIXED	+6aa -> 898aa	113405110	MP004692
+Rhilal_V2R_CM169544.1_113459878	cand_0572	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113515257	cand_0574	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113560659	cand_0575	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113585282	cand_0576	FIXED	+31aa -> 845aa	113585190	MP022356
+Rhilal_V2R_CM169544.1_113635381	cand_0578	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_113713878	cand_0581	FIXED	+50aa -> 887aa	113713729	MP000897
+Rhilal_V2R_CM169544.1_113868931	cand_0588	FIXED	+20aa -> 899aa	113881652	MP003704
+Rhilal_V2R_CM169544.1_113885875	cand_0589	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_115368142	cand_0593	FIXED	+13aa -> 877aa	115377101	MP012186
+Rhilal_V2R_CM169544.1_115709217	cand_0601	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_115729136	cand_0602	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_115743685	cand_0603	FIXED	+29aa -> 795aa	115743599	MP019272
+Rhilal_V2R_CM169544.1_115780953	cand_0604	FIXED	+31aa -> 880aa	115780861	MP022212
+Rhilal_V2R_CM169544.1_115820955	cand_0605	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_115868688	cand_0606	FIXED	+21aa -> 825aa	115868626	MP022311
+Rhilal_V2R_CM169544.1_115917793	cand_0607	FIXED	+46aa -> 878aa	115917656	MP011333
+Rhilal_V2R_CM169544.1_115948536	cand_0608	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_116038086	cand_0610	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_116138832	cand_0613	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_116171266	cand_0614	FIXED	+33aa -> 878aa	116171168	MP000513
+Rhilal_V2R_CM169544.1_116454465	cand_0621	FIXED	+20aa -> 840aa	116454406	MP001231
+Rhilal_V2R_CM169544.1_116488106	cand_0622	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_116580183	cand_0625	FIXED	+8aa -> 789aa	116580160	MP004617
+Rhilal_V2R_CM169544.1_116672336	cand_0628	FIXED	+5aa -> 802aa	116672322	MP007941
+Rhilal_V2R_CM169544.1_116745249	cand_0630	FIXED	+32aa -> 887aa	116767136	MP003921
+Rhilal_V2R_CM169544.1_116915587	cand_0634	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117024286	cand_0637	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117062407	cand_0638	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117269997	cand_0643	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117314051	cand_0645	FIXED	+39aa -> 844aa	117313935	MP001286
+Rhilal_V2R_CM169544.1_117392927	cand_0647	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117600512	cand_0652	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117922068	cand_0660	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_117985624	cand_0662	FIXED	+20aa -> 825aa	117985565	MP001292
+Rhilal_V2R_CM169544.1_118052972	cand_0663	FIXED	+50aa -> 882aa	118052823	MP011340
+Rhilal_V2R_CM169544.1_118119441	cand_0665	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_118147816	cand_0666	FIXED	+20aa -> 878aa	118147757	MP003920
+Rhilal_V2R_CM169544.1_118250474	cand_0667	FIXED	+33aa -> 865aa	118250376	MP006994
+Rhilal_V2R_CM169544.1_118307557	cand_0668	FIXED	+1aa -> 804aa	118307555	MP021818
+Rhilal_V2R_CM169544.1_118386326	cand_0671	FIXED	+26aa -> 858aa	118399476	MP006990
+Rhilal_V2R_CM169544.1_118569502	cand_0678	FIXED	+21aa -> 899aa	118584256	MP011635
+Rhilal_V2R_CM169544.1_118590668	cand_0679	FIXED	+25aa -> 888aa	118606363	MP003884
+Rhilal_V2R_CM169544.1_118672246	cand_0682	FIXED	+32aa -> 884aa	118685766	MP022214
+Rhilal_V2R_CM169544.1_118709544	cand_0683	FIXED	+6aa -> 841aa	118709527	MP014571
+Rhilal_V2R_CM169544.1_118743071	cand_0686	FIXED	+11aa -> 845aa	118743039	MP014577
+Rhilal_V2R_CM169544.1_118786697	cand_0688	FIXED	+11aa -> 845aa	118786665	MP014580
+Rhilal_V2R_CM169544.1_118841263	cand_0690	FIXED	+11aa -> 855aa	118841231	MP014581
+Rhilal_V2R_CM169544.1_118873226	cand_0691	FIXED	+12aa -> 817aa	118873191	MP012994
+Rhilal_V2R_CM169544.1_118894580	cand_0692	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_118911869	cand_0693	FIXED	+7aa -> 879aa	118922277	MP014775
+Rhilal_V2R_CM169544.1_118941327	cand_0694	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119004458	cand_0697	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119098161	cand_0698	FIXED	+1aa -> 803aa	119114834	MP001295
+Rhilal_V2R_CM169544.1_119128917	cand_0699	FIXED	+25aa -> 897aa	119140217	MP003819
+Rhilal_V2R_CM169544.1_119151912	cand_0700	FIXED	+54aa -> 891aa	119165755	MP004572
+Rhilal_V2R_CM169544.1_119220976	cand_0702	FIXED	+23aa -> 889aa	119228325	MP003821
+Rhilal_V2R_CM169544.1_119251309	cand_0704	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119346945	cand_0709	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119375793	cand_0710	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119437725	cand_0713	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119459326	cand_0714	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119511608	cand_0716	FIXED	+21aa -> 751aa	119511546	MP013075
+Rhilal_V2R_CM169544.1_119536751	cand_0717	FIXED	+14aa -> 881aa	119550464	MP014778
+Rhilal_V2R_CM169544.1_119595527	cand_0719	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119712317	cand_0722	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119728811	cand_0723	FIXED	+49aa -> 905aa	119728665	MP014717
+Rhilal_V2R_CM169544.1_119766878	cand_0725	FIXED	+9aa -> 838aa	119766852	MP010551
+Rhilal_V2R_CM169544.1_119784461	cand_0726	FIXED	+45aa -> 919aa	119784327	MP010462
+Rhilal_V2R_CM169544.1_119809118	cand_0727	FIXED	+8aa -> 884aa	119809095	MP010461
+Rhilal_V2R_CM169544.1_119828901	cand_0728	FIXED	+8aa -> 884aa	119828878	MP014905
+Rhilal_V2R_CM169544.1_119858750	cand_0729	FIXED	+10aa -> 885aa	119858721	MP010464
+Rhilal_V2R_CM169544.1_119916838	cand_0732	FIXED	+9aa -> 884aa	119916812	MP010467
+Rhilal_V2R_CM169544.1_119942012	cand_0733	FIXED	+10aa -> 882aa	119941983	MP010460
+Rhilal_V2R_CM169544.1_119967629	cand_0734	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_119985905	cand_0735	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120007069	cand_0736	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120094445	cand_0740	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120112352	cand_0741	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120151423	cand_0742	FIXED	+21aa -> 751aa	120159605	MP013085
+Rhilal_V2R_CM169544.1_120163080	cand_0744	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120269877	cand_0749	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120320337	cand_0751	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120337600	cand_0752	FIXED	+47aa -> 850aa	120337460	MP003753
+Rhilal_V2R_CM169544.1_120436333	cand_0758	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120482345	cand_0761	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120524087	cand_0763	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120574670	cand_0765	FIXED	+36aa -> 849aa	120574563	MP015254
+Rhilal_V2R_CM169544.1_120593657	cand_0766	FIXED	+37aa -> 850aa	120593547	MP015259
+Rhilal_V2R_CM169544.1_120620064	cand_0767	FIXED	+37aa -> 850aa	120619954	MP015253
+Rhilal_V2R_CM169544.1_120644825	cand_0769	FIXED	+37aa -> 850aa	120644715	MP015256
+Rhilal_V2R_CM169544.1_120667739	cand_0770	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_120735635	cand_0776	FIXED	+48aa -> 894aa	120735492	MP021730
+Rhilal_V2R_CM169544.1_120769998	cand_0778	FIXED	+12aa -> 898aa	120769963	MP009527
+Rhilal_V2R_CM169544.1_120815752	cand_0780	FIXED	+22aa -> 886aa	120815687	MP003738
+Rhilal_V2R_CM169544.1_120861477	cand_0782	FIXED	+20aa -> 777aa	120861418	MP021564
+Rhilal_V2R_CM169544.1_120877253	cand_0783	FIXED	+8aa -> 874aa	120877230	MP021060
+Rhilal_V2R_CM169544.1_120944233	cand_0787	FIXED	+11aa -> 879aa	120944201	MP003739
+Rhilal_V2R_CM169544.1_120958224	cand_0788	FIXED	+19aa -> 898aa	120958168	MP003734
+Rhilal_V2R_CM169544.1_120984697	cand_0789	FIXED	+19aa -> 898aa	120984641	MP003733
+Rhilal_V2R_CM169544.1_121008724	cand_0791	FIXED	+8aa -> 887aa	121008701	MP003737
+Rhilal_V2R_CM169544.1_121050386	cand_0794	FIXED	+12aa -> 893aa	121069344	MP003735
+Rhilal_V2R_CM169544.1_121085082	cand_0796	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_121104196	cand_0797	FIXED	+5aa -> 815aa	121104182	MP013436
+Rhilal_V2R_CM169544.1_121137508	cand_0800	FIXED	+39aa -> 836aa	121137392	MP017830
+Rhilal_V2R_CM169544.1_121183221	cand_0803	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_122555244	cand_0807	FIXED	+14aa -> 884aa	122570199	MP021051
+Rhilal_V2R_CM169544.1_122766371	cand_0814	FIXED	+20aa -> 869aa	122797155	MP009810
+Rhilal_V2R_CM169544.1_122801840	cand_0815	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_122815481	cand_0816	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_122909341	cand_0821	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_122924222	cand_0822	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_122944699	cand_0823	FIXED	+11aa -> 812aa	122950701	MP020681
+Rhilal_V2R_CM169544.1_122989655	cand_0825	FIXED	+24aa -> 893aa	122997250	MP021148
+Rhilal_V2R_CM169544.1_123005549	cand_0826	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_123064705	cand_0829	FIXED	+24aa -> 894aa	123077330	MP021086
+Rhilal_V2R_CM169544.1_123073869	cand_0830	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_123097478	cand_0831	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_123189485	cand_0836	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_124418290	cand_0846	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_124422361	cand_0847	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_124457257	cand_0849	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_124466694	cand_0850	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169544.1_124505550	cand_0852	residual	no clean upstream ATG in window		
+Rhilal_V2R_JBXIVC010000026.1_15498	cand_0855	residual	no clean upstream ATG in window		
+Rhilal_V2R_JBXIVC010000026.1_32292	cand_0856	residual	no clean upstream ATG in window		
+Rhilal_V2R_JBXIVC010000026.1_50567	cand_0857	residual	no clean upstream ATG in window		
+Rhilal_V2R_JBXIVC010000026.1_79910	cand_0858	residual	no clean upstream ATG in window		
+Rhilal_V2R_JBXIVC010000026.1_165190	cand_0860	FIXED	+56aa -> 754aa	165023	MP005162
+Rhilal_V2R_JBXIVC010000037.1_13723	cand_0864	FIXED	+12aa -> 798aa	13688	MP022657
+Rhilal_V2R_JBXIVC010000037.1_28380	cand_0865	FIXED	+21aa -> 892aa	28318	MP022716
+Rhilal_V2R_JBXIVC010000037.1_78095	cand_0867	FIXED	+26aa -> 876aa	78018	MP004799
+Rhilal_V2R_JBXIVC010000037.1_134233	cand_0869	FIXED	+22aa -> 875aa	134168	MP013606
+Rhilal_V2R_JBXIVC010000043.1_115983	cand_0873	FIXED	+20aa -> 884aa	124368	MP012762
+Rhilal_V2R_CM169542.1_10378010	cand_0248	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22869342	cand_0366	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_22994155	cand_0371	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23345233	cand_0379	residual	no clean upstream ATG in window		
+Rhilal_V2R_CM169542.1_23495456	cand_0384	residual	no clean upstream ATG in window		

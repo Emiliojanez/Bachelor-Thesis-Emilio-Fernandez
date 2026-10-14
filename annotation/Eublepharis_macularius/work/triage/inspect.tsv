@@ -1,0 +1,431 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Eubmac_V2R_NC_072791.1_148569676	NC_072791.1	148569676	148580909	+	MP007383	intact	627	4	1	1	1	no	yes	0	cand_0001	suspect	INSPECT	len 627	
+Eubmac_V2R_NC_072793.1_159464077	NC_072793.1	159464077	159477699	-	MP017819	intact	865	7	1	1	1	no	no	0	cand_0003	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_159500903	NC_072793.1	159500903	159510469	-	MP017784	intact	544	6	0	1	1	no	no	0	cand_0004	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 544; no M-start	
+Eubmac_V2R_NC_072793.1_159530780	NC_072793.1	159530780	159564422	-	MP017820	intact	855	7	1	1	1	no	no	0	cand_0005	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_161832045	NC_072793.1	161832045	161862535	-	MP009452	intact	633	6	2	1	1	no	yes	0	cand_0007	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_161862205	NC_072793.1	161862205	161892259	-	MP007477	intact	602	5	1	1	1	no	yes	0	cand_0008	suspect	INSPECT	len 602	
+Eubmac_V2R_NC_072793.1_161912413	NC_072793.1	161912413	161944112	-	MP018267	intact	794	5	1	1	1	no	no	0	cand_0010	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_161970506	NC_072793.1	161970506	161988959	-	MP010347	intact	875	6	1	1	1	no	no	0	cand_0012	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_162116585	NC_072793.1	162116585	162147856	-	MP018268	intact	794	5	1	1	1	no	no	0	cand_0015	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_162174258	NC_072793.1	162174258	162190776	-	MP018273	intact	791	5	1	1	1	no	no	0	cand_0017	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_162312026	NC_072793.1	162312026	162326514	-	MP011530	intact	856	6	1	1	1	no	no	0	cand_0021	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_162344793	NC_072793.1	162344793	162351808	-	MP018471	intact	692	4	1	1	1	no	no	0	cand_0023	suspect	INSPECT	len 692; no M-start	
+Eubmac_V2R_NC_072793.1_162351112	NC_072793.1	162351112	162382022	-	MP007451	intact	411	2	0	1	0	no	no	0	cand_0024	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 411; no M-start	
+Eubmac_V2R_NC_072793.1_162432521	NC_072793.1	162432521	162459059	-	MP012611	intact	593	3	1	1	1	no	no	0	cand_0025	suspect	INSPECT	len 593; no M-start	
+Eubmac_V2R_NC_072793.1_162557047	NC_072793.1	162557047	162567972	-	MP018467	intact	684	4	1	1	1	no	no	0	cand_0028	suspect	INSPECT	len 684; no M-start	
+Eubmac_V2R_NC_072793.1_166683397	NC_072793.1	166683397	166694961	+	MP018393	intact	846	6	1	1	1	no	no	0	cand_0033	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_168628252	NC_072793.1	168628252	168642445	-	MP009477	intact	701	6	2	1	1	no	yes	0	cand_0035	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_168642133	NC_072793.1	168642133	168668796	-	MP005247	intact	621	5	1	1	1	no	no	0	cand_0036	suspect	INSPECT	len 621; no M-start	
+Eubmac_V2R_NC_072793.1_168703483	NC_072793.1	168703483	168730765	-	MP016197	intact	598	7	1	0	0	no	no	0	cand_0038	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 598; no M-start	
+Eubmac_V2R_NC_072793.1_168731778	NC_072793.1	168731778	168750067	-	MP016196	intact	629	8	1	0	0	no	yes	0	cand_0039	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629	
+Eubmac_V2R_NC_072793.1_168774175	NC_072793.1	168774175	168795929	-	MP017818	intact	876	6	1	1	1	no	no	0	cand_0041	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_174412381	NC_072793.1	174412381	174432080	-	MP016200	intact	547	4	1	0	1	no	yes	0	cand_0042	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 547	
+Eubmac_V2R_NC_072793.1_174439194	NC_072793.1	174439194	174450671	-	MP010372	intact	860	6	1	1	1	no	no	0	cand_0044	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_174947095	NC_072793.1	174947095	174970376	-	MP018380	intact	841	6	1	1	1	no	no	0	cand_0046	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175010024	NC_072793.1	175010024	175029259	-	MP011548	intact	859	6	1	1	1	no	no	0	cand_0048	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175032452	NC_072793.1	175032452	175046453	-	MP018383	intact	844	6	1	1	1	no	no	0	cand_0049	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175126801	NC_072793.1	175126801	175136616	+	MP018022	intact	693	4	1	1	1	no	no	0	cand_0054	suspect	INSPECT	len 693; no M-start	
+Eubmac_V2R_NC_072793.1_175140362	NC_072793.1	175140362	175163140	+	MP016239	intact	629	6	1	0	1	no	yes	0	cand_0055	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629	
+Eubmac_V2R_NC_072793.1_175235244	NC_072793.1	175235244	175249295	-	MP010334	intact	872	6	1	1	1	no	no	0	cand_0059	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175254342	NC_072793.1	175254342	175272105	-	MP016233	intact	629	6	1	0	1	no	yes	0	cand_0061	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629	
+Eubmac_V2R_NC_072793.1_175280414	NC_072793.1	175280414	175314889	-	MP017894	intact	954	8	2	1	1	no	no	0	cand_0062	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_175323238	NC_072793.1	175323238	175344744	-	MP009465	intact	709	6	2	1	1	no	yes	0	cand_0064	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_175344414	NC_072793.1	175344414	175360598	-	MP016236	intact	629	6	1	0	1	no	yes	0	cand_0065	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629	
+Eubmac_V2R_NC_072793.1_175385142	NC_072793.1	175385142	175401074	-	MP005846	intact	771	5	1	1	1	no	no	0	cand_0067	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175414143	NC_072793.1	175414143	175432733	-	MP016237	intact	629	6	1	0	1	no	yes	0	cand_0068	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629	
+Eubmac_V2R_NC_072793.1_175439179	NC_072793.1	175439179	175456776	-	MP010363	intact	864	6	1	1	1	no	no	0	cand_0069	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175468706	NC_072793.1	175468706	175488176	+	MP017996	intact	871	6	1	1	1	no	no	0	cand_0070	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_175503550	NC_072793.1	175503550	175527101	+	MP016214	intact	362	3	1	0	0	no	no	0	cand_0071	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 362; no M-start	
+Eubmac_V2R_NC_072793.1_175526774	NC_072793.1	175526774	175556729	+	MP009462	intact	705	6	2	1	1	no	yes	0	cand_0072	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_176073573	NC_072793.1	176073573	176103468	-	MP008254	intact	663	4	1	0	1	no	no	0	cand_0077	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 663; no M-start	
+Eubmac_V2R_NC_072793.1_176102721	NC_072793.1	176102721	176116045	-	MP018239	intact	350	2	0	1	0	no	no	0	cand_0078	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 350; no M-start	
+Eubmac_V2R_NC_072793.1_176212562	NC_072793.1	176212562	176226981	+	MP018017	intact	873	6	1	1	1	no	no	0	cand_0079	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_176695625	NC_072793.1	176695625	176709935	-	MP005339	intact	882	6	1	1	1	no	no	0	cand_0080	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_176854184	NC_072793.1	176854184	176872324	+	MP005742	intact	1079	9	1	1	1	no	no	0	cand_0083	suspect	INSPECT	len 1079; no M-start	
+Eubmac_V2R_NC_072793.1_176864940	NC_072793.1	176864940	176894153	+	MP010263	intact	778	5	1	1	1	no	no	0	cand_0084	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_176922773	NC_072793.1	176922773	176945264	-	MP020008	intact	1380	11	1	2	2	no	no	0	cand_0087	suspect	INSPECT	len 1380; no M-start	
+Eubmac_V2R_NC_072793.1_176974724	NC_072793.1	176974724	176982738	+	MP020441	intact	783	5	1	1	1	no	no	0	cand_0089	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177028816	NC_072793.1	177028816	177049921	+	MP019849	intact	834	6	1	1	1	no	no	0	cand_0091	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177068323	NC_072793.1	177068323	177077566	+	MP016243	intact	714	5	1	1	1	no	yes	0	cand_0093	suspect	INSPECT	len 714	
+Eubmac_V2R_NC_072793.1_177109351	NC_072793.1	177109351	177119278	+	MP022047	intact	885	6	1	1	1	no	no	0	cand_0096	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177127004	NC_072793.1	177127004	177152549	-	MP021185	intact	1393	10	1	2	1	no	no	0	cand_0098	suspect	INSPECT	len 1393; no M-start	
+Eubmac_V2R_NC_072793.1_177257671	NC_072793.1	177257671	177268787	-	MP000876	intact	598	5	1	1	0	no	no	0	cand_0102	suspect	INSPECT	len 598; no M-start	
+Eubmac_V2R_NC_072793.1_177336902	NC_072793.1	177336902	177345488	-	MP016253	intact	677	5	1	1	1	no	yes	0	cand_0104	suspect	INSPECT	len 677	
+Eubmac_V2R_NC_072793.1_177370750	NC_072793.1	177370750	177376754	-	MP016262	intact	631	4	1	1	1	no	no	0	cand_0105	suspect	INSPECT	len 631; no M-start	
+Eubmac_V2R_NC_072793.1_177386519	NC_072793.1	177386519	177398268	-	MP020483	intact	796	5	1	1	1	no	no	0	cand_0106	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177397977	NC_072793.1	177397977	177413574	-	MP014370	intact	549	4	1	2	1	no	no	0	cand_0107	suspect	INSPECT	len 549; no M-start	
+Eubmac_V2R_NC_072793.1_177408282	NC_072793.1	177408282	177430747	-	MP007382	intact	799	5	1	1	1	no	no	0	cand_0108	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177436462	NC_072793.1	177436462	177446665	-	MP020465	intact	800	5	1	1	1	no	no	0	cand_0109	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177453295	NC_072793.1	177453295	177475901	-	MP016277	intact	635	4	1	1	1	no	no	0	cand_0110	suspect	INSPECT	len 635; no M-start	
+Eubmac_V2R_NC_072793.1_177485296	NC_072793.1	177485296	177504025	-	MP020533	intact	795	5	1	1	1	no	no	0	cand_0111	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177524330	NC_072793.1	177524330	177533656	-	MP016270	intact	636	4	1	1	1	no	no	0	cand_0112	suspect	INSPECT	len 636; no M-start	
+Eubmac_V2R_NC_072793.1_177583596	NC_072793.1	177583596	177585000	-	MP000967	intact	371	2	0	1	0	no	no	0	cand_0113	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 371; no M-start	
+Eubmac_V2R_NC_072793.1_177593558	NC_072793.1	177593558	177603385	-	MP016271	intact	636	4	1	1	1	no	no	0	cand_0114	suspect	INSPECT	len 636; no M-start	
+Eubmac_V2R_NC_072793.1_177616782	NC_072793.1	177616782	177644437	-	MP014360	intact	615	4	2	0	1	no	no	0	cand_0115	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_177643555	NC_072793.1	177643555	177653381	-	MP016273	intact	636	4	1	1	1	no	no	0	cand_0116	suspect	INSPECT	len 636; no M-start	
+Eubmac_V2R_NC_072793.1_177661220	NC_072793.1	177661220	177677117	-	MP014324	intact	585	5	1	1	1	no	no	0	cand_0117	suspect	INSPECT	len 585; no M-start	
+Eubmac_V2R_NC_072793.1_177687585	NC_072793.1	177687585	177706327	-	MP013881	intact	795	5	1	1	1	no	no	0	cand_0118	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_177743381	NC_072793.1	177743381	177759773	-	MP000846	intact	635	3	1	1	0	no	no	0	cand_0120	suspect	INSPECT	len 635; no M-start	
+Eubmac_V2R_NC_072793.1_177768037	NC_072793.1	177768037	177788768	-	MP016274	intact	635	4	1	1	1	no	no	0	cand_0121	suspect	INSPECT	len 635; no M-start	
+Eubmac_V2R_NC_072793.1_177859134	NC_072793.1	177859134	177860533	-	MP000968	intact	372	2	0	1	0	no	no	0	cand_0123	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 372; no M-start	
+Eubmac_V2R_NC_072793.1_177873449	NC_072793.1	177873449	177886373	-	MP014877	intact	653	5	1	1	1	no	no	0	cand_0124	suspect	INSPECT	len 653; no M-start	
+Eubmac_V2R_NC_072793.1_177910427	NC_072793.1	177910427	177918510	-	MP016269	intact	569	4	1	1	0	no	no	0	cand_0125	suspect	INSPECT	len 569; no M-start	
+Eubmac_V2R_NC_072793.1_177997340	NC_072793.1	177997340	178018359	-	MP000844	intact	637	3	1	1	0	no	yes	0	cand_0127	suspect	INSPECT	len 637	
+Eubmac_V2R_NC_072793.1_178031325	NC_072793.1	178031325	178042678	-	MP016261	intact	638	5	1	1	1	no	no	0	cand_0128	suspect	INSPECT	len 638; no M-start	
+Eubmac_V2R_NC_072793.1_178050271	NC_072793.1	178050271	178059813	-	MP020450	intact	813	5	1	1	1	no	no	0	cand_0129	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178081632	NC_072793.1	178081632	178100718	-	MP016259	intact	642	5	1	1	1	no	no	0	cand_0130	suspect	INSPECT	len 642; no M-start	
+Eubmac_V2R_NC_072793.1_178144797	NC_072793.1	178144797	178177932	-	MP014350	intact	619	4	2	0	1	no	no	0	cand_0131	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_178195685	NC_072793.1	178195685	178215147	-	MP016267	intact	642	5	1	1	1	no	no	0	cand_0133	suspect	INSPECT	len 642; no M-start	
+Eubmac_V2R_NC_072793.1_178236198	NC_072793.1	178236198	178250152	-	MP020452	intact	813	5	1	1	1	no	no	0	cand_0135	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178257752	NC_072793.1	178257752	178267225	-	MP013882	intact	796	5	1	1	1	no	no	0	cand_0136	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178279382	NC_072793.1	178279382	178297603	-	MP000898	intact	867	6	1	1	1	no	no	0	cand_0137	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178308221	NC_072793.1	178308221	178322600	-	MP013876	intact	792	5	1	1	1	no	no	0	cand_0138	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178370402	NC_072793.1	178370402	178377303	-	MP008301	intact	469	5	1	0	1	no	yes	0	cand_0139	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 469	
+Eubmac_V2R_NC_072793.1_178388017	NC_072793.1	178388017	178395080	-	MP008302	intact	469	5	1	0	1	no	yes	0	cand_0140	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 469	
+Eubmac_V2R_NC_072793.1_178491069	NC_072793.1	178491069	178498027	-	MP007563	intact	695	4	1	1	1	no	yes	0	cand_0143	suspect	INSPECT	len 695	
+Eubmac_V2R_NC_072793.1_178497175	NC_072793.1	178497175	178503201	-	MP000090	intact	436	3	0	1	0	no	no	0	cand_0144	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 436; no M-start	
+Eubmac_V2R_NC_072793.1_178515458	NC_072793.1	178515458	178527573	+	MP016265	intact	645	5	1	1	1	no	no	0	cand_0145	suspect	INSPECT	len 645; no M-start	
+Eubmac_V2R_NC_072793.1_178555596	NC_072793.1	178555596	178565228	+	MP020454	intact	813	5	1	1	1	no	no	0	cand_0146	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178604152	NC_072793.1	178604152	178620899	+	MP000848	intact	642	3	1	1	0	no	yes	0	cand_0148	suspect	INSPECT	len 642	
+Eubmac_V2R_NC_072793.1_178695198	NC_072793.1	178695198	178702837	+	MP000821	intact	446	3	1	1	1	no	no	0	cand_0149	suspect	INSPECT	len 446; no M-start	
+Eubmac_V2R_NC_072793.1_178741140	NC_072793.1	178741140	178754840	+	MP004283	intact	870	6	1	1	1	no	no	0	cand_0150	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178799179	NC_072793.1	178799179	178806124	+	MP020695	intact	800	6	1	1	0	no	no	0	cand_0151	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178805224	NC_072793.1	178805224	178836629	+	MP009982	intact	1108	8	2	1	1	no	yes	0	cand_0152	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_178837285	NC_072793.1	178837285	178852845	+	MP020715	intact	805	5	1	1	1	no	no	0	cand_0153	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178859457	NC_072793.1	178859457	178871155	+	MP017380	intact	698	4	1	1	1	no	no	0	cand_0154	suspect	INSPECT	len 698; no M-start	
+Eubmac_V2R_NC_072793.1_178878040	NC_072793.1	178878040	178882216	+	MP007565	intact	400	3	1	0	1	no	yes	0	cand_0155	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 400	
+Eubmac_V2R_NC_072793.1_178917656	NC_072793.1	178917656	178925634	+	MP013878	intact	796	5	1	1	1	no	no	0	cand_0156	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_178934097	NC_072793.1	178934097	178947039	+	MP016260	intact	639	5	1	1	1	no	no	0	cand_0157	suspect	INSPECT	len 639; no M-start	
+Eubmac_V2R_NC_072793.1_178984167	NC_072793.1	178984167	178998583	+	MP013873	intact	796	5	1	1	1	no	no	0	cand_0158	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179012953	NC_072793.1	179012953	179020555	+	MP001195	intact	428	4	1	0	1	no	yes	0	cand_0159	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 428	
+Eubmac_V2R_NC_072793.1_179059912	NC_072793.1	179059912	179067453	+	MP013861	intact	796	5	1	1	1	no	no	0	cand_0160	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179081606	NC_072793.1	179081606	179096072	+	MP020519	intact	798	5	1	1	1	no	no	0	cand_0161	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179124748	NC_072793.1	179124748	179148027	+	MP000891	intact	875	6	1	1	1	no	no	0	cand_0162	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179157098	NC_072793.1	179157098	179180368	+	MP005322	intact	878	6	1	1	1	no	no	0	cand_0163	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179175456	NC_072793.1	179175456	179199997	+	MP013849	intact	899	7	1	1	1	no	no	0	cand_0164	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179231241	NC_072793.1	179231241	179242779	+	MP007568	intact	542	5	1	1	1	no	yes	0	cand_0166	suspect	INSPECT	len 542	
+Eubmac_V2R_NC_072793.1_179284342	NC_072793.1	179284342	179299906	+	MP020485	intact	835	6	1	1	1	no	no	0	cand_0168	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179318566	NC_072793.1	179318566	179324020	+	MP016258	intact	630	4	1	1	1	no	no	0	cand_0169	suspect	INSPECT	len 630; no M-start	
+Eubmac_V2R_NC_072793.1_179337255	NC_072793.1	179337255	179348792	-	MP020494	intact	797	5	1	1	1	no	no	0	cand_0170	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179387548	NC_072793.1	179387548	179396705	-	MP007556	intact	368	3	1	0	1	no	yes	0	cand_0171	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 368	
+Eubmac_V2R_NC_072793.1_179414316	NC_072793.1	179414316	179420540	-	MP016254	intact	629	4	1	1	1	no	no	0	cand_0172	suspect	INSPECT	len 629; no M-start	
+Eubmac_V2R_NC_072793.1_179432201	NC_072793.1	179432201	179449883	-	MP020493	intact	797	5	1	1	1	no	no	0	cand_0173	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179489323	NC_072793.1	179489323	179500073	-	MP020490	intact	797	5	1	1	1	no	no	0	cand_0174	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179517440	NC_072793.1	179517440	179523665	-	MP016257	intact	629	4	1	1	1	no	no	0	cand_0175	suspect	INSPECT	len 629; no M-start	
+Eubmac_V2R_NC_072793.1_179536948	NC_072793.1	179536948	179548489	-	MP013866	intact	797	5	1	1	1	no	no	0	cand_0176	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179587918	NC_072793.1	179587918	179597240	-	MP020418	intact	782	5	1	1	1	no	no	0	cand_0177	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_179614667	NC_072793.1	179614667	179620891	-	MP016256	intact	629	4	1	1	1	no	no	0	cand_0178	suspect	INSPECT	len 629; no M-start	
+Eubmac_V2R_NC_072793.1_179709891	NC_072793.1	179709891	179719742	-	MP021330	intact	880	6	1	1	1	no	no	0	cand_0181	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_181747784	NC_072793.1	181747784	181769619	+	MP017993	intact	870	6	1	1	1	no	no	0	cand_0183	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_183165824	NC_072793.1	183165824	183177880	+	MP018390	intact	849	6	1	1	1	no	no	0	cand_0184	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_183378144	NC_072793.1	183378144	183388416	-	MP018387	intact	849	6	1	1	1	no	no	0	cand_0185	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_183496847	NC_072793.1	183496847	183506500	+	MP018388	intact	849	6	1	1	1	no	no	0	cand_0186	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_184205730	NC_072793.1	184205730	184238081	+	MP005787	intact	1005	8	2	2	1	no	no	0	cand_0188	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072793.1_184293372	NC_072793.1	184293372	184322487	+	MP018384	intact	840	6	1	1	1	no	no	0	cand_0192	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072793.1_184384000	NC_072793.1	184384000	184401014	-	MP018054	intact	369	2	0	1	0	no	no	0	cand_0196	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 369; no M-start	
+Eubmac_V2R_NC_072793.1_184452031	NC_072793.1	184452031	184463978	-	MP002304	intact	397	2	1	1	0	no	no	0	cand_0198	suspect	INSPECT	len 397; no M-start	
+Eubmac_V2R_NC_072793.1_187590054	NC_072793.1	187590054	187611023	+	MP006852	intact	836	6	1	1	1	no	no	0	cand_0201	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072794.1_15040524	NC_072794.1	15040524	15073131	+	MP016309	intact	506	5	1	1	1	no	no	0	cand_0204	suspect	INSPECT	len 506; no M-start	
+Eubmac_V2R_NC_072794.1_15072834	NC_072794.1	15072834	15079108	+	MP007357	intact	801	5	1	1	1	no	no	0	cand_0205	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072794.1_18797434	NC_072794.1	18797434	18807402	+	MP007609	intact	710	7	1	1	1	no	yes	0	cand_0207	suspect	INSPECT	len 710	
+Eubmac_V2R_NC_072794.1_18804825	NC_072794.1	18804825	18819741	+	MP016313	intact	493	4	1	1	1	no	no	0	cand_0208	suspect	INSPECT	len 493; no M-start	
+Eubmac_V2R_NC_072794.1_18818431	NC_072794.1	18818431	18830328	+	MP007610	intact	706	6	1	1	1	no	yes	0	cand_0209	suspect	INSPECT	len 706	
+Eubmac_V2R_NC_072794.1_18833745	NC_072794.1	18833745	18848706	+	MP007607	intact	703	7	1	1	1	no	yes	0	cand_0210	suspect	INSPECT	len 703	
+Eubmac_V2R_NC_072794.1_18851604	NC_072794.1	18851604	18873147	+	MP007608	intact	710	7	1	1	1	no	yes	0	cand_0211	suspect	INSPECT	len 710	
+Eubmac_V2R_NC_072794.1_18883343	NC_072794.1	18883343	18885686	+	MP021865	intact	391	2	0	1	0	no	no	0	cand_0213	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 391; no M-start	
+Eubmac_V2R_NC_072794.1_18884879	NC_072794.1	18884879	18892831	+	MP007617	intact	684	4	1	1	1	no	yes	0	cand_0214	suspect	INSPECT	len 684	
+Eubmac_V2R_NC_072794.1_19031054	NC_072794.1	19031054	19045272	+	MP019085	intact	860	6	1	1	1	no	no	0	cand_0220	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072794.1_19044378	NC_072794.1	19044378	19079150	+	MP006062	intact	368	3	1	0	0	no	no	0	cand_0221	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 368; no M-start	
+Eubmac_V2R_NC_072794.1_19055205	NC_072794.1	19055205	19071695	-	MP007624	intact	918	8	1	1	1	no	yes	0	cand_0222	suspect	INSPECT	len 918	
+Eubmac_V2R_NC_072794.1_19081125	NC_072794.1	19081125	19099865	+	MP018903	intact	1279	8	1	2	1	no	no	0	cand_0224	suspect	INSPECT	len 1279; no M-start	
+Eubmac_V2R_NC_072794.1_19231678	NC_072794.1	19231678	19243814	+	MP020232	intact	726	4	1	1	1	no	no	0	cand_0231	suspect	INSPECT	len 726; no M-start	
+Eubmac_V2R_NC_072794.1_19703228	NC_072794.1	19703228	19725142	+	MP016315	intact	496	5	1	1	1	no	no	0	cand_0234	suspect	INSPECT	len 496; no M-start	
+Eubmac_V2R_NC_072794.1_19723960	NC_072794.1	19723960	19742950	+	MP011834	intact	859	7	1	1	1	no	no	0	cand_0235	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072794.1_19734943	NC_072794.1	19734943	19765290	+	MP016312	intact	493	5	1	1	1	no	no	0	cand_0236	suspect	INSPECT	len 493; no M-start	
+Eubmac_V2R_NC_072795.1_32604201	NC_072795.1	32604201	32634546	-	MP016733	intact	924	6	1	1	1	no	yes	0	cand_0238	suspect	INSPECT	len 924	
+Eubmac_V2R_NC_072801.1_49745573	NC_072801.1	49745573	49766060	+	MP007632	intact	542	5	1	1	0	no	yes	0	cand_0242	suspect	INSPECT	len 542	
+Eubmac_V2R_NC_072801.1_49771520	NC_072801.1	49771520	49786076	+	MP007631	intact	537	6	1	1	0	no	yes	0	cand_0243	suspect	INSPECT	len 537	
+Eubmac_V2R_NC_072801.1_49788657	NC_072801.1	49788657	49801350	+	MP007630	intact	537	6	1	1	0	no	yes	0	cand_0244	suspect	INSPECT	len 537	
+Eubmac_V2R_NC_072801.1_49938351	NC_072801.1	49938351	49951916	+	MP021741	intact	802	5	1	1	1	no	no	0	cand_0247	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_51042225	NC_072801.1	51042225	51064089	+	MP007636	intact	1070	7	1	1	1	no	yes	0	cand_0250	suspect	INSPECT	len 1070	
+Eubmac_V2R_NC_072801.1_51075440	NC_072801.1	51075440	51086186	+	MP007378	intact	798	5	1	1	1	no	no	0	cand_0251	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_52685162	NC_072801.1	52685162	52704438	-	MP021420	intact	869	6	1	1	1	no	no	0	cand_0258	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55235896	NC_072801.1	55235896	55244384	-	MP000477	intact	803	5	1	1	1	no	no	0	cand_0262	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55273178	NC_072801.1	55273178	55285665	-	MP007645	intact	677	6	1	1	1	no	yes	0	cand_0265	suspect	INSPECT	len 677	
+Eubmac_V2R_NC_072801.1_55333884	NC_072801.1	55333884	55340623	-	MP007646	intact	801	5	1	1	1	no	no	0	cand_0266	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55396068	NC_072801.1	55396068	55404502	-	MP007649	intact	697	6	1	1	1	no	yes	0	cand_0270	suspect	INSPECT	len 697	
+Eubmac_V2R_NC_072801.1_55407363	NC_072801.1	55407363	55418280	-	MP015289	intact	437	3	1	1	1	no	no	0	cand_0271	suspect	INSPECT	len 437; no M-start	
+Eubmac_V2R_NC_072801.1_55426616	NC_072801.1	55426616	55446259	-	MP006842	intact	822	6	1	1	1	no	no	0	cand_0272	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55451528	NC_072801.1	55451528	55471088	-	MP007650	intact	979	7	1	1	1	no	yes	0	cand_0274	suspect	INSPECT	len 979	
+Eubmac_V2R_NC_072801.1_55487781	NC_072801.1	55487781	55498718	-	MP015255	intact	721	6	1	1	1	no	no	0	cand_0276	suspect	INSPECT	len 721; no M-start	
+Eubmac_V2R_NC_072801.1_55526071	NC_072801.1	55526071	55532450	-	MP002646	intact	515	4	1	1	1	no	no	0	cand_0278	suspect	INSPECT	len 515; no M-start	
+Eubmac_V2R_NC_072801.1_55544973	NC_072801.1	55544973	55552494	-	MP015359	intact	791	5	1	1	1	no	no	0	cand_0279	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55549849	NC_072801.1	55549849	55575631	-	MP018924	intact	1280	8	1	2	1	no	no	0	cand_0280	suspect	INSPECT	len 1280; no M-start	
+Eubmac_V2R_NC_072801.1_55574371	NC_072801.1	55574371	55577289	-	MP000098	intact	432	3	0	1	0	no	no	0	cand_0281	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 432; no M-start	
+Eubmac_V2R_NC_072801.1_55619893	NC_072801.1	55619893	55651991	+	MP007653	intact	816	7	1	0	1	no	yes	0	cand_0284	suspect	INSPECT	missing domain (7TM=1 ANF=0)	
+Eubmac_V2R_NC_072801.1_55650103	NC_072801.1	55650103	55659211	+	MP004983	intact	718	5	1	1	1	no	no	0	cand_0285	suspect	INSPECT	len 718; no M-start	
+Eubmac_V2R_NC_072801.1_55675623	NC_072801.1	55675623	55680049	-	MP000489	intact	803	5	1	1	1	no	no	0	cand_0286	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55700711	NC_072801.1	55700711	55723024	-	MP000415	intact	694	4	1	1	1	no	yes	0	cand_0288	suspect	INSPECT	len 694	
+Eubmac_V2R_NC_072801.1_55728886	NC_072801.1	55728886	55758181	-	MP009256	intact	631	3	1	1	1	no	no	0	cand_0290	suspect	INSPECT	len 631; no M-start	
+Eubmac_V2R_NC_072801.1_55751404	NC_072801.1	55751404	55773711	-	MP000483	intact	800	5	1	1	1	no	no	0	cand_0291	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55767435	NC_072801.1	55767435	55791595	-	MP010116	intact	860	6	1	1	1	no	no	0	cand_0292	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55785566	NC_072801.1	55785566	55803257	-	MP021339	intact	890	6	1	1	1	no	no	0	cand_0293	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55831026	NC_072801.1	55831026	55838455	-	MP010800	intact	607	5	0	1	1	no	no	0	cand_0294	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 607; no M-start	
+Eubmac_V2R_NC_072801.1_55858445	NC_072801.1	55858445	55892329	-	MP015408	intact	907	7	1	1	1	no	no	0	cand_0296	suspect	INSPECT	len 907; no M-start	
+Eubmac_V2R_NC_072801.1_55898486	NC_072801.1	55898486	55902631	-	MP007663	intact	369	3	1	0	1	no	yes	0	cand_0297	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 369	
+Eubmac_V2R_NC_072801.1_55943697	NC_072801.1	55943697	55951055	-	MP010134	intact	767	6	1	1	1	no	no	0	cand_0298	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55958417	NC_072801.1	55958417	55969214	+	MP015405	intact	899	6	1	1	1	no	no	0	cand_0299	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_55983271	NC_072801.1	55983271	56000498	+	MP014090	intact	837	6	1	1	1	no	no	0	cand_0300	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56007211	NC_072801.1	56007211	56018894	-	MP007673	intact	866	6	1	1	1	no	no	0	cand_0301	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56026501	NC_072801.1	56026501	56040081	-	MP007674	intact	866	6	1	1	1	no	no	0	cand_0302	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56048310	NC_072801.1	56048310	56062881	+	MP007669	intact	856	6	1	1	1	no	no	0	cand_0304	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56092309	NC_072801.1	56092309	56118917	+	MP020242	intact	872	6	1	1	1	no	no	0	cand_0306	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56126328	NC_072801.1	56126328	56141362	-	MP007670	intact	696	4	1	1	1	no	yes	0	cand_0307	suspect	INSPECT	len 696	
+Eubmac_V2R_NC_072801.1_56152022	NC_072801.1	56152022	56161248	-	MP007671	intact	846	6	1	1	1	no	no	0	cand_0308	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56170162	NC_072801.1	56170162	56199529	+	MP007672	intact	945	7	1	1	1	no	yes	0	cand_0309	suspect	INSPECT	len 945	
+Eubmac_V2R_NC_072801.1_56260642	NC_072801.1	56260642	56263827	+	MP012389	intact	385	2	0	1	0	no	no	0	cand_0312	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 385; no M-start	
+Eubmac_V2R_NC_072801.1_56263035	NC_072801.1	56263035	56271814	+	MP007677	intact	697	4	1	1	1	no	yes	0	cand_0313	suspect	INSPECT	len 697	
+Eubmac_V2R_NC_072801.1_56307188	NC_072801.1	56307188	56313738	-	MP007679	intact	607	4	1	1	1	no	yes	0	cand_0315	suspect	INSPECT	len 607	
+Eubmac_V2R_NC_072801.1_56313150	NC_072801.1	56313150	56322884	-	MP012387	intact	392	2	0	1	0	no	no	0	cand_0316	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 392; no M-start	
+Eubmac_V2R_NC_072801.1_56332897	NC_072801.1	56332897	56345076	-	MP007680	intact	609	4	1	1	1	no	yes	0	cand_0317	suspect	INSPECT	len 609	
+Eubmac_V2R_NC_072801.1_56344569	NC_072801.1	56344569	56348049	-	MP012386	intact	418	2	0	1	0	no	no	0	cand_0318	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 418; no M-start	
+Eubmac_V2R_NC_072801.1_56382059	NC_072801.1	56382059	56389718	-	MP007681	intact	699	4	1	1	1	no	yes	0	cand_0321	suspect	INSPECT	len 699	
+Eubmac_V2R_NC_072801.1_56388875	NC_072801.1	56388875	56391711	-	MP021881	intact	393	2	0	1	0	no	no	0	cand_0322	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 393; no M-start	
+Eubmac_V2R_NC_072801.1_56911091	NC_072801.1	56911091	56922752	+	MP020801	intact	876	6	1	1	1	no	no	0	cand_0323	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_56921849	NC_072801.1	56921849	56926439	+	MP006077	intact	372	3	1	0	0	no	no	0	cand_0324	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 372; no M-start	
+Eubmac_V2R_NC_072801.1_56926319	NC_072801.1	56926319	56929104	+	MP012470	intact	433	3	0	1	0	no	no	0	cand_0325	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 433; no M-start	
+Eubmac_V2R_NC_072801.1_56939849	NC_072801.1	56939849	56949029	-	MP010750	intact	491	5	0	1	0	no	no	0	cand_0326	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 491; no M-start	
+Eubmac_V2R_NC_072801.1_56949998	NC_072801.1	56949998	56956061	-	MP006078	intact	359	2	1	0	0	no	no	0	cand_0327	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 359; no M-start	
+Eubmac_V2R_NC_072801.1_56970270	NC_072801.1	56970270	56981930	-	MP020802	intact	876	6	1	1	1	no	no	0	cand_0329	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_57021271	NC_072801.1	57021271	57050080	+	MP015870	intact	1154	8	2	2	1	no	no	0	cand_0330	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_57069454	NC_072801.1	57069454	57099972	-	MP021568	intact	888	6	1	1	1	no	no	0	cand_0331	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_65902583	NC_072801.1	65902583	65916384	-	MP007690	intact	660	7	1	2	1	no	yes	0	cand_0336	suspect	INSPECT	len 660	
+Eubmac_V2R_NC_072801.1_65925018	NC_072801.1	65925018	65935816	-	MP020427	intact	782	5	1	1	1	no	no	0	cand_0337	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_66128171	NC_072801.1	66128171	66157357	+	MP013885	intact	799	6	1	1	1	no	no	0	cand_0343	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_66190857	NC_072801.1	66190857	66200814	+	MP020425	intact	782	5	1	1	1	no	no	0	cand_0344	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_66208161	NC_072801.1	66208161	66221278	-	MP001229	intact	626	5	1	1	1	no	no	0	cand_0345	suspect	INSPECT	len 626; no M-start	
+Eubmac_V2R_NC_072801.1_66247933	NC_072801.1	66247933	66280316	+	MP007703	intact	511	3	1	1	0	no	yes	0	cand_0346	suspect	INSPECT	len 511	
+Eubmac_V2R_NC_072801.1_66287928	NC_072801.1	66287928	66300041	+	MP007702	intact	511	3	1	1	0	no	yes	0	cand_0347	suspect	INSPECT	len 511	
+Eubmac_V2R_NC_072801.1_66320943	NC_072801.1	66320943	66322635	+	MP017332	intact	382	2	0	1	0	no	no	0	cand_0348	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 382; no M-start	
+Eubmac_V2R_NC_072801.1_66357686	NC_072801.1	66357686	66359377	+	MP017331	intact	382	2	0	1	0	no	no	0	cand_0350	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 382; no M-start	
+Eubmac_V2R_NC_072801.1_66358879	NC_072801.1	66358879	66368799	+	MP007696	intact	586	4	1	1	1	no	yes	0	cand_0351	suspect	INSPECT	len 586	
+Eubmac_V2R_NC_072801.1_66397324	NC_072801.1	66397324	66420594	-	MP005112	intact	467	4	1	1	1	no	yes	0	cand_0353	suspect	INSPECT	len 467	
+Eubmac_V2R_NC_072801.1_66437012	NC_072801.1	66437012	66444553	-	MP007716	intact	505	5	1	0	1	no	yes	0	cand_0354	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 505	
+Eubmac_V2R_NC_072801.1_66630576	NC_072801.1	66630576	66637741	+	MP012165	intact	730	4	1	1	1	no	yes	0	cand_0357	suspect	INSPECT	len 730	
+Eubmac_V2R_NC_072801.1_66641030	NC_072801.1	66641030	66652659	+	MP020460	intact	802	5	1	1	1	no	no	0	cand_0358	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_67381505	NC_072801.1	67381505	67411265	-	MP014340	intact	618	4	2	0	1	no	no	0	cand_0359	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_67410371	NC_072801.1	67410371	67440586	-	MP020429	intact	784	5	1	1	1	no	no	0	cand_0360	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_67457537	NC_072801.1	67457537	67467029	-	MP007707	intact	514	3	1	1	0	no	no	0	cand_0361	suspect	INSPECT	len 514; no M-start	
+Eubmac_V2R_NC_072801.1_68172448	NC_072801.1	68172448	68180824	+	MP020446	intact	774	5	1	1	1	no	no	0	cand_0362	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_68179945	NC_072801.1	68179945	68197272	+	MP014364	intact	610	4	2	0	1	no	no	0	cand_0363	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_68196390	NC_072801.1	68196390	68219287	+	MP014347	intact	610	4	2	0	1	no	yes	0	cand_0364	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_68218408	NC_072801.1	68218408	68242904	+	MP014351	intact	610	4	2	0	1	no	no	0	cand_0365	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_68242022	NC_072801.1	68242022	68262581	+	MP014355	intact	610	4	2	0	1	no	no	0	cand_0366	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_69005831	NC_072801.1	69005831	69011518	-	MP007718	intact	684	4	1	1	1	no	yes	0	cand_0367	suspect	INSPECT	len 684	
+Eubmac_V2R_NC_072801.1_69058544	NC_072801.1	69058544	69062733	-	MP017461	intact	402	3	1	0	1	no	no	0	cand_0370	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 402; no M-start	
+Eubmac_V2R_NC_072801.1_69084953	NC_072801.1	69084953	69107873	-	MP020363	intact	1175	9	1	2	1	no	no	0	cand_0372	suspect	INSPECT	len 1175; no M-start	
+Eubmac_V2R_NC_072801.1_69098663	NC_072801.1	69098663	69117704	-	MP015847	intact	686	4	1	1	1	no	no	0	cand_0373	suspect	INSPECT	len 686; no M-start	
+Eubmac_V2R_NC_072801.1_69290134	NC_072801.1	69290134	69300822	-	MP007726	intact	786	5	1	1	1	no	no	0	cand_0381	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69374187	NC_072801.1	69374187	69389065	-	MP020476	intact	810	5	1	1	1	no	no	0	cand_0386	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69413411	NC_072801.1	69413411	69424702	+	MP007738	intact	852	6	1	1	1	no	no	0	cand_0387	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69430025	NC_072801.1	69430025	69442028	+	MP007732	intact	732	4	1	1	1	no	yes	0	cand_0388	suspect	INSPECT	len 732	
+Eubmac_V2R_NC_072801.1_69454080	NC_072801.1	69454080	69466284	+	MP007736	intact	1022	7	1	1	1	no	yes	0	cand_0389	suspect	INSPECT	len 1022	
+Eubmac_V2R_NC_072801.1_69471432	NC_072801.1	69471432	69483556	+	MP007734	intact	732	4	1	1	1	no	yes	0	cand_0390	suspect	INSPECT	len 732	
+Eubmac_V2R_NC_072801.1_69513614	NC_072801.1	69513614	69525620	+	MP007733	intact	732	4	1	1	1	no	yes	0	cand_0392	suspect	INSPECT	len 732	
+Eubmac_V2R_NC_072801.1_69535095	NC_072801.1	69535095	69546751	+	MP020468	intact	810	5	1	1	1	no	no	0	cand_0393	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69554726	NC_072801.1	69554726	69565499	+	MP020449	intact	804	5	1	1	1	no	no	0	cand_0394	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69567847	NC_072801.1	69567847	69572561	+	MP012053	intact	467	3	0	1	0	no	no	0	cand_0395	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 467; no M-start	
+Eubmac_V2R_NC_072801.1_69570771	NC_072801.1	69570771	69578059	+	MP007735	intact	732	4	1	1	1	no	yes	0	cand_0396	suspect	INSPECT	len 732	
+Eubmac_V2R_NC_072801.1_69610193	NC_072801.1	69610193	69621204	+	MP007776	intact	848	6	1	1	1	no	no	0	cand_0399	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69651213	NC_072801.1	69651213	69670018	-	MP014433	intact	965	7	1	2	1	no	yes	0	cand_0401	suspect	INSPECT	len 965	
+Eubmac_V2R_NC_072801.1_69667354	NC_072801.1	69667354	69673380	-	MP015593	intact	477	3	0	1	0	no	yes	0	cand_0402	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 477	
+Eubmac_V2R_NC_072801.1_69678795	NC_072801.1	69678795	69697072	+	MP007744	intact	916	8	1	1	1	no	no	0	cand_0405	suspect	INSPECT	len 916; no M-start	
+Eubmac_V2R_NC_072801.1_69697830	NC_072801.1	69697830	69713816	+	MP021427	intact	859	6	1	1	1	no	no	0	cand_0406	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69720984	NC_072801.1	69720984	69735425	+	MP003794	intact	879	6	1	1	1	no	no	0	cand_0407	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69743038	NC_072801.1	69743038	69758053	+	MP022050	intact	878	6	1	1	1	no	no	0	cand_0408	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69816278	NC_072801.1	69816278	69827803	+	MP007749	intact	805	5	1	1	1	no	no	0	cand_0410	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69862669	NC_072801.1	69862669	69877984	+	MP017232	intact	421	2	0	1	0	no	no	0	cand_0413	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 421; no M-start	
+Eubmac_V2R_NC_072801.1_69877117	NC_072801.1	69877117	69883461	+	MP007752	intact	706	4	1	1	1	no	no	0	cand_0414	suspect	INSPECT	len 706; no M-start	
+Eubmac_V2R_NC_072801.1_69911425	NC_072801.1	69911425	69918714	-	MP007753	intact	706	4	1	1	1	no	no	0	cand_0416	suspect	INSPECT	len 706; no M-start	
+Eubmac_V2R_NC_072801.1_69929156	NC_072801.1	69929156	69939877	+	MP015969	intact	801	5	1	1	1	no	no	0	cand_0417	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_69964505	NC_072801.1	69964505	69976359	+	MP007756	intact	804	5	1	1	1	no	no	0	cand_0419	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70007798	NC_072801.1	70007798	70015055	-	MP007757	intact	849	6	1	1	1	no	no	0	cand_0421	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70012020	NC_072801.1	70012020	70019780	-	MP013393	intact	564	5	0	1	0	no	no	0	cand_0422	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 564; no M-start	
+Eubmac_V2R_NC_072801.1_70047545	NC_072801.1	70047545	70051017	-	MP007127	intact	438	3	1	1	1	no	no	0	cand_0423	suspect	INSPECT	len 438; no M-start	
+Eubmac_V2R_NC_072801.1_70082842	NC_072801.1	70082842	70089227	+	MP007759	intact	697	4	1	1	1	no	yes	0	cand_0425	suspect	INSPECT	len 697	
+Eubmac_V2R_NC_072801.1_70121873	NC_072801.1	70121873	70133358	+	MP007762	intact	914	7	1	1	1	no	yes	0	cand_0427	suspect	INSPECT	len 914	
+Eubmac_V2R_NC_072801.1_70157893	NC_072801.1	70157893	70164479	+	MP021329	intact	869	6	1	1	1	no	no	0	cand_0429	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70170449	NC_072801.1	70170449	70200600	-	MP019992	intact	1400	11	1	2	2	no	no	0	cand_0430	suspect	INSPECT	len 1400; no M-start	
+Eubmac_V2R_NC_072801.1_70218238	NC_072801.1	70218238	70234108	+	MP002293	intact	459	4	1	1	0	no	yes	0	cand_0432	suspect	INSPECT	len 459	
+Eubmac_V2R_NC_072801.1_70230644	NC_072801.1	70230644	70239416	+	MP007765	intact	902	6	1	1	1	no	yes	0	cand_0433	suspect	INSPECT	len 902	
+Eubmac_V2R_NC_072801.1_70297859	NC_072801.1	70297859	70304284	-	MP015343	intact	792	5	1	1	1	no	no	0	cand_0437	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70392540	NC_072801.1	70392540	70403707	-	MP007769	intact	707	4	1	1	1	no	yes	0	cand_0441	suspect	INSPECT	len 707	
+Eubmac_V2R_NC_072801.1_70417977	NC_072801.1	70417977	70424620	-	MP007768	intact	706	4	1	1	1	no	yes	0	cand_0442	suspect	INSPECT	len 706	
+Eubmac_V2R_NC_072801.1_70433360	NC_072801.1	70433360	70443297	-	MP007779	intact	785	4	1	1	0	no	no	0	cand_0443	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70466376	NC_072801.1	70466376	70475451	-	MP003793	intact	879	6	1	1	1	no	no	0	cand_0446	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70479819	NC_072801.1	70479819	70493283	-	MP022052	intact	873	6	1	1	1	no	no	0	cand_0447	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70495860	NC_072801.1	70495860	70508542	+	MP007770	intact	911	7	1	1	1	no	yes	0	cand_0448	suspect	INSPECT	len 911	
+Eubmac_V2R_NC_072801.1_70577805	NC_072801.1	70577805	70585567	+	MP007774	intact	807	5	1	1	1	no	no	0	cand_0457	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70709506	NC_072801.1	70709506	70721729	+	MP001644	intact	690	4	1	1	1	no	yes	0	cand_0464	suspect	INSPECT	len 690	
+Eubmac_V2R_NC_072801.1_70726892	NC_072801.1	70726892	70756915	+	MP003788	intact	875	6	1	1	1	no	no	0	cand_0465	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_70781231	NC_072801.1	70781231	70790016	+	MP007784	intact	907	6	1	1	1	no	yes	0	cand_0468	suspect	INSPECT	len 907	
+Eubmac_V2R_NC_072801.1_70811846	NC_072801.1	70811846	70825138	+	MP007786	intact	913	7	1	1	1	no	yes	0	cand_0470	suspect	INSPECT	len 913	
+Eubmac_V2R_NC_072801.1_70830380	NC_072801.1	70830380	70847382	+	MP007787	intact	873	6	1	1	1	no	no	0	cand_0471	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_71914469	NC_072801.1	71914469	71942958	-	MP010766	intact	540	5	0	1	1	no	no	0	cand_0472	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 540; no M-start	
+Eubmac_V2R_NC_072801.1_71934845	NC_072801.1	71934845	71963833	-	MP013102	intact	1125	8	2	1	2	no	no	0	cand_0473	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Eubmac_V2R_NC_072801.1_71960160	NC_072801.1	71960160	71985115	-	MP006581	intact	1083	10	1	2	1	no	no	0	cand_0474	suspect	INSPECT	len 1083; no M-start	
+Eubmac_V2R_NC_072801.1_72735125	NC_072801.1	72735125	72745661	+	MP007792	intact	861	6	1	1	1	no	no	0	cand_0476	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_72758870	NC_072801.1	72758870	72767101	+	MP019051	intact	877	6	1	1	1	no	no	0	cand_0478	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_72805362	NC_072801.1	72805362	72816557	-	MP018682	intact	884	7	1	1	1	no	no	0	cand_0480	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_72819158	NC_072801.1	72819158	72852755	-	MP009654	intact	1220	8	1	2	1	no	no	0	cand_0481	suspect	INSPECT	len 1220; no M-start	
+Eubmac_V2R_NC_072801.1_72872215	NC_072801.1	72872215	72887674	-	MP019023	intact	873	6	1	1	1	no	no	0	cand_0484	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_72886418	NC_072801.1	72886418	72899752	-	MP002579	intact	901	6	1	1	1	no	no	0	cand_0485	suspect	INSPECT	len 901; no M-start	
+Eubmac_V2R_NC_072801.1_72896156	NC_072801.1	72896156	72916196	-	MP018907	intact	1288	8	1	2	1	no	no	0	cand_0486	suspect	INSPECT	len 1288; no M-start	
+Eubmac_V2R_NC_072801.1_72926050	NC_072801.1	72926050	72938381	+	MP019061	intact	870	6	1	1	1	no	no	0	cand_0487	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_72977463	NC_072801.1	72977463	72982110	+	MP004096	intact	684	4	1	1	1	no	no	0	cand_0490	suspect	INSPECT	len 684; no M-start	
+Eubmac_V2R_NC_072801.1_72993761	NC_072801.1	72993761	73024171	+	MP020021	intact	1428	12	1	2	2	no	no	0	cand_0492	suspect	INSPECT	len 1428; no M-start	
+Eubmac_V2R_NC_072801.1_73017019	NC_072801.1	73017019	73046653	+	MP006176	intact	1268	9	1	2	1	no	no	0	cand_0493	suspect	INSPECT	len 1268; no M-start	
+Eubmac_V2R_NC_072801.1_73035044	NC_072801.1	73035044	73067766	+	MP017292	intact	698	5	1	1	1	no	no	0	cand_0494	suspect	INSPECT	len 698; no M-start	
+Eubmac_V2R_NC_072801.1_73082373	NC_072801.1	73082373	73096277	+	MP006059	intact	353	2	1	0	0	no	no	0	cand_0496	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 353; no M-start	
+Eubmac_V2R_NC_072801.1_73096067	NC_072801.1	73096067	73104562	+	MP019032	intact	881	6	1	1	1	no	no	0	cand_0497	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_73114998	NC_072801.1	73114998	73135468	+	MP014449	intact	973	7	1	2	1	no	no	0	cand_0499	suspect	INSPECT	len 973; no M-start	
+Eubmac_V2R_NC_072801.1_73157794	NC_072801.1	73157794	73171216	+	MP019019	intact	881	6	1	1	1	no	no	0	cand_0501	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_73175692	NC_072801.1	73175692	73192632	+	MP018900	intact	1282	8	1	2	1	no	no	0	cand_0503	suspect	INSPECT	len 1282; no M-start	
+Eubmac_V2R_NC_072801.1_73191284	NC_072801.1	73191284	73197549	+	MP004093	intact	684	4	1	1	1	no	yes	0	cand_0504	suspect	INSPECT	len 684	
+Eubmac_V2R_NC_072801.1_73845610	NC_072801.1	73845610	73853044	+	MP004099	intact	890	6	1	1	1	no	no	0	cand_0508	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74137037	NC_072801.1	74137037	74143440	+	MP001865	intact	685	4	1	1	1	no	no	0	cand_0510	suspect	INSPECT	len 685; no M-start	
+Eubmac_V2R_NC_072801.1_74282607	NC_072801.1	74282607	74290146	-	MP004103	intact	689	4	1	1	1	no	yes	0	cand_0516	suspect	INSPECT	len 689	
+Eubmac_V2R_NC_072801.1_74299631	NC_072801.1	74299631	74330395	-	MP014656	intact	796	5	1	1	1	no	no	0	cand_0517	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74328345	NC_072801.1	74328345	74349195	-	MP015490	intact	1065	6	1	2	1	no	yes	0	cand_0518	suspect	INSPECT	len 1065	
+Eubmac_V2R_NC_072801.1_74339409	NC_072801.1	74339409	74365677	-	MP000405	intact	797	6	1	1	1	no	no	0	cand_0519	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74477561	NC_072801.1	74477561	74489777	-	MP022068	intact	867	6	1	1	1	no	no	0	cand_0522	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74494081	NC_072801.1	74494081	74518857	-	MP005372	intact	1105	8	1	2	1	no	no	0	cand_0523	suspect	INSPECT	len 1105; no M-start	
+Eubmac_V2R_NC_072801.1_74524511	NC_072801.1	74524511	74533684	-	MP018689	intact	804	5	1	1	1	no	no	0	cand_0524	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74529329	NC_072801.1	74529329	74547588	-	MP018897	intact	1355	8	1	2	1	no	no	0	cand_0525	suspect	INSPECT	len 1355; no M-start	
+Eubmac_V2R_NC_072801.1_74542429	NC_072801.1	74542429	74561624	-	MP018904	intact	1321	9	1	2	1	no	no	0	cand_0526	suspect	INSPECT	len 1321; no M-start	
+Eubmac_V2R_NC_072801.1_74614085	NC_072801.1	74614085	74622832	-	MP004119	intact	587	5	1	1	1	no	yes	0	cand_0527	suspect	INSPECT	len 587	
+Eubmac_V2R_NC_072801.1_74725072	NC_072801.1	74725072	74734873	+	MP021879	intact	410	3	0	1	0	no	no	0	cand_0532	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 410; no M-start	
+Eubmac_V2R_NC_072801.1_74733078	NC_072801.1	74733078	74739581	+	MP004122	intact	727	4	1	1	1	no	yes	0	cand_0533	suspect	INSPECT	len 727	
+Eubmac_V2R_NC_072801.1_74738678	NC_072801.1	74738678	74761069	+	MP006066	intact	364	2	1	0	0	no	no	0	cand_0534	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 364; no M-start	
+Eubmac_V2R_NC_072801.1_74775591	NC_072801.1	74775591	74785411	+	MP018733	intact	781	5	1	1	1	no	no	0	cand_0538	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74791369	NC_072801.1	74791369	74807805	+	MP019126	intact	874	6	1	1	1	no	no	0	cand_0539	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_74997598	NC_072801.1	74997598	75018316	-	MP018917	intact	1256	8	1	2	1	no	no	0	cand_0551	suspect	INSPECT	len 1256; no M-start	
+Eubmac_V2R_NC_072801.1_75009276	NC_072801.1	75009276	75036860	-	MP004128	intact	866	6	1	1	1	no	no	0	cand_0552	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_75028226	NC_072801.1	75028226	75049244	-	MP003044	intact	746	5	1	1	1	no	no	0	cand_0553	suspect	INSPECT	len 746; no M-start	
+Eubmac_V2R_NC_072801.1_75210620	NC_072801.1	75210620	75217875	-	MP018639	intact	798	5	1	1	1	no	no	0	cand_0556	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_75377506	NC_072801.1	75377506	75384640	+	MP019034	intact	860	6	1	1	1	no	no	0	cand_0565	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NC_072801.1_75387182	NC_072801.1	75387182	75399740	-	MP007618	intact	685	5	1	1	1	no	yes	0	cand_0566	suspect	INSPECT	len 685	
+Eubmac_V2R_NC_072801.1_75398927	NC_072801.1	75398927	75400931	-	MP020131	intact	395	2	0	1	0	no	no	0	cand_0567	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 395; no M-start	
+Eubmac_V2R_NC_072801.1_75539065	NC_072801.1	75539065	75545501	-	MP004137	intact	683	4	1	1	1	no	yes	0	cand_0569	suspect	INSPECT	len 683	
+Eubmac_V2R_NC_072801.1_75546068	NC_072801.1	75546068	75556589	-	MP002296	intact	439	2	1	1	0	no	no	0	cand_0570	suspect	INSPECT	len 439; no M-start	
+Eubmac_V2R_NC_072801.1_75555683	NC_072801.1	75555683	75562563	-	MP004136	intact	683	4	1	1	1	no	yes	0	cand_0571	suspect	INSPECT	len 683	
+Eubmac_V2R_NC_072801.1_75588651	NC_072801.1	75588651	75615639	-	MP018899	intact	1274	8	1	2	1	no	no	0	cand_0573	suspect	INSPECT	len 1274; no M-start	
+Eubmac_V2R_NC_072802.1_72849713	NC_072802.1	72849713	72860755	+	MP017992	intact	890	7	1	1	1	no	no	0	cand_0575	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Eubmac_V2R_NW_026559739.1_33139	NW_026559739.1	33139	43877	+	MP016276	intact	631	4	1	1	1	no	no	0	cand_0576	suspect	INSPECT	len 631; no M-start	
+Eubmac_V2R_NW_026559739.1_57157	NW_026559739.1	57157	63381	+	MP016255	intact	629	4	1	1	1	no	no	0	cand_0577	suspect	INSPECT	len 629; no M-start	
+Eubmac_V2R_NW_026559752.1_9802	NW_026559752.1	9802	32522	-	MP007683	intact	738	6	1	1	0	no	yes	0	cand_0578	suspect	INSPECT	len 738	
+Eubmac_V2R_NW_026559752.1_31206	NW_026559752.1	31206	33872	-	MP012132	intact	473	3	0	1	0	no	no	0	cand_0579	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 473; no M-start	
+Eubmac_V2R_NW_026559752.1_33641	NW_026559752.1	33641	39704	-	MP006079	intact	359	2	1	0	0	no	no	0	cand_0580	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 359; no M-start	
+Eubmac_V2R_NC_072793.1_161883127	NC_072793.1	161883127	161913145	-	MP008891	fragment	444		1	1	0	no	no	0	cand_0009	suspect	INSPECT	len 444; no M-start	
+Eubmac_V2R_NC_072793.1_162011737	NC_072793.1	162011737	162030106	+	MP016179	fragment	643		1	1	1	no	yes	0	cand_0013	suspect	INSPECT	len 643	
+Eubmac_V2R_NC_072793.1_162055126	NC_072793.1	162055126	162076467	+	MP016177	fragment	642		1	1	1	no	yes	0	cand_0014	suspect	INSPECT	len 642	
+Eubmac_V2R_NC_072793.1_162215404	NC_072793.1	162215404	162233772	+	MP016178	fragment	643		1	1	1	no	yes	0	cand_0018	suspect	INSPECT	len 643	
+Eubmac_V2R_NC_072793.1_162265031	NC_072793.1	162265031	162286188	+	MP016180	fragment	643		1	1	1	no	yes	0	cand_0019	suspect	INSPECT	len 643	
+Eubmac_V2R_NC_072793.1_162286140	NC_072793.1	162286140	162286611	+	MP015567	fragment	158		1	0	0	no	no	0	cand_0020	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Eubmac_V2R_NC_072793.1_162322032	NC_072793.1	162322032	162345507	-	MP008886	fragment	439		1	1	0	no	no	0	cand_0022	suspect	INSPECT	len 439; no M-start	
+Eubmac_V2R_NC_072793.1_162508500	NC_072793.1	162508500	162508971	-	MP015573	fragment	158		1	0	0	no	no	0	cand_0026	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Eubmac_V2R_NC_072793.1_162508923	NC_072793.1	162508923	162532094	-	MP016182	fragment	643		1	1	1	no	yes	0	cand_0027	suspect	INSPECT	len 643	
+Eubmac_V2R_NC_072793.1_162567174	NC_072793.1	162567174	162600839	-	MP018251	fragment	323		0	1	0	no	yes	0	cand_0029	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 323	
+Eubmac_V2R_NC_072793.1_162624643	NC_072793.1	162624643	162625114	-	MP015565	fragment	158		1	0	0	no	no	0	cand_0030	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Eubmac_V2R_NC_072793.1_162625066	NC_072793.1	162625066	162653650	-	MP016183	fragment	643		1	1	1	no	yes	0	cand_0031	suspect	INSPECT	len 643	
+Eubmac_V2R_NC_072793.1_174426548	NC_072793.1	174426548	174439923	-	MP008899	fragment	431		1	1	0	no	no	0	cand_0043	suspect	INSPECT	len 431; no M-start	
+Eubmac_V2R_NC_072793.1_174446167	NC_072793.1	174446167	174474479	-	MP007342	fragment	176		0	1	0	no	no	0	cand_0045	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 176; no M-start	
+Eubmac_V2R_NC_072793.1_175040938	NC_072793.1	175040938	175057659	-	MP008902	fragment	423		1	1	0	no	no	0	cand_0050	suspect	INSPECT	len 423; no M-start	
+Eubmac_V2R_NC_072793.1_175112147	NC_072793.1	175112147	175114978	-	MP005741	fragment	343		1	0	1	no	no	0	cand_0053	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 343; no M-start	
+Eubmac_V2R_NC_072793.1_175188299	NC_072793.1	175188299	175216770	+	MP008890	fragment	425		1	1	0	no	no	0	cand_0057	suspect	INSPECT	len 425; no M-start	
+Eubmac_V2R_NC_072793.1_175250520	NC_072793.1	175250520	175255260	-	MP014121	fragment	310		1	0	0	no	no	0	cand_0060	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 310; no M-start	
+Eubmac_V2R_NC_072793.1_175310131	NC_072793.1	175310131	175323979	-	MP008889	fragment	433		1	1	0	no	no	0	cand_0063	suspect	INSPECT	len 433; no M-start	
+Eubmac_V2R_NC_072793.1_175584576	NC_072793.1	175584576	175613416	+	MP016114	fragment	241		1	0	0	no	no	0	cand_0074	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 241; no M-start	
+Eubmac_V2R_NC_072793.1_176053514	NC_072793.1	176053514	176066231	-	MP007344	fragment	172		0	1	0	no	no	0	cand_0076	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 172; no M-start	
+Eubmac_V2R_NC_072793.1_176915291	NC_072793.1	176915291	176928162	-	MP006053	fragment	460		0	1	0	no	no	0	cand_0086	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 460; no M-start	
+Eubmac_V2R_NC_072793.1_177124200	NC_072793.1	177124200	177127178	-	MP016246	fragment	349		1	0	1	no	yes	0	cand_0097	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 349	
+Eubmac_V2R_NC_072793.1_177849372	NC_072793.1	177849372	177853140	+	MP007562	fragment	342		1	0	1	no	no	0	cand_0122	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 342; no M-start	
+Eubmac_V2R_NC_072793.1_178575430	NC_072793.1	178575430	178575961	+	MP016292	fragment	246		1	0	0	no	no	0	cand_0147	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 246; no M-start	
+Eubmac_V2R_NC_072793.1_184285291	NC_072793.1	184285291	184299466	+	MP008887	fragment	428		1	1	0	no	no	0	cand_0191	suspect	INSPECT	len 428; no M-start	
+Eubmac_V2R_NC_072793.1_184376520	NC_072793.1	184376520	184377047	-	MP007324	fragment	212		1	0	0	no	no	0	cand_0195	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 212; no M-start	
+Eubmac_V2R_NC_072794.1_18881519	NC_072794.1	18881519	18883658	+	MP007230	fragment	187		0	1	0	no	no	0	cand_0212	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 187; no M-start	
+Eubmac_V2R_NC_072794.1_19078973	NC_072794.1	19078973	19081425	+	MP019399	fragment	174		0	1	0	no	yes	0	cand_0223	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 174	
+Eubmac_V2R_NC_072794.1_19135015	NC_072794.1	19135015	19136893	+	MP019402	fragment	186		0	1	0	no	yes	0	cand_0226	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 186	
+Eubmac_V2R_NC_072801.1_55340311	NC_072801.1	55340311	55341512	-	MP006760	fragment	176		0	1	0	no	no	0	cand_0267	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 176; no M-start	
+Eubmac_V2R_NC_072801.1_56037284	NC_072801.1	56037284	56043277	-	MP006774	fragment	253		0	1	0	no	no	0	cand_0303	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 253; no M-start	
+Eubmac_V2R_NC_072801.1_65977255	NC_072801.1	65977255	66002538	+	MP017325	fragment	341		0	1	0	no	no	0	cand_0339	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 341; no M-start	
+Eubmac_V2R_NC_072801.1_66348955	NC_072801.1	66348955	66349849	+	MP002415	fragment	297		1	0	0	no	no	0	cand_0349	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Eubmac_V2R_NC_072801.1_69012971	NC_072801.1	69012971	69015027	-	MP019468	fragment	187		0	1	0	no	no	0	cand_0368	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 187; no M-start	
+Eubmac_V2R_NC_072801.1_69673086	NC_072801.1	69673086	69676014	-	MP019445	fragment	195		0	1	0	no	no	0	cand_0403	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 195; no M-start	
+Eubmac_V2R_NC_072801.1_70443006	NC_072801.1	70443006	70445862	-	MP016888	fragment	209		0	1	0	no	yes	0	cand_0444	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 209	
+Eubmac_V2R_NC_072801.1_70526914	NC_072801.1	70526914	70527811	+	MP019421	fragment	302		1	0	0	no	yes	0	cand_0450	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 302	
+Eubmac_V2R_NC_072801.1_70530865	NC_072801.1	70530865	70531738	+	MP016900	fragment	168		0	1	0	no	no	0	cand_0451	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 168; no M-start	
+Eubmac_V2R_NC_072801.1_70563338	NC_072801.1	70563338	70564207	+	MP016904	fragment	168		0	1	0	no	no	0	cand_0454	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 168; no M-start	
+Eubmac_V2R_NC_072801.1_70576020	NC_072801.1	70576020	70578108	+	MP019443	fragment	181		0	1	0	no	yes	0	cand_0456	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 181	
+Eubmac_V2R_NC_072801.1_70761283	NC_072801.1	70761283	70763898	+	MP019440	fragment	198		0	1	0	no	yes	0	cand_0466	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 198	
+Eubmac_V2R_NC_072801.1_72744740	NC_072801.1	72744740	72759044	+	MP006073	fragment	341		1	0	0	no	no	0	cand_0477	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 341; no M-start	
+Eubmac_V2R_NC_072801.1_72856786	NC_072801.1	72856786	72877626	-	MP000218	fragment	347		1	0	1	no	no	0	cand_0483	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 347; no M-start	
+Eubmac_V2R_NC_072801.1_73107735	NC_072801.1	73107735	73114323	+	MP019495	fragment	194		0	1	0	no	no	0	cand_0498	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 194; no M-start	
+Eubmac_V2R_NC_072801.1_73174925	NC_072801.1	73174925	73176013	+	MP019398	fragment	199		0	1	0	no	yes	0	cand_0502	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 199	
+Eubmac_V2R_NC_072801.1_74120546	NC_072801.1	74120546	74121428	-	MP015523	fragment	299		1	0	0	no	yes	0	cand_0509	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Eubmac_V2R_NC_072801.1_74257639	NC_072801.1	74257639	74259209	-	MP019383	fragment	170		0	1	0	no	no	0	cand_0513	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 170; no M-start	
+Eubmac_V2R_NC_072801.1_74261992	NC_072801.1	74261992	74262883	-	MP001980	fragment	298		1	0	0	no	yes	0	cand_0514	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298	
+Eubmac_V2R_NC_072801.1_74267201	NC_072801.1	74267201	74267978	-	MP016740	fragment	278		0	1	0	no	yes	0	cand_0515	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 278	
+Eubmac_V2R_NC_072801.1_74365380	NC_072801.1	74365380	74366893	-	MP006921	fragment	191		0	1	0	no	no	0	cand_0520	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 191; no M-start	
+Eubmac_V2R_NC_072801.1_74642386	NC_072801.1	74642386	74643616	-	MP019465	fragment	199		0	1	0	no	no	0	cand_0529	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 199; no M-start	
+Eubmac_V2R_NC_072801.1_74770108	NC_072801.1	74770108	74773654	+	MP006074	fragment	345		1	0	0	no	no	0	cand_0537	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 345; no M-start	
+Eubmac_V2R_NC_072801.1_74906844	NC_072801.1	74906844	74918902	-	MP007226	fragment	173		0	1	0	no	no	0	cand_0543	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 173; no M-start	
+Eubmac_V2R_NC_072801.1_74927019	NC_072801.1	74927019	74928822	-	MP006915	fragment	180		0	1	0	no	no	0	cand_0545	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 180; no M-start	
+Eubmac_V2R_NC_072801.1_74964710	NC_072801.1	74964710	74969647	-	MP015722	fragment	357		0	1	0	no	yes	0	cand_0548	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 357	
+Eubmac_V2R_NC_072801.1_74992447	NC_072801.1	74992447	74993344	-	MP019002	fragment	299		1	0	0	no	yes	0	cand_0550	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Eubmac_V2R_NC_072801.1_75064458	NC_072801.1	75064458	75076855	-	MP015727	fragment	365		0	1	0	no	no	0	cand_0555	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 365; no M-start	
+Eubmac_V2R_NC_072801.1_75217581	NC_072801.1	75217581	75219991	-	MP019464	fragment	170		0	1	0	no	yes	0	cand_0557	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 170	
+Eubmac_V2R_NC_072801.1_75347276	NC_072801.1	75347276	75349548	-	MP006926	fragment	174		0	1	0	no	no	0	cand_0562	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 174; no M-start	
+Eubmac_V2R_NC_072801.1_75361638	NC_072801.1	75361638	75363650	-	MP006924	fragment	190		0	1	0	no	no	0	cand_0564	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 190; no M-start	
+Eubmac_V2R_NC_072801.1_75400634	NC_072801.1	75400634	75402443	-	MP007233	fragment	188		0	1	0	no	no	0	cand_0568	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 188; no M-start	
+Eubmac_V2R_NC_072801.1_75615339	NC_072801.1	75615339	75617401	-	MP019393	fragment	170		0	1	0	no	no	0	cand_0574	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 170; no M-start	
+Eubmac_V2R_NW_026559752.1_38810	NW_026559752.1	38810	42801	-	MP017483	fragment	338		1	0	1	no	no	0	cand_0581	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 338; no M-start	
+Eubmac_V2R_NC_072793.1_168677990	NC_072793.1	168677990	168699289	-	MP017817	pseudogene	861		1	1	1	yes	no	1	cand_0037	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 429 of 861
+Eubmac_V2R_NC_072793.1_168752491	NC_072793.1	168752491	168770810	-	MP017816	pseudogene	875		1	1	1	yes	yes	1	cand_0040	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 445 of 875
+Eubmac_V2R_NC_072793.1_175056930	NC_072793.1	175056930	175076451	-	MP009281	pseudogene	805		1	1	1	yes	yes	1	cand_0051	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 93 of 805
+Eubmac_V2R_NC_072793.1_175080833	NC_072793.1	175080833	175108513	-	MP010499	pseudogene	859		1	1	1	yes	yes	1	cand_0052	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 153 of 859
+Eubmac_V2R_NC_072793.1_175162810	NC_072793.1	175162810	175189016	+	MP009475	pseudogene	710		2	1	1	yes	yes	2	cand_0056	chimera	INSPECT	fused/chimeric (2x 7TM)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 110 of 710
+Eubmac_V2R_NC_072793.1_176991529	NC_072793.1	176991529	177014817	-	MP000888	pseudogene	535		1	1	0	yes	no	1	cand_0090	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 194 of 535
+Eubmac_V2R_NC_072793.1_177274869	NC_072793.1	177274869	177284075	-	MP004261	pseudogene	795		1	1	1	yes	no	1	cand_0103	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 252 of 795
+Eubmac_V2R_NC_072793.1_177725712	NC_072793.1	177725712	177735539	-	MP016275	pseudogene	636		1	1	1	yes	no	1	cand_0119	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 101 of 636
+Eubmac_V2R_NC_072793.1_177931837	NC_072793.1	177931837	177947845	-	MP020527	pseudogene	796		1	1	1	yes	no	1	cand_0126	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 33 of 796
+Eubmac_V2R_NC_072793.1_178405772	NC_072793.1	178405772	178440455	-	MP012169	pseudogene	717		1	1	1	yes	no	1	cand_0141	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 660 of 717
+Eubmac_V2R_NC_072793.1_178458968	NC_072793.1	178458968	178472130	-	MP005337	pseudogene	874		1	1	1	yes	yes	2	cand_0142	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 831 of 874
+Eubmac_V2R_NC_072793.1_179217191	NC_072793.1	179217191	179223270	+	MP016266	pseudogene	630		1	1	1	yes	no	1	cand_0165	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 627 of 630
+Eubmac_V2R_NC_072793.1_179252244	NC_072793.1	179252244	179282564	+	MP020535	pseudogene	798		1	1	0	yes	no	2	cand_0167	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 507 of 798
+Eubmac_V2R_NC_072793.1_181730299	NC_072793.1	181730299	181740461	+	MP010348	pseudogene	842		1	1	1	yes	no	1	cand_0182	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 831 of 842
+Eubmac_V2R_NC_072793.1_184185846	NC_072793.1	184185846	184197251	+	MP007606	pseudogene	645		1	1	1	yes	no	2	cand_0187	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 66 of 645
+Eubmac_V2R_NC_072793.1_184334408	NC_072793.1	184334408	184351195	-	MP018378	pseudogene	825		1	1	1	yes	no	1	cand_0193	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 409 of 825
+Eubmac_V2R_NC_072794.1_15032571	NC_072794.1	15032571	15048434	+	MP011681	pseudogene	859		1	1	1	yes	yes	1	cand_0203	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 91 of 859
+Eubmac_V2R_NC_072794.1_19676941	NC_072794.1	19676941	19707577	+	MP011683	pseudogene	867		1	1	1	yes	no	1	cand_0233	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 113 of 867
+Eubmac_V2R_NC_072801.1_55250208	NC_072801.1	55250208	55255849	-	MP000490	pseudogene	800		1	1	1	yes	no	1	cand_0263	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 417 of 800
+Eubmac_V2R_NC_072801.1_55265860	NC_072801.1	55265860	55274081	-	MP002300	pseudogene	403		1	1	0	yes	no	1	cand_0264	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 367 of 403
+Eubmac_V2R_NC_072801.1_55383945	NC_072801.1	55383945	55390751	+	MP007647	pseudogene	779		1	1	1	yes	yes	2	cand_0269	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 148 of 779
+Eubmac_V2R_NC_072801.1_56353500	NC_072801.1	56353500	56370847	-	MP004510	pseudogene	847		1	1	1	yes	no	1	cand_0319	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 190 of 847
+Eubmac_V2R_NC_072801.1_66375838	NC_072801.1	66375838	66384128	-	MP013886	pseudogene	795		1	1	1	yes	no	2	cand_0352	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 430 of 795
+Eubmac_V2R_NC_072801.1_66467158	NC_072801.1	66467158	66497690	-	MP014346	pseudogene	611		2	0	1	yes	no	1	cand_0355	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 181 of 611
+Eubmac_V2R_NC_072801.1_69061004	NC_072801.1	69061004	69092517	-	MP019995	pseudogene	1418		1	2	2	yes	no	1	cand_0371	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 962 of 1418
+Eubmac_V2R_NC_072801.1_69131359	NC_072801.1	69131359	69151380	-	MP005691	pseudogene	1208		1	2	0	yes	yes	2	cand_0375	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 852 of 1208
+Eubmac_V2R_NC_072801.1_69307991	NC_072801.1	69307991	69327772	+	MP003155	pseudogene	1169		1	2	1	yes	no	1	cand_0382	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 72 of 1169
+Eubmac_V2R_NC_072801.1_69353242	NC_072801.1	69353242	69368349	-	MP020470	pseudogene	804		1	1	1	yes	no	1	cand_0385	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 38 of 804
+Eubmac_V2R_NC_072801.1_69495597	NC_072801.1	69495597	69508473	+	MP007737	pseudogene	1021		1	1	1	yes	no	1	cand_0391	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 67 of 1021
+Eubmac_V2R_NC_072801.1_70310901	NC_072801.1	70310901	70319264	-	MP007764	pseudogene	899		1	1	1	yes	yes	1	cand_0438	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 520 of 899
+Eubmac_V2R_NC_072801.1_70451841	NC_072801.1	70451841	70460552	-	MP004769	pseudogene	858		1	1	1	yes	no	1	cand_0445	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 661 of 858
+Eubmac_V2R_NC_072801.1_70531447	NC_072801.1	70531447	70542108	+	MP007773	pseudogene	804		1	1	1	yes	yes	2	cand_0452	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 368 of 804
+Eubmac_V2R_NC_072801.1_71982592	NC_072801.1	71982592	71995730	-	MP014548	pseudogene	927		1	2	1	yes	no	2	cand_0475	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 309 of 927
+Eubmac_V2R_NC_072801.1_74633476	NC_072801.1	74633476	74642716	-	MP018636	pseudogene	798		1	2	1	yes	yes	1	cand_0528	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 122 of 798
+Eubmac_V2R_NC_072801.1_74650019	NC_072801.1	74650019	74660575	-	MP018641	pseudogene	804		1	1	1	yes	no	1	cand_0530	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 16 of 804
+Eubmac_V2R_NC_072801.1_74698788	NC_072801.1	74698788	74729567	+	MP004124	pseudogene	871		1	1	1	yes	yes	1	cand_0531	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 371 of 871
+Eubmac_V2R_NC_072801.1_75351110	NC_072801.1	75351110	75358852	-	MP014255	pseudogene	662		1	1	1	yes	yes	1	cand_0563	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 272 of 662
+Eubmac_V2R_NC_072801.1_75562335	NC_072801.1	75562335	75590365	-	MP014539	pseudogene	879		1	2	1	yes	yes	2	cand_0572	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 221 of 879

@@ -1,0 +1,14 @@
+== Rhineura_floridana ==  571 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=50, INSPECT=423, PASS=98
+RELIABLE intact (PASS): 98   |   INSPECT worklist: 423   |   FAIL: 50
+
+skill label  ->  verdict bucket:
+  intact      n= 441  PASS=  98  INSPECT= 343  FAIL=   0
+  fragment    n=  43  PASS=   0  INSPECT=  42  FAIL=   1
+  pseudogene  n=  87  PASS=   0  INSPECT=  38  FAIL=  49
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 441; tests auto-confirm 98 (22%); 343 need eyes/demoted
+  skill 'pseudogene' = 87; 38 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  296 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 98 confirmed + up to 423 pending manual review

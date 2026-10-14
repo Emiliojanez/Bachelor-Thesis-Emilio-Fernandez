@@ -1,0 +1,542 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Najnaj_V2R_CM019148.1_368750425	CM019148.1	368750425	368756516	-	MP002798	intact	367	3	1	0	1	no	no	0	cand_0001	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 367; no M-start	
+Najnaj_V2R_CM019148.1_368793169	CM019148.1	368793169	368827003	-	MP012301	intact	861	9	1	2	2	no	no	0	cand_0004	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_368859874	CM019148.1	368859874	368872800	-	MP011005	intact	833	6	1	1	1	no	no	0	cand_0006	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_369362995	CM019148.1	369362995	369368427	-	MP005231	intact	755	4	1	1	0	no	no	0	cand_0018	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_369474952	CM019148.1	369474952	369495842	-	MP006550	intact	543	4	1	0	0	no	yes	0	cand_0022	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 543	
+Najnaj_V2R_CM019148.1_369509444	CM019148.1	369509444	369524345	-	MP015435	intact	950	9	1	3	1	no	yes	0	cand_0023	suspect	INSPECT	len 950	
+Najnaj_V2R_CM019148.1_369555817	CM019148.1	369555817	369567908	-	MP005232	intact	761	4	1	1	0	no	no	0	cand_0024	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_369810350	CM019148.1	369810350	369822234	+	MP012356	intact	446	5	1	0	0	no	yes	0	cand_0033	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 446	
+Najnaj_V2R_CM019148.1_369961499	CM019148.1	369961499	369972092	+	MP005241	intact	759	4	1	1	0	no	no	0	cand_0036	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_370016490	CM019148.1	370016490	370039091	+	MP012132	intact	541	4	0	1	0	no	no	0	cand_0039	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 541; no M-start	
+Najnaj_V2R_CM019148.1_370083666	CM019148.1	370083666	370111749	+	MP012280	intact	856	9	1	2	2	no	no	0	cand_0042	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_370155407	CM019148.1	370155407	370170437	+	MP012399	intact	551	5	1	1	1	no	no	0	cand_0043	suspect	INSPECT	len 551; no M-start	
+Najnaj_V2R_CM019148.1_370233271	CM019148.1	370233271	370240321	+	MP005230	intact	750	4	1	1	0	no	no	0	cand_0044	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_370375500	CM019148.1	370375500	370399493	+	MP004914	intact	718	4	1	1	1	no	no	0	cand_0048	suspect	INSPECT	len 718; no M-start	
+Najnaj_V2R_CM019148.1_370465324	CM019148.1	370465324	370483207	+	MP015368	intact	510	5	1	1	1	no	yes	0	cand_0051	suspect	INSPECT	len 510	
+Najnaj_V2R_CM019148.1_370666302	CM019148.1	370666302	370671517	-	MP010613	intact	601	6	1	1	1	no	no	0	cand_0057	suspect	INSPECT	len 601; no M-start	
+Najnaj_V2R_CM019148.1_370879648	CM019148.1	370879648	370893963	-	MP004873	intact	605	5	1	0	1	no	no	0	cand_0063	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 605; no M-start	
+Najnaj_V2R_CM019148.1_370964392	CM019148.1	370964392	370993827	+	MP015353	intact	475	4	1	1	1	no	yes	0	cand_0066	suspect	INSPECT	len 475	
+Najnaj_V2R_CM019148.1_372321757	CM019148.1	372321757	372348682	-	MP015367	intact	497	4	1	1	1	no	yes	0	cand_0070	suspect	INSPECT	len 497	
+Najnaj_V2R_CM019148.1_372428597	CM019148.1	372428597	372445238	-	MP003246	intact	872	6	1	1	0	no	no	0	cand_0073	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_372680257	CM019148.1	372680257	372687808	+	MP015629	intact	449	3	0	1	0	no	no	0	cand_0083	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 449; no M-start	
+Najnaj_V2R_CM019148.1_372906498	CM019148.1	372906498	372918446	-	MP010687	intact	757	4	1	1	0	no	no	0	cand_0089	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_372953908	CM019148.1	372953908	372964706	+	MP010688	intact	707	4	1	2	0	no	no	0	cand_0090	suspect	INSPECT	len 707; no M-start	
+Najnaj_V2R_CM019148.1_373084098	CM019148.1	373084098	373090754	-	MP010691	intact	720	3	1	1	0	no	no	0	cand_0093	suspect	INSPECT	len 720; no M-start	
+Najnaj_V2R_CM019148.1_373276844	CM019148.1	373276844	373288821	-	MP015376	intact	472	4	1	1	0	no	no	0	cand_0100	suspect	INSPECT	len 472; no M-start	
+Najnaj_V2R_CM019148.1_373421524	CM019148.1	373421524	373436189	-	MP010695	intact	712	4	1	1	0	no	no	0	cand_0104	suspect	INSPECT	len 712; no M-start	
+Najnaj_V2R_CM019148.1_373499631	CM019148.1	373499631	373509019	+	MP015372	intact	491	5	1	0	1	no	yes	0	cand_0106	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 491	
+Najnaj_V2R_CM019148.1_373508725	CM019148.1	373508725	373515403	+	MP005233	intact	732	4	1	1	0	no	no	0	cand_0107	suspect	INSPECT	len 732; no M-start	
+Najnaj_V2R_CM019148.1_373539458	CM019148.1	373539458	373572464	+	MP011231	intact	769	6	1	1	1	no	no	0	cand_0109	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_373641298	CM019148.1	373641298	373671140	+	MP011255	intact	860	6	1	1	0	no	no	0	cand_0111	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019148.1_373724382	CM019148.1	373724382	373730768	+	MP005889	intact	795	5	1	1	1	no	no	0	cand_0114	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_403007	CM019149.1	403007	420094	-	MP016981	intact	834	6	1	1	1	no	no	0	cand_0128	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_916619	CM019149.1	916619	930825	+	MP009260	intact	484	4	0	1	1	no	no	0	cand_0129	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 484; no M-start	
+Najnaj_V2R_CM019149.1_947623	CM019149.1	947623	978510	+	MP009910	intact	533	5	1	0	1	no	no	0	cand_0130	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 533; no M-start	
+Najnaj_V2R_CM019149.1_987073	CM019149.1	987073	1020719	+	MP009905	intact	533	5	1	0	1	no	no	0	cand_0131	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 533; no M-start	
+Najnaj_V2R_CM019149.1_1156616	CM019149.1	1156616	1180131	+	MP005192	intact	608	5	1	1	1	no	no	0	cand_0137	suspect	INSPECT	len 608; no M-start	
+Najnaj_V2R_CM019149.1_1226260	CM019149.1	1226260	1243237	+	MP011949	intact	664	4	1	1	1	no	no	0	cand_0138	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_CM019149.1_1424959	CM019149.1	1424959	1436707	-	MP009276	intact	664	4	1	1	1	no	no	0	cand_0141	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_CM019149.1_1511077	CM019149.1	1511077	1530173	+	MP010236	intact	734	4	1	1	0	no	no	0	cand_0143	suspect	INSPECT	len 734; no M-start	
+Najnaj_V2R_CM019149.1_1538662	CM019149.1	1538662	1554946	-	MP005185	intact	638	6	1	1	1	no	yes	0	cand_0144	suspect	INSPECT	len 638	
+Najnaj_V2R_CM019149.1_1593609	CM019149.1	1593609	1598388	-	MP009784	intact	401	3	1	0	1	no	yes	0	cand_0145	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 401	
+Najnaj_V2R_CM019149.1_5426351	CM019149.1	5426351	5434283	-	MP010684	intact	561	4	1	0	1	no	no	0	cand_0148	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 561; no M-start	
+Najnaj_V2R_CM019149.1_5486296	CM019149.1	5486296	5497598	-	MP010300	intact	846	6	1	1	1	no	no	0	cand_0150	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_6551581	CM019149.1	6551581	6564436	+	MP009282	intact	623	4	1	1	1	no	no	0	cand_0156	suspect	INSPECT	len 623; no M-start	
+Najnaj_V2R_CM019149.1_6623141	CM019149.1	6623141	6628521	+	MP009279	intact	664	4	1	1	1	no	no	0	cand_0158	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_CM019149.1_6652787	CM019149.1	6652787	6665545	+	MP009275	intact	664	4	1	1	1	no	no	0	cand_0159	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_CM019149.1_6722173	CM019149.1	6722173	6732458	+	MP009281	intact	664	4	1	1	1	no	no	0	cand_0161	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_CM019149.1_6743267	CM019149.1	6743267	6747636	+	MP009280	intact	663	4	1	1	1	no	no	0	cand_0162	suspect	INSPECT	len 663; no M-start	
+Najnaj_V2R_CM019149.1_6763081	CM019149.1	6763081	6775066	+	MP009278	intact	664	4	1	1	1	no	no	0	cand_0163	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_CM019149.1_6804804	CM019149.1	6804804	6833628	-	MP010361	intact	828	6	1	1	1	no	no	0	cand_0165	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_6870076	CM019149.1	6870076	6880729	-	MP010291	intact	840	6	1	1	1	no	no	0	cand_0166	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_7020260	CM019149.1	7020260	7039845	-	MP009757	intact	709	5	1	1	0	no	no	0	cand_0170	suspect	INSPECT	len 709; no M-start	
+Najnaj_V2R_CM019149.1_7175957	CM019149.1	7175957	7206594	-	MP010343	intact	839	6	1	1	1	no	no	0	cand_0173	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_7291654	CM019149.1	7291654	7317659	+	MP009907	intact	539	5	1	0	1	no	no	0	cand_0175	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 539; no M-start	
+Najnaj_V2R_CM019149.1_7321484	CM019149.1	7321484	7339851	+	MP009911	intact	517	5	1	0	1	no	no	0	cand_0176	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 517; no M-start	
+Najnaj_V2R_CM019149.1_7378072	CM019149.1	7378072	7402749	+	MP009906	intact	533	5	1	0	1	no	no	0	cand_0178	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 533; no M-start	
+Najnaj_V2R_CM019149.1_7541639	CM019149.1	7541639	7543294	-	MP020613	intact	373	2	0	1	0	no	no	0	cand_0179	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 373; no M-start	
+Najnaj_V2R_CM019149.1_7553457	CM019149.1	7553457	7561924	-	MP010404	intact	790	5	1	1	1	no	no	0	cand_0180	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_7661885	CM019149.1	7661885	7670335	-	MP010403	intact	788	5	1	1	1	no	no	0	cand_0183	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_7944802	CM019149.1	7944802	7949625	+	MP010658	intact	529	3	1	0	1	no	no	0	cand_0191	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 529; no M-start	
+Najnaj_V2R_CM019149.1_8127693	CM019149.1	8127693	8149590	-	MP009298	intact	663	4	1	1	1	no	no	0	cand_0197	suspect	INSPECT	len 663; no M-start	
+Najnaj_V2R_CM019149.1_8148837	CM019149.1	8148837	8151738	-	MP016993	intact	356	2	0	1	0	no	no	0	cand_0198	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 356; no M-start	
+Najnaj_V2R_CM019149.1_8156326	CM019149.1	8156326	8174668	+	MP009746	intact	737	5	1	1	0	no	no	0	cand_0199	suspect	INSPECT	len 737; no M-start	
+Najnaj_V2R_CM019149.1_8180905	CM019149.1	8180905	8192773	-	MP015542	intact	787	5	1	1	1	no	no	0	cand_0200	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_8208086	CM019149.1	8208086	8230688	-	MP002690	intact	604	6	1	1	1	no	no	0	cand_0201	suspect	INSPECT	len 604; no M-start	
+Najnaj_V2R_CM019149.1_8518450	CM019149.1	8518450	8533101	-	MP010271	intact	871	6	1	1	1	no	no	0	cand_0204	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_8677688	CM019149.1	8677688	8700984	+	MP016794	intact	857	6	1	1	1	no	no	0	cand_0209	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_8813213	CM019149.1	8813213	8827387	-	MP004660	intact	700	6	1	1	1	no	no	0	cand_0210	suspect	INSPECT	len 700; no M-start	
+Najnaj_V2R_CM019149.1_9550529	CM019149.1	9550529	9560726	-	MP004701	intact	502	4	1	1	1	no	no	0	cand_0212	suspect	INSPECT	len 502; no M-start	
+Najnaj_V2R_CM019149.1_9572052	CM019149.1	9572052	9582249	-	MP004358	intact	612	3	1	1	1	no	no	0	cand_0213	suspect	INSPECT	len 612; no M-start	
+Najnaj_V2R_CM019149.1_9650663	CM019149.1	9650663	9657599	-	MP010428	intact	799	5	1	1	1	no	no	0	cand_0214	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_9676107	CM019149.1	9676107	9697921	-	MP010719	intact	581	5	1	1	1	no	no	0	cand_0215	suspect	INSPECT	len 581; no M-start	
+Najnaj_V2R_CM019149.1_9707648	CM019149.1	9707648	9732318	-	MP004803	intact	936	5	1	1	1	no	no	0	cand_0216	suspect	INSPECT	len 936; no M-start	
+Najnaj_V2R_CM019149.1_9784377	CM019149.1	9784377	9814861	+	MP010580	intact	592	5	1	1	1	no	yes	0	cand_0218	suspect	INSPECT	len 592	
+Najnaj_V2R_CM019149.1_10000849	CM019149.1	10000849	10021001	+	MP010794	intact	774	7	1	1	1	no	no	0	cand_0225	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_10033914	CM019149.1	10033914	10053723	+	MP009640	intact	948	7	1	1	1	no	no	0	cand_0226	suspect	INSPECT	len 948; no M-start	
+Najnaj_V2R_CM019149.1_10381336	CM019149.1	10381336	10385464	+	MP005106	intact	417	3	1	0	1	no	no	0	cand_0237	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 417; no M-start	
+Najnaj_V2R_CM019149.1_10439179	CM019149.1	10439179	10453456	+	MP009918	intact	535	5	1	0	1	no	no	0	cand_0240	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 535; no M-start	
+Najnaj_V2R_CM019149.1_10459930	CM019149.1	10459930	10491914	-	MP010799	intact	782	7	1	1	1	no	no	0	cand_0241	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_10676678	CM019149.1	10676678	10700039	-	MP004240	intact	622	6	1	1	1	no	no	0	cand_0249	suspect	INSPECT	len 622; no M-start	
+Najnaj_V2R_CM019149.1_10712068	CM019149.1	10712068	10724102	-	MP004241	intact	614	6	1	0	1	no	no	0	cand_0250	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 614; no M-start	
+Najnaj_V2R_CM019149.1_10733082	CM019149.1	10733082	10745130	-	MP004244	intact	593	5	1	0	1	no	no	0	cand_0251	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 593; no M-start	
+Najnaj_V2R_CM019149.1_10772090	CM019149.1	10772090	10782466	+	MP004242	intact	573	5	1	1	1	no	no	0	cand_0252	suspect	INSPECT	len 573; no M-start	
+Najnaj_V2R_CM019149.1_10834607	CM019149.1	10834607	10857801	+	MP004239	intact	624	6	1	0	1	no	no	0	cand_0255	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 624; no M-start	
+Najnaj_V2R_CM019149.1_11525770	CM019149.1	11525770	11535587	-	MP016904	intact	527	4	1	0	1	no	no	0	cand_0262	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 527; no M-start	
+Najnaj_V2R_CM019149.1_11601351	CM019149.1	11601351	11612384	+	MP004362	intact	618	3	1	1	1	no	no	0	cand_0264	suspect	INSPECT	len 618; no M-start	
+Najnaj_V2R_CM019149.1_14680328	CM019149.1	14680328	14700506	+	MP009742	intact	833	6	1	1	1	no	no	0	cand_0272	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_15019422	CM019149.1	15019422	15037740	-	MP010424	intact	737	6	1	1	1	no	yes	0	cand_0277	suspect	INSPECT	len 737	
+Najnaj_V2R_CM019149.1_15129600	CM019149.1	15129600	15144063	-	MP017128	intact	841	6	1	1	1	no	no	0	cand_0280	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_15155486	CM019149.1	15155486	15170985	-	MP009842	intact	639	6	1	1	1	no	no	0	cand_0281	suspect	INSPECT	len 639; no M-start	
+Najnaj_V2R_CM019149.1_15272582	CM019149.1	15272582	15286954	-	MP009843	intact	526	6	1	0	1	no	no	0	cand_0285	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 526; no M-start	
+Najnaj_V2R_CM019149.1_15378824	CM019149.1	15378824	15393948	-	MP017037	intact	774	5	1	1	1	no	no	0	cand_0287	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_15403922	CM019149.1	15403922	15423195	+	MP010295	intact	845	6	1	1	1	no	no	0	cand_0288	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_15868712	CM019149.1	15868712	15901814	-	MP010277	intact	850	6	1	1	1	no	no	0	cand_0292	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_15939564	CM019149.1	15939564	15952467	-	MP010278	intact	864	6	1	1	1	no	no	0	cand_0294	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_16084208	CM019149.1	16084208	16102015	-	MP010666	intact	526	3	1	0	1	no	no	0	cand_0297	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 526; no M-start	
+Najnaj_V2R_CM019149.1_16146837	CM019149.1	16146837	16165036	+	MP010328	intact	868	7	1	1	0	no	no	0	cand_0299	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_16171360	CM019149.1	16171360	16179440	+	MP010167	intact	736	5	1	1	1	no	yes	0	cand_0300	suspect	INSPECT	len 736	
+Najnaj_V2R_CM019149.1_16246008	CM019149.1	16246008	16255087	-	MP010672	intact	528	3	1	0	1	no	no	0	cand_0301	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 528; no M-start	
+Najnaj_V2R_CM019149.1_16585309	CM019149.1	16585309	16593131	+	MP009849	intact	615	6	1	0	1	no	no	0	cand_0307	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 615; no M-start	
+Najnaj_V2R_CM019149.1_16603077	CM019149.1	16603077	16616795	+	MP003202	intact	771	5	1	1	1	no	no	0	cand_0308	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_16633002	CM019149.1	16633002	16643945	+	MP010401	intact	737	6	1	1	1	no	no	0	cand_0309	suspect	INSPECT	len 737; no M-start	
+Najnaj_V2R_CM019149.1_16909859	CM019149.1	16909859	16918570	+	MP004760	intact	561	4	1	1	1	no	yes	0	cand_0316	suspect	INSPECT	len 561	
+Najnaj_V2R_CM019149.1_16967193	CM019149.1	16967193	16978656	-	MP009908	intact	533	5	1	1	1	no	no	0	cand_0317	suspect	INSPECT	len 533; no M-start	
+Najnaj_V2R_CM019149.1_17011201	CM019149.1	17011201	17023923	+	MP003013	intact	435	4	0	1	1	no	no	0	cand_0319	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 435; no M-start	
+Najnaj_V2R_CM019149.1_17403673	CM019149.1	17403673	17422459	-	MP005174	intact	636	6	1	1	1	no	yes	0	cand_0323	suspect	INSPECT	len 636	
+Najnaj_V2R_CM019149.1_17521738	CM019149.1	17521738	17538337	+	MP011622	intact	589	3	1	0	1	no	no	0	cand_0327	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 589; no M-start	
+Najnaj_V2R_CM019149.1_17675023	CM019149.1	17675023	17681863	+	MP009559	intact	587	5	1	1	1	no	no	0	cand_0332	suspect	INSPECT	len 587; no M-start	
+Najnaj_V2R_CM019149.1_17791340	CM019149.1	17791340	17798153	+	MP015619	intact	368	2	0	1	0	no	no	0	cand_0339	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 368; no M-start	
+Najnaj_V2R_CM019149.1_17827092	CM019149.1	17827092	17858685	-	MP004790	intact	1093	9	1	1	1	no	no	0	cand_0341	suspect	INSPECT	len 1093; no M-start	
+Najnaj_V2R_CM019149.1_17873386	CM019149.1	17873386	17887601	+	MP010478	intact	853	6	1	1	1	no	no	0	cand_0343	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_20463262	CM019149.1	20463262	20482519	+	MP010293	intact	855	6	1	1	1	no	no	0	cand_0350	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_20505475	CM019149.1	20505475	20514858	+	MP004783	intact	563	4	1	1	1	no	yes	0	cand_0351	suspect	INSPECT	len 563	
+Najnaj_V2R_CM019149.1_20600831	CM019149.1	20600831	20609479	-	MP003224	intact	535	4	0	1	0	no	no	0	cand_0353	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 535; no M-start	
+Najnaj_V2R_CM019149.1_20631023	CM019149.1	20631023	20638932	+	MP009900	intact	539	5	1	1	1	no	no	0	cand_0355	suspect	INSPECT	len 539; no M-start	
+Najnaj_V2R_CM019149.1_20647193	CM019149.1	20647193	20655529	+	MP009899	intact	539	5	1	1	1	no	no	0	cand_0356	suspect	INSPECT	len 539; no M-start	
+Najnaj_V2R_CM019149.1_26098235	CM019149.1	26098235	26114119	+	MP005101	intact	439	4	1	0	1	no	no	0	cand_0357	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 439; no M-start	
+Najnaj_V2R_CM019149.1_26155252	CM019149.1	26155252	26173549	+	MP005100	intact	439	4	1	0	1	no	yes	0	cand_0359	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 439	
+Najnaj_V2R_CM019149.1_26193737	CM019149.1	26193737	26206949	+	MP016799	intact	859	6	1	1	1	no	no	0	cand_0360	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_26211682	CM019149.1	26211682	26230558	+	MP002110	intact	500	5	1	0	1	no	no	0	cand_0361	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 500; no M-start	
+Najnaj_V2R_CM019149.1_26258180	CM019149.1	26258180	26263721	+	MP017097	intact	405	3	1	0	1	no	no	0	cand_0362	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 405; no M-start	
+Najnaj_V2R_CM019149.1_26266446	CM019149.1	26266446	26278269	+	MP002111	intact	496	5	1	0	1	no	no	0	cand_0363	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 496; no M-start	
+Najnaj_V2R_CM019149.1_26281998	CM019149.1	26281998	26298808	+	MP000052	intact	471	3	1	0	0	no	no	0	cand_0364	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 471; no M-start	
+Najnaj_V2R_CM019149.1_26329160	CM019149.1	26329160	26331909	-	MP016989	intact	372	2	0	1	0	no	no	0	cand_0366	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 372; no M-start	
+Najnaj_V2R_CM019149.1_26346360	CM019149.1	26346360	26374546	+	MP002665	intact	711	8	1	2	1	no	no	0	cand_0367	suspect	INSPECT	len 711; no M-start	
+Najnaj_V2R_CM019149.1_28682259	CM019149.1	28682259	28694010	-	MP010866	intact	877	6	1	1	1	no	no	0	cand_0372	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_29475255	CM019149.1	29475255	29489411	+	MP005221	intact	779	5	1	1	1	no	no	0	cand_0382	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_29645841	CM019149.1	29645841	29651697	+	MP015520	intact	572	5	1	0	1	no	no	0	cand_0387	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 572; no M-start	
+Najnaj_V2R_CM019149.1_30245126	CM019149.1	30245126	30246629	+	MP006000	intact	375	2	0	1	0	no	no	0	cand_0396	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 375; no M-start	
+Najnaj_V2R_CM019149.1_30250354	CM019149.1	30250354	30268415	-	MP005224	intact	782	5	1	1	1	no	no	0	cand_0397	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_30287577	CM019149.1	30287577	30307967	+	MP009877	intact	709	6	2	1	1	no	yes	0	cand_0399	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Najnaj_V2R_CM019149.1_30396016	CM019149.1	30396016	30405546	-	MP010859	intact	880	6	1	1	1	no	no	0	cand_0402	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019149.1_32668077	CM019149.1	32668077	32688257	-	MP009347	intact	703	7	1	1	1	no	yes	0	cand_0403	suspect	INSPECT	len 703	
+Najnaj_V2R_CM019151.1_161971446	CM019151.1	161971446	162004783	+	MP015649	intact	915	6	1	1	1	no	yes	0	cand_0405	suspect	INSPECT	len 915	
+Najnaj_V2R_CM019155.1_115509506	CM019155.1	115509506	115535664	+	MP011270	intact	870	6	1	1	1	no	no	0	cand_0409	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_115525681	CM019155.1	115525681	115558737	+	MP011268	intact	1026	8	1	2	1	no	no	0	cand_0410	suspect	INSPECT	len 1026; no M-start	
+Najnaj_V2R_CM019155.1_117701194	CM019155.1	117701194	117709362	+	MP009929	intact	835	7	1	1	1	no	no	0	cand_0412	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_119185666	CM019155.1	119185666	119189828	-	MP015544	intact	683	4	1	1	1	no	yes	0	cand_0414	suspect	INSPECT	len 683	
+Najnaj_V2R_CM019155.1_119203959	CM019155.1	119203959	119220379	-	MP015546	intact	683	5	1	1	1	no	no	0	cand_0417	suspect	INSPECT	len 683; no M-start	
+Najnaj_V2R_CM019155.1_119248035	CM019155.1	119248035	119263015	-	MP010209	intact	771	6	1	1	1	no	no	0	cand_0418	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_119281971	CM019155.1	119281971	119288728	+	MP010207	intact	724	4	1	1	1	no	no	0	cand_0419	suspect	INSPECT	len 724; no M-start	
+Najnaj_V2R_CM019155.1_119298901	CM019155.1	119298901	119312708	+	MP017938	intact	364	2	0	1	0	no	yes	0	cand_0420	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 364	
+Najnaj_V2R_CM019155.1_119351119	CM019155.1	119351119	119362253	+	MP004345	intact	715	5	1	1	1	no	yes	0	cand_0422	suspect	INSPECT	len 715	
+Najnaj_V2R_CM019155.1_119407180	CM019155.1	119407180	119424764	+	MP010573	intact	593	5	0	1	1	no	no	0	cand_0424	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 593; no M-start	
+Najnaj_V2R_CM019155.1_119420942	CM019155.1	119420942	119431546	+	MP004347	intact	716	5	1	1	1	no	yes	0	cand_0425	suspect	INSPECT	len 716	
+Najnaj_V2R_CM019155.1_119592945	CM019155.1	119592945	119603969	-	MP019736	intact	862	6	1	1	1	no	no	0	cand_0431	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_119636567	CM019155.1	119636567	119648860	+	MP004329	intact	742	5	1	1	1	no	no	0	cand_0433	suspect	INSPECT	len 742; no M-start	
+Najnaj_V2R_CM019155.1_119657688	CM019155.1	119657688	119678283	+	MP004328	intact	741	5	1	1	1	no	yes	0	cand_0434	suspect	INSPECT	len 741	
+Najnaj_V2R_CM019155.1_119741862	CM019155.1	119741862	119761569	+	MP005173	intact	497	4	1	0	1	no	no	0	cand_0437	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 497; no M-start	
+Najnaj_V2R_CM019155.1_119774598	CM019155.1	119774598	119794291	+	MP004149	intact	727	6	1	1	0	no	yes	0	cand_0438	suspect	INSPECT	len 727	
+Najnaj_V2R_CM019155.1_119809186	CM019155.1	119809186	119824325	+	MP014636	intact	660	4	1	1	1	no	no	0	cand_0439	suspect	INSPECT	len 660; no M-start	
+Najnaj_V2R_CM019155.1_119964878	CM019155.1	119964878	119996353	+	MP010144	intact	959	9	1	1	0	no	no	0	cand_0442	suspect	INSPECT	len 959; no M-start	
+Najnaj_V2R_CM019155.1_120215614	CM019155.1	120215614	120235927	+	MP004335	intact	749	5	1	1	1	no	yes	0	cand_0447	suspect	INSPECT	len 749	
+Najnaj_V2R_CM019155.1_120304428	CM019155.1	120304428	120325996	+	MP018704	intact	1382	11	1	2	2	no	no	0	cand_0450	suspect	INSPECT	len 1382; no M-start	
+Najnaj_V2R_CM019155.1_120359545	CM019155.1	120359545	120378295	+	MP007603	intact	797	5	1	1	1	no	no	0	cand_0451	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_120504962	CM019155.1	120504962	120512164	+	MP004336	intact	748	5	1	1	1	no	yes	0	cand_0454	suspect	INSPECT	len 748	
+Najnaj_V2R_CM019155.1_120741536	CM019155.1	120741536	120758398	-	MP004141	intact	871	6	1	1	1	no	no	0	cand_0461	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_120900887	CM019155.1	120900887	120914774	-	MP004139	intact	867	6	1	1	1	no	no	0	cand_0466	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_120994004	CM019155.1	120994004	121006862	-	MP004138	intact	868	6	1	1	1	no	no	0	cand_0469	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_121188068	CM019155.1	121188068	121197345	+	MP004130	intact	814	6	1	1	1	no	no	0	cand_0472	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_121209697	CM019155.1	121209697	121227184	+	MP004131	intact	814	6	1	1	1	no	no	0	cand_0473	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_121273997	CM019155.1	121273997	121281975	+	MP011348	intact	787	5	1	1	1	no	no	0	cand_0475	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_121379560	CM019155.1	121379560	121397472	+	MP004129	intact	802	5	1	1	1	no	no	0	cand_0477	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_121404504	CM019155.1	121404504	121434075	+	MP004128	intact	850	6	1	1	1	no	no	0	cand_0478	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_121449017	CM019155.1	121449017	121483673	+	MP019834	intact	1373	11	1	2	1	no	no	0	cand_0479	suspect	INSPECT	len 1373; no M-start	
+Najnaj_V2R_CM019155.1_131299287	CM019155.1	131299287	131304556	-	MP010545	intact	732	5	1	1	1	no	no	0	cand_0483	suspect	INSPECT	len 732; no M-start	
+Najnaj_V2R_CM019155.1_131809342	CM019155.1	131809342	131821387	-	MP009239	intact	744	5	1	1	1	no	yes	0	cand_0491	suspect	INSPECT	len 744	
+Najnaj_V2R_CM019155.1_131989949	CM019155.1	131989949	131995876	-	MP010550	intact	729	5	1	1	1	no	no	0	cand_0494	suspect	INSPECT	len 729; no M-start	
+Najnaj_V2R_CM019155.1_132042906	CM019155.1	132042906	132057001	-	MP004125	intact	746	6	1	1	0	no	no	0	cand_0495	suspect	INSPECT	len 746; no M-start	
+Najnaj_V2R_CM019155.1_132064636	CM019155.1	132064636	132076864	-	MP000860	intact	806	5	1	1	1	no	no	0	cand_0496	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_132253287	CM019155.1	132253287	132256204	+	MP004418	intact	418	3	1	0	1	no	no	0	cand_0501	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 418; no M-start	
+Najnaj_V2R_CM019155.1_132339605	CM019155.1	132339605	132351006	+	MP011337	intact	731	4	1	1	1	no	yes	0	cand_0504	suspect	INSPECT	len 731	
+Najnaj_V2R_CM019155.1_134489753	CM019155.1	134489753	134492131	-	MP009360	intact	364	3	1	0	1	no	no	0	cand_0505	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 364; no M-start	
+Najnaj_V2R_CM019155.1_134842534	CM019155.1	134842534	134858413	-	MP010027	intact	858	6	1	1	1	no	no	0	cand_0506	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_134860434	CM019155.1	134860434	134862216	-	MP003132	intact	398	3	1	0	0	no	no	0	cand_0507	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 398; no M-start	
+Najnaj_V2R_CM019155.1_134929509	CM019155.1	134929509	134937458	-	MP004086	intact	879	6	1	1	1	no	no	0	cand_0508	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_135356042	CM019155.1	135356042	135362873	-	MP009366	intact	683	4	1	1	1	no	yes	0	cand_0509	suspect	INSPECT	len 683	
+Najnaj_V2R_CM019155.1_135401800	CM019155.1	135401800	135412141	+	MP005219	intact	744	5	1	1	1	no	yes	0	cand_0513	suspect	INSPECT	len 744	
+Najnaj_V2R_CM019155.1_135551533	CM019155.1	135551533	135554661	-	MP009409	intact	418	3	1	0	1	no	no	0	cand_0515	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 418; no M-start	
+Najnaj_V2R_CM019155.1_135697631	CM019155.1	135697631	135718771	+	MP009443	intact	884	6	1	1	1	no	no	0	cand_0520	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_135763978	CM019155.1	135763978	135765760	+	MP018092	intact	400	3	1	0	1	no	no	0	cand_0521	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 400; no M-start	
+Najnaj_V2R_CM019155.1_135942438	CM019155.1	135942438	135949508	-	MP003414	intact	798	5	1	1	1	no	no	0	cand_0527	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_136451052	CM019155.1	136451052	136456792	+	MP005215	intact	684	4	1	1	1	no	yes	0	cand_0540	suspect	INSPECT	len 684	
+Najnaj_V2R_CM019155.1_136522270	CM019155.1	136522270	136528997	-	MP007019	intact	400	3	1	0	1	no	no	0	cand_0542	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 400; no M-start	
+Najnaj_V2R_CM019155.1_136769429	CM019155.1	136769429	136793443	-	MP004991	intact	575	5	1	1	1	no	no	0	cand_0545	suspect	INSPECT	len 575; no M-start	
+Najnaj_V2R_CM019155.1_136853020	CM019155.1	136853020	136880647	-	MP009462	intact	705	5	1	1	1	no	no	0	cand_0547	suspect	INSPECT	len 705; no M-start	
+Najnaj_V2R_CM019155.1_136908282	CM019155.1	136908282	136917398	-	MP010551	intact	730	5	1	1	1	no	no	0	cand_0549	suspect	INSPECT	len 730; no M-start	
+Najnaj_V2R_CM019155.1_137019758	CM019155.1	137019758	137038118	-	MP011276	intact	488	4	1	0	1	no	no	0	cand_0550	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 488; no M-start	
+Najnaj_V2R_CM019155.1_137049509	CM019155.1	137049509	137064278	-	MP010552	intact	720	5	1	1	1	no	no	0	cand_0551	suspect	INSPECT	len 720; no M-start	
+Najnaj_V2R_CM019155.1_137283947	CM019155.1	137283947	137294115	-	MP004392	intact	477	3	1	0	1	no	no	0	cand_0553	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 477; no M-start	
+Najnaj_V2R_CM019155.1_137429116	CM019155.1	137429116	137437628	+	MP009453	intact	886	6	1	1	1	no	no	0	cand_0557	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_137734581	CM019155.1	137734581	137758698	-	MP011856	intact	450	3	0	1	0	no	no	0	cand_0566	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 450; no M-start	
+Najnaj_V2R_CM019155.1_137783055	CM019155.1	137783055	137785735	+	MP003156	intact	395	3	1	0	1	no	no	0	cand_0568	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 395; no M-start	
+Najnaj_V2R_CM019155.1_137850281	CM019155.1	137850281	137852126	-	MP011527	intact	404	2	0	1	0	no	no	0	cand_0570	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 404; no M-start	
+Najnaj_V2R_CM019155.1_138018460	CM019155.1	138018460	138023170	-	MP011553	intact	456	3	0	1	0	no	yes	0	cand_0573	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 456	
+Najnaj_V2R_CM019155.1_138060222	CM019155.1	138060222	138074800	+	MP003438	intact	859	6	1	1	1	no	no	0	cand_0575	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_138146347	CM019155.1	138146347	138159858	+	MP016490	intact	393	3	1	0	1	no	no	0	cand_0577	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 393; no M-start	
+Najnaj_V2R_CM019155.1_138211062	CM019155.1	138211062	138243919	-	MP010549	intact	729	5	1	1	1	no	no	0	cand_0579	suspect	INSPECT	len 729; no M-start	
+Najnaj_V2R_CM019155.1_138446017	CM019155.1	138446017	138471425	+	MP019051	intact	1294	9	1	2	1	no	no	0	cand_0583	suspect	INSPECT	len 1294; no M-start	
+Najnaj_V2R_CM019155.1_138538547	CM019155.1	138538547	138568046	+	MP009088	intact	835	6	1	1	1	no	no	0	cand_0584	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_138810642	CM019155.1	138810642	138816710	+	MP009097	intact	697	4	1	1	1	no	no	0	cand_0589	suspect	INSPECT	len 697; no M-start	
+Najnaj_V2R_CM019155.1_139092544	CM019155.1	139092544	139116865	+	MP018505	intact	847	6	1	1	1	no	no	0	cand_0597	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_139209432	CM019155.1	139209432	139222837	+	MP003413	intact	876	6	1	1	1	no	no	0	cand_0600	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_139610373	CM019155.1	139610373	139618456	+	MP014747	intact	806	5	1	1	1	no	no	0	cand_0606	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_139666196	CM019155.1	139666196	139669130	+	MP020618	intact	418	3	1	0	1	no	no	0	cand_0608	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 418; no M-start	
+Najnaj_V2R_CM019155.1_139718578	CM019155.1	139718578	139731434	+	MP017886	intact	919	7	1	1	1	no	no	0	cand_0610	suspect	INSPECT	len 919; no M-start	
+Najnaj_V2R_CM019155.1_141083550	CM019155.1	141083550	141105281	-	MP009375	intact	520	5	1	1	1	no	yes	0	cand_0613	suspect	INSPECT	len 520	
+Najnaj_V2R_CM019155.1_141098637	CM019155.1	141098637	141116364	-	MP009451	intact	902	6	1	1	1	no	no	0	cand_0614	suspect	INSPECT	len 902; no M-start	
+Najnaj_V2R_CM019155.1_141128622	CM019155.1	141128622	141134853	-	MP009403	intact	459	4	1	1	1	no	no	0	cand_0615	suspect	INSPECT	len 459; no M-start	
+Najnaj_V2R_CM019155.1_141166242	CM019155.1	141166242	141196982	-	MP013650	intact	827	6	1	1	1	no	no	0	cand_0616	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_141241888	CM019155.1	141241888	141247103	-	MP009398	intact	487	4	1	1	1	no	no	0	cand_0620	suspect	INSPECT	len 487; no M-start	
+Najnaj_V2R_CM019155.1_141267784	CM019155.1	141267784	141299722	-	MP007393	intact	794	5	1	1	1	no	no	0	cand_0622	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_141450277	CM019155.1	141450277	141457692	-	MP018610	intact	793	5	1	1	1	no	no	0	cand_0626	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_143978416	CM019155.1	143978416	143982774	-	MP010712	intact	684	4	1	1	1	no	yes	0	cand_0633	suspect	INSPECT	len 684	
+Najnaj_V2R_CM019155.1_144435050	CM019155.1	144435050	144440223	-	MP011777	intact	675	5	1	1	1	no	yes	0	cand_0636	suspect	INSPECT	len 675	
+Najnaj_V2R_CM019155.1_144472075	CM019155.1	144472075	144484021	-	MP009341	intact	811	6	1	1	1	no	no	0	cand_0638	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_144535884	CM019155.1	144535884	144542624	-	MP015700	intact	840	5	1	1	1	no	no	0	cand_0642	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_144691141	CM019155.1	144691141	144718960	-	MP018705	intact	1363	11	1	2	2	no	no	0	cand_0651	suspect	INSPECT	len 1363; no M-start	
+Najnaj_V2R_CM019155.1_144740775	CM019155.1	144740775	144755019	-	MP011299	intact	801	7	1	1	1	no	no	0	cand_0654	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_145318763	CM019155.1	145318763	145325292	-	MP004603	intact	682	4	1	1	1	no	yes	0	cand_0664	suspect	INSPECT	len 682	
+Najnaj_V2R_CM019155.1_145324476	CM019155.1	145324476	145326287	-	MP020517	intact	402	2	0	1	0	no	no	0	cand_0665	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 402; no M-start	
+Najnaj_V2R_CM019155.1_145348076	CM019155.1	145348076	145358704	-	MP003392	intact	874	6	1	1	1	no	no	0	cand_0667	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_145385424	CM019155.1	145385424	145397950	-	MP003394	intact	874	6	1	1	1	no	no	0	cand_0669	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_145618367	CM019155.1	145618367	145629332	-	MP017633	intact	845	6	1	1	1	no	no	0	cand_0679	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_145675327	CM019155.1	145675327	145693892	+	MP009342	intact	817	6	1	2	1	no	no	0	cand_0681	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_CM019155.1_145699380	CM019155.1	145699380	145716070	+	MP004604	intact	682	4	1	1	1	no	yes	0	cand_0683	suspect	INSPECT	len 682	
+Najnaj_V2R_CM019155.1_145939398	CM019155.1	145939398	145972612	-	MP012086	intact	658	4	1	1	1	no	yes	0	cand_0694	suspect	INSPECT	len 658	
+Najnaj_V2R_CM019155.1_145997847	CM019155.1	145997847	146010482	-	MP005208	intact	1016	8	1	1	1	no	no	0	cand_0697	suspect	INSPECT	len 1016; no M-start	
+Najnaj_V2R_CM019155.1_146021650	CM019155.1	146021650	146030748	-	MP009734	intact	683	4	1	1	1	no	yes	0	cand_0698	suspect	INSPECT	len 683	
+Najnaj_V2R_CM019155.1_146060887	CM019155.1	146060887	146069570	-	MP009737	intact	683	4	1	1	1	no	yes	0	cand_0701	suspect	INSPECT	len 683	
+Najnaj_V2R_CM019155.1_146116428	CM019155.1	146116428	146123209	-	MP001839	intact	674	4	1	1	1	no	yes	0	cand_0703	suspect	INSPECT	len 674	
+Najnaj_V2R_CM019155.1_146130677	CM019155.1	146130677	146141074	-	MP009733	intact	685	4	1	1	1	no	yes	0	cand_0704	suspect	INSPECT	len 685	
+Najnaj_V2R_CM019155.1_146735522	CM019155.1	146735522	146738782	+	MP002996	intact	417	3	1	0	1	no	no	0	cand_0712	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 417; no M-start	
+Najnaj_V2R_CM019165.1_17100002	CM019165.1	17100002	17102755	-	MP009788	intact	401	3	1	0	1	no	yes	0	cand_0725	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 401	
+Najnaj_V2R_CM019165.1_17216190	CM019165.1	17216190	17249179	-	MP012677	intact	656	4	1	1	1	no	no	0	cand_0727	suspect	INSPECT	len 656; no M-start	
+Najnaj_V2R_CM019165.1_17555773	CM019165.1	17555773	17589775	+	MP010182	intact	469	6	0	1	1	no	no	0	cand_0730	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 469; no M-start	
+Najnaj_V2R_CM019166.1_1178883	CM019166.1	1178883	1183407	+	MP009775	intact	399	3	1	0	1	no	no	0	cand_0732	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 399; no M-start	
+Najnaj_V2R_CM019166.1_1632769	CM019166.1	1632769	1646239	+	MP002934	intact	450	3	1	1	0	no	no	0	cand_0734	suspect	INSPECT	len 450; no M-start	
+Najnaj_V2R_SOZL01000016.1_67168	SOZL01000016.1	67168	77811	+	MP005228	intact	760	5	1	1	0	no	no	0	cand_0736	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000021.1_150043	SOZL01000021.1	150043	165273	-	MP010393	intact	793	6	1	0	1	no	yes	0	cand_0749	suspect	INSPECT	missing domain (7TM=1 ANF=0)	
+Najnaj_V2R_SOZL01000033.1_32889	SOZL01000033.1	32889	63536	+	MP010181	intact	478	6	1	1	1	no	no	0	cand_0757	suspect	INSPECT	len 478; no M-start	
+Najnaj_V2R_SOZL01000036.1_54155	SOZL01000036.1	54155	60842	+	MP015502	intact	425	3	1	0	0	no	no	0	cand_0765	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 425; no M-start	
+Najnaj_V2R_SOZL01000054.1_779	SOZL01000054.1	779	7094	+	MP002721	intact	388	3	1	0	1	no	no	0	cand_0779	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 388; no M-start	
+Najnaj_V2R_SOZL01000054.1_14677	SOZL01000054.1	14677	30975	-	MP002722	intact	384	3	1	0	1	no	no	0	cand_0780	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 384; no M-start	
+Najnaj_V2R_SOZL01000069.1_58405	SOZL01000069.1	58405	80749	-	MP011675	intact	437	3	0	1	0	no	no	0	cand_0782	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 437; no M-start	
+Najnaj_V2R_SOZL01000071.1_54148	SOZL01000071.1	54148	57804	-	MP009790	intact	400	3	1	0	1	no	no	0	cand_0783	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 400; no M-start	
+Najnaj_V2R_SOZL01000210.1_1	SOZL01000210.1	1	8424	+	MP017256	intact	626	4	1	0	1	no	no	0	cand_0786	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 626; no M-start	
+Najnaj_V2R_SOZL01000227.1_2099	SOZL01000227.1	2099	11792	-	MP011677	intact	473	3	0	1	0	no	no	0	cand_0787	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 473; no M-start	
+Najnaj_V2R_SOZL01000251.1_9815	SOZL01000251.1	9815	20902	-	MP010692	intact	735	5	1	1	0	no	no	0	cand_0790	suspect	INSPECT	len 735; no M-start	
+Najnaj_V2R_SOZL01000262.1_17137	SOZL01000262.1	17137	28324	+	MP009441	intact	903	6	1	1	1	no	no	0	cand_0798	suspect	INSPECT	len 903; no M-start	
+Najnaj_V2R_SOZL01000281.1_15160	SOZL01000281.1	15160	33072	+	MP004243	intact	601	6	1	1	1	no	no	0	cand_0800	suspect	INSPECT	len 601; no M-start	
+Najnaj_V2R_SOZL01000312.1_43264	SOZL01000312.1	43264	65216	-	MP017323	intact	766	5	1	1	1	no	no	0	cand_0808	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000352.1_386	SOZL01000352.1	386	3060	-	MP009407	intact	446	4	1	0	0	no	no	0	cand_0810	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 446; no M-start	
+Najnaj_V2R_SOZL01000352.1_14473	SOZL01000352.1	14473	31221	+	MP000113	intact	370	4	1	0	1	no	no	0	cand_0812	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 370; no M-start	
+Najnaj_V2R_SOZL01000352.1_100533	SOZL01000352.1	100533	106533	+	MP004388	intact	493	4	1	0	1	no	yes	0	cand_0815	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 493	
+Najnaj_V2R_SOZL01000352.1_130605	SOZL01000352.1	130605	141692	-	MP003473	intact	864	6	1	1	1	no	no	0	cand_0817	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000352.1_353869	SOZL01000352.1	353869	362525	+	MP011326	intact	406	3	0	2	0	no	yes	0	cand_0827	suspect	INSPECT	missing domain (7TM=0 ANF=2); len 406	
+Najnaj_V2R_SOZL01000352.1_375181	SOZL01000352.1	375181	383552	-	MP011325	intact	406	3	0	2	0	no	yes	0	cand_0828	suspect	INSPECT	missing domain (7TM=0 ANF=2); len 406	
+Najnaj_V2R_SOZL01000352.1_628303	SOZL01000352.1	628303	657376	-	MP003475	intact	857	7	1	1	1	no	no	0	cand_0837	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000352.1_673343	SOZL01000352.1	673343	679120	+	MP010499	intact	508	4	0	1	1	no	no	0	cand_0838	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 508; no M-start	
+Najnaj_V2R_SOZL01000378.1_12160	SOZL01000378.1	12160	24392	-	MP010407	intact	788	5	1	2	1	no	no	0	cand_0840	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000459.1_4489	SOZL01000459.1	4489	30959	+	MP009460	intact	801	5	1	1	1	no	no	0	cand_0845	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000459.1_79188	SOZL01000459.1	79188	98527	+	MP009690	intact	839	7	1	1	1	no	no	0	cand_0847	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000493.1_516051	SOZL01000493.1	516051	541171	+	MP009249	intact	484	4	0	1	1	no	no	0	cand_0848	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 484; no M-start	
+Najnaj_V2R_SOZL01000499.1_24987	SOZL01000499.1	24987	33513	-	MP016999	intact	357	2	0	1	0	no	no	0	cand_0849	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 357; no M-start	
+Najnaj_V2R_SOZL01000499.1_50087	SOZL01000499.1	50087	79813	+	MP005950	intact	659	6	1	1	1	no	no	0	cand_0850	suspect	INSPECT	len 659; no M-start	
+Najnaj_V2R_SOZL01000543.1_111509	SOZL01000543.1	111509	120018	-	MP012121	intact	428	4	1	1	0	no	no	0	cand_0857	suspect	INSPECT	len 428; no M-start	
+Najnaj_V2R_SOZL01000558.1_246288	SOZL01000558.1	246288	258960	-	MP011958	intact	638	6	1	1	1	no	no	0	cand_0864	suspect	INSPECT	len 638; no M-start	
+Najnaj_V2R_SOZL01000673.1_26995	SOZL01000673.1	26995	36663	+	MP012122	intact	489	4	1	0	1	no	yes	0	cand_0871	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 489	
+Najnaj_V2R_SOZL01000673.1_63012	SOZL01000673.1	63012	78615	+	MP012724	intact	626	6	1	1	1	no	no	0	cand_0872	suspect	INSPECT	len 626; no M-start	
+Najnaj_V2R_SOZL01000706.1_47414	SOZL01000706.1	47414	73797	-	MP016976	intact	789	6	1	1	0	no	no	0	cand_0877	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000729.1_45406	SOZL01000729.1	45406	58926	-	MP011815	intact	821	5	1	1	1	no	no	0	cand_0880	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000729.1_82570	SOZL01000729.1	82570	96745	-	MP009242	intact	744	5	1	1	1	no	yes	0	cand_0881	suspect	INSPECT	len 744	
+Najnaj_V2R_SOZL01000784.1_79065	SOZL01000784.1	79065	90644	-	MP004371	intact	605	3	1	1	1	no	no	0	cand_0890	suspect	INSPECT	len 605; no M-start	
+Najnaj_V2R_SOZL01000808.1_55714	SOZL01000808.1	55714	60458	-	MP009774	intact	399	3	1	0	1	no	no	0	cand_0891	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 399; no M-start	
+Najnaj_V2R_SOZL01000867.1_64108	SOZL01000867.1	64108	73763	+	MP010332	intact	797	5	1	1	0	no	no	0	cand_0898	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01000907.1_41446	SOZL01000907.1	41446	45185	-	MP010710	intact	458	3	0	1	0	no	yes	0	cand_0912	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 458	
+Najnaj_V2R_SOZL01000907.1_93401	SOZL01000907.1	93401	109023	-	MP009093	intact	702	4	1	1	1	no	no	0	cand_0915	suspect	INSPECT	len 702; no M-start	
+Najnaj_V2R_SOZL01001019.1_34942	SOZL01001019.1	34942	49856	-	MP005193	intact	582	5	1	1	1	no	no	0	cand_0927	suspect	INSPECT	len 582; no M-start	
+Najnaj_V2R_SOZL01001025.1_30087	SOZL01001025.1	30087	34609	-	MP009776	intact	399	3	1	0	1	no	no	0	cand_0930	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 399; no M-start	
+Najnaj_V2R_SOZL01001027.1_5059	SOZL01001027.1	5059	15338	-	MP005960	intact	675	6	1	1	0	no	no	0	cand_0931	suspect	INSPECT	len 675; no M-start	
+Najnaj_V2R_SOZL01001030.1_9510	SOZL01001030.1	9510	20362	+	MP009244	intact	481	4	0	1	1	no	no	0	cand_0932	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 481; no M-start	
+Najnaj_V2R_SOZL01001030.1_68321	SOZL01001030.1	68321	86913	+	MP009765	intact	663	4	1	1	0	no	no	0	cand_0933	suspect	INSPECT	len 663; no M-start	
+Najnaj_V2R_SOZL01001077.1_69947	SOZL01001077.1	69947	85124	-	MP009258	intact	481	4	0	1	1	no	no	0	cand_0937	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 481; no M-start	
+Najnaj_V2R_SOZL01001092.1_1250	SOZL01001092.1	1250	14975	-	MP004370	intact	624	3	1	1	1	no	no	0	cand_0938	suspect	INSPECT	len 624; no M-start	
+Najnaj_V2R_SOZL01001119.1_62492	SOZL01001119.1	62492	73403	+	MP009602	intact	867	6	1	1	1	no	no	0	cand_0942	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01001121.1_13445	SOZL01001121.1	13445	23496	+	MP004375	intact	604	3	1	1	1	no	no	0	cand_0943	suspect	INSPECT	len 604; no M-start	
+Najnaj_V2R_SOZL01001174.1_1538	SOZL01001174.1	1538	4597	-	MP009308	intact	405	3	0	1	0	no	yes	0	cand_0947	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 405	
+Najnaj_V2R_SOZL01001223.1_207725	SOZL01001223.1	207725	222156	+	MP010256	intact	774	5	1	1	0	no	no	0	cand_0960	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01001223.1_229037	SOZL01001223.1	229037	235544	-	MP010399	intact	752	6	1	1	1	no	no	0	cand_0961	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01001236.1_5726	SOZL01001236.1	5726	12613	+	MP016984	intact	657	4	1	1	1	no	no	0	cand_0964	suspect	INSPECT	len 657; no M-start	
+Najnaj_V2R_SOZL01001261.1_3254	SOZL01001261.1	3254	13781	-	MP010050	intact	461	3	1	0	0	no	yes	0	cand_0968	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 461	
+Najnaj_V2R_SOZL01001282.1_9151	SOZL01001282.1	9151	27443	-	MP016951	intact	730	5	1	1	1	no	no	0	cand_0970	suspect	INSPECT	len 730; no M-start	
+Najnaj_V2R_SOZL01001293.1_20128	SOZL01001293.1	20128	32166	+	MP005188	intact	598	5	1	1	1	no	no	0	cand_0972	suspect	INSPECT	len 598; no M-start	
+Najnaj_V2R_SOZL01001362.1_4744	SOZL01001362.1	4744	12550	-	MP003229	intact	517	4	0	1	0	no	yes	0	cand_0980	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 517	
+Najnaj_V2R_SOZL01001362.1_64302	SOZL01001362.1	64302	73486	+	MP016866	intact	416	3	1	0	1	no	no	0	cand_0983	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 416; no M-start	
+Najnaj_V2R_SOZL01001418.1_5731	SOZL01001418.1	5731	16128	+	MP009251	intact	480	4	0	1	1	no	no	0	cand_0992	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 480; no M-start	
+Najnaj_V2R_SOZL01001513.1_38179	SOZL01001513.1	38179	41576	+	MP015533	intact	419	3	1	0	1	no	no	0	cand_1000	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 419; no M-start	
+Najnaj_V2R_SOZL01001551.1_52762	SOZL01001551.1	52762	56293	-	MP009802	intact	405	3	1	0	1	no	no	0	cand_1011	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 405; no M-start	
+Najnaj_V2R_SOZL01001560.1_68916	SOZL01001560.1	68916	90606	-	MP006043	intact	586	5	1	1	1	no	no	0	cand_1014	suspect	INSPECT	len 586; no M-start	
+Najnaj_V2R_SOZL01001573.1_51135	SOZL01001573.1	51135	54891	-	MP011787	intact	678	4	1	1	1	no	yes	0	cand_1020	suspect	INSPECT	len 678	
+Najnaj_V2R_SOZL01001573.1_53253	SOZL01001573.1	53253	64656	-	MP017673	intact	1265	8	1	2	1	no	no	0	cand_1021	suspect	INSPECT	len 1265; no M-start	
+Najnaj_V2R_SOZL01001662.1_49411	SOZL01001662.1	49411	59280	-	MP016694	intact	377	3	1	0	0	no	no	0	cand_1025	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 377; no M-start	
+Najnaj_V2R_SOZL01001700.1_28308	SOZL01001700.1	28308	43779	+	MP009261	intact	480	4	0	1	1	no	yes	0	cand_1026	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 480	
+Najnaj_V2R_SOZL01001700.1_110606	SOZL01001700.1	110606	128664	+	MP011945	intact	664	4	1	1	1	no	no	0	cand_1029	suspect	INSPECT	len 664; no M-start	
+Najnaj_V2R_SOZL01001721.1_276158	SOZL01001721.1	276158	286247	+	MP009263	intact	510	4	0	1	1	no	no	0	cand_1030	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 510; no M-start	
+Najnaj_V2R_SOZL01001721.1_361622	SOZL01001721.1	361622	387206	-	MP017114	intact	402	3	1	0	1	no	no	0	cand_1032	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 402; no M-start	
+Najnaj_V2R_SOZL01001721.1_401641	SOZL01001721.1	401641	406206	+	MP010683	intact	364	3	0	1	0	no	no	0	cand_1034	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 364; no M-start	
+Najnaj_V2R_SOZL01001726.1_45509	SOZL01001726.1	45509	47204	-	MP014925	intact	386	2	1	0	1	no	no	0	cand_1035	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 386; no M-start	
+Najnaj_V2R_SOZL01001795.1_93083	SOZL01001795.1	93083	123564	+	MP003238	intact	531	4	0	1	0	no	no	0	cand_1040	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 531; no M-start	
+Najnaj_V2R_SOZL01001795.1_136923	SOZL01001795.1	136923	151946	-	MP017152	intact	821	6	1	1	1	no	no	0	cand_1041	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01001799.1_51669	SOZL01001799.1	51669	62837	-	MP009246	intact	481	4	0	1	1	no	no	0	cand_1042	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 481; no M-start	
+Najnaj_V2R_SOZL01001830.1_36664	SOZL01001830.1	36664	52591	+	MP016836	intact	357	3	0	1	0	no	no	0	cand_1046	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 357; no M-start	
+Najnaj_V2R_SOZL01001830.1_73306	SOZL01001830.1	73306	84926	+	MP017148	intact	837	6	1	1	1	no	no	0	cand_1048	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01001837.1_7696	SOZL01001837.1	7696	15723	-	MP009786	intact	402	3	1	0	1	no	no	0	cand_1050	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 402; no M-start	
+Najnaj_V2R_SOZL01001849.1_7597	SOZL01001849.1	7597	13624	+	MP009598	intact	865	6	1	1	1	no	no	0	cand_1053	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Najnaj_V2R_SOZL01001867.1_6382	SOZL01001867.1	6382	18538	+	MP011952	intact	651	4	1	1	1	no	no	0	cand_1055	suspect	INSPECT	len 651; no M-start	
+Najnaj_V2R_SOZL01001874.1_8748	SOZL01001874.1	8748	14258	-	MP009778	intact	402	3	1	0	1	no	no	0	cand_1056	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 402; no M-start	
+Najnaj_V2R_CM019148.1_372658243	CM019148.1	372658243	372661492	+	MP020035	fragment	297		1	0	0	no	no	0	cand_0082	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Najnaj_V2R_CM019148.1_373406191	CM019148.1	373406191	373407999	-	MP002808	fragment	339		1	0	0	no	no	0	cand_0103	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 339; no M-start	
+Najnaj_V2R_CM019149.1_38035	CM019149.1	38035	38608	-	MP012871	fragment	199		1	0	0	no	no	0	cand_0127	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 199; no M-start	
+Najnaj_V2R_CM019149.1_1020137	CM019149.1	1020137	1027729	+	MP005831	fragment	210		1	0	0	no	no	0	cand_0132	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 210; no M-start	
+Najnaj_V2R_CM019149.1_1067718	CM019149.1	1067718	1069705	-	MP000990	fragment	343		1	0	1	no	no	0	cand_0135	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 343; no M-start	
+Najnaj_V2R_CM019149.1_1135948	CM019149.1	1135948	1136410	+	MP014214	fragment	158		1	0	0	no	no	0	cand_0136	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Najnaj_V2R_CM019149.1_1467636	CM019149.1	1467636	1492969	-	MP009170	fragment	473		0	1	1	no	no	0	cand_0142	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 473; no M-start	
+Najnaj_V2R_CM019149.1_3997313	CM019149.1	3997313	3999662	+	MP011678	fragment	347		0	1	0	no	no	0	cand_0146	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 347; no M-start	
+Najnaj_V2R_CM019149.1_5415309	CM019149.1	5415309	5427251	-	MP002055	fragment	294		1	0	0	no	no	0	cand_0147	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 294; no M-start	
+Najnaj_V2R_CM019149.1_6505028	CM019149.1	6505028	6507669	+	MP014799	fragment	341		1	0	1	no	no	0	cand_0153	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 341; no M-start	
+Najnaj_V2R_CM019149.1_8015161	CM019149.1	8015161	8015689	-	MP005839	fragment	265		1	0	0	no	no	0	cand_0194	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 265; no M-start	
+Najnaj_V2R_CM019149.1_8237712	CM019149.1	8237712	8238601	-	MP016469	fragment	301		1	0	0	no	no	0	cand_0202	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 301; no M-start	
+Najnaj_V2R_CM019149.1_8647025	CM019149.1	8647025	8647838	-	MP017085	fragment	275		0	1	0	no	no	0	cand_0207	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 275; no M-start	
+Najnaj_V2R_CM019149.1_8661332	CM019149.1	8661332	8661881	+	MP002315	fragment	261		1	0	0	no	no	0	cand_0208	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 261; no M-start	
+Najnaj_V2R_CM019149.1_9884300	CM019149.1	9884300	9885110	-	MP002169	fragment	270		1	0	0	no	no	0	cand_0221	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 270; no M-start	
+Najnaj_V2R_CM019149.1_10171903	CM019149.1	10171903	10172800	-	MP011674	fragment	298		1	0	0	no	no	0	cand_0230	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298; no M-start	
+Najnaj_V2R_CM019149.1_10178260	CM019149.1	10178260	10179142	+	MP020064	fragment	294		1	0	0	no	no	0	cand_0231	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 294; no M-start	
+Najnaj_V2R_CM019149.1_10664772	CM019149.1	10664772	10665645	-	MP009217	fragment	292		1	0	0	no	no	0	cand_0248	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 292; no M-start	
+Najnaj_V2R_CM019149.1_10797391	CM019149.1	10797391	10830980	+	MP000072	fragment	310		1	0	0	no	no	0	cand_0254	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 310; no M-start	
+Najnaj_V2R_CM019149.1_10856447	CM019149.1	10856447	10865496	+	MP019567	fragment	321		1	0	1	no	no	0	cand_0256	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 321; no M-start	
+Najnaj_V2R_CM019149.1_10888143	CM019149.1	10888143	10889040	-	MP020470	fragment	299		1	0	0	no	no	0	cand_0257	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Najnaj_V2R_CM019149.1_10907551	CM019149.1	10907551	10908448	+	MP020475	fragment	299		1	0	0	no	no	0	cand_0258	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Najnaj_V2R_CM019149.1_15204363	CM019149.1	15204363	15221603	-	MP009212	fragment	297		1	0	0	no	no	0	cand_0282	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Najnaj_V2R_CM019149.1_15240579	CM019149.1	15240579	15274449	-	MP000993	fragment	349		1	0	1	no	no	0	cand_0284	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 349; no M-start	
+Najnaj_V2R_CM019149.1_16476659	CM019149.1	16476659	16477467	-	MP005805	fragment	273		1	0	0	no	no	0	cand_0306	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 273; no M-start	
+Najnaj_V2R_CM019149.1_16839277	CM019149.1	16839277	16840135	-	MP002162	fragment	288		1	0	0	no	no	0	cand_0314	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 288; no M-start	
+Najnaj_V2R_CM019149.1_16874290	CM019149.1	16874290	16890792	+	MP017215	fragment	262		0	1	0	no	no	0	cand_0315	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 262; no M-start	
+Najnaj_V2R_CM019149.1_17545058	CM019149.1	17545058	17579180	+	MP005861	fragment	171		0	1	0	no	no	0	cand_0328	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 171; no M-start	
+Najnaj_V2R_CM019149.1_28623858	CM019149.1	28623858	28624746	-	MP000059	fragment	305		1	0	0	no	no	0	cand_0371	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 305; no M-start	
+Najnaj_V2R_CM019149.1_28736544	CM019149.1	28736544	28737003	+	MP014332	fragment	212		1	0	0	no	no	0	cand_0373	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 212; no M-start	
+Najnaj_V2R_CM019149.1_29808429	CM019149.1	29808429	29808887	+	MP014335	fragment	208		1	0	0	no	no	0	cand_0389	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 208; no M-start	
+Najnaj_V2R_CM019149.1_29992010	CM019149.1	29992010	29992463	+	MP014334	fragment	207		1	0	0	no	no	0	cand_0395	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 207; no M-start	
+Najnaj_V2R_CM019151.1_36348085	CM019151.1	36348085	36350757	+	MP003056	fragment	337		1	0	0	no	no	0	cand_0404	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 337; no M-start	
+Najnaj_V2R_CM019152.1_45330025	CM019152.1	45330025	45331709	+	MP005983	fragment	348		1	0	1	no	no	0	cand_0406	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 348; no M-start	
+Najnaj_V2R_CM019155.1_67842848	CM019155.1	67842848	67843673	+	MP005992	fragment	279		1	0	0	no	no	0	cand_0407	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 279; no M-start	
+Najnaj_V2R_CM019155.1_119188964	CM019155.1	119188964	119191507	-	MP016188	fragment	344		0	1	0	no	no	0	cand_0415	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 344; no M-start	
+Najnaj_V2R_CM019155.1_119920492	CM019155.1	119920492	119921392	-	MP000582	fragment	299		1	0	0	no	yes	0	cand_0440	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Najnaj_V2R_CM019155.1_120029051	CM019155.1	120029051	120039593	+	MP019574	fragment	292		1	0	0	no	no	0	cand_0443	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 292; no M-start	
+Najnaj_V2R_CM019155.1_120139730	CM019155.1	120139730	120142588	+	MP016206	fragment	328		0	1	0	no	no	0	cand_0445	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 328; no M-start	
+Najnaj_V2R_CM019155.1_121490394	CM019155.1	121490394	121494250	+	MP019803	fragment	324		1	0	0	no	no	0	cand_0481	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 324; no M-start	
+Najnaj_V2R_CM019155.1_131413092	CM019155.1	131413092	131417259	+	MP005276	fragment	177		0	1	0	no	no	0	cand_0487	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 177; no M-start	
+Najnaj_V2R_CM019155.1_131538037	CM019155.1	131538037	131539818	-	MP003142	fragment	346		1	0	1	no	no	0	cand_0490	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 346; no M-start	
+Najnaj_V2R_CM019155.1_132155384	CM019155.1	132155384	132157771	-	MP007734	fragment	346		1	0	1	no	no	0	cand_0498	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 346; no M-start	
+Najnaj_V2R_CM019155.1_135362075	CM019155.1	135362075	135369081	-	MP000925	fragment	339		0	1	0	no	no	0	cand_0510	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 339; no M-start	
+Najnaj_V2R_CM019155.1_135368934	CM019155.1	135368934	135371937	-	MP005734	fragment	189		0	1	0	no	no	0	cand_0511	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 189; no M-start	
+Najnaj_V2R_CM019155.1_136447059	CM019155.1	136447059	136449586	+	MP005289	fragment	204		0	1	0	no	yes	0	cand_0539	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 204	
+Najnaj_V2R_CM019155.1_137303261	CM019155.1	137303261	137322869	-	MP018796	fragment	327		1	0	0	no	no	0	cand_0555	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 327; no M-start	
+Najnaj_V2R_CM019155.1_137471756	CM019155.1	137471756	137472662	+	MP020471	fragment	303		1	0	0	no	no	0	cand_0558	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 303; no M-start	
+Najnaj_V2R_CM019155.1_137528341	CM019155.1	137528341	137529232	+	MP016418	fragment	302		1	0	0	no	yes	0	cand_0561	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 302	
+Najnaj_V2R_CM019155.1_137818257	CM019155.1	137818257	137819163	+	MP020459	fragment	302		1	0	0	no	no	0	cand_0569	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 302; no M-start	
+Najnaj_V2R_CM019155.1_139657915	CM019155.1	139657915	139658749	+	MP016513	fragment	324		0	1	0	no	yes	0	cand_0607	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 324	
+Najnaj_V2R_CM019155.1_141226873	CM019155.1	141226873	141227938	-	MP019578	fragment	323		1	0	0	no	no	0	cand_0619	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 323; no M-start	
+Najnaj_V2R_CM019155.1_143982579	CM019155.1	143982579	143996624	-	MP013229	fragment	674		1	1	1	no	no	0	cand_0634	suspect	INSPECT	len 674; no M-start	
+Najnaj_V2R_CM019155.1_144558720	CM019155.1	144558720	144565177	+	MP018116	fragment	175		0	1	0	no	no	0	cand_0644	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 175; no M-start	
+Najnaj_V2R_CM019155.1_144733871	CM019155.1	144733871	144738896	-	MP018162	fragment	177		0	1	0	no	no	0	cand_0653	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 177; no M-start	
+Najnaj_V2R_CM019155.1_144916422	CM019155.1	144916422	144917702	+	MP018113	fragment	193		0	1	0	no	yes	0	cand_0655	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 193	
+Najnaj_V2R_CM019155.1_145157940	CM019155.1	145157940	145159097	-	MP018115	fragment	172		0	1	0	no	no	0	cand_0662	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 172; no M-start	
+Najnaj_V2R_CM019155.1_145325984	CM019155.1	145325984	145329680	-	MP015806	fragment	184		0	1	0	no	yes	0	cand_0666	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 184	
+Najnaj_V2R_CM019155.1_145478660	CM019155.1	145478660	145507598	+	MP018177	fragment	169		0	1	0	no	yes	0	cand_0673	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 169	
+Najnaj_V2R_CM019155.1_145561871	CM019155.1	145561871	145563703	+	MP014352	fragment	337		0	1	0	no	no	0	cand_0677	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 337; no M-start	
+Najnaj_V2R_CM019155.1_145695252	CM019155.1	145695252	145698542	+	MP018425	fragment	256		0	1	0	no	yes	0	cand_0682	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 256	
+Najnaj_V2R_CM019155.1_145777363	CM019155.1	145777363	145778899	+	MP018099	fragment	178		0	1	0	no	no	0	cand_0686	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 178; no M-start	
+Najnaj_V2R_CM019155.1_145804353	CM019155.1	145804353	145807033	+	MP014344	fragment	332		0	1	0	no	no	0	cand_0689	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 332; no M-start	
+Najnaj_V2R_CM019155.1_145867836	CM019155.1	145867836	145868902	+	MP018103	fragment	189		0	1	0	no	no	0	cand_0692	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 189; no M-start	
+Najnaj_V2R_CM019155.1_145973448	CM019155.1	145973448	145976304	-	MP018165	fragment	191		0	1	0	no	no	0	cand_0695	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 191; no M-start	
+Najnaj_V2R_CM019155.1_146029959	CM019155.1	146029959	146031884	-	MP016828	fragment	291		0	1	0	no	no	0	cand_0699	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 291; no M-start	
+Najnaj_V2R_CM019155.1_146140279	CM019155.1	146140279	146142127	-	MP016193	fragment	333		0	1	0	no	no	0	cand_0705	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 333; no M-start	
+Najnaj_V2R_CM019155.1_146335452	CM019155.1	146335452	146337883	-	MP014342	fragment	332		0	1	0	no	no	0	cand_0709	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 332; no M-start	
+Najnaj_V2R_CM019155.1_146740900	CM019155.1	146740900	146741970	+	MP018111	fragment	180		0	1	0	no	no	0	cand_0713	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 180; no M-start	
+Najnaj_V2R_CM019161.1_85210	CM019161.1	85210	85671	+	MP014220	fragment	157		1	0	0	no	no	0	cand_0718	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 157; no M-start	
+Najnaj_V2R_CM019165.1_16627484	CM019165.1	16627484	16629467	+	MP005969	fragment	348		1	0	1	no	no	0	cand_0720	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 348; no M-start	
+Najnaj_V2R_CM019165.1_16639214	CM019165.1	16639214	16642004	-	MP005786	fragment	334		1	0	0	no	no	0	cand_0721	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 334; no M-start	
+Najnaj_V2R_CM019165.1_17087809	CM019165.1	17087809	17092345	+	MP020633	fragment	430		1	1	1	no	yes	0	cand_0723	suspect	INSPECT	len 430	
+Najnaj_V2R_CM019165.1_17091925	CM019165.1	17091925	17092795	+	MP002050	fragment	305		1	0	0	no	no	0	cand_0724	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 305; no M-start	
+Najnaj_V2R_CM019166.1_1235060	CM019166.1	1235060	1235521	-	MP014224	fragment	157		1	0	0	no	no	0	cand_0733	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 157; no M-start	
+Najnaj_V2R_SOZL01000021.1_229438	SOZL01000021.1	229438	254671	+	MP009158	fragment	474		0	1	1	no	no	0	cand_0751	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 474; no M-start	
+Najnaj_V2R_SOZL01000021.1_310513	SOZL01000021.1	310513	333835	+	MP005971	fragment	343		1	0	1	no	no	0	cand_0755	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 343; no M-start	
+Najnaj_V2R_SOZL01000033.1_65847	SOZL01000033.1	65847	70379	+	MP020643	fragment	424		1	1	0	no	yes	0	cand_0758	suspect	INSPECT	len 424	
+Najnaj_V2R_SOZL01000034.1_1027131	SOZL01000034.1	1027131	1027905	-	MP017266	fragment	280		0	1	0	no	no	0	cand_0762	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 280; no M-start	
+Najnaj_V2R_SOZL01000034.1_1070963	SOZL01000034.1	1070963	1071434	-	MP014203	fragment	158		1	0	0	no	no	0	cand_0763	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Najnaj_V2R_SOZL01000037.1_5881	SOZL01000037.1	5881	6361	-	MP014201	fragment	165		1	0	0	no	no	0	cand_0766	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 165; no M-start	
+Najnaj_V2R_SOZL01000039.1_2696	SOZL01000039.1	2696	3429	+	MP017222	fragment	247		0	1	0	no	yes	0	cand_0769	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 247	
+Najnaj_V2R_SOZL01000041.1_29556	SOZL01000041.1	29556	30291	-	MP017219	fragment	280		0	1	0	no	yes	0	cand_0770	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 280	
+Najnaj_V2R_SOZL01000042.1_8869	SOZL01000042.1	8869	9331	+	MP014204	fragment	158		1	0	0	no	no	0	cand_0774	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Najnaj_V2R_SOZL01000042.1_25214	SOZL01000042.1	25214	35811	-	MP009173	fragment	478		0	1	1	no	yes	0	cand_0775	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 478	
+Najnaj_V2R_SOZL01000261.1_19371	SOZL01000261.1	19371	20102	-	MP017228	fragment	264		0	1	0	no	no	0	cand_0797	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 264; no M-start	
+Najnaj_V2R_SOZL01000264.1_2827	SOZL01000264.1	2827	3284	+	MP014225	fragment	156		1	0	0	no	no	0	cand_0799	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 156; no M-start	
+Najnaj_V2R_SOZL01000306.1_781	SOZL01000306.1	781	1702	+	MP003145	fragment	306		1	0	0	no	no	0	cand_0803	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 306; no M-start	
+Najnaj_V2R_SOZL01000352.1_192728	SOZL01000352.1	192728	193631	+	MP005257	fragment	314		1	0	0	no	no	0	cand_0820	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 314; no M-start	
+Najnaj_V2R_SOZL01000352.1_213784	SOZL01000352.1	213784	214702	+	MP005258	fragment	319		1	0	0	no	no	0	cand_0821	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 319; no M-start	
+Najnaj_V2R_SOZL01000421.1_19637	SOZL01000421.1	19637	27705	-	MP020645	fragment	430		1	1	1	no	no	0	cand_0842	suspect	INSPECT	len 430; no M-start	
+Najnaj_V2R_SOZL01000558.1_191853	SOZL01000558.1	191853	192313	+	MP014213	fragment	157		1	0	0	no	no	0	cand_0862	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 157; no M-start	
+Najnaj_V2R_SOZL01000558.1_239204	SOZL01000558.1	239204	239660	+	MP014216	fragment	156		1	0	0	no	no	0	cand_0863	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 156; no M-start	
+Najnaj_V2R_SOZL01000705.1_36834	SOZL01000705.1	36834	37569	-	MP017223	fragment	313		0	1	0	no	no	0	cand_0875	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 313; no M-start	
+Najnaj_V2R_SOZL01000808.1_147194	SOZL01000808.1	147194	147655	+	MP014223	fragment	157		1	0	0	no	no	0	cand_0892	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 157; no M-start	
+Najnaj_V2R_SOZL01000832.1_106069	SOZL01000832.1	106069	106840	+	MP012828	fragment	307		1	0	0	no	no	0	cand_0894	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 307; no M-start	
+Najnaj_V2R_SOZL01000867.1_78382	SOZL01000867.1	78382	82067	-	MP020629	fragment	430		1	1	1	no	yes	0	cand_0899	suspect	INSPECT	len 430	
+Najnaj_V2R_SOZL01000904.1_115202	SOZL01000904.1	115202	115967	-	MP017278	fragment	262		0	1	0	no	no	0	cand_0909	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 262; no M-start	
+Najnaj_V2R_SOZL01000904.1_175538	SOZL01000904.1	175538	176288	+	MP017282	fragment	263		0	1	0	no	no	0	cand_0911	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 263; no M-start	
+Najnaj_V2R_SOZL01000962.1_44886	SOZL01000962.1	44886	45798	-	MP014930	fragment	310		1	0	0	no	no	0	cand_0922	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 310; no M-start	
+Najnaj_V2R_SOZL01000962.1_79035	SOZL01000962.1	79035	79494	+	MP014209	fragment	158		1	0	0	no	no	0	cand_0923	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Najnaj_V2R_SOZL01000981.1_48487	SOZL01000981.1	48487	51954	-	MP017013	fragment	310		0	1	0	no	no	0	cand_0925	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 310; no M-start	
+Najnaj_V2R_SOZL01001213.1_11948	SOZL01001213.1	11948	16260	+	MP017017	fragment	280		0	1	0	no	no	0	cand_0952	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 280; no M-start	
+Najnaj_V2R_SOZL01001223.1_65998	SOZL01001223.1	65998	66883	+	MP009205	fragment	294		1	0	0	no	no	0	cand_0956	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 294; no M-start	
+Najnaj_V2R_SOZL01001223.1_99194	SOZL01001223.1	99194	100055	+	MP002144	fragment	286		1	0	0	no	no	0	cand_0957	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 286; no M-start	
+Najnaj_V2R_SOZL01001236.1_50706	SOZL01001236.1	50706	52959	-	MP005985	fragment	346		1	0	1	no	no	0	cand_0965	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 346; no M-start	
+Najnaj_V2R_SOZL01001258.1_26511	SOZL01001258.1	26511	27396	-	MP002053	fragment	299		1	0	0	no	no	0	cand_0967	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Najnaj_V2R_SOZL01001302.1_1404	SOZL01001302.1	1404	2773	+	MP011643	fragment	357		0	1	0	no	no	0	cand_0973	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 357; no M-start	
+Najnaj_V2R_SOZL01001384.1_11325	SOZL01001384.1	11325	24104	-	MP009172	fragment	461		0	1	1	no	no	0	cand_0986	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 461; no M-start	
+Najnaj_V2R_SOZL01001387.1_52855	SOZL01001387.1	52855	53629	+	MP017262	fragment	267		0	1	0	no	no	0	cand_0989	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 267; no M-start	
+Najnaj_V2R_SOZL01001513.1_19952	SOZL01001513.1	19952	20891	+	MP000058	fragment	314		1	0	0	no	no	0	cand_0999	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 314; no M-start	
+Najnaj_V2R_SOZL01001519.1_268260	SOZL01001519.1	268260	268728	-	MP014741	fragment	213		1	0	0	no	no	0	cand_1009	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 213; no M-start	
+Najnaj_V2R_SOZL01001560.1_26776	SOZL01001560.1	26776	27550	-	MP017265	fragment	267		0	1	0	no	no	0	cand_1012	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 267; no M-start	
+Najnaj_V2R_SOZL01001560.1_188715	SOZL01001560.1	188715	189177	+	MP014206	fragment	158		1	0	0	no	no	0	cand_1016	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Najnaj_V2R_SOZL01001573.1_38266	SOZL01001573.1	38266	51639	-	MP014339	fragment	394		0	1	0	no	yes	0	cand_1019	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 394	
+Najnaj_V2R_SOZL01001577.1_9961	SOZL01001577.1	9961	11757	-	MP014927	fragment	326		1	0	0	no	no	0	cand_1023	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 326; no M-start	
+Najnaj_V2R_SOZL01001640.1_6695	SOZL01001640.1	6695	18944	+	MP009157	fragment	467		0	1	1	no	yes	0	cand_1024	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 467	
+Najnaj_V2R_SOZL01001700.1_92264	SOZL01001700.1	92264	94163	-	MP005794	fragment	338		1	0	0	no	no	0	cand_1028	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 338; no M-start	
+Najnaj_V2R_SOZL01001841.1_27659	SOZL01001841.1	27659	28392	+	MP017221	fragment	247		0	1	0	no	yes	0	cand_1052	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 247	
+Najnaj_V2R_CM019148.1_368878288	CM019148.1	368878288	368901979	-	MP011004	pseudogene	849		1	1	1	yes	yes	2	cand_0007	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 119 of 849
+Najnaj_V2R_CM019148.1_368926958	CM019148.1	368926958	368957794	-	MP010114	pseudogene	1143		1	2	0	yes	no	1	cand_0008	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 277 of 1143
+Najnaj_V2R_CM019148.1_369039598	CM019148.1	369039598	369050578	-	MP011176	pseudogene	829		1	1	1	yes	no	2	cand_0010	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 28 of 829
+Najnaj_V2R_CM019148.1_369156219	CM019148.1	369156219	369168823	+	MP010993	pseudogene	867		1	1	1	yes	yes	2	cand_0013	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 109 of 867
+Najnaj_V2R_CM019148.1_369450748	CM019148.1	369450748	369473413	+	MP005152	pseudogene	802		1	1	0	yes	yes	2	cand_0021	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 425 of 802
+Najnaj_V2R_CM019148.1_369645906	CM019148.1	369645906	369652752	+	MP010963	pseudogene	866		1	1	1	yes	yes	1	cand_0027	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 362 of 866
+Najnaj_V2R_CM019148.1_369730364	CM019148.1	369730364	369744238	+	MP011082	pseudogene	838		1	1	1	yes	no	2	cand_0030	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 20 of 838
+Najnaj_V2R_CM019148.1_369846306	CM019148.1	369846306	369854520	+	MP011093	pseudogene	791		1	1	0	yes	yes	1	cand_0034	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 448 of 791
+Najnaj_V2R_CM019148.1_369975800	CM019148.1	369975800	369983886	+	MP015412	pseudogene	613		1	1	1	yes	no	2	cand_0037	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 53 of 613
+Najnaj_V2R_CM019148.1_370323001	CM019148.1	370323001	370357225	+	MP009935	pseudogene	1388		1	2	1	yes	no	1	cand_0046	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 846 of 1388
+Najnaj_V2R_CM019148.1_370348690	CM019148.1	370348690	370368686	+	MP010941	pseudogene	878		1	1	0	yes	no	1	cand_0047	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 530 of 878
+Najnaj_V2R_CM019148.1_370607589	CM019148.1	370607589	370619611	-	MP003256	pseudogene	745		1	1	0	yes	no	1	cand_0056	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 417 of 745
+Najnaj_V2R_CM019148.1_370721236	CM019148.1	370721236	370737377	-	MP011020	pseudogene	785		1	1	0	yes	yes	1	cand_0058	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 420 of 785
+Najnaj_V2R_CM019148.1_372442406	CM019148.1	372442406	372456101	-	MP015362	pseudogene	485		1	1	0	yes	no	2	cand_0074	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 122 of 485
+Najnaj_V2R_CM019148.1_372509720	CM019148.1	372509720	372520284	-	MP002218	pseudogene	395		1	1	0	yes	no	2	cand_0077	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 50 of 395
+Najnaj_V2R_CM019148.1_373141814	CM019148.1	373141814	373161698	-	MP002228	pseudogene	444		1	1	0	yes	no	2	cand_0094	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 330 of 444
+Najnaj_V2R_CM019148.1_373293496	CM019148.1	373293496	373298276	+	MP016510	pseudogene	390		2	0	0	yes	no	4	cand_0101	chimera	INSPECT	fused/chimeric (2x 7TM)	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 135 of 390
+Najnaj_V2R_CM019148.1_373314409	CM019148.1	373314409	373325536	-	MP011001	pseudogene	820		1	1	0	yes	yes	2	cand_0102	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 8 recut(s) accepted); first lesion at residue 467 of 820
+Najnaj_V2R_CM019148.1_373479114	CM019148.1	373479114	373501301	+	MP011163	pseudogene	857		1	1	1	yes	yes	1	cand_0105	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 120 of 857
+Najnaj_V2R_CM019148.1_373520912	CM019148.1	373520912	373528952	+	MP010929	pseudogene	890		1	1	0	yes	no	1	cand_0108	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 533 of 890
+Najnaj_V2R_CM019148.1_373573920	CM019148.1	373573920	373583232	+	MP010972	pseudogene	843		1	1	0	yes	yes	2	cand_0110	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 483 of 843
+Najnaj_V2R_CM019148.1_373826587	CM019148.1	373826587	373843268	+	MP012374	pseudogene	739		1	1	0	yes	no	1	cand_0117	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 7 of 739
+Najnaj_V2R_CM019149.1_6450278	CM019149.1	6450278	6462238	+	MP009277	pseudogene	664		1	1	1	yes	no	1	cand_0151	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 185 of 664
+Najnaj_V2R_CM019149.1_6910444	CM019149.1	6910444	6922362	+	MP010461	pseudogene	825		1	1	1	yes	yes	2	cand_0167	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 454 of 825
+Najnaj_V2R_CM019149.1_6956791	CM019149.1	6956791	6986890	+	MP010463	pseudogene	812		1	1	1	yes	yes	1	cand_0168	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 454 of 812
+Najnaj_V2R_CM019149.1_7584240	CM019149.1	7584240	7613554	-	MP010432	pseudogene	807		1	1	0	yes	no	2	cand_0181	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 449 of 807
+Najnaj_V2R_CM019149.1_7620633	CM019149.1	7620633	7640061	-	MP010420	pseudogene	789		1	1	1	yes	no	2	cand_0182	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 36 of 789
+Najnaj_V2R_CM019149.1_7836507	CM019149.1	7836507	7860902	+	MP010431	pseudogene	779		1	1	0	yes	yes	1	cand_0187	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 419 of 779
+Najnaj_V2R_CM019149.1_8090372	CM019149.1	8090372	8103256	+	MP010373	pseudogene	848		1	1	1	yes	yes	1	cand_0196	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 190 of 848
+Najnaj_V2R_CM019149.1_9891409	CM019149.1	9891409	9905750	-	MP010269	pseudogene	871		1	1	1	yes	yes	1	cand_0222	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 403 of 871
+Najnaj_V2R_CM019149.1_10107898	CM019149.1	10107898	10127240	-	MP017130	pseudogene	820		1	1	1	yes	no	1	cand_0228	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 542 of 820
+Najnaj_V2R_CM019149.1_10246047	CM019149.1	10246047	10258981	+	MP010452	pseudogene	834		1	1	0	yes	yes	2	cand_0232	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 41 of 834
+Najnaj_V2R_CM019149.1_10523801	CM019149.1	10523801	10532235	-	MP009637	pseudogene	932		1	1	0	yes	yes	2	cand_0243	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 334 of 932
+Najnaj_V2R_CM019149.1_10573744	CM019149.1	10573744	10593870	+	MP009761	pseudogene	670		1	1	0	yes	no	1	cand_0245	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 20 of 670
+Najnaj_V2R_CM019149.1_10636738	CM019149.1	10636738	10653434	+	MP010437	pseudogene	801		1	1	0	yes	yes	2	cand_0247	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 427 of 801
+Najnaj_V2R_CM019149.1_15220709	CM019149.1	15220709	15235171	-	MP010340	pseudogene	845		1	1	1	yes	no	2	cand_0283	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 456 of 845
+Najnaj_V2R_CM019149.1_16006578	CM019149.1	16006578	16023559	-	MP010389	pseudogene	825		1	1	1	yes	yes	2	cand_0296	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 75 of 825
+Najnaj_V2R_CM019149.1_17731553	CM019149.1	17731553	17741563	+	MP010466	pseudogene	867		1	1	1	yes	yes	1	cand_0336	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 73 of 867
+Najnaj_V2R_CM019149.1_17805885	CM019149.1	17805885	17835500	-	MP004788	pseudogene	1089		1	1	1	yes	no	2	cand_0340	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 122 of 1089
+Najnaj_V2R_CM019149.1_17901814	CM019149.1	17901814	17925776	-	MP004794	pseudogene	1094		1	1	1	yes	no	1	cand_0344	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 462 of 1094
+Najnaj_V2R_CM019149.1_20367677	CM019149.1	20367677	20380844	-	MP003206	pseudogene	738		1	1	1	yes	no	1	cand_0346	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 700 of 738
+Najnaj_V2R_CM019149.1_20384848	CM019149.1	20384848	20396784	-	MP010440	pseudogene	814		1	1	0	yes	yes	1	cand_0347	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 439 of 814
+Najnaj_V2R_CM019149.1_28739230	CM019149.1	28739230	28748906	+	MP010864	pseudogene	876		1	1	1	yes	no	1	cand_0374	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 7 of 876
+Najnaj_V2R_CM019149.1_28840859	CM019149.1	28840859	28866517	-	MP010829	pseudogene	798		1	1	1	yes	yes	2	cand_0377	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 7 recut(s) accepted); first lesion at residue 354 of 798
+Najnaj_V2R_CM019149.1_28986353	CM019149.1	28986353	29021288	+	MP010820	pseudogene	844		1	1	1	yes	yes	2	cand_0380	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 264 of 844
+Najnaj_V2R_CM019149.1_29526710	CM019149.1	29526710	29549535	+	MP009895	pseudogene	672		2	0	1	yes	yes	1	cand_0384	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 166 of 672
+Najnaj_V2R_CM019149.1_29832409	CM019149.1	29832409	29867046	+	MP009888	pseudogene	677		2	0	1	yes	yes	4	cand_0391	chimera	INSPECT	fused/chimeric (2x 7TM)	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 107 of 677
+Najnaj_V2R_CM019149.1_30343353	CM019149.1	30343353	30372499	-	MP009870	pseudogene	703		1	1	1	yes	no	2	cand_0400	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 30 of 703
+Najnaj_V2R_CM019155.1_119385609	CM019155.1	119385609	119396586	+	MP004350	pseudogene	708		1	1	1	yes	yes	2	cand_0423	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 442 of 708
+Najnaj_V2R_CM019155.1_119564667	CM019155.1	119564667	119588570	+	MP010202	pseudogene	856		1	1	1	yes	no	2	cand_0430	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 74 of 856
+Najnaj_V2R_CM019155.1_119687631	CM019155.1	119687631	119704113	+	MP004148	pseudogene	699		1	1	0	yes	yes	2	cand_0435	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 367 of 699
+Najnaj_V2R_CM019155.1_120389463	CM019155.1	120389463	120398310	+	MP004143	pseudogene	763		1	1	1	yes	no	2	cand_0452	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 757 of 763
+Najnaj_V2R_CM019155.1_120621229	CM019155.1	120621229	120630491	+	MP004144	pseudogene	763		1	1	1	yes	no	2	cand_0457	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 757 of 763
+Najnaj_V2R_CM019155.1_120722085	CM019155.1	120722085	120728570	-	MP010161	pseudogene	831		1	1	1	yes	no	1	cand_0460	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 396 of 831
+Najnaj_V2R_CM019155.1_120762346	CM019155.1	120762346	120772540	-	MP015941	pseudogene	282		2	0	0	yes	no	6	cand_0462	chimera	INSPECT	fused/chimeric (2x 7TM)	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 1 of 282
+Najnaj_V2R_CM019155.1_120919103	CM019155.1	120919103	120926264	-	MP004134	pseudogene	743		1	1	0	yes	yes	1	cand_0467	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 549 of 743
+Najnaj_V2R_CM019155.1_121016710	CM019155.1	121016710	121031097	-	MP009740	pseudogene	629		1	1	1	yes	no	2	cand_0470	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 281 of 629
+Najnaj_V2R_CM019155.1_131311654	CM019155.1	131311654	131346584	-	MP004751	pseudogene	1203		1	2	0	yes	no	2	cand_0484	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 270 of 1203
+Najnaj_V2R_CM019155.1_131493183	CM019155.1	131493183	131503153	+	MP003440	pseudogene	858		1	1	1	yes	yes	2	cand_0488	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 849 of 858
+Najnaj_V2R_CM019155.1_132104978	CM019155.1	132104978	132115816	-	MP004126	pseudogene	847		1	2	1	yes	no	2	cand_0497	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 161 of 847
+Najnaj_V2R_CM019155.1_132295442	CM019155.1	132295442	132303708	+	MP011339	pseudogene	716		1	1	1	yes	no	2	cand_0502	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 597 of 716
+Najnaj_V2R_CM019155.1_136088195	CM019155.1	136088195	136095386	-	MP005216	pseudogene	685		1	1	1	yes	yes	2	cand_0531	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 139 of 685
+Najnaj_V2R_CM019155.1_136600569	CM019155.1	136600569	136620974	-	MP009090	pseudogene	662		1	1	0	yes	no	2	cand_0543	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 8 recut(s) accepted); first lesion at residue 142 of 662
+Najnaj_V2R_CM019155.1_136879055	CM019155.1	136879055	136898103	-	MP003073	pseudogene	1114		1	2	1	yes	no	2	cand_0548	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 812 of 1114
+Najnaj_V2R_CM019155.1_137349852	CM019155.1	137349852	137359553	-	MP009456	pseudogene	882		1	1	1	yes	yes	1	cand_0556	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 15 of 882
+Najnaj_V2R_CM019155.1_137891050	CM019155.1	137891050	137900168	+	MP009241	pseudogene	752		1	1	1	yes	yes	1	cand_0572	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 693 of 752
+Najnaj_V2R_CM019155.1_138788919	CM019155.1	138788919	138797773	+	MP004634	pseudogene	607		1	1	0	yes	no	1	cand_0588	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 372 of 607
+Najnaj_V2R_CM019155.1_138931499	CM019155.1	138931499	138950044	-	MP009086	pseudogene	849		1	1	1	yes	yes	1	cand_0592	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 841 of 849
+Najnaj_V2R_CM019155.1_139170446	CM019155.1	139170446	139177129	+	MP018445	pseudogene	653		2	0	0	yes	yes	17	cand_0599	chimera	INSPECT	fused/chimeric (2x 7TM)	17 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 23 of 653
+Najnaj_V2R_CM019155.1_142802381	CM019155.1	142802381	142821867	-	MP004543	pseudogene	710		1	1	0	yes	yes	2	cand_0629	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 338 of 710
+Najnaj_V2R_CM019155.1_142820224	CM019155.1	142820224	142847545	-	MP013208	pseudogene	957		1	2	1	yes	no	1	cand_0630	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 682 of 957
+Najnaj_V2R_CM019155.1_144677204	CM019155.1	144677204	144696950	-	MP002606	pseudogene	783		1	2	1	yes	yes	1	cand_0650	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 678 of 783
+Najnaj_V2R_CM019155.1_144947833	CM019155.1	144947833	144955576	+	MP011315	pseudogene	808		1	1	1	yes	yes	1	cand_0657	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 383 of 808
+Najnaj_V2R_CM019155.1_145131930	CM019155.1	145131930	145146006	-	MP004647	pseudogene	611		1	1	1	yes	yes	1	cand_0660	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 209 of 611
+Najnaj_V2R_CM019155.1_146040399	CM019155.1	146040399	146052114	-	MP009738	pseudogene	683		1	1	1	yes	yes	2	cand_0700	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 173 of 683
+Najnaj_V2R_CM019155.1_146825071	CM019155.1	146825071	146838969	+	MP017674	pseudogene	1263		1	2	1	yes	no	1	cand_0716	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 932 of 1263
+Najnaj_V2R_CM019155.1_146836297	CM019155.1	146836297	146843588	+	MP003286	pseudogene	633		1	1	0	yes	yes	1	cand_0717	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 86 of 633
+Najnaj_V2R_SOZL01000016.1_33856	SOZL01000016.1	33856	38370	+	MP005234	pseudogene	755		1	1	0	yes	no	1	cand_0735	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 696 of 755
+Najnaj_V2R_SOZL01000017.1_68202	SOZL01000017.1	68202	77819	+	MP012725	pseudogene	603		1	1	1	yes	no	2	cand_0740	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 285 of 603
+Najnaj_V2R_SOZL01000021.1_192237	SOZL01000021.1	192237	214170	-	MP010323	pseudogene	799		1	1	0	yes	no	1	cand_0750	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 93 of 799
+Najnaj_V2R_SOZL01000043.1_110895	SOZL01000043.1	110895	119154	-	MP010406	pseudogene	796		1	1	1	yes	no	2	cand_0778	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 348 of 796
+Najnaj_V2R_SOZL01000352.1_165947	SOZL01000352.1	165947	179045	+	MP011889	pseudogene	781		1	1	0	yes	no	1	cand_0819	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 471 of 781
+Najnaj_V2R_SOZL01000352.1_257096	SOZL01000352.1	257096	262706	+	MP010538	pseudogene	656		1	1	1	yes	no	1	cand_0824	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 271 of 656
+Najnaj_V2R_SOZL01000352.1_545992	SOZL01000352.1	545992	558778	-	MP009688	pseudogene	803		1	1	1	yes	yes	1	cand_0833	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 76 of 803
+Najnaj_V2R_SOZL01000543.1_11845	SOZL01000543.1	11845	26488	-	MP010354	pseudogene	808		1	1	1	yes	no	1	cand_0854	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 90 of 808
+Najnaj_V2R_SOZL01000558.1_68716	SOZL01000558.1	68716	92266	-	MP010364	pseudogene	825		2	1	0	yes	yes	6	cand_0861	chimera	INSPECT	fused/chimeric (2x 7TM)	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 438 of 825
+Najnaj_V2R_SOZL01000634.1_20872	SOZL01000634.1	20872	31059	+	MP005946	pseudogene	637		1	1	1	yes	no	1	cand_0870	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 27 of 637
+Najnaj_V2R_SOZL01000705.1_60160	SOZL01000705.1	60160	69201	+	MP016985	pseudogene	646		1	1	1	yes	no	2	cand_0876	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 396 of 646
+Najnaj_V2R_SOZL01000732.1_24781	SOZL01000732.1	24781	40372	+	MP010253	pseudogene	708		1	1	0	yes	no	2	cand_0883	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 361 of 708
+Najnaj_V2R_SOZL01000758.1_29657	SOZL01000758.1	29657	36552	-	MP009621	pseudogene	809		2	1	1	yes	no	5	cand_0884	chimera	INSPECT	fused/chimeric (2x 7TM)	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 77 of 809
+Najnaj_V2R_SOZL01000776.1_7273	SOZL01000776.1	7273	26551	-	MP011959	pseudogene	589		1	1	1	yes	no	2	cand_0885	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 460 of 589
+Najnaj_V2R_SOZL01000832.1_20380	SOZL01000832.1	20380	33646	-	MP009601	pseudogene	771		1	1	0	yes	no	2	cand_0893	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 72 of 771
+Najnaj_V2R_SOZL01000962.1_27222	SOZL01000962.1	27222	34107	-	MP012680	pseudogene	617		1	1	1	yes	yes	1	cand_0921	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 376 of 617
+Najnaj_V2R_SOZL01001119.1_32618	SOZL01001119.1	32618	46791	+	MP005197	pseudogene	543		1	1	0	yes	no	1	cand_0941	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 300 of 543
+Najnaj_V2R_SOZL01001185.1_18285	SOZL01001185.1	18285	35957	+	MP009617	pseudogene	867		1	1	0	yes	yes	2	cand_0949	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 454 of 867
+Najnaj_V2R_SOZL01001185.1_83350	SOZL01001185.1	83350	98071	-	MP010618	pseudogene	606		1	1	1	yes	yes	1	cand_0950	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 400 of 606
+Najnaj_V2R_SOZL01001185.1_139887	SOZL01001185.1	139887	152762	-	MP010248	pseudogene	693		1	1	0	yes	no	1	cand_0951	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 451 of 693
+Najnaj_V2R_SOZL01001215.1_35736	SOZL01001215.1	35736	46553	+	MP010405	pseudogene	785		1	1	1	yes	no	1	cand_0953	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 444 of 785
+Najnaj_V2R_SOZL01001362.1_97062	SOZL01001362.1	97062	113851	+	MP011951	pseudogene	590		1	1	0	yes	no	1	cand_0984	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 346 of 590
+Najnaj_V2R_SOZL01001513.1_106930	SOZL01001513.1	106930	112749	-	MP010816	pseudogene	634		1	1	0	yes	no	2	cand_1002	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 393 of 634
+Najnaj_V2R_SOZL01001573.1_2520	SOZL01001573.1	2520	14761	+	MP004658	pseudogene	575		1	1	0	yes	no	1	cand_1017	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 549 of 575
+Najnaj_V2R_SOZL01001736.1_23615	SOZL01001736.1	23615	36261	-	MP016974	pseudogene	809		1	1	1	yes	yes	1	cand_1036	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 428 of 809
+Najnaj_V2R_SOZL01001794.1_39356	SOZL01001794.1	39356	71582	-	MP009947	pseudogene	1385		1	2	1	yes	no	2	cand_1039	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 269 of 1385
+Najnaj_V2R_SOZL01001850.1_26300	SOZL01001850.1	26300	31966	+	MP020640	pseudogene	432		1	1	0	yes	yes	1	cand_1054	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 427 of 432

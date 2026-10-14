@@ -1,0 +1,14 @@
+== Eublepharis_macularius ==  581 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=31, INSPECT=430, PASS=120
+RELIABLE intact (PASS): 120   |   INSPECT worklist: 430   |   FAIL: 31
+
+skill label  ->  verdict bucket:
+  intact      n= 448  PASS= 120  INSPECT= 328  FAIL=   0
+  fragment    n=  65  PASS=   0  INSPECT=  64  FAIL=   1
+  pseudogene  n=  68  PASS=   0  INSPECT=  38  FAIL=  30
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 448; tests auto-confirm 120 (27%); 328 need eyes/demoted
+  skill 'pseudogene' = 68; 38 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  246 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 120 confirmed + up to 430 pending manual review

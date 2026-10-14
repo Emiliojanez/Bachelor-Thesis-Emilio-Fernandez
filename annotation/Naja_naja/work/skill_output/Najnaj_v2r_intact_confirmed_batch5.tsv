@@ -1,0 +1,11 @@
+locus_id	scaffold	start	end	strand	model_id	n_exons	protein_len	recovery	members_collapsed
+Najnaj_V2R_SOZL01001726.1_45509	SOZL01001726.1	45509	47204	-	MP014925	2	386	3prime_stop_extension; no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1035']
+Najnaj_V2R_SOZL01001795.1_93083	SOZL01001795.1	93083	123564	+	MP003238	4	531	3prime_stop_extension; no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1040']
+Najnaj_V2R_SOZL01001795.1_136923	SOZL01001795.1	136923	151946	-	MP017152	6	821	3prime_stop_extension; no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1041']
+Najnaj_V2R_SOZL01001799.1_51669	SOZL01001799.1	51669	62837	-	MP009246	4	481	3prime_stop_extension; no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1042']
+Najnaj_V2R_SOZL01001830.1_36664	SOZL01001830.1	36664	52591	+	MP016836	3	357	3prime_stop_extension; no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1046']
+Najnaj_V2R_SOZL01001830.1_73306	SOZL01001830.1	73306	84926	+	MP017148	6	837	no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1048']
+Najnaj_V2R_SOZL01001837.1_7696	SOZL01001837.1	7696	15723	-	MP009786	3	402	no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1050']
+Najnaj_V2R_SOZL01001849.1_7597	SOZL01001849.1	7597	13624	+	MP009598	6	865	no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1053']
+Najnaj_V2R_SOZL01001867.1_6382	SOZL01001867.1	6382	18538	+	MP011952	4	651	boundary_recut x2; no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1055']
+Najnaj_V2R_SOZL01001874.1_8748	SOZL01001874.1	8748	14258	-	MP009778	3	402	no_M_start (5' adjudicated downstream)	['Naja_naja_cand_1056']

@@ -1,0 +1,180 @@
+locus_id	cands	result	detail	new_start	model_id
+Najnaj_V2R_CM019148.1_368793169	cand_0004	FIXED	+18aa -> 879aa	368827057	MP012301
+Najnaj_V2R_CM019148.1_368859874	cand_0006	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_369362995	cand_0018	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_369555817	cand_0024	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_369961499	cand_0036	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_370083666	cand_0042	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_370155407	cand_0043	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_370233271	cand_0044	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_370375500	cand_0048	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_370666302	cand_0057	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_372428597	cand_0073	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_372906498	cand_0089	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_372953908	cand_0090	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_373084098	cand_0093	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_373276844	cand_0100	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_373421524	cand_0104	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_373508725	cand_0107	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019148.1_373539458	cand_0109	FIXED	+59aa -> 828aa	373539282	MP011231
+Najnaj_V2R_CM019148.1_373641298	cand_0111	FIXED	+4aa -> 864aa	373641287	MP011255
+Najnaj_V2R_CM019148.1_373724382	cand_0114	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_403007	cand_0128	FIXED	+3aa -> 837aa	420103	MP016981
+Najnaj_V2R_CM019149.1_1156616	cand_0137	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_1226260	cand_0138	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_1424959	cand_0141	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_1511077	cand_0143	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_5486296	cand_0150	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6551581	cand_0156	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6623141	cand_0158	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6652787	cand_0159	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6722173	cand_0161	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6743267	cand_0162	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6763081	cand_0163	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_6804804	cand_0165	FIXED	+11aa -> 839aa	6833661	MP010361
+Najnaj_V2R_CM019149.1_6870076	cand_0166	FIXED	+24aa -> 864aa	6880801	MP010291
+Najnaj_V2R_CM019149.1_7020260	cand_0170	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_7175957	cand_0173	FIXED	+10aa -> 849aa	7206624	MP010343
+Najnaj_V2R_CM019149.1_7553457	cand_0180	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_7661885	cand_0183	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_8127693	cand_0197	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_8156326	cand_0199	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_8180905	cand_0200	FIXED	+6aa -> 793aa	8192791	MP015542
+Najnaj_V2R_CM019149.1_8208086	cand_0201	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_8518450	cand_0204	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_8677688	cand_0209	FIXED	+13aa -> 870aa	8677650	MP016794
+Najnaj_V2R_CM019149.1_8813213	cand_0210	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_9550529	cand_0212	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_9572052	cand_0213	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_9650663	cand_0214	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_9676107	cand_0215	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_9707648	cand_0216	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_10000849	cand_0225	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_10033914	cand_0226	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_10459930	cand_0241	FIXED	+2aa -> 784aa	10491920	MP010799
+Najnaj_V2R_CM019149.1_10676678	cand_0249	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_10772090	cand_0252	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_11601351	cand_0264	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_14680328	cand_0272	FIXED	+27aa -> 860aa	14680248	MP009742
+Najnaj_V2R_CM019149.1_15129600	cand_0280	FIXED	+17aa -> 858aa	15144114	MP017128
+Najnaj_V2R_CM019149.1_15155486	cand_0281	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_15378824	cand_0287	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_15403922	cand_0288	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_15868712	cand_0292	FIXED	+3aa -> 853aa	15901823	MP010277
+Najnaj_V2R_CM019149.1_15939564	cand_0294	FIXED	+3aa -> 867aa	15952476	MP010278
+Najnaj_V2R_CM019149.1_16146837	cand_0299	FIXED	+2aa -> 870aa	16146832	MP010328
+Najnaj_V2R_CM019149.1_16603077	cand_0308	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_16633002	cand_0309	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_16967193	cand_0317	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_17675023	cand_0332	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_17827092	cand_0341	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_17873386	cand_0343	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_20463262	cand_0350	FIXED	+1aa -> 856aa	20463260	MP010293
+Najnaj_V2R_CM019149.1_20631023	cand_0355	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_20647193	cand_0356	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_26193737	cand_0360	FIXED	+2aa -> 861aa	26193732	MP016799
+Najnaj_V2R_CM019149.1_26346360	cand_0367	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_28682259	cand_0372	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_29475255	cand_0382	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_30250354	cand_0397	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019149.1_30396016	cand_0402	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_115509506	cand_0409	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_115525681	cand_0410	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_117701194	cand_0412	FIXED	+22aa -> 857aa	117701129	MP009929
+Najnaj_V2R_CM019155.1_119203959	cand_0417	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_119248035	cand_0418	FIXED	+46aa -> 817aa	119263153	MP010209
+Najnaj_V2R_CM019155.1_119281971	cand_0419	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_119592945	cand_0431	FIXED	+14aa -> 876aa	119604011	MP019736
+Najnaj_V2R_CM019155.1_119636567	cand_0433	FIXED	+37aa -> 779aa	119636457	MP004329
+Najnaj_V2R_CM019155.1_119809186	cand_0439	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_119964878	cand_0442	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_120304428	cand_0450	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_120359545	cand_0451	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_120741536	cand_0461	FIXED	+14aa -> 885aa	120758440	MP004141
+Najnaj_V2R_CM019155.1_120900887	cand_0466	FIXED	+5aa -> 872aa	120914789	MP004139
+Najnaj_V2R_CM019155.1_120994004	cand_0469	FIXED	+26aa -> 894aa	121006940	MP004138
+Najnaj_V2R_CM019155.1_121188068	cand_0472	FIXED	+34aa -> 848aa	121187967	MP004130
+Najnaj_V2R_CM019155.1_121209697	cand_0473	FIXED	+34aa -> 848aa	121209596	MP004131
+Najnaj_V2R_CM019155.1_121273997	cand_0475	FIXED	+32aa -> 819aa	121273902	MP011348
+Najnaj_V2R_CM019155.1_121379560	cand_0477	FIXED	+29aa -> 831aa	121379474	MP004129
+Najnaj_V2R_CM019155.1_121404504	cand_0478	FIXED	+2aa -> 852aa	121404499	MP004128
+Najnaj_V2R_CM019155.1_121449017	cand_0479	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_131299287	cand_0483	FIXED	+21aa -> 753aa	131304619	MP010545
+Najnaj_V2R_CM019155.1_131989949	cand_0494	FIXED	+30aa -> 759aa	131995966	MP010550
+Najnaj_V2R_CM019155.1_132042906	cand_0495	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_132064636	cand_0496	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_134842534	cand_0506	FIXED	+42aa -> 900aa	134858539	MP010027
+Najnaj_V2R_CM019155.1_134929509	cand_0508	FIXED	+5aa -> 884aa	134937473	MP004086
+Najnaj_V2R_CM019155.1_135697631	cand_0520	FIXED	+7aa -> 891aa	135697611	MP009443
+Najnaj_V2R_CM019155.1_135942438	cand_0527	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_136769429	cand_0545	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_136853020	cand_0547	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_136908282	cand_0549	FIXED	+21aa -> 751aa	136917461	MP010551
+Najnaj_V2R_CM019155.1_137049509	cand_0551	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_137429116	cand_0557	FIXED	+12aa -> 898aa	137429081	MP009453
+Najnaj_V2R_CM019155.1_138060222	cand_0575	FIXED	+18aa -> 877aa	138060169	MP003438
+Najnaj_V2R_CM019155.1_138211062	cand_0579	FIXED	+21aa -> 750aa	138243982	MP010549
+Najnaj_V2R_CM019155.1_138446017	cand_0583	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_138538547	cand_0584	FIXED	+43aa -> 878aa	138538419	MP009088
+Najnaj_V2R_CM019155.1_138810642	cand_0589	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_139092544	cand_0597	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_139209432	cand_0600	FIXED	+19aa -> 895aa	139209376	MP003413
+Najnaj_V2R_CM019155.1_139610373	cand_0606	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_139718578	cand_0610	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_141098637	cand_0614	FIXED	+7aa -> 909aa	141116385	MP009451
+Najnaj_V2R_CM019155.1_141128622	cand_0615	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_141166242	cand_0616	FIXED	+47aa -> 874aa	141197123	MP013650
+Najnaj_V2R_CM019155.1_141241888	cand_0620	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_141267784	cand_0622	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_141450277	cand_0626	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_144472075	cand_0638	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_144535884	cand_0642	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_144691141	cand_0651	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_144740775	cand_0654	FIXED	+1aa -> 802aa	144755022	MP011299
+Najnaj_V2R_CM019155.1_145348076	cand_0667	FIXED	+10aa -> 884aa	145358734	MP003392
+Najnaj_V2R_CM019155.1_145385424	cand_0669	FIXED	+1aa -> 875aa	145397953	MP003394
+Najnaj_V2R_CM019155.1_145618367	cand_0679	FIXED	+48aa -> 893aa	145629476	MP017633
+Najnaj_V2R_CM019155.1_145675327	cand_0681	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_145997847	cand_0697	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019165.1_17216190	cand_0727	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019166.1_1632769	cand_0734	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000016.1_67168	cand_0736	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000033.1_32889	cand_0757	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000251.1_9815	cand_0790	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000262.1_17137	cand_0798	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000281.1_15160	cand_0800	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000312.1_43264	cand_0808	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000352.1_130605	cand_0817	FIXED	+26aa -> 890aa	141770	MP003473
+Najnaj_V2R_SOZL01000352.1_628303	cand_0837	FIXED	+33aa -> 890aa	657475	MP003475
+Najnaj_V2R_SOZL01000378.1_12160	cand_0840	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000459.1_4489	cand_0845	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000459.1_79188	cand_0847	FIXED	+12aa -> 851aa	79153	MP009690
+Najnaj_V2R_SOZL01000499.1_50087	cand_0850	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000543.1_111509	cand_0857	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000558.1_246288	cand_0864	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000673.1_63012	cand_0872	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000706.1_47414	cand_0877	FIXED	+3aa -> 792aa	73806	MP016976
+Najnaj_V2R_SOZL01000729.1_45406	cand_0880	FIXED	+6aa -> 827aa	58944	MP011815
+Najnaj_V2R_SOZL01000784.1_79065	cand_0890	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000867.1_64108	cand_0898	FIXED	+1aa -> 798aa	64106	MP010332
+Najnaj_V2R_SOZL01000907.1_93401	cand_0915	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001019.1_34942	cand_0927	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001027.1_5059	cand_0931	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001030.1_68321	cand_0933	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001092.1_1250	cand_0938	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001119.1_62492	cand_0942	FIXED	+1aa -> 868aa	62490	MP009602
+Najnaj_V2R_SOZL01001121.1_13445	cand_0943	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001223.1_207725	cand_0960	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001223.1_229037	cand_0961	FIXED	+43aa -> 795aa	235673	MP010399
+Najnaj_V2R_SOZL01001236.1_5726	cand_0964	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001282.1_9151	cand_0970	FIXED	+31aa -> 761aa	27536	MP016951
+Najnaj_V2R_SOZL01001293.1_20128	cand_0972	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001560.1_68916	cand_1014	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001573.1_53253	cand_1021	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001700.1_110606	cand_1029	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01001795.1_136923	cand_1041	FIXED	+18aa -> 839aa	152000	MP017152
+Najnaj_V2R_SOZL01001830.1_73306	cand_1048	FIXED	+29aa -> 866aa	73220	MP017148
+Najnaj_V2R_SOZL01001849.1_7597	cand_1053	FIXED	+1aa -> 866aa	7595	MP009598
+Najnaj_V2R_SOZL01001867.1_6382	cand_1055	residual	no clean upstream ATG in window		
+Najnaj_V2R_CM019155.1_143982579	cand_0634	residual	no clean upstream ATG in window		
+Najnaj_V2R_SOZL01000421.1_19637	cand_0842	residual	no clean upstream ATG in window		

@@ -1,0 +1,189 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Apr  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    ThinkpadEmilio (AVX2, FMA3, 14 GB RAM)
+Command: iqtree2 -s cluster_v2r.aln.faa -m MFP -B 1000 -alrt 1000 -T AUTO
+Seed:    762021 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Jul 13 23:10:33 2026
+Kernel:  AVX+FMA - auto-detect threads (12 CPU cores detected)
+
+Reading alignment file cluster_v2r.aln.faa ... Fasta format detected
+Alignment most likely contains protein sequences
+Alignment has 138 sequences with 1580 columns, 1299 distinct patterns
+820 parsimony-informative, 231 singleton sites, 529 constant sites
+                   Gap/Ambiguity  Composition  p-value
+   1  Anolis_p24          46.14%    passed     95.52%
+   2  Anolis_p25          48.92%    passed     91.20%
+   3  Anolis_p27          45.13%    passed     98.92%
+   4  Anolis_p28          43.92%    passed     99.48%
+   5  Anolis_p29          51.71%    passed     95.10%
+   6  Anolis_p32          44.94%    passed     92.83%
+   7  Anolis_p37          46.27%    passed     88.38%
+   8  Anolis_p39          51.96%    passed     92.49%
+   9  Anolis_p40          44.87%    passed     89.88%
+  10  Anolis_p41          48.42%    passed     99.99%
+  11  Anolis_p42          45.70%    passed     98.75%
+  12  Anolis_p44          49.62%    passed     85.52%
+  13  Anolis_p48          49.62%    passed     79.21%
+  14  Anolis_p48b         44.94%    passed     91.95%
+  15  Anolis_p49          44.81%    passed     78.53%
+  16  Anolis_p51          44.49%    passed     81.83%
+  17  Anolis_p46          47.03%    passed     86.30%
+  18  Furcifer_p16        45.38%    passed     99.76%
+  19  Furcifer_p17        47.53%    passed     83.61%
+  20  Furcifer_p20        47.15%    passed     99.59%
+  21  Furcifer_p21        46.01%    passed     98.36%
+  22  Furcifer_p22        45.32%    passed     98.77%
+  23  Furcifer_p24        51.08%    passed     67.21%
+  24  Furcifer_p25        44.62%    passed     94.77%
+  25  Furcifer_p26        43.23%    passed     99.13%
+  26  Furcifer_p28        45.25%    passed     97.83%
+  27  Furcifer_p30        45.06%    passed     97.47%
+  28  Furcifer_p31        39.24%    passed     92.74%
+  29  Furcifer_p32        44.87%    passed     97.89%
+  30  Furcifer_p34        45.38%    passed     99.81%
+  31  Thamnophis_p517     47.85%    passed     99.35%
+  32  Thamnophis_p516     45.82%    passed     62.31%
+  33  Thamnophis_p513     47.72%    passed     80.65%
+  34  Thamnophis_p511     44.62%    passed     98.89%
+  35  Thamnophis_p510     44.37%    passed     98.87%
+  36  Thamnophis_p508     46.14%    passed     97.20%
+  37  Thamnophis_p507     44.75%    passed     95.87%
+  38  Thamnophis_p506     47.22%    passed     88.17%
+  39  Thamnophis_p505     47.97%    passed     99.47%
+  40  Thamnophis_p504     48.80%    passed     99.62%
+  41  Thamnophis_p503     44.30%    passed     94.14%
+  42  Thamnophis_p501     48.73%    passed     99.66%
+  43  Thamnophis_p500     47.72%    passed     92.96%
+  44  Thamnophis_p499     45.13%    passed     98.90%
+  45  Thamnophis_p498     45.13%    passed     99.03%
+  46  Thamnophis_p496     45.95%    passed     84.61%
+  47  Thamnophis_p493     46.58%    passed     77.86%
+  48  Thamnophis_p492     47.09%    passed     94.91%
+  49  Thamnophis_p491     49.18%    passed     92.70%
+  50  Thamnophis_p490     45.76%    passed     96.06%
+  51  Thamnophis_p487     46.84%    passed     96.55%
+  52  Thamnophis_p486     48.86%    passed     99.79%
+  53  Thamnophis_p485     48.61%    passed     62.74%
+  54  Thamnophis_p484     47.03%    passed     99.87%
+  55  Thamnophis_p481     47.22%    passed     97.62%
+  56  Thamnophis_p480     45.19%    passed     92.75%
+  57  Thamnophis_p477     45.89%    passed     99.45%
+  58  Thamnophis_p473     60.63%    passed     88.06%
+  59  Thamnophis_p470     43.80%    passed     94.78%
+  60  Thamnophis_p469     46.14%    passed     90.32%
+  61  Thamnophis_p468     47.03%    passed     79.67%
+  62  Thamnophis_p467     45.51%    passed     74.82%
+  63  Thamnophis_p465     46.39%    passed     95.39%
+  64  Thamnophis_p462     50.76%    passed     99.52%
+  65  Thamnophis_p459     52.66%    passed     16.27%
+  66  Thamnophis_p456     45.51%    passed     60.52%
+  67  Thamnophis_p455     40.63%    passed     75.97%
+  68  Thamnophis_p454     45.44%    passed     77.88%
+  69  Thamnophis_p453     50.06%    passed     82.28%
+  70  Thamnophis_p452     45.51%    passed     78.44%
+  71  Thamnophis_p450     48.16%    passed     94.51%
+  72  Thamnophis_p449     45.51%    passed     97.87%
+  73  Thamnophis_p447     45.95%    passed     90.11%
+  74  Thamnophis_p445     45.89%    passed     99.59%
+  75  Thamnophis_p443     45.32%    passed     98.61%
+  76  Thamnophis_p442     49.62%    passed     92.34%
+  77  Thamnophis_p441     42.28%    passed     95.07%
+  78  Thamnophis_p440     49.11%    passed     99.93%
+  79  Thamnophis_p438     47.09%    passed     88.73%
+  80  Thamnophis_p437     48.42%    passed     98.39%
+  81  Thamnophis_p436     44.49%    passed     98.24%
+  82  Thamnophis_p436_2   50.19%    passed     84.00%
+  83  Thamnophis_p434     48.61%    passed     98.29%
+  84  Thamnophis_p433     51.01%    passed     97.08%
+  85  Thamnophis_p432     45.76%    passed     66.38%
+  86  Thamnophis_p431     45.82%    passed     99.05%
+  87  Thamnophis_p430     47.28%    passed     99.92%
+  88  Thamnophis_p426     47.09%    passed     93.04%
+  89  Thamnophis_p425     38.04%    passed     63.45%
+  90  Thamnophis_p424     47.78%    passed     90.77%
+  91  Thamnophis_p423     47.09%    passed     96.36%
+  92  Thamnophis_p421     49.81%    passed     88.68%
+  93  Thamnophis_p420     54.30%    passed     88.42%
+  94  Thamnophis_p419     45.82%    passed     75.63%
+  95  Thamnophis_p417     45.38%    passed     99.27%
+  96  Thamnophis_p416     45.38%    passed     98.97%
+  97  Thamnophis_p415     44.94%    passed     99.92%
+  98  Thamnophis_p414     50.00%    passed     90.93%
+  99  Thamnophis_p413     43.48%    passed     68.34%
+ 100  Thamnophis_p412     43.86%    passed     99.56%
+ 101  Thamnophis_p411     49.43%    passed     75.74%
+ 102  Thamnophis_p410     47.78%    passed     81.93%
+ 103  Thamnophis_p403     45.00%    passed     54.38%
+ 104  Thamnophis_p401     40.13%    passed     99.77%
+ 105  Thamnophis_p398     42.47%    passed     99.44%
+ 106  Thamnophis_p396     44.37%    passed     99.26%
+ 107  Thamnophis_p395b    45.00%    passed     97.61%
+ 108  Thamnophis_p395     45.70%    passed     83.40%
+ 109  Thamnophis_p391     42.66%    passed     85.83%
+ 110  Thamnophis_p389     45.19%    passed     94.43%
+ 111  Thamnophis_p388     42.47%    passed     65.15%
+ 112  Thamnophis_p387     47.85%    passed     95.27%
+ 113  Thamnophis_p384     45.00%    passed     99.62%
+ 114  Thamnophis_p379     45.95%    passed     99.95%
+ 115  Thamnophis_p377     44.24%    passed     99.03%
+ 116  Thamnophis_p375     44.62%    passed     96.56%
+ 117  Thamnophis_p374     45.95%    passed     99.12%
+ 118  Pogona_p195         45.70%    passed     44.38%
+ 119  Pogona_p197         48.86%    passed     46.03%
+ 120  Pogona_p198         44.68%    passed     92.22%
+ 121  Pogona_p199         44.68%    passed     99.91%
+ 122  Pogona_p200         48.92%    passed     80.65%
+ 123  Pogona_p200b        44.68%    passed     99.73%
+ 124  Pogona_p201         44.94%    passed     99.73%
+ 125  Pogona_p202         43.61%    passed     99.04%
+ 126  Pogona_p203         44.05%    passed     80.12%
+ 127  Pogona_p204         44.68%    passed     98.77%
+ 128  Pogona_p205         46.90%    passed     99.11%
+ 129  Pogona_p206         44.37%    passed     60.79%
+ 130  Pogona_p207         44.56%    passed     94.24%
+ 131  Pogona_p208         47.28%    passed     99.89%
+ 132  Pogona_p209         40.82%    passed     93.87%
+ 133  Pogona_p210         44.37%    passed     98.94%
+ 134  Pogona_p211         44.49%    passed     84.56%
+ 135  Pogona_p220         45.44%    passed     76.20%
+ 136  Pogona_p221         47.09%    passed     99.20%
+ 137  Pogona_p222         44.49%    passed     99.26%
+ 138  Pogona_p224         45.51%    passed     76.95%
+WARNING: 10 sequences contain more than 50% gaps/ambiguity
+****  TOTAL               46.28%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.106 seconds
+Measuring multi-threading efficiency up to 12 CPU cores
+Increase to 10 rounds for branch lengths
+3 trees examined
+Threads: 1 / Time: 15.065 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -162349
+Threads: 2 / Time: 9.845 sec / Speedup: 1.530 / Efficiency: 77% / LogL: -162349
+Threads: 3 / Time: 9.401 sec / Speedup: 1.602 / Efficiency: 53% / LogL: -162349
+Threads: 4 / Time: 7.925 sec / Speedup: 1.901 / Efficiency: 48% / LogL: -162349
+BEST NUMBER OF THREADS: 2
+
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -108477.591
+Optimal log-likelihood: -108477.047
+Proportion of invariable sites: 0.036
+Gamma shape alpha: 1.218
+Parameters optimization took 1 rounds (1.317 sec)
+Time for fast ML tree search: 11.555 seconds
+
+NOTE: ModelFinder requires 286 MB RAM!
+ModelFinder will test up to 546 protein models (sample size: 1580) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            114195.532   273 228937.063   229051.615   230401.758
+  2  LG+I          113436.296   274 227420.592   227536.070   228890.651
+  3  LG+G4         108538.528   274 217625.056   217740.535   219095.115
+  4  LG+I+G4       108476.982   275 217503.965   217620.376   218979.389
+  5  LG+R2         109647.453   275 219844.906   219961.317   221320.330
+  6  LG+R3         108735.077   277 218024.153   218142.442   219510.308
+  7  LG+R4         108465.634   279 217489.269   217609.454   218986.154
+  8  LG+R5         108374.684   281 217311.368   217433.466   218818.983

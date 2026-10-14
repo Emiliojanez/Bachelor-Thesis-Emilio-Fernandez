@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg class="grid-svg" width="1530" height="350" viewBox="0 0 1530 350" xmlns="http://www.w3.org/2000/svg">
+<style type="text/css"><![CDATA[
+
+:root {
+    --bg-1: #f3f5fa;
+    --bg-2: #eef1f6;
+    --panel: #ffffff;
+    --panel-border: #e1e6ef;
+    --text: #1a1d26;
+    --muted: #6b7280;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background: radial-gradient(1200px 600px at 15% 10%, #f9fafc 0%, #f3f5fa 45%, #eef1f6 100%);
+    font-family: "IBM Plex Sans", "DejaVu Sans", "Liberation Sans", sans-serif;
+    color: #1a1d26;
+}
+.plot-wrapper { width: 100%; overflow: auto; padding: 20px 24px 30px; }
+.grid-svg {
+    background: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #e1e6ef;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12), 0 2px 8px rgba(15, 23, 42, 0.06);
+    display: block;
+}
+.grid-svg text {
+    font-family: "IBM Plex Sans", "DejaVu Sans", "Liberation Sans", sans-serif;
+    letter-spacing: 0.1px;
+}
+.grid-title {
+    font-family: "Source Serif 4", "Georgia", "Times New Roman", serif;
+    letter-spacing: 0.2px;
+}
+.grid-subtitle {
+    font-family: "IBM Plex Sans", "DejaVu Sans", "Liberation Sans", sans-serif;
+    letter-spacing: 0.1px;
+}
+.acell { transition: opacity 0.15s ease; }
+.acell:hover { opacity: 0.65; }
+.acol-lbl { font-family: inherit; letter-spacing: 0.15px; }
+@media (max-width: 1100px) {
+    .plot-wrapper { padding: 12px; }
+    .grid-svg { border-radius: 10px; }
+}
+
+]]></style>
+<rect x="0" y="0" width="1530" height="350" fill="#ffffff"/>
+<text class="grid-title" x="504.0" y="30" font-size="17" font-weight="700" fill="#1a1d26">Gene-position map - GOI: NFATC4</text>
+<text class="grid-subtitle" x="504.0" y="48" font-size="11" fill="#6b7280">21 home genes x 4 genomes | true genomic positions per row</text>
+<rect x="496.0" y="54.0" width="978.0" height="200.0" fill="#f5f7fb" stroke="#d8dee8" stroke-width="1" rx="8"/>
+<rect x="504.0" y="94.0" width="962.0" height="40.0" fill="#eef2f7"/>
+<text x="152.0" y="118.0" font-size="12" fill="#1a1d26" font-weight="700">Thamnophis elegans (Western terrestrial garter snake) (NC_045558.1)</text>
+<line x1="520.0" y1="114.0" x2="1228.0" y2="114.0" stroke="#c2cad6" stroke-width="1.6"/>
+<text x="1254.0" y="117.5" font-size="9" fill="#6b7280">NC_045558.1: 127.61-128.34 Mb</text>
+<g class="acell"><title>LOC116521719</title><circle cx="520.0" cy="114.0" r="4.6" fill="#4e79a7" stroke="#2e4864" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521722</title><circle cx="570.4" cy="114.0" r="4.6" fill="#9467bd" stroke="#583d71" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521723</title><circle cx="598.9" cy="114.0" r="4.6" fill="#59a14f" stroke="#35602f" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521724</title><circle cx="623.9" cy="114.0" r="4.6" fill="#b07aa1" stroke="#694960" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521725</title><circle cx="638.2" cy="114.0" r="4.6" fill="#76b7b2" stroke="#466d6a" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521727</title><circle cx="661.2" cy="114.0" r="4.6" fill="#edc948" stroke="#8e782b" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521728</title><circle cx="673.2" cy="114.0" r="4.6" fill="#17becf" stroke="#0d727c" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521730</title><circle cx="715.1" cy="114.0" r="4.6" fill="#9c755f" stroke="#5d4639" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521731</title><circle cx="730.3" cy="114.0" r="4.6" fill="#86bcb6" stroke="#50706d" stroke-width="1"/></g>
+<g class="acell"><title>LOC116522722</title><circle cx="744.8" cy="114.0" r="4.6" fill="#393b79" stroke="#222348" stroke-width="1"/></g>
+<g class="acell"><title>RIPK3</title><circle cx="906.0" cy="114.0" r="4.6" fill="#8cd17d" stroke="#547d4b" stroke-width="1"/></g>
+<g class="acell"><title>ADCY4</title><circle cx="975.7" cy="114.0" r="4.6" fill="#499894" stroke="#2b5b58" stroke-width="1"/></g>
+<g class="acell"><title>LTB4R</title><circle cx="1021.4" cy="114.0" r="4.6" fill="#d4a6c8" stroke="#7f6378" stroke-width="1"/></g>
+<g class="acell"><title>LOC116520433</title><circle cx="1040.1" cy="114.0" r="4.6" fill="#a0cbe8" stroke="#60798b" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521735</title><circle cx="1092.3" cy="114.0" r="4.6" fill="#bcbd22" stroke="#707114" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521736</title><circle cx="1108.0" cy="114.0" r="4.6" fill="#637939" stroke="#3b4822" stroke-width="1"/></g>
+<g class="acell"><title>LOC116520679</title><circle cx="1131.3" cy="114.0" r="4.6" fill="#5254a3" stroke="#313261" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521737</title><circle cx="1143.6" cy="114.0" r="4.6" fill="#b6992d" stroke="#6d5b1b" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521738</title><circle cx="1158.3" cy="114.0" r="4.6" fill="#7b848f" stroke="#494f55" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521740</title><circle cx="1228.0" cy="114.0" r="4.6" fill="#f1ce63" stroke="#907b3b" stroke-width="1"/></g>
+<g class="acell"><title>NFATC4</title><path d="M813.7,107.6 L820.1,114.0 L813.7,120.4 L807.3,114.0 Z" fill="#e31a1c" stroke="#8b0000" stroke-width="1.3"/></g>
+<rect x="504.0" y="134.0" width="962.0" height="40.0" fill="#f8f9fc"/>
+<text x="152.0" y="158.0" font-size="12" fill="#1a1d26" font-weight="600">Anolis carolinensis (Anolis_genome)</text>
+<line x1="520.0" y1="154.0" x2="1228.0" y2="154.0" stroke="#c2cad6" stroke-width="1.6"/>
+<text x="1254.0" y="157.5" font-size="9" fill="#6b7280">NC_085846.1: 10.13-10.68 Mb (+1)</text>
+<g class="acell"><title>LOC116521735 — identity 55%, HIGH, 2× copies</title><circle cx="520.0" cy="154.0" r="4.6" fill="#d1d267" stroke="#707114" stroke-width="1"/><text x="525.6" y="148.4" font-size="7.5" fill="#707114" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521728 — identity 57%, HIGH</title><circle cx="610.7" cy="154.0" r="4.6" fill="#5dd2dd" stroke="#0d727c" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521719 — identity 57%, HIGH, 2× copies</title><circle cx="788.0" cy="154.0" r="4.6" fill="#83a1c1" stroke="#2e4864" stroke-width="1"/><text x="793.6" y="148.4" font-size="7.5" fill="#2e4864" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116520679 — identity 60%, HIGH, inverted</title><circle cx="935.3" cy="154.0" r="4.6" fill="#8284bd" stroke="#313261" stroke-width="1"/><circle cx="935.3" cy="154.0" r="7.0" fill="none" stroke="#313261" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LOC116521727 — identity 68%, HIGH, 3× copies</title><circle cx="971.4" cy="154.0" r="4.6" fill="#f1d571" stroke="#8e782b" stroke-width="1"/><text x="977.0" y="148.4" font-size="7.5" fill="#8e782b" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×3</text></g>
+<g class="acell"><title>LOC116521736 — identity 60%, HIGH, inverted</title><circle cx="1019.9" cy="154.0" r="4.6" fill="#8f9f71" stroke="#3b4822" stroke-width="1"/><circle cx="1019.9" cy="154.0" r="7.0" fill="none" stroke="#3b4822" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LOC116520433 — identity 77%, HIGH, inverted</title><circle cx="1045.7" cy="154.0" r="4.6" fill="#afd3ec" stroke="#60798b" stroke-width="1"/><circle cx="1045.7" cy="154.0" r="7.0" fill="none" stroke="#60798b" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LTB4R — identity 68%, HIGH, inverted</title><circle cx="1061.5" cy="154.0" r="4.6" fill="#debad4" stroke="#7f6378" stroke-width="1"/><circle cx="1061.5" cy="154.0" r="7.0" fill="none" stroke="#7f6378" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>ADCY4 — identity 86%, HIGH, inverted</title><circle cx="1092.9" cy="154.0" r="4.6" fill="#5ba29e" stroke="#2b5b58" stroke-width="1"/><circle cx="1092.9" cy="154.0" r="7.0" fill="none" stroke="#2b5b58" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>RIPK3 — identity 48%, HIGH, inverted</title><circle cx="1172.3" cy="154.0" r="4.6" fill="#b6e2ac" stroke="#547d4b" stroke-width="1"/><circle cx="1172.3" cy="154.0" r="7.0" fill="none" stroke="#547d4b" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>NFATC4 — identity 82%, HIGH, 2× copies</title><path d="M1228.0,147.6 L1234.4,154.0 L1228.0,160.4 L1221.6,154.0 Z" fill="#e63638" stroke="#8b0000" stroke-width="1.3"/><text x="1233.6" y="148.4" font-size="7.5" fill="#880f10" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<rect x="504.0" y="174.0" width="962.0" height="40.0" fill="#ffffff"/>
+<text x="152.0" y="198.0" font-size="12" fill="#1a1d26" font-weight="600">Furcifer pardalis (Furcifer_genome)</text>
+<line x1="520.0" y1="194.0" x2="1228.0" y2="194.0" stroke="#c2cad6" stroke-width="1.6"/>
+<text x="1254.0" y="197.5" font-size="9" fill="#6b7280">CP126897.1: 6.86-7.30 Mb</text>
+<g class="acell"><title>LOC116521738 — identity 55%, HIGH, 2× copies</title><circle cx="520.0" cy="194.0" r="4.6" fill="#a5abb2" stroke="#494f55" stroke-width="1"/><text x="525.6" y="188.4" font-size="7.5" fill="#494f55" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521730 — identity 52%, HIGH, 2× copies</title><circle cx="709.8" cy="194.0" r="4.6" fill="#bda395" stroke="#5d4639" stroke-width="1"/><text x="715.4" y="188.4" font-size="7.5" fill="#5d4639" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521727 — identity 65%, HIGH, 2× copies</title><circle cx="838.2" cy="194.0" r="4.6" fill="#f1d675" stroke="#8e782b" stroke-width="1"/><text x="843.8" y="188.4" font-size="7.5" fill="#8e782b" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521725 — identity 56%, HIGH</title><circle cx="879.0" cy="194.0" r="4.6" fill="#a1cdca" stroke="#466d6a" stroke-width="1"/></g>
+<g class="acell"><title>LOC116520679 — identity 56%, HIGH, inverted</title><circle cx="908.3" cy="194.0" r="4.6" fill="#8889bf" stroke="#313261" stroke-width="1"/><circle cx="908.3" cy="194.0" r="7.0" fill="none" stroke="#313261" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LOC116520433 — identity 78%, HIGH, inverted</title><circle cx="947.7" cy="194.0" r="4.6" fill="#afd3ec" stroke="#60798b" stroke-width="1"/><circle cx="947.7" cy="194.0" r="7.0" fill="none" stroke="#60798b" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LTB4R — identity 65%, HIGH, inverted</title><circle cx="969.2" cy="194.0" r="4.6" fill="#debcd5" stroke="#7f6378" stroke-width="1"/><circle cx="969.2" cy="194.0" r="7.0" fill="none" stroke="#7f6378" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>ADCY4 — identity 86%, HIGH, inverted</title><circle cx="1002.2" cy="194.0" r="4.6" fill="#5ba29e" stroke="#2b5b58" stroke-width="1"/><circle cx="1002.2" cy="194.0" r="7.0" fill="none" stroke="#2b5b58" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>RIPK3 — identity 51%, HIGH, inverted</title><circle cx="1088.7" cy="194.0" r="4.6" fill="#b4e1aa" stroke="#547d4b" stroke-width="1"/><circle cx="1088.7" cy="194.0" r="7.0" fill="none" stroke="#547d4b" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LOC116521728 — identity 48%, HIGH</title><circle cx="1206.4" cy="194.0" r="4.6" fill="#6cd6e1" stroke="#0d727c" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521731 — identity 47%, HIGH</title><circle cx="1216.5" cy="194.0" r="4.6" fill="#b3d5d1" stroke="#50706d" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521736 — identity 49%, HIGH</title><circle cx="1228.0" cy="194.0" r="4.6" fill="#9aa87f" stroke="#3b4822" stroke-width="1"/></g>
+<g class="acell"><title>NFATC4 — identity 83%, HIGH</title><path d="M1144.5,187.6 L1150.9,194.0 L1144.5,200.4 L1138.1,194.0 Z" fill="#e63537" stroke="#8b0000" stroke-width="1.3"/></g>
+<rect x="504.0" y="214.0" width="962.0" height="40.0" fill="#f8f9fc"/>
+<text x="152.0" y="238.0" font-size="12" fill="#1a1d26" font-weight="600">Pogona vitticeps (Pogona_genome)</text>
+<line x1="520.0" y1="234.0" x2="1228.0" y2="234.0" stroke="#c2cad6" stroke-width="1.6"/>
+<text x="1254.0" y="237.5" font-size="9" fill="#6b7280">NC_135788.1: 115.36-116.42 Mb</text>
+<g class="acell"><title>RIPK3 — identity 64%, HIGH</title><circle cx="539.5" cy="234.0" r="4.6" fill="#a9dd9e" stroke="#547d4b" stroke-width="1"/></g>
+<g class="acell"><title>ADCY4 — identity 86%, HIGH</title><circle cx="582.4" cy="234.0" r="4.6" fill="#5ba29e" stroke="#2b5b58" stroke-width="1"/></g>
+<g class="acell"><title>LTB4R — identity 70%, HIGH</title><circle cx="597.4" cy="234.0" r="4.6" fill="#ddb9d4" stroke="#7f6378" stroke-width="1"/></g>
+<g class="acell"><title>LOC116520433 — identity 80%, HIGH</title><circle cx="610.0" cy="234.0" r="4.6" fill="#add2eb" stroke="#60798b" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521738 — identity 57%, HIGH, 3× copies</title><circle cx="627.2" cy="234.0" r="4.6" fill="#a3a9b1" stroke="#494f55" stroke-width="1"/><text x="632.8" y="228.4" font-size="7.5" fill="#494f55" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×3</text></g>
+<g class="acell"><title>LOC116520679 — identity 58%, HIGH, 3× copies</title><circle cx="637.9" cy="234.0" r="4.6" fill="#8486be" stroke="#313261" stroke-width="1"/><text x="643.5" y="228.4" font-size="7.5" fill="#313261" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×3</text></g>
+<g class="acell"><title>LOC116521728 — identity 60%, HIGH, 2× copies</title><circle cx="661.5" cy="234.0" r="4.6" fill="#58d0dc" stroke="#0d727c" stroke-width="1"/><text x="667.1" y="228.4" font-size="7.5" fill="#0d727c" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521731 — identity 58%, HIGH, 2× copies</title><circle cx="668.2" cy="234.0" r="4.6" fill="#a9cfcb" stroke="#50706d" stroke-width="1"/><text x="673.8" y="228.4" font-size="7.5" fill="#50706d" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116522722 — identity 60%, HIGH, 2× copies</title><circle cx="673.5" cy="234.0" r="4.6" fill="#70729e" stroke="#222348" stroke-width="1"/><text x="679.1" y="228.4" font-size="7.5" fill="#222348" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521719 — identity 59%, HIGH, inverted, 3× copies</title><circle cx="703.0" cy="234.0" r="4.6" fill="#81a0c0" stroke="#2e4864" stroke-width="1"/><circle cx="703.0" cy="234.0" r="7.0" fill="none" stroke="#2e4864" stroke-width="0.9" stroke-dasharray="1.5,1.5"/><text x="708.6" y="228.4" font-size="7.5" fill="#2e4864" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×3</text></g>
+<g class="acell"><title>LOC116521727 — identity 65%, HIGH, 3× copies</title><circle cx="756.5" cy="234.0" r="4.6" fill="#f1d675" stroke="#8e782b" stroke-width="1"/><text x="762.1" y="228.4" font-size="7.5" fill="#8e782b" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×3</text></g>
+<g class="acell"><title>LOC116521736 — identity 56%, HIGH, inverted, 2× copies</title><circle cx="819.3" cy="234.0" r="4.6" fill="#93a275" stroke="#3b4822" stroke-width="1"/><circle cx="819.3" cy="234.0" r="7.0" fill="none" stroke="#3b4822" stroke-width="0.9" stroke-dasharray="1.5,1.5"/><text x="824.9" y="228.4" font-size="7.5" fill="#3b4822" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521735 — identity 57%, HIGH, inverted, 2× copies</title><circle cx="852.0" cy="234.0" r="4.6" fill="#d0d165" stroke="#707114" stroke-width="1"/><circle cx="852.0" cy="234.0" r="7.0" fill="none" stroke="#707114" stroke-width="0.9" stroke-dasharray="1.5,1.5"/><text x="857.6" y="228.4" font-size="7.5" fill="#707114" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521724 — identity 48%, HIGH</title><circle cx="1013.5" cy="234.0" r="4.6" fill="#cdabc3" stroke="#694960" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521730 — identity 50%, HIGH, inverted</title><circle cx="1049.2" cy="234.0" r="4.6" fill="#bfa697" stroke="#5d4639" stroke-width="1"/><circle cx="1049.2" cy="234.0" r="7.0" fill="none" stroke="#5d4639" stroke-width="0.9" stroke-dasharray="1.5,1.5"/></g>
+<g class="acell"><title>LOC116521737 — identity 50%, HIGH, 2× copies</title><circle cx="1057.8" cy="234.0" r="4.6" fill="#cfbc76" stroke="#6d5b1b" stroke-width="1"/><text x="1063.4" y="228.4" font-size="7.5" fill="#6d5b1b" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521723 — identity 45%, HIGH</title><circle cx="1078.1" cy="234.0" r="4.6" fill="#99c593" stroke="#35602f" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521740 — identity 49%, HIGH</title><circle cx="1084.6" cy="234.0" r="4.6" fill="#f6df9a" stroke="#907b3b" stroke-width="1"/></g>
+<g class="acell"><title>LOC116521722 — identity 48%, HIGH, inverted, 2× copies</title><circle cx="1129.6" cy="234.0" r="4.6" fill="#bb9ed5" stroke="#583d71" stroke-width="1"/><circle cx="1129.6" cy="234.0" r="7.0" fill="none" stroke="#583d71" stroke-width="0.9" stroke-dasharray="1.5,1.5"/><text x="1135.2" y="228.4" font-size="7.5" fill="#583d71" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>LOC116521725 — identity 49%, HIGH, 2× copies</title><circle cx="1228.0" cy="234.0" r="4.6" fill="#a7d1ce" stroke="#466d6a" stroke-width="1"/><text x="1233.6" y="228.4" font-size="7.5" fill="#466d6a" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×2</text></g>
+<g class="acell"><title>NFATC4 — identity 84%, HIGH, 3× copies</title><path d="M520.0,227.6 L526.4,234.0 L520.0,240.4 L513.6,234.0 Z" fill="#e63436" stroke="#8b0000" stroke-width="1.3"/><text x="525.6" y="228.4" font-size="7.5" fill="#880f10" font-weight="700" style="paint-order:stroke;stroke:#fff;stroke-width:1.6">×3</text></g>
+<g class="grid-tree" fill="none">
+<line x1="12.0" y1="114.0" x2="12.0" y2="234.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="114.0" x2="138.0" y2="114.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="154.0" x2="138.0" y2="154.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="194.0" x2="138.0" y2="194.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+<line x1="12.0" y1="234.0" x2="138.0" y2="234.0" stroke="#9aa3b2" stroke-width="1.0" stroke-dasharray="3,2.5" opacity="0.7"/>
+</g>
+<text x="72.0" y="88.0" text-anchor="middle" font-size="9.5" fill="#6b7280" font-style="italic">Species tree</text>
+<rect x="504.0" y="94.0" width="962.0" height="160.0" fill="none" stroke="#d8dee8" stroke-width="1"/>
+<text x="504.0" y="272.0" font-size="10.5" fill="#8c95a6">Each genome normalised to its own neighbourhood   ·   dot = gene (colour = home ortholog)   ·   ◆ = GOI   ·   ring = inverted vs home</text>
+<circle cx="510.0" cy="290.0" r="4.6" fill="#547eaa" stroke="#2e4864" stroke-width="1"/>
+<text x="524.0" y="293.0" font-size="10" fill="#42495a">flanking ortholog</text>
+<path d="M658.0,283.6 L664.4,290.0 L658.0,296.4 L651.6,290.0 Z" fill="#e42224" stroke="#8b0000" stroke-width="1.2"/>
+<text x="674.0" y="293.0" font-size="10" fill="#42495a">GOI</text>
+<circle cx="727.0" cy="290.0" r="4.6" fill="#a6bcd3" stroke="#2e4864" stroke-width="1"/>
+<circle cx="727.0" cy="290.0" r="7.0" fill="none" stroke="#2e4864" stroke-width="0.9" stroke-dasharray="1.5,1.5"/>
+<text x="743.0" y="293.0" font-size="10" fill="#42495a">inverted vs home   ·   shade = % identity</text></svg>

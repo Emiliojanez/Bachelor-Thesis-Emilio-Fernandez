@@ -1,0 +1,14 @@
+== Liasis_olivaceus ==  934 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=72, INSPECT=695, PASS=167
+RELIABLE intact (PASS): 167   |   INSPECT worklist: 695   |   FAIL: 72
+
+skill label  ->  verdict bucket:
+  intact      n= 732  PASS= 167  INSPECT= 565  FAIL=   0
+  fragment    n=  58  PASS=   0  INSPECT=  57  FAIL=   1
+  pseudogene  n= 144  PASS=   0  INSPECT=  73  FAIL=  71
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 732; tests auto-confirm 167 (23%); 565 need eyes/demoted
+  skill 'pseudogene' = 144; 73 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  416 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 167 confirmed + up to 695 pending manual review

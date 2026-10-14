@@ -1,0 +1,32 @@
+locus_id	scaffold	start	end	strand	model_id	protein_len	note	candidate_id
+Furpar_V2R_CP126890.1_269207559	CP126890.1	269207559	269230038	+	MP013254	925	clean on first pass	Furcifer_pardalis_cand_0001
+Furpar_V2R_CP126893.1_178001648	CP126893.1	178001648	178017655	+	MP014080	870	clean on first pass	Furcifer_pardalis_cand_0005
+Furpar_V2R_CP126893.1_178067059	CP126893.1	178067059	178077917	+	MP005060	668	clean on first pass	Furcifer_pardalis_cand_0007
+Furpar_V2R_CP126893.1_178075713	CP126893.1	178075713	178097243	+	MP012977	495	clean on first pass	Furcifer_pardalis_cand_0008
+Furpar_V2R_CP126893.1_178096955	CP126893.1	178096955	178102526	+	MP005059	668	clean on first pass	Furcifer_pardalis_cand_0009
+Furpar_V2R_CP126897.1_5585033	CP126897.1	5585033	5588879	+	MP013256	683	clean on first pass	Furcifer_pardalis_cand_0014
+Furpar_V2R_CP126897.1_6807613	CP126897.1	6807613	6829361	+	MP015218	868	clean on first pass	Furcifer_pardalis_cand_0021
+Furpar_V2R_CP126897.1_6828234	CP126897.1	6828234	6859255	+	MP010619	805	raw model spans a tandem-duplicate pair (near-identical repeat at aa~805); truncated to first copy only, second copy not delivered as separate entry (no natural stop found at truncation point -- 3' boundary approximate)	Furcifer_pardalis_cand_0022
+Furpar_V2R_CP126897.1_6850205	CP126897.1	6850205	6879921	+	MP012189	827	raw model spans a tandem-duplicate pair (near-identical repeat at aa~827); truncated to first copy only, second copy not delivered as separate entry (no natural stop found at truncation point -- 3' boundary approximate)	Furcifer_pardalis_cand_0023
+Furpar_V2R_CP126897.1_6870014	CP126897.1	6870014	6889835	+	MP011147	749	clean on first pass	Furcifer_pardalis_cand_0024
+Furpar_V2R_CP126897.1_15882660	CP126897.1	15882660	15892923	+	MP015393	875	clean on first pass	Furcifer_pardalis_cand_0048
+Furpar_V2R_CP126897.1_15923187	CP126897.1	15923187	15947734	+	MP015966	915	raw model spans a tandem-duplicate pair (near-identical repeat at aa~915); truncated to first copy only, second copy not delivered as separate entry (no natural stop found at truncation point -- 3' boundary approximate)	Furcifer_pardalis_cand_0050
+Furpar_V2R_CP126897.1_15941427	CP126897.1	15941427	15962612	+	MP015964	870	raw model spans a tandem-duplicate pair (near-identical repeat at aa~870); truncated to first copy only, second copy not delivered as separate entry (no natural stop found at truncation point -- 3' boundary approximate)	Furcifer_pardalis_cand_0051
+Furpar_V2R_CP126897.1_15962405	CP126897.1	15962405	15965835	+	MP005836	416	clean on first pass	Furcifer_pardalis_cand_0052
+Furpar_V2R_CP126897.1_15972780	CP126897.1	15972780	15980846	+	MP000307	814	clean on first pass	Furcifer_pardalis_cand_0054
+Furpar_V2R_CP126897.1_15988357	CP126897.1	15988357	15997060	+	MP000306	814	clean on first pass	Furcifer_pardalis_cand_0056
+Furpar_V2R_CP126897.1_15996160	CP126897.1	15996160	16001533	+	MP001326	400	clean on first pass	Furcifer_pardalis_cand_0057
+Furpar_V2R_CP126897.1_15999869	CP126897.1	15999869	16011495	+	MP000301	848	clean on first pass	Furcifer_pardalis_cand_0058
+Furpar_V2R_CP126893.1_178024417	CP126893.1	178024417	178038090	-	MP014082	903	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0006
+Furpar_V2R_CP126894.1_159979608	CP126894.1	159979608	159992367	-	MP006486	846	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0011
+Furpar_V2R_CP126897.1_5546717	CP126897.1	5546717	5561182	+	MP007229	822	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0012
+Furpar_V2R_CP126897.1_6774518	CP126897.1	6774518	6795641	-	MP015216	887	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0020
+Furpar_V2R_CP126897.1_6917604	CP126897.1	6917604	6938266	-	MP000674	788	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0026
+Furpar_V2R_CP126897.1_7315795	CP126897.1	7315795	7330171	-	MP011385	574	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0037
+Furpar_V2R_CP126897.1_7323473	CP126897.1	7323473	7339325	-	MP011119	898	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0038
+Furpar_V2R_CP126897.1_7350446	CP126897.1	7350446	7352695	-	MP005255	418	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0040
+Furpar_V2R_CP126897.1_7377949	CP126897.1	7377949	7402880	-	MP011118	907	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0042
+Furpar_V2R_CP126897.1_7400728	CP126897.1	7400728	7407115	-	MP015511	820	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0043
+Furpar_V2R_CP126897.1_15799501	CP126897.1	15799501	15810468	-	MP015542	857	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0047
+Furpar_V2R_CP126897.1_16656903	CP126897.1	16656903	16688048	-	MP005814	510	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0060
+Furpar_V2R_CP126897.1_17141232	CP126897.1	17141232	17147562	-	MP000027	764	recovered in refinement pass (wider +/-50bp boundary window + fixed 3'-extension frame bug)	Furcifer_pardalis_cand_0062

@@ -1,0 +1,84 @@
+== Furcifer pardalis V2R independent curation (genome-direct) ==
+Route: genome-direct render (samtools faidx + strand-aware translate + per-junction GT-AG check +
+300bp 3' extension where no in-frame stop was found in the model's own CDS), following the same
+methodology already used for Naja naja / Rhinotyphlops lalandei / Thamnophis elegans in this project.
+
+Two upstream evidence tracks were reconciled, NEITHER trusted at face value:
+ - Track B: the raw genome-wide miniprot search (65 collapsed candidate windows, genes.bed).
+   KNOWN BUG: build_candidates_tsv.py's rep_model column picks the longest OVERLAPPING model per
+   window, not the model that actually generated it (same bug already found+fixed for Naja naja).
+   Rejoined every window to its model by EXACT coordinate match instead; rep_model/orf columns in
+   pre/Furcifer_pardalis_candidates.tsv were not used for any verdict.
+ - Track A: clean.tab (37) / pseudo.tab (3), the pre-existing automated intact/pseudogene classifier
+   ('the skill output'). Cross-matched by exact protein-sequence substring to Track B's MP-IDs (100%
+   matched), then reconciled by genomic overlap.
+
+65 candidate windows -> 66 final loci (cand_00034 was a collapsed 2-gene window, split
+into 34a/34b after direct evidence showed two non-overlapping clean 6-exon models inside it).
+
+MAJOR STRUCTURAL FINDING: this tandem array (CP126897.1, ~5.5-17.1 Mb) is heavily affected by miniprot
+exon-chaining artifacts -- models that splice together exons from two adjacent real genes across gaps
+(6-100 kb) far larger than any real intron in this family (largest confirmed real intron ~26 kb, most
+<11 kb). This affected BOTH tracks: Track A's own independently-picked 'best' transcript was a glued
+chimera at several loci (protein14, protein16, protein21, and the protein33 'pseudogene' call). Every
+verdict below used the tightest window-bounded model with clean splice/domain evidence, not the
+longest or highest-scoring one.
+
+bucket tallies:
+  FAIL: 4
+  FRAGMENT: 18
+  INSPECT_UNRESOLVED: 36
+  PASS: 8
+
+verdict tallies:
+  partial but functional: 35
+  fragment: 13
+  intact: 8
+  pseudogene: 5
+  artifact: 3
+  duplicate-evidence: 1
+  unresolved-boundary: 1
+
+RELIABLE intact (PASS, confirmed M-start + confirmed stop + clean full architecture): 8
+PARTIAL BUT FUNCTIONAL (clean full-arch ORF, C-terminal stop confirmed, but no confirmed initiator Met --
+  cold-5'-start-exon pattern, flagged not demoted per stage_6 secretion/start gate): 35
+FRAGMENT (missing a domain and/or far short of the family length band, clean ORF otherwise): 13
+PSEUDOGENE (>=3 internal stops, real locus, coding disruption): 5
+ARTIFACT (no 7TM and no ANF domain signal at all -- not a real V2R locus): 3
+DUPLICATE-EVIDENCE / UNRESOLVED-BOUNDARY (pure chaining artifact or genuinely unresolved boundary): 2
+
+-- both-ways discrepancy ledger vs Track A ('the skill output') --
+Track A coverage: 34 loci called intact, 2 called pseudogene (of 66 final loci; the rest -- incl. all 3 windows on CP126898.1 -- had no Track A coverage).
+  kept: 11
+  kept-refined (cold-5' caveat added): 19
+  n-a (no TrackA coverage / not TrackA's winning model): 30
+  overturned: 5
+  kept-different-model: 1
+
+KEEP vs CHANGE, generalized rules (not per-instance):
+ 1. KEPT (11 loci): Track A 'intact' calls that were genuinely clean, full-architecture, in-window
+    models -- confirmed as-is or via an even-more-complete alternate transcript at the same locus.
+ 2. KEPT-REFINED (19 loci): Track A 'intact' calls that are directionally correct (a real gene is
+    there, 0 internal stops, correct domain architecture) but genome-direct rendering could not
+    confirm an initiator Met at the model's 5' boundary. Rule: a missing start codon on an otherwise
+    full-coverage clean ORF is NOT a pseudogene/fragment call (stage_6 secretion/start gate) -- it is
+    flagged 'partial but functional', pending a proper cold-5'-start-exon recovery pass (a dedicated
+    upstream small-exon search) that this session did not have budget to run for all 19 individually.
+ 3. KEPT-DIFFERENT-MODEL (1 locus): Track A's directional call was right but its own chosen model was
+    a glued chimera; the underlying real gene was recovered from the same window with a different,
+    tightly-bounded model.
+ 4. OVERTURNED (5 loci): the generalizable failure mode is miniprot exon-chaining on a dense tandem
+    array -- a model whose exons jump a gap (6-100 kb) far exceeding any real intron in this family
+    is NOT evidence for an intact (or pseudo-) gene at the window it happens to overlap most; it is
+    an assembly/alignment artifact and must be excluded from disposition until rebuilt tight-window.
+    This cost Track A one false 'pseudogene' call (protein40, actually a clean gene -- the classifier
+    likely scored a truncated 3-exon partial rather than the complete 5-exon model) and several false
+    'intact' calls built on chimeras rather than the real single-locus content.
+
+Caveats / provisional calls:
+ - Near-identical adjacent tandem copies (this array) could not be checked against read-depth; any
+   apparent recent segmental duplication is reported as encountered, not independently confirmed.
+ - 19 'partial but functional' loci share one unresolved question (missing confirmed start codon);
+   this is flagged as a single systematic finding, not 19 independent biological claims.
+ - cand_00019 and cand_00033 have genuinely unresolved boundaries (chaining on all available models);
+   recorded as unresolved-boundary/fragment rather than forced into a clean bucket.

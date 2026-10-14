@@ -1,0 +1,15 @@
+== Varanus komodoensis V2R curation summary ==
+Route: gffread-extracted proteome from official RefSeq annotation (genomic.gff), hmmsearch, no miniprot.
+277 raw hmmsearch hits (v2r.hmm, E<=1e-5) collapsed to 262 unique gene loci (best isoform kept).
+
+  PASS: 173
+  FRAGMENT: 72
+  EXCLUDED: 8
+  INSPECT_UNRESOLVED: 5
+  FAIL: 4
+
+RELIABLE INTACT: 173
+FRAGMENT (real locus, partial/truncated architecture): 72
+EXCLUDED (named non-V2R paralog, or no signal/noise): 8
+FAIL (no domain signal at all): 4
+UNRESOLVED (needs dedicated exon-boundary work -- tandem chimera/array/assembly-gap): 5

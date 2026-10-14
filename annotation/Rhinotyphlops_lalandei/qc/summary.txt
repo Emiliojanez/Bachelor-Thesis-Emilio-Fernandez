@@ -1,0 +1,14 @@
+== Rhinotyphlops_lalandei ==  873 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=78, INSPECT=677, PASS=118
+RELIABLE intact (PASS): 118   |   INSPECT worklist: 677   |   FAIL: 78
+
+skill label  ->  verdict bucket:
+  intact      n= 673  PASS= 117  INSPECT= 556  FAIL=   0
+  fragment    n=  61  PASS=   1  INSPECT=  58  FAIL=   2
+  pseudogene  n= 139  PASS=   0  INSPECT=  63  FAIL=  76
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 673; tests auto-confirm 117 (17%); 556 need eyes/demoted
+  skill 'pseudogene' = 139; 63 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  503 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 118 confirmed + up to 677 pending manual review

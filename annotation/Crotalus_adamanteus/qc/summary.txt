@@ -1,0 +1,14 @@
+== Crotalus_adamanteus ==  902 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=167, INSPECT=574, PASS=161
+RELIABLE intact (PASS): 161   |   INSPECT worklist: 574   |   FAIL: 167
+
+skill label  ->  verdict bucket:
+  intact      n= 543  PASS= 160  INSPECT= 383  FAIL=   0
+  fragment    n=  81  PASS=   1  INSPECT=  77  FAIL=   3
+  pseudogene  n= 278  PASS=   0  INSPECT= 114  FAIL= 164
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 543; tests auto-confirm 160 (29%); 383 need eyes/demoted
+  skill 'pseudogene' = 278; 114 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  294 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 161 confirmed + up to 574 pending manual review

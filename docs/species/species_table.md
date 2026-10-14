@@ -1,4 +1,5 @@
 ! Claude generated markdown based on the preliminary list (can contain inconsistencies and unupdated entries for now)
+
 # Species table — final list
 
 22 reptiles sampled along two axes: **phylogenetic position** and **chemosensory reliance** (high → low → VNO-lost). Canonical machine-readable version: `data/metadata/species.tsv`. Phylogenetic tree: `data/metadata/species.nwk`.

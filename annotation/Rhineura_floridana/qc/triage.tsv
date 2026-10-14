@@ -1,0 +1,572 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Rhiflo_V2R_NC_084482.1_194499748	NC_084482.1	194499748	194517831	+	MP021187	intact	866	6	1	1	1	no	yes	0	cand_0002	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_194542664	NC_084482.1	194542664	194562733	-	MP021775	intact	841	6	1	1	1	no	no	0	cand_0003	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_194578788	NC_084482.1	194578788	194588215	-	MP021558	intact	836	6	1	1	1	no	no	0	cand_0004	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_194612870	NC_084482.1	194612870	194635231	+	MP021560	intact	833	6	1	1	1	no	no	0	cand_0005	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_194656017	NC_084482.1	194656017	194671860	+	MP015025	intact	847	6	1	1	1	no	yes	0	cand_0007	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_194693396	NC_084482.1	194693396	194705414	+	MP021185	intact	871	6	1	1	1	no	yes	0	cand_0008	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_194786825	NC_084482.1	194786825	194808995	+	MP021191	intact	855	7	1	1	1	no	yes	0	cand_0010	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_194817584	NC_084482.1	194817584	194829278	+	MP021192	intact	875	6	1	1	1	no	yes	0	cand_0011	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_194896283	NC_084482.1	194896283	194914723	+	MP021186	intact	860	6	1	1	1	no	yes	0	cand_0014	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_207412179	NC_084482.1	207412179	207423407	+	MP019317	intact	629	6	1	0	1	no	no	0	cand_0019	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 629; no M-start	
+Rhiflo_V2R_NC_084482.1_207440886	NC_084482.1	207440886	207452628	+	MP007246	intact	786	5	1	1	1	no	no	0	cand_0020	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_207459887	NC_084482.1	207459887	207474421	-	MP021556	intact	832	6	1	1	1	no	no	0	cand_0021	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_207488655	NC_084482.1	207488655	207506026	+	MP021960	intact	830	6	1	1	1	no	no	0	cand_0022	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_207884539	NC_084482.1	207884539	207905965	+	MP021294	intact	504	4	1	0	1	no	no	0	cand_0023	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 504; no M-start	
+Rhiflo_V2R_NC_084482.1_207898552	NC_084482.1	207898552	207930482	+	MP021245	intact	938	9	2	2	1	no	no	0	cand_0024	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_207940667	NC_084482.1	207940667	207953610	-	MP021559	intact	838	6	1	1	1	no	yes	0	cand_0026	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_207977315	NC_084482.1	207977315	208001911	+	MP021555	intact	838	6	1	1	1	no	yes	0	cand_0027	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_208022241	NC_084482.1	208022241	208031502	+	MP021465	intact	611	5	1	1	1	no	no	0	cand_0028	suspect	INSPECT	len 611; no M-start	
+Rhiflo_V2R_NC_084482.1_208039419	NC_084482.1	208039419	208056168	+	MP013454	intact	862	6	1	1	1	no	no	0	cand_0029	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_216728271	NC_084482.1	216728271	216743780	+	MP021893	intact	698	5	1	1	1	no	yes	0	cand_0031	suspect	INSPECT	len 698	
+Rhiflo_V2R_NC_084482.1_216799942	NC_084482.1	216799942	216819331	+	MP021982	intact	829	6	1	1	1	no	no	0	cand_0033	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_216880651	NC_084482.1	216880651	216897669	+	MP021369	intact	852	6	1	1	1	no	no	0	cand_0035	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_216912362	NC_084482.1	216912362	216924959	+	MP021580	intact	828	6	1	1	1	no	no	0	cand_0036	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_216976765	NC_084482.1	216976765	217001635	+	MP021254	intact	898	8	2	1	1	no	no	0	cand_0038	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_217000744	NC_084482.1	217000744	217029720	+	MP002265	intact	450	2	1	1	0	no	no	0	cand_0039	suspect	INSPECT	len 450; no M-start	
+Rhiflo_V2R_NC_084482.1_217029570	NC_084482.1	217029570	217042752	+	MP021545	intact	739	5	1	1	1	no	yes	0	cand_0040	suspect	INSPECT	len 739	
+Rhiflo_V2R_NC_084482.1_217049129	NC_084482.1	217049129	217072256	-	MP021777	intact	845	6	1	1	1	no	no	0	cand_0041	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_217342051	NC_084482.1	217342051	217359036	-	MP013397	intact	781	5	1	1	1	no	no	0	cand_0042	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_217552773	NC_084482.1	217552773	217566812	+	MP012431	intact	838	6	1	1	1	no	no	0	cand_0045	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_217921754	NC_084482.1	217921754	217931102	-	MP021970	intact	829	6	1	1	1	no	no	0	cand_0051	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_217952313	NC_084482.1	217952313	217969629	-	MP021572	intact	836	6	1	1	1	no	yes	0	cand_0052	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_217985925	NC_084482.1	217985925	217995937	-	MP021605	intact	377	2	0	1	0	no	no	0	cand_0053	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 377; no M-start	
+Rhiflo_V2R_NC_084482.1_218014782	NC_084482.1	218014782	218022662	-	MP021338	intact	406	4	0	1	0	no	no	0	cand_0055	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 406; no M-start	
+Rhiflo_V2R_NC_084482.1_218035139	NC_084482.1	218035139	218064986	+	MP021902	intact	692	4	1	1	1	no	no	0	cand_0056	suspect	INSPECT	len 692; no M-start	
+Rhiflo_V2R_NC_084482.1_218092181	NC_084482.1	218092181	218101123	+	MP021534	intact	740	5	1	1	1	no	yes	0	cand_0057	suspect	INSPECT	len 740	
+Rhiflo_V2R_NC_084482.1_218127835	NC_084482.1	218127835	218136846	+	MP006373	intact	771	5	1	1	1	no	no	0	cand_0058	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_218237403	NC_084482.1	218237403	218254472	+	MP021536	intact	734	5	1	1	1	no	yes	0	cand_0059	suspect	INSPECT	len 734	
+Rhiflo_V2R_NC_084482.1_218506254	NC_084482.1	218506254	218524845	+	MP021979	intact	829	6	1	1	1	no	no	0	cand_0060	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_218570860	NC_084482.1	218570860	218597039	-	MP021562	intact	835	6	1	1	1	no	yes	0	cand_0062	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_218609881	NC_084482.1	218609881	218621483	+	MP021276	intact	494	3	1	1	0	no	yes	0	cand_0063	suspect	INSPECT	len 494	
+Rhiflo_V2R_NC_084482.1_218765370	NC_084482.1	218765370	218777262	-	MP021983	intact	821	6	1	1	1	no	no	0	cand_0066	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_218805506	NC_084482.1	218805506	218820840	+	MP002427	intact	418	3	1	1	0	no	no	0	cand_0067	suspect	INSPECT	len 418; no M-start	
+Rhiflo_V2R_NC_084482.1_218841407	NC_084482.1	218841407	218871973	+	MP016327	intact	722	5	2	1	0	no	yes	0	cand_0068	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_218884007	NC_084482.1	218884007	218893607	+	MP007234	intact	779	5	1	1	1	no	no	0	cand_0069	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_218909824	NC_084482.1	218909824	218921523	+	MP012439	intact	832	6	1	1	1	no	no	0	cand_0070	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_218928906	NC_084482.1	218928906	218941158	+	MP002897	intact	587	5	1	1	1	no	yes	0	cand_0071	suspect	INSPECT	len 587	
+Rhiflo_V2R_NC_084482.1_218956812	NC_084482.1	218956812	218974536	+	MP021554	intact	834	6	1	1	1	no	yes	0	cand_0072	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_218994241	NC_084482.1	218994241	219017298	+	MP021521	intact	737	5	1	1	1	no	yes	0	cand_0073	suspect	INSPECT	len 737	
+Rhiflo_V2R_NC_084482.1_219029291	NC_084482.1	219029291	219045258	+	MP013470	intact	863	6	1	1	1	no	no	0	cand_0075	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219067709	NC_084482.1	219067709	219081205	-	MP021780	intact	841	6	1	1	1	no	yes	0	cand_0077	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_219088444	NC_084482.1	219088444	219098546	+	MP012419	intact	835	6	1	1	1	no	yes	0	cand_0078	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_219150193	NC_084482.1	219150193	219164749	+	MP006180	intact	468	4	1	1	0	no	no	0	cand_0079	suspect	INSPECT	len 468; no M-start	
+Rhiflo_V2R_NC_084482.1_219215975	NC_084482.1	219215975	219232951	+	MP006836	intact	605	5	1	1	1	no	no	0	cand_0080	suspect	INSPECT	len 605; no M-start	
+Rhiflo_V2R_NC_084482.1_219578682	NC_084482.1	219578682	219593007	-	MP012154	intact	913	6	1	1	1	no	no	0	cand_0081	suspect	INSPECT	len 913; no M-start	
+Rhiflo_V2R_NC_084482.1_219588341	NC_084482.1	219588341	219611655	-	MP006496	intact	352	2	1	0	0	no	no	0	cand_0082	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 352; no M-start	
+Rhiflo_V2R_NC_084482.1_219610893	NC_084482.1	219610893	219623925	-	MP021553	intact	835	6	1	1	1	no	no	0	cand_0083	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219665432	NC_084482.1	219665432	219693787	+	MP021972	intact	830	6	1	1	1	no	no	0	cand_0085	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219711500	NC_084482.1	219711500	219733730	+	MP021575	intact	832	6	1	1	1	no	no	0	cand_0086	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219803102	NC_084482.1	219803102	219814536	-	MP021761	intact	847	6	1	1	1	no	yes	0	cand_0088	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_219851321	NC_084482.1	219851321	219860952	+	MP021552	intact	835	6	1	1	1	no	no	0	cand_0089	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219867088	NC_084482.1	219867088	219881752	-	MP021563	intact	832	6	1	1	1	no	no	0	cand_0090	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219892271	NC_084482.1	219892271	219916153	+	MP014370	intact	811	7	1	1	1	no	no	0	cand_0091	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_219993420	NC_084482.1	219993420	220004040	+	MP021899	intact	700	5	1	1	1	no	yes	0	cand_0092	suspect	INSPECT	len 700	
+Rhiflo_V2R_NC_084482.1_222129817	NC_084482.1	222129817	222152503	+	MP013696	intact	852	6	1	1	1	no	yes	0	cand_0095	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222163693	NC_084482.1	222163693	222175735	+	MP012425	intact	840	6	1	1	1	no	yes	0	cand_0096	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222218995	NC_084482.1	222218995	222231381	+	MP021763	intact	841	6	1	1	1	no	no	0	cand_0097	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_222245163	NC_084482.1	222245163	222265258	+	MP012421	intact	840	6	1	1	1	no	yes	0	cand_0098	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222310772	NC_084482.1	222310772	222343963	+	MP019958	intact	789	5	1	1	1	no	no	0	cand_0100	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_222356396	NC_084482.1	222356396	222372176	+	MP012054	intact	579	5	1	1	1	no	no	0	cand_0102	suspect	INSPECT	len 579; no M-start	
+Rhiflo_V2R_NC_084482.1_222405360	NC_084482.1	222405360	222411658	-	MP024783	intact	439	3	0	1	0	no	no	0	cand_0103	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 439; no M-start	
+Rhiflo_V2R_NC_084482.1_222469939	NC_084482.1	222469939	222481533	-	MP021779	intact	841	6	1	1	1	no	yes	0	cand_0105	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222502610	NC_084482.1	222502610	222514967	-	MP021790	intact	841	6	1	1	1	no	yes	0	cand_0106	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222535400	NC_084482.1	222535400	222546122	-	MP021789	intact	841	6	1	1	1	no	yes	0	cand_0107	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222572051	NC_084482.1	222572051	222585410	-	MP013456	intact	865	6	1	1	1	no	no	0	cand_0108	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_222606298	NC_084482.1	222606298	222638191	-	MP019960	intact	786	5	1	1	1	no	no	0	cand_0109	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_222660439	NC_084482.1	222660439	222681776	-	MP021764	intact	841	6	1	1	1	no	yes	0	cand_0110	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222714583	NC_084482.1	222714583	222734690	-	MP013421	intact	856	6	1	1	1	no	no	0	cand_0111	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_222770613	NC_084482.1	222770613	222778335	+	MP015343	intact	590	5	1	1	1	no	no	0	cand_0112	suspect	INSPECT	len 590; no M-start	
+Rhiflo_V2R_NC_084482.1_222826411	NC_084482.1	222826411	222838272	+	MP013420	intact	857	6	1	1	1	no	yes	0	cand_0114	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222927955	NC_084482.1	222927955	222945773	+	MP013418	intact	858	6	1	1	1	no	yes	0	cand_0117	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_222981882	NC_084482.1	222981882	222998776	+	MP021573	intact	832	6	1	1	1	no	yes	0	cand_0118	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223004917	NC_084482.1	223004917	223015130	+	MP021786	intact	839	6	1	1	1	no	yes	0	cand_0119	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223020806	NC_084482.1	223020806	223036002	+	MP021767	intact	844	6	1	1	1	no	yes	0	cand_0120	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223106224	NC_084482.1	223106224	223130588	-	MP021561	intact	831	6	1	1	1	no	yes	0	cand_0121	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223189256	NC_084482.1	223189256	223215291	-	MP013685	intact	877	6	1	1	1	no	no	0	cand_0122	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_223239295	NC_084482.1	223239295	223258011	-	MP021778	intact	852	6	1	1	1	no	yes	0	cand_0123	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223268183	NC_084482.1	223268183	223288302	-	MP021772	intact	852	6	1	1	1	no	yes	0	cand_0124	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223298472	NC_084482.1	223298472	223318603	-	MP021766	intact	852	6	1	1	1	no	yes	0	cand_0125	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223328768	NC_084482.1	223328768	223350852	-	MP021770	intact	852	6	1	1	1	no	yes	0	cand_0126	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223361028	NC_084482.1	223361028	223381122	-	MP021769	intact	852	6	1	1	1	no	yes	0	cand_0127	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223561453	NC_084482.1	223561453	223592900	-	MP012424	intact	841	6	1	1	1	no	yes	0	cand_0128	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223654133	NC_084482.1	223654133	223670652	-	MP021551	intact	831	7	1	1	1	no	no	0	cand_0129	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_223680759	NC_084482.1	223680759	223696212	-	MP021784	intact	841	6	1	1	1	no	yes	0	cand_0131	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_223844439	NC_084482.1	223844439	223864512	-	MP013381	intact	787	5	1	1	1	no	no	0	cand_0132	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_223855482	NC_084482.1	223855482	223888210	-	MP024773	intact	452	3	0	1	0	no	no	0	cand_0133	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 452; no M-start	
+Rhiflo_V2R_NC_084482.1_223904232	NC_084482.1	223904232	223918246	-	MP012648	intact	539	5	1	1	1	no	yes	0	cand_0134	suspect	INSPECT	len 539	
+Rhiflo_V2R_NC_084482.1_223926073	NC_084482.1	223926073	223943152	-	MP019956	intact	792	5	1	1	1	no	no	0	cand_0135	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_223936292	NC_084482.1	223936292	223969515	-	MP024770	intact	454	3	0	1	0	no	no	0	cand_0136	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 454; no M-start	
+Rhiflo_V2R_NC_084482.1_223985781	NC_084482.1	223985781	223997086	-	MP013154	intact	746	5	1	1	1	no	no	0	cand_0137	suspect	INSPECT	len 746; no M-start	
+Rhiflo_V2R_NC_084482.1_224013552	NC_084482.1	224013552	224032927	-	MP021787	intact	844	6	1	1	1	no	yes	0	cand_0138	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_224257459	NC_084482.1	224257459	224274437	-	MP021638	intact	776	5	1	1	1	no	no	0	cand_0141	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_224287760	NC_084482.1	224287760	224302778	-	MP021639	intact	781	5	1	1	1	no	no	0	cand_0143	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_224392528	NC_084482.1	224392528	224408280	+	MP006374	intact	773	5	1	1	1	no	no	0	cand_0144	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_224451410	NC_084482.1	224451410	224477894	+	MP014557	intact	847	6	1	1	1	no	no	0	cand_0146	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_224605640	NC_084482.1	224605640	224614502	-	MP021469	intact	615	5	1	1	1	no	no	0	cand_0148	suspect	INSPECT	len 615; no M-start	
+Rhiflo_V2R_NC_084482.1_224632090	NC_084482.1	224632090	224656391	-	MP013496	intact	867	6	1	1	1	no	no	0	cand_0149	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_224665439	NC_084482.1	224665439	224687106	+	MP013480	intact	870	6	1	1	1	no	no	0	cand_0152	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_224686788	NC_084482.1	224686788	224718734	+	MP012610	intact	728	6	2	1	1	no	yes	0	cand_0153	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_224733683	NC_084482.1	224733683	224745193	+	MP017925	intact	645	5	1	0	1	no	no	0	cand_0154	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 645; no M-start	
+Rhiflo_V2R_NC_084482.1_224895627	NC_084482.1	224895627	224908572	-	MP014630	intact	867	6	1	1	1	no	yes	0	cand_0156	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_225921602	NC_084482.1	225921602	225930991	-	MP021571	intact	831	6	1	1	1	no	no	0	cand_0159	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_225954551	NC_084482.1	225954551	225965335	-	MP021569	intact	831	6	1	1	1	no	no	0	cand_0161	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_225988165	NC_084482.1	225988165	225997582	-	MP021565	intact	831	6	1	1	1	no	no	0	cand_0162	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_226021142	NC_084482.1	226021142	226031926	-	MP021568	intact	831	6	1	1	1	no	no	0	cand_0163	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_226054760	NC_084482.1	226054760	226063883	-	MP021567	intact	831	6	1	1	1	no	no	0	cand_0164	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_226099038	NC_084482.1	226099038	226113366	+	MP013367	intact	718	4	1	1	0	no	no	0	cand_0165	suspect	INSPECT	len 718; no M-start	
+Rhiflo_V2R_NC_084482.1_226206429	NC_084482.1	226206429	226217965	-	MP021487	intact	632	5	1	1	1	no	no	0	cand_0166	suspect	INSPECT	len 632; no M-start	
+Rhiflo_V2R_NC_084482.1_226234134	NC_084482.1	226234134	226252596	-	MP021549	intact	735	5	1	1	1	no	yes	0	cand_0167	suspect	INSPECT	len 735	
+Rhiflo_V2R_NC_084482.1_226285002	NC_084482.1	226285002	226319994	-	MP021250	intact	914	8	2	1	1	no	yes	0	cand_0169	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_226303848	NC_084482.1	226303848	226338835	-	MP021253	intact	926	8	2	1	1	no	yes	0	cand_0170	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_226330235	NC_084482.1	226330235	226349289	-	MP014576	intact	813	6	1	1	1	no	yes	0	cand_0171	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_226689521	NC_084482.1	226689521	226703880	-	MP021364	intact	858	6	1	1	1	no	no	0	cand_0172	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_226737307	NC_084482.1	226737307	226770141	-	MP012624	intact	695	6	2	1	1	no	yes	0	cand_0174	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084482.1_226769823	NC_084482.1	226769823	226792456	-	MP021768	intact	836	6	1	1	1	no	yes	0	cand_0175	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_226829969	NC_084482.1	226829969	226853246	+	MP021875	intact	695	5	1	1	1	no	yes	0	cand_0177	suspect	INSPECT	len 695	
+Rhiflo_V2R_NC_084482.1_226909671	NC_084482.1	226909671	226927909	+	MP002942	intact	529	5	1	1	1	no	no	0	cand_0179	suspect	INSPECT	len 529; no M-start	
+Rhiflo_V2R_NC_084482.1_226993316	NC_084482.1	226993316	227010144	-	MP021877	intact	696	5	1	1	1	no	yes	0	cand_0181	suspect	INSPECT	len 696	
+Rhiflo_V2R_NC_084482.1_227046515	NC_084482.1	227046515	227064531	-	MP021876	intact	696	5	1	1	1	no	yes	0	cand_0182	suspect	INSPECT	len 696	
+Rhiflo_V2R_NC_084482.1_227097307	NC_084482.1	227097307	227112171	-	MP021874	intact	696	5	1	1	1	no	yes	0	cand_0183	suspect	INSPECT	len 696	
+Rhiflo_V2R_NC_084482.1_228963937	NC_084482.1	228963937	228998020	-	MP013478	intact	855	6	1	1	1	no	no	0	cand_0184	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6511774	NC_084490.1	6511774	6535398	-	MP022566	intact	872	6	1	1	1	no	no	0	cand_0185	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6538406	NC_084490.1	6538406	6548540	-	MP004165	intact	856	6	1	1	1	no	no	0	cand_0186	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6554943	NC_084490.1	6554943	6567488	+	MP022497	intact	870	6	1	1	1	no	yes	0	cand_0188	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_6578081	NC_084490.1	6578081	6599756	-	MP022318	intact	1265	8	1	2	1	no	no	0	cand_0189	suspect	INSPECT	len 1265; no M-start	
+Rhiflo_V2R_NC_084490.1_6589197	NC_084490.1	6589197	6612820	-	MP022258	intact	861	6	1	1	1	no	yes	0	cand_0190	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_6618427	NC_084490.1	6618427	6647930	-	MP022415	intact	874	6	1	1	1	no	no	0	cand_0192	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6654897	NC_084490.1	6654897	6670135	+	MP022565	intact	875	6	1	1	1	no	no	0	cand_0193	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6688064	NC_084490.1	6688064	6707189	+	MP022564	intact	877	6	1	1	1	no	yes	0	cand_0194	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_6716057	NC_084490.1	6716057	6724564	+	MP022483	intact	866	6	1	1	1	no	no	0	cand_0195	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6739512	NC_084490.1	6739512	6748135	+	MP002527	intact	863	6	1	1	1	no	yes	0	cand_0196	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_6751647	NC_084490.1	6751647	6772600	+	MP022408	intact	877	6	1	1	1	no	yes	0	cand_0197	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_6806090	NC_084490.1	6806090	6831375	+	MP022314	intact	1272	8	1	2	1	no	no	0	cand_0199	suspect	INSPECT	len 1272; no M-start	
+Rhiflo_V2R_NC_084490.1_6826643	NC_084490.1	6826643	6849398	+	MP022316	intact	1272	8	1	2	1	no	no	0	cand_0200	suspect	INSPECT	len 1272; no M-start	
+Rhiflo_V2R_NC_084490.1_6846818	NC_084490.1	6846818	6867050	+	MP022315	intact	1289	8	1	2	1	no	no	0	cand_0201	suspect	INSPECT	len 1289; no M-start	
+Rhiflo_V2R_NC_084490.1_6862288	NC_084490.1	6862288	6895389	+	MP022472	intact	856	6	1	1	1	no	yes	0	cand_0202	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_6882194	NC_084490.1	6882194	6890870	-	MP022297	intact	870	6	1	1	1	no	no	0	cand_0203	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_6927414	NC_084490.1	6927414	6936577	+	MP020162	intact	685	4	1	1	1	no	yes	0	cand_0205	suspect	INSPECT	len 685	
+Rhiflo_V2R_NC_084490.1_6956677	NC_084490.1	6956677	6975028	+	MP022329	intact	1299	8	1	2	1	no	no	0	cand_0206	suspect	INSPECT	len 1299; no M-start	
+Rhiflo_V2R_NC_084490.1_6968484	NC_084490.1	6968484	6999500	+	MP012807	intact	1224	8	1	2	1	no	no	0	cand_0207	suspect	INSPECT	len 1224; no M-start	
+Rhiflo_V2R_NC_084490.1_7228640	NC_084490.1	7228640	7239999	+	MP022571	intact	876	6	1	1	1	no	no	0	cand_0208	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_7244333	NC_084490.1	7244333	7256827	-	MP002531	intact	876	6	1	1	1	no	yes	0	cand_0209	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_7255284	NC_084490.1	7255284	7270913	-	MP002647	intact	791	5	1	2	1	no	yes	0	cand_0210	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_7315033	NC_084490.1	7315033	7340816	+	MP022332	intact	1287	8	1	2	1	no	no	0	cand_0214	suspect	INSPECT	len 1287; no M-start	
+Rhiflo_V2R_NC_084490.1_7339189	NC_084490.1	7339189	7345838	+	MP014229	intact	732	4	1	1	1	no	yes	0	cand_0215	suspect	INSPECT	len 732	
+Rhiflo_V2R_NC_084490.1_7351563	NC_084490.1	7351563	7368197	+	MP022563	intact	874	6	1	1	1	no	no	0	cand_0216	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_7402837	NC_084490.1	7402837	7408584	-	MP022499	intact	882	6	1	1	1	no	no	0	cand_0217	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_7417011	NC_084490.1	7417011	7425886	+	MP022501	intact	882	6	1	1	1	no	no	0	cand_0218	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_7430940	NC_084490.1	7430940	7455961	+	MP022504	intact	884	7	1	1	1	no	no	0	cand_0219	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_7448172	NC_084490.1	7448172	7467320	+	MP022327	intact	1275	8	1	2	1	no	yes	0	cand_0220	suspect	INSPECT	len 1275	
+Rhiflo_V2R_NC_084490.1_7464415	NC_084490.1	7464415	7474460	+	MP022295	intact	874	6	1	1	1	no	yes	0	cand_0221	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9378491	NC_084490.1	9378491	9386299	-	MP010733	intact	819	5	1	1	1	no	no	0	cand_0225	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9394249	NC_084490.1	9394249	9405218	-	MP003793	intact	879	6	1	1	1	no	no	0	cand_0226	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9432107	NC_084490.1	9432107	9450313	+	MP003801	intact	876	6	1	1	1	no	no	0	cand_0229	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9456274	NC_084490.1	9456274	9476644	+	MP022884	intact	769	6	1	1	1	no	yes	0	cand_0230	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9484920	NC_084490.1	9484920	9517257	+	MP003794	intact	875	6	1	1	1	no	no	0	cand_0231	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9522654	NC_084490.1	9522654	9532025	+	MP003802	intact	877	6	1	1	1	no	no	0	cand_0232	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9531134	NC_084490.1	9531134	9545234	+	MP002270	intact	416	2	1	1	0	no	no	0	cand_0233	suspect	INSPECT	len 416; no M-start	
+Rhiflo_V2R_NC_084490.1_9540109	NC_084490.1	9540109	9558819	+	MP003792	intact	880	6	1	1	1	no	no	0	cand_0234	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9572772	NC_084490.1	9572772	9584309	-	MP022836	intact	771	4	1	1	0	no	yes	0	cand_0235	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9607846	NC_084490.1	9607846	9620295	-	MP022883	intact	770	6	1	1	1	no	yes	0	cand_0238	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9627351	NC_084490.1	9627351	9642086	-	MP003800	intact	876	6	1	1	1	no	no	0	cand_0240	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9645015	NC_084490.1	9645015	9656667	-	MP010788	intact	866	6	1	1	1	no	no	0	cand_0241	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9666747	NC_084490.1	9666747	9673495	-	MP022944	intact	691	4	1	1	1	no	yes	0	cand_0242	suspect	INSPECT	len 691	
+Rhiflo_V2R_NC_084490.1_9671426	NC_084490.1	9671426	9675715	-	MP018601	intact	492	4	0	1	0	no	yes	0	cand_0243	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 492	
+Rhiflo_V2R_NC_084490.1_9685045	NC_084490.1	9685045	9692856	-	MP022945	intact	690	4	1	1	1	no	yes	0	cand_0244	suspect	INSPECT	len 690	
+Rhiflo_V2R_NC_084490.1_9699803	NC_084490.1	9699803	9710696	-	MP010047	intact	817	5	1	1	1	no	no	0	cand_0246	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9719953	NC_084490.1	9719953	9733991	-	MP001542	intact	862	6	1	1	1	no	yes	0	cand_0247	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9736944	NC_084490.1	9736944	9756698	-	MP023016	intact	849	6	1	1	1	no	yes	0	cand_0248	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9770563	NC_084490.1	9770563	9780876	-	MP023017	intact	850	6	1	1	1	no	yes	0	cand_0249	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9782808	NC_084490.1	9782808	9793088	-	MP023015	intact	845	6	1	1	1	no	yes	0	cand_0250	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9798536	NC_084490.1	9798536	9815423	-	MP023018	intact	847	6	1	1	1	no	yes	0	cand_0251	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_9827385	NC_084490.1	9827385	9849340	-	MP018469	intact	1078	6	1	2	1	no	yes	0	cand_0253	suspect	INSPECT	len 1078	
+Rhiflo_V2R_NC_084490.1_9848587	NC_084490.1	9848587	9851564	-	MP015423	intact	389	2	0	1	0	no	no	0	cand_0254	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 389; no M-start	
+Rhiflo_V2R_NC_084490.1_9852867	NC_084490.1	9852867	9878064	-	MP016132	intact	1175	9	2	1	2	no	no	0	cand_0255	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_9870454	NC_084490.1	9870454	9897508	-	MP016131	intact	1152	9	2	1	2	no	no	0	cand_0256	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_9888914	NC_084490.1	9888914	9909578	-	MP016780	intact	829	5	1	2	1	no	no	0	cand_0257	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_9921300	NC_084490.1	9921300	9939335	-	MP018470	intact	1062	6	1	2	1	no	yes	0	cand_0259	suspect	INSPECT	len 1062	
+Rhiflo_V2R_NC_084490.1_9955561	NC_084490.1	9955561	9957945	-	MP015563	intact	446	3	0	1	0	no	no	0	cand_0261	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 446; no M-start	
+Rhiflo_V2R_NC_084490.1_9978279	NC_084490.1	9978279	9989302	+	MP007500	intact	680	4	1	1	1	no	yes	0	cand_0262	suspect	INSPECT	len 680	
+Rhiflo_V2R_NC_084490.1_10005521	NC_084490.1	10005521	10016566	+	MP007499	intact	684	4	1	1	1	no	no	0	cand_0263	suspect	INSPECT	len 684; no M-start	
+Rhiflo_V2R_NC_084490.1_10025752	NC_084490.1	10025752	10034560	+	MP007502	intact	684	4	1	1	1	no	yes	0	cand_0264	suspect	INSPECT	len 684	
+Rhiflo_V2R_NC_084490.1_10046954	NC_084490.1	10046954	10070273	+	MP010753	intact	911	6	1	1	1	no	no	0	cand_0265	suspect	INSPECT	len 911; no M-start	
+Rhiflo_V2R_NC_084490.1_10064145	NC_084490.1	10064145	10077363	+	MP002663	intact	783	5	1	2	1	no	yes	0	cand_0266	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10078252	NC_084490.1	10078252	10084733	+	MP007504	intact	678	4	1	1	1	no	yes	0	cand_0267	suspect	INSPECT	len 678	
+Rhiflo_V2R_NC_084490.1_10108846	NC_084490.1	10108846	10117939	+	MP007497	intact	689	4	1	1	1	no	yes	0	cand_0268	suspect	INSPECT	len 689	
+Rhiflo_V2R_NC_084490.1_10133327	NC_084490.1	10133327	10160382	-	MP013137	intact	1113	7	2	1	1	no	yes	0	cand_0269	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_10159494	NC_084490.1	10159494	10171925	-	MP011868	intact	826	6	1	1	1	no	no	0	cand_0270	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10188641	NC_084490.1	10188641	10198096	-	MP007488	intact	798	5	1	1	1	no	yes	0	cand_0271	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10254829	NC_084490.1	10254829	10275234	-	MP007327	intact	817	6	1	1	1	no	no	0	cand_0273	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10293262	NC_084490.1	10293262	10311632	-	MP023024	intact	836	6	1	1	1	no	yes	0	cand_0274	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10315144	NC_084490.1	10315144	10337388	-	MP023021	intact	837	6	1	1	1	no	yes	0	cand_0275	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10359792	NC_084490.1	10359792	10391730	-	MP023023	intact	836	6	1	1	1	no	yes	0	cand_0277	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10383617	NC_084490.1	10383617	10414295	-	MP007475	intact	825	6	1	1	1	no	no	0	cand_0278	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10447999	NC_084490.1	10447999	10478303	-	MP015258	intact	783	5	1	1	1	no	no	0	cand_0280	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10469625	NC_084490.1	10469625	10493899	-	MP023074	intact	806	6	1	1	1	no	yes	0	cand_0281	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10492319	NC_084490.1	10492319	10511950	-	MP018481	intact	1059	6	1	2	1	no	yes	0	cand_0282	suspect	INSPECT	len 1059	
+Rhiflo_V2R_NC_084490.1_10521848	NC_084490.1	10521848	10532998	-	MP023043	intact	820	6	1	1	1	no	no	0	cand_0283	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10544375	NC_084490.1	10544375	10557411	+	MP023147	intact	868	6	1	1	1	no	no	0	cand_0284	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10569468	NC_084490.1	10569468	10587279	-	MP007472	intact	822	6	1	1	1	no	no	0	cand_0285	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10616031	NC_084490.1	10616031	10627562	-	MP000279	intact	877	6	1	1	1	no	no	0	cand_0286	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10645140	NC_084490.1	10645140	10660082	-	MP001403	intact	873	6	1	1	1	no	yes	0	cand_0287	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10677340	NC_084490.1	10677340	10690232	+	MP023205	intact	814	5	1	1	1	no	yes	0	cand_0288	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10689332	NC_084490.1	10689332	10722282	+	MP016833	intact	1177	7	3	1	1	no	yes	0	cand_0289	chimera	INSPECT	fused/chimeric (3x 7TM)	
+Rhiflo_V2R_NC_084490.1_10742362	NC_084490.1	10742362	10747676	-	MP009864	intact	725	4	1	1	1	no	no	0	cand_0290	suspect	INSPECT	len 725; no M-start	
+Rhiflo_V2R_NC_084490.1_10775287	NC_084490.1	10775287	10796417	-	MP011332	intact	741	5	1	1	1	no	yes	0	cand_0292	suspect	INSPECT	len 741	
+Rhiflo_V2R_NC_084490.1_10801427	NC_084490.1	10801427	10832564	+	MP015975	intact	871	6	1	1	1	no	yes	0	cand_0293	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10843460	NC_084490.1	10843460	10850108	-	MP002272	intact	403	2	1	1	0	no	no	0	cand_0294	suspect	INSPECT	len 403; no M-start	
+Rhiflo_V2R_NC_084490.1_10849211	NC_084490.1	10849211	10867809	-	MP023191	intact	867	6	1	1	1	no	yes	0	cand_0295	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_10861236	NC_084490.1	10861236	10882687	-	MP016792	intact	857	5	1	2	1	no	no	0	cand_0296	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10872672	NC_084490.1	10872672	10901498	-	MP012791	intact	1223	8	1	2	1	no	yes	0	cand_0297	suspect	INSPECT	len 1223	
+Rhiflo_V2R_NC_084490.1_10890051	NC_084490.1	10890051	10921392	-	MP004071	intact	864	6	1	1	1	no	no	0	cand_0298	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_10909958	NC_084490.1	10909958	10941649	-	MP006733	intact	1258	8	1	2	1	no	no	0	cand_0299	suspect	INSPECT	len 1258; no M-start	
+Rhiflo_V2R_NC_084490.1_10935707	NC_084490.1	10935707	10963038	-	MP015287	intact	1091	7	1	2	1	no	no	0	cand_0300	suspect	INSPECT	len 1091; no M-start	
+Rhiflo_V2R_NC_084490.1_10965995	NC_084490.1	10965995	10976129	-	MP023209	intact	811	5	1	1	1	no	yes	0	cand_0301	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_11270685	NC_084490.1	11270685	11286480	+	MP017785	intact	827	6	1	1	1	no	no	0	cand_0303	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_11297956	NC_084490.1	11297956	11326080	+	MP012784	intact	1220	8	1	2	1	no	no	0	cand_0305	suspect	INSPECT	len 1220; no M-start	
+Rhiflo_V2R_NC_084490.1_11356273	NC_084490.1	11356273	11387011	+	MP023301	intact	832	7	1	1	1	no	no	0	cand_0307	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_11381140	NC_084490.1	11381140	11400271	+	MP011754	intact	524	5	1	1	1	no	yes	0	cand_0308	suspect	INSPECT	len 524	
+Rhiflo_V2R_NC_084490.1_11397442	NC_084490.1	11397442	11406396	+	MP023199	intact	861	6	1	1	1	no	no	0	cand_0309	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_11952355	NC_084490.1	11952355	11977453	+	MP010511	intact	906	7	1	1	1	no	no	0	cand_0310	suspect	INSPECT	len 906; no M-start	
+Rhiflo_V2R_NC_084490.1_13327975	NC_084490.1	13327975	13340838	+	MP023559	intact	790	5	1	1	1	no	no	0	cand_0311	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_13761713	NC_084490.1	13761713	13774504	+	MP016924	intact	825	5	1	1	1	no	no	0	cand_0312	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_13780313	NC_084490.1	13780313	13791311	+	MP005856	intact	887	7	1	1	1	no	no	0	cand_0313	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_13817222	NC_084490.1	13817222	13837622	-	MP005855	intact	868	6	1	1	1	no	no	0	cand_0315	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_13849123	NC_084490.1	13849123	13860150	-	MP023548	intact	789	5	1	1	1	no	yes	0	cand_0316	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_13867019	NC_084490.1	13867019	13877127	-	MP023544	intact	787	5	1	1	1	no	yes	0	cand_0317	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_13899930	NC_084490.1	13899930	13910179	-	MP023549	intact	787	5	1	1	1	no	yes	0	cand_0318	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_13916824	NC_084490.1	13916824	13927292	-	MP023550	intact	787	5	1	1	1	no	yes	0	cand_0319	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_13951445	NC_084490.1	13951445	13962833	-	MP000897	intact	803	5	1	1	1	no	no	0	cand_0321	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_13968208	NC_084490.1	13968208	13982298	-	MP019657	intact	638	4	1	1	1	no	no	0	cand_0322	suspect	INSPECT	len 638; no M-start	
+Rhiflo_V2R_NC_084490.1_13991452	NC_084490.1	13991452	14004587	-	MP023534	intact	786	5	1	1	1	no	yes	0	cand_0323	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14038017	NC_084490.1	14038017	14045778	-	MP000912	intact	484	4	1	1	1	no	no	0	cand_0325	suspect	INSPECT	len 484; no M-start	
+Rhiflo_V2R_NC_084490.1_14061023	NC_084490.1	14061023	14080110	-	MP001089	intact	552	6	1	1	1	no	no	0	cand_0326	suspect	INSPECT	len 552; no M-start	
+Rhiflo_V2R_NC_084490.1_14108759	NC_084490.1	14108759	14119329	-	MP000891	intact	832	6	1	1	1	no	no	0	cand_0327	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14128645	NC_084490.1	14128645	14141436	-	MP023553	intact	789	5	1	1	1	no	no	0	cand_0328	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14156910	NC_084490.1	14156910	14168312	-	MP023554	intact	789	5	1	1	1	no	no	0	cand_0329	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14175055	NC_084490.1	14175055	14201210	-	MP017386	intact	626	4	2	0	1	no	no	0	cand_0330	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_14200325	NC_084490.1	14200325	14222210	-	MP017389	intact	626	4	2	0	1	no	no	0	cand_0331	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_14221322	NC_084490.1	14221322	14237709	-	MP023556	intact	787	5	1	1	1	no	yes	0	cand_0332	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14288468	NC_084490.1	14288468	14310689	-	MP017412	intact	579	4	1	1	1	no	no	0	cand_0334	suspect	INSPECT	len 579; no M-start	
+Rhiflo_V2R_NC_084490.1_14302056	NC_084490.1	14302056	14323707	-	MP016887	intact	918	6	1	1	1	no	no	0	cand_0335	suspect	INSPECT	len 918; no M-start	
+Rhiflo_V2R_NC_084490.1_14342447	NC_084490.1	14342447	14354685	-	MP023611	intact	802	5	1	1	1	no	no	0	cand_0336	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14365156	NC_084490.1	14365156	14381601	+	MP023547	intact	787	5	1	1	1	no	no	0	cand_0337	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14388504	NC_084490.1	14388504	14413694	+	MP023532	intact	788	5	1	1	1	no	no	0	cand_0338	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14422367	NC_084490.1	14422367	14433374	+	MP023540	intact	788	5	1	1	1	no	yes	0	cand_0339	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14441913	NC_084490.1	14441913	14459697	+	MP023535	intact	790	5	1	1	1	no	no	0	cand_0340	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14502552	NC_084490.1	14502552	14512721	+	MP008123	intact	513	4	1	0	1	no	no	0	cand_0342	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 513; no M-start	
+Rhiflo_V2R_NC_084490.1_14508454	NC_084490.1	14508454	14536530	+	MP016892	intact	920	7	1	1	1	no	no	0	cand_0343	suspect	INSPECT	len 920; no M-start	
+Rhiflo_V2R_NC_084490.1_14529911	NC_084490.1	14529911	14552613	+	MP016894	intact	900	7	1	1	1	no	no	0	cand_0344	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14543611	NC_084490.1	14543611	14565582	+	MP017424	intact	543	4	1	1	1	no	no	0	cand_0345	suspect	INSPECT	len 543; no M-start	
+Rhiflo_V2R_NC_084490.1_14565300	NC_084490.1	14565300	14587319	+	MP023590	intact	796	5	1	1	1	no	no	0	cand_0346	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14594182	NC_084490.1	14594182	14607444	+	MP023551	intact	788	5	1	1	1	no	yes	0	cand_0347	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14642010	NC_084490.1	14642010	14651439	+	MP023529	intact	789	5	1	1	1	no	yes	0	cand_0349	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14660627	NC_084490.1	14660627	14674148	+	MP023536	intact	789	5	1	1	1	no	yes	0	cand_0350	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14711540	NC_084490.1	14711540	14726116	+	MP023609	intact	804	5	1	1	1	no	no	0	cand_0351	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14751815	NC_084490.1	14751815	14778358	+	MP023543	intact	790	5	1	1	1	no	yes	0	cand_0352	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14795015	NC_084490.1	14795015	14809574	+	MP023533	intact	785	5	1	1	1	no	yes	0	cand_0353	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14814292	NC_084490.1	14814292	14836226	+	MP023619	intact	800	5	1	1	1	no	no	0	cand_0354	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14848766	NC_084490.1	14848766	14859686	+	MP023538	intact	790	5	1	1	1	no	yes	0	cand_0355	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_14866390	NC_084490.1	14866390	14881358	+	MP004829	intact	849	6	1	1	1	no	no	0	cand_0356	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_14958200	NC_084490.1	14958200	14969871	+	MP023613	intact	812	5	1	1	1	no	no	0	cand_0359	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15031054	NC_084490.1	15031054	15038221	-	MP016927	intact	804	5	1	1	1	no	no	0	cand_0362	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15051013	NC_084490.1	15051013	15052631	-	MP020720	intact	388	2	0	1	0	no	no	0	cand_0363	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 388; no M-start	
+Rhiflo_V2R_NC_084490.1_15061597	NC_084490.1	15061597	15072279	-	MP008441	intact	488	4	1	0	0	no	no	0	cand_0364	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 488; no M-start	
+Rhiflo_V2R_NC_084490.1_15096288	NC_084490.1	15096288	15116481	-	MP023602	intact	800	5	1	1	1	no	no	0	cand_0365	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15108011	NC_084490.1	15108011	15139484	-	MP016911	intact	784	6	1	1	1	no	no	0	cand_0366	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15145842	NC_084490.1	15145842	15167594	-	MP016879	intact	922	7	1	1	1	no	no	0	cand_0367	suspect	INSPECT	len 922; no M-start	
+Rhiflo_V2R_NC_084490.1_15179379	NC_084490.1	15179379	15192619	-	MP023560	intact	809	6	1	1	1	no	no	0	cand_0368	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15210997	NC_084490.1	15210997	15216790	-	MP023600	intact	803	5	1	1	1	no	no	0	cand_0370	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15245892	NC_084490.1	15245892	15264771	-	MP017370	intact	619	4	2	0	1	no	no	0	cand_0372	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_15263877	NC_084490.1	15263877	15281913	-	MP023598	intact	803	5	1	1	1	no	no	0	cand_0373	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15292165	NC_084490.1	15292165	15303581	-	MP008206	intact	423	4	1	0	1	no	no	0	cand_0375	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 423; no M-start	
+Rhiflo_V2R_NC_084490.1_15316009	NC_084490.1	15316009	15334591	-	MP023595	intact	803	5	1	1	1	no	no	0	cand_0377	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15348639	NC_084490.1	15348639	15367154	-	MP023596	intact	803	5	1	1	1	no	no	0	cand_0379	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15363202	NC_084490.1	15363202	15374645	-	MP000935	intact	370	2	0	1	0	no	no	0	cand_0380	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 370; no M-start	
+Rhiflo_V2R_NC_084490.1_15381202	NC_084490.1	15381202	15399236	-	MP023597	intact	803	5	1	1	1	no	no	0	cand_0381	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15409482	NC_084490.1	15409482	15426864	-	MP023599	intact	803	6	1	1	1	no	no	0	cand_0383	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_15433285	NC_084490.1	15433285	15451864	-	MP023592	intact	803	5	1	1	1	no	no	0	cand_0384	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24149686	NC_084490.1	24149686	24161450	-	MP023624	intact	876	6	1	1	1	no	yes	0	cand_0385	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_24184763	NC_084490.1	24184763	24201714	-	MP018815	intact	703	5	1	1	1	no	no	0	cand_0386	suspect	INSPECT	len 703; no M-start	
+Rhiflo_V2R_NC_084490.1_24196075	NC_084490.1	24196075	24213627	-	MP023623	intact	874	6	1	1	1	no	yes	0	cand_0387	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_24249416	NC_084490.1	24249416	24266383	-	MP024505	intact	867	6	1	1	1	no	no	0	cand_0389	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24270724	NC_084490.1	24270724	24290082	-	MP017713	intact	856	6	1	1	1	no	no	0	cand_0390	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24311269	NC_084490.1	24311269	24329988	-	MP023966	intact	798	5	1	1	1	no	yes	0	cand_0391	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_24333936	NC_084490.1	24333936	24351831	-	MP024506	intact	868	6	1	1	1	no	no	0	cand_0392	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24356589	NC_084490.1	24356589	24381054	-	MP004887	intact	813	6	1	1	1	no	no	0	cand_0393	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24370062	NC_084490.1	24370062	24400146	-	MP018844	intact	1151	8	2	2	1	no	no	0	cand_0394	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_24423163	NC_084490.1	24423163	24439125	-	MP024509	intact	866	6	1	1	1	no	no	0	cand_0395	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24450297	NC_084490.1	24450297	24462318	-	MP023362	intact	875	6	1	1	1	no	no	0	cand_0396	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24468351	NC_084490.1	24468351	24475907	-	MP023686	intact	801	5	1	1	1	no	no	0	cand_0397	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24497878	NC_084490.1	24497878	24530964	-	MP006727	intact	1273	10	1	2	1	no	no	0	cand_0398	suspect	INSPECT	len 1273; no M-start	
+Rhiflo_V2R_NC_084490.1_24539528	NC_084490.1	24539528	24549019	-	MP023683	intact	800	5	1	1	1	no	no	0	cand_0399	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24554707	NC_084490.1	24554707	24565160	-	MP023684	intact	803	5	1	1	1	no	no	0	cand_0400	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24590837	NC_084490.1	24590837	24608827	-	MP023859	intact	869	6	1	1	1	no	no	0	cand_0401	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24675617	NC_084490.1	24675617	24692074	-	MP023729	intact	862	6	1	1	1	no	yes	0	cand_0403	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_24704300	NC_084490.1	24704300	24714685	-	MP023756	intact	810	5	1	1	1	no	no	0	cand_0404	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_24751875	NC_084490.1	24751875	24781001	-	MP006721	intact	1273	8	1	2	1	no	no	0	cand_0406	suspect	INSPECT	len 1273; no M-start	
+Rhiflo_V2R_NC_084490.1_24768496	NC_084490.1	24768496	24801265	-	MP017482	intact	942	7	1	2	1	no	yes	0	cand_0407	suspect	INSPECT	len 942	
+Rhiflo_V2R_NC_084490.1_24792724	NC_084490.1	24792724	24823865	-	MP005877	intact	1104	7	1	2	1	no	no	0	cand_0408	suspect	INSPECT	len 1104; no M-start	
+Rhiflo_V2R_NC_084490.1_24810953	NC_084490.1	24810953	24838088	-	MP005878	intact	1121	7	1	2	1	no	no	0	cand_0409	suspect	INSPECT	len 1121; no M-start	
+Rhiflo_V2R_NC_084490.1_24830102	NC_084490.1	24830102	24864663	-	MP006717	intact	1267	8	1	2	1	no	no	0	cand_0410	suspect	INSPECT	len 1267; no M-start	
+Rhiflo_V2R_NC_084490.1_24856577	NC_084490.1	24856577	24875195	-	MP023645	intact	869	6	1	1	1	no	yes	0	cand_0411	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25024150	NC_084490.1	25024150	25039871	+	MP023354	intact	874	6	1	1	1	no	no	0	cand_0412	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25051584	NC_084490.1	25051584	25083293	+	MP006715	intact	1274	8	1	2	1	no	no	0	cand_0413	suspect	INSPECT	len 1274; no M-start	
+Rhiflo_V2R_NC_084490.1_25077136	NC_084490.1	25077136	25107334	+	MP018489	intact	1083	7	1	2	1	no	yes	0	cand_0414	suspect	INSPECT	len 1083	
+Rhiflo_V2R_NC_084490.1_25105512	NC_084490.1	25105512	25135832	+	MP006718	intact	1255	9	1	2	1	no	no	0	cand_0415	suspect	INSPECT	len 1255; no M-start	
+Rhiflo_V2R_NC_084490.1_25140311	NC_084490.1	25140311	25163699	+	MP023637	intact	871	6	1	1	1	no	no	0	cand_0416	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25173772	NC_084490.1	25173772	25205543	+	MP005883	intact	1112	7	1	2	1	no	no	0	cand_0417	suspect	INSPECT	len 1112; no M-start	
+Rhiflo_V2R_NC_084490.1_25210569	NC_084490.1	25210569	25226611	+	MP023909	intact	818	6	1	1	1	no	no	0	cand_0418	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25235270	NC_084490.1	25235270	25247720	+	MP023908	intact	815	6	1	1	1	no	yes	0	cand_0419	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25255723	NC_084490.1	25255723	25286773	+	MP023475	intact	1280	9	1	2	1	no	no	0	cand_0420	suspect	INSPECT	len 1280; no M-start	
+Rhiflo_V2R_NC_084490.1_25296542	NC_084490.1	25296542	25305696	+	MP024479	intact	869	6	1	1	1	no	no	0	cand_0422	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25322814	NC_084490.1	25322814	25343668	+	MP024453	intact	793	6	1	1	1	no	no	0	cand_0423	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25342768	NC_084490.1	25342768	25377738	+	MP013119	intact	1093	9	2	1	1	no	yes	0	cand_0424	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_25365676	NC_084490.1	25365676	25390351	+	MP006723	intact	1264	8	1	2	1	no	no	0	cand_0425	suspect	INSPECT	len 1264; no M-start	
+Rhiflo_V2R_NC_084490.1_25379157	NC_084490.1	25379157	25404148	+	MP015042	intact	980	8	1	1	1	no	no	0	cand_0426	suspect	INSPECT	len 980; no M-start	
+Rhiflo_V2R_NC_084490.1_25413586	NC_084490.1	25413586	25445830	+	MP018853	intact	1158	9	2	2	1	no	no	0	cand_0428	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_25472386	NC_084490.1	25472386	25488909	+	MP023358	intact	875	6	1	1	1	no	yes	0	cand_0429	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25498459	NC_084490.1	25498459	25533127	+	MP015031	intact	1040	8	1	2	1	no	no	0	cand_0430	suspect	INSPECT	len 1040; no M-start	
+Rhiflo_V2R_NC_084490.1_25532233	NC_084490.1	25532233	25558833	+	MP013129	intact	1102	7	2	1	1	no	yes	0	cand_0431	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_25565239	NC_084490.1	25565239	25579702	-	MP017119	intact	812	6	1	1	1	no	no	0	cand_0432	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25575699	NC_084490.1	25575699	25594571	-	MP011769	intact	527	5	1	1	1	no	yes	0	cand_0433	suspect	INSPECT	len 527	
+Rhiflo_V2R_NC_084490.1_25588175	NC_084490.1	25588175	25622420	-	MP006730	intact	1265	9	1	2	1	no	no	0	cand_0434	suspect	INSPECT	len 1265; no M-start	
+Rhiflo_V2R_NC_084490.1_25608419	NC_084490.1	25608419	25637574	-	MP024003	intact	794	7	1	2	1	no	no	0	cand_0435	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25641399	NC_084490.1	25641399	25655120	-	MP000610	intact	794	5	1	1	1	no	yes	0	cand_0436	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25668490	NC_084490.1	25668490	25679470	-	MP017121	intact	820	6	1	1	1	no	no	0	cand_0437	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25690768	NC_084490.1	25690768	25704414	-	MP024069	intact	741	5	1	1	1	no	yes	0	cand_0438	suspect	INSPECT	len 741	
+Rhiflo_V2R_NC_084490.1_25718813	NC_084490.1	25718813	25736379	+	MP009095	intact	877	6	1	1	1	no	yes	0	cand_0439	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25747357	NC_084490.1	25747357	25758896	+	MP018438	intact	795	5	1	1	1	no	yes	0	cand_0440	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25772543	NC_084490.1	25772543	25791926	+	MP005321	intact	853	6	1	1	1	no	no	0	cand_0441	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25828466	NC_084490.1	25828466	25852903	+	MP005479	intact	620	3	1	1	1	no	no	0	cand_0443	suspect	INSPECT	len 620; no M-start	
+Rhiflo_V2R_NC_084490.1_25860694	NC_084490.1	25860694	25893574	+	MP001352	intact	831	6	1	1	1	no	no	0	cand_0444	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25905216	NC_084490.1	25905216	25918172	-	MP024230	intact	813	5	1	1	1	no	no	0	cand_0445	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25926219	NC_084490.1	25926219	25937866	-	MP020218	intact	843	6	1	1	1	no	no	0	cand_0446	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_25942695	NC_084490.1	25942695	25956399	-	MP016499	intact	679	4	1	1	1	no	no	0	cand_0447	suspect	INSPECT	len 679; no M-start	
+Rhiflo_V2R_NC_084490.1_25966665	NC_084490.1	25966665	25976448	-	MP024067	intact	750	5	1	1	1	no	yes	0	cand_0448	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_25978841	NC_084490.1	25978841	26001379	-	MP013139	intact	1113	8	2	1	1	no	no	0	cand_0449	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_26000485	NC_084490.1	26000485	26018093	-	MP024229	intact	801	5	1	1	1	no	no	0	cand_0450	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26017790	NC_084490.1	26017790	26035054	-	MP011774	intact	534	5	1	1	1	no	yes	0	cand_0451	suspect	INSPECT	len 534	
+Rhiflo_V2R_NC_084490.1_26027099	NC_084490.1	26027099	26052319	-	MP018860	intact	1125	9	2	2	1	no	no	0	cand_0452	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_26048615	NC_084490.1	26048615	26076914	-	MP024169	intact	1420	10	1	2	1	no	no	0	cand_0453	suspect	INSPECT	len 1420; no M-start	
+Rhiflo_V2R_NC_084490.1_26132860	NC_084490.1	26132860	26144899	-	MP024183	intact	869	6	1	1	1	no	no	0	cand_0455	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26184571	NC_084490.1	26184571	26218755	-	MP006737	intact	1264	9	1	2	1	no	no	0	cand_0456	suspect	INSPECT	len 1264; no M-start	
+Rhiflo_V2R_NC_084490.1_26206654	NC_084490.1	26206654	26237119	-	MP007624	intact	533	5	1	1	1	no	yes	0	cand_0457	suspect	INSPECT	len 533	
+Rhiflo_V2R_NC_084490.1_26226368	NC_084490.1	26226368	26252728	-	MP018110	intact	804	5	1	1	1	no	no	0	cand_0458	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26246185	NC_084490.1	26246185	26270557	-	MP024174	intact	1382	10	1	2	1	no	no	0	cand_0459	suspect	INSPECT	len 1382; no M-start	
+Rhiflo_V2R_NC_084490.1_26260386	NC_084490.1	26260386	26291328	-	MP007656	intact	880	6	1	1	1	no	no	0	cand_0460	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26321629	NC_084490.1	26321629	26332093	-	MP008741	intact	869	6	1	1	1	no	no	0	cand_0462	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26350261	NC_084490.1	26350261	26362796	-	MP024292	intact	882	6	1	1	1	no	yes	0	cand_0463	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_26388790	NC_084490.1	26388790	26401418	-	MP018352	intact	353	4	1	0	1	no	no	0	cand_0464	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 353; no M-start	
+Rhiflo_V2R_NC_084490.1_26396397	NC_084490.1	26396397	26409660	-	MP024217	intact	805	5	1	1	1	no	no	0	cand_0465	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26418467	NC_084490.1	26418467	26430630	-	MP010436	intact	879	7	1	1	1	no	no	0	cand_0466	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26487801	NC_084490.1	26487801	26505759	-	MP008806	intact	853	6	1	1	1	no	no	0	cand_0469	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26517852	NC_084490.1	26517852	26543723	-	MP005510	intact	716	5	1	1	1	no	yes	0	cand_0470	suspect	INSPECT	len 716	
+Rhiflo_V2R_NC_084490.1_26555227	NC_084490.1	26555227	26565412	-	MP010432	intact	879	6	1	1	1	no	no	0	cand_0471	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26581737	NC_084490.1	26581737	26595744	+	MP016433	intact	528	4	0	1	0	no	no	0	cand_0472	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 528; no M-start	
+Rhiflo_V2R_NC_084490.1_26626482	NC_084490.1	26626482	26636312	+	MP010459	intact	876	6	1	1	1	no	no	0	cand_0474	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26641249	NC_084490.1	26641249	26650612	-	MP010461	intact	866	6	1	1	1	no	no	0	cand_0475	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26657967	NC_084490.1	26657967	26667125	-	MP010458	intact	865	6	1	1	1	no	no	0	cand_0476	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26684704	NC_084490.1	26684704	26705869	-	MP010423	intact	878	6	1	1	1	no	no	0	cand_0477	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26745539	NC_084490.1	26745539	26760824	+	MP000544	intact	832	6	1	1	1	no	no	0	cand_0480	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26787501	NC_084490.1	26787501	26800746	+	MP018427	intact	901	6	1	1	1	no	no	0	cand_0482	suspect	INSPECT	len 901; no M-start	
+Rhiflo_V2R_NC_084490.1_26808759	NC_084490.1	26808759	26837141	-	MP024289	intact	883	6	1	1	1	no	no	0	cand_0484	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26847188	NC_084490.1	26847188	26865462	+	MP024282	intact	882	6	1	1	1	no	no	0	cand_0485	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26873523	NC_084490.1	26873523	26898343	+	MP024276	intact	882	6	1	1	1	no	no	0	cand_0486	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26905669	NC_084490.1	26905669	26923818	+	MP024269	intact	882	6	1	1	1	no	no	0	cand_0487	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26948341	NC_084490.1	26948341	26956323	+	MP024266	intact	878	6	1	1	1	no	no	0	cand_0488	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_26969198	NC_084490.1	26969198	26993124	+	MP024285	intact	880	6	1	1	1	no	no	0	cand_0489	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27002764	NC_084490.1	27002764	27017890	+	MP008736	intact	889	6	1	1	1	no	no	0	cand_0490	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27026513	NC_084490.1	27026513	27044519	+	MP007386	intact	847	6	1	1	1	no	no	0	cand_0491	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27048640	NC_084490.1	27048640	27063824	+	MP024283	intact	885	7	1	1	1	no	no	0	cand_0492	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27079910	NC_084490.1	27079910	27096061	+	MP010422	intact	887	6	1	1	1	no	no	0	cand_0493	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27100750	NC_084490.1	27100750	27117696	+	MP008787	intact	865	6	1	1	1	no	no	0	cand_0494	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27129832	NC_084490.1	27129832	27139753	+	MP024280	intact	884	6	1	1	1	no	no	0	cand_0495	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27148011	NC_084490.1	27148011	27161175	+	MP010470	intact	887	6	1	1	1	no	no	0	cand_0496	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27182285	NC_084490.1	27182285	27201088	+	MP008733	intact	888	6	1	1	1	no	no	0	cand_0497	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27208553	NC_084490.1	27208553	27216789	+	MP024288	intact	905	6	1	1	1	no	no	0	cand_0498	suspect	INSPECT	len 905; no M-start	
+Rhiflo_V2R_NC_084490.1_27224334	NC_084490.1	27224334	27241781	+	MP000378	intact	806	5	1	1	1	no	no	0	cand_0499	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27278418	NC_084490.1	27278418	27292693	+	MP018381	intact	794	5	1	1	1	no	no	0	cand_0501	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27299208	NC_084490.1	27299208	27332222	+	MP024275	intact	888	6	1	1	1	no	yes	0	cand_0502	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_27352376	NC_084490.1	27352376	27366649	+	MP024281	intact	888	6	1	1	1	no	no	0	cand_0504	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27385426	NC_084490.1	27385426	27397904	+	MP008744	intact	880	6	1	1	1	no	no	0	cand_0506	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27415044	NC_084490.1	27415044	27424844	+	MP000462	intact	807	5	1	1	1	no	no	0	cand_0507	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27442844	NC_084490.1	27442844	27451055	+	MP018376	intact	790	5	1	1	1	no	no	0	cand_0508	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27473955	NC_084490.1	27473955	27480702	+	MP000465	intact	807	5	1	1	1	no	no	0	cand_0510	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27487772	NC_084490.1	27487772	27498834	+	MP009087	intact	845	6	1	1	1	no	no	0	cand_0511	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27506172	NC_084490.1	27506172	27525425	+	MP024277	intact	887	6	1	1	1	no	yes	0	cand_0512	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_27532149	NC_084490.1	27532149	27546960	+	MP024273	intact	881	6	1	1	1	no	no	0	cand_0513	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27556114	NC_084490.1	27556114	27566372	+	MP024262	intact	886	6	1	1	1	no	no	0	cand_0514	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27634332	NC_084490.1	27634332	27662303	+	MP006634	intact	360	3	1	0	0	no	no	0	cand_0518	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 360; no M-start	
+Rhiflo_V2R_NC_084490.1_27662099	NC_084490.1	27662099	27678298	+	MP010460	intact	876	6	1	1	1	no	no	0	cand_0519	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_27689707	NC_084490.1	27689707	27701696	+	MP010267	intact	854	6	1	1	1	no	no	0	cand_0520	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_28173023	NC_084490.1	28173023	28187238	-	MP009006	intact	845	6	1	1	1	no	no	0	cand_0521	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_28194210	NC_084490.1	28194210	28215886	-	MP017728	intact	881	7	1	1	1	no	no	0	cand_0522	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_28553433	NC_084490.1	28553433	28563757	+	MP023372	intact	889	6	1	1	1	no	yes	0	cand_0523	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_29317488	NC_084490.1	29317488	29329981	-	MP008542	intact	787	5	1	1	1	no	no	0	cand_0524	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_29409050	NC_084490.1	29409050	29420233	+	MP000335	intact	415	5	1	0	1	no	no	0	cand_0525	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 415; no M-start	
+Rhiflo_V2R_NC_084490.1_29433956	NC_084490.1	29433956	29453049	-	MP024539	intact	830	6	1	1	1	no	no	0	cand_0526	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_29715378	NC_084490.1	29715378	29733064	-	MP024355	intact	902	7	1	1	1	no	no	0	cand_0527	suspect	INSPECT	len 902; no M-start	
+Rhiflo_V2R_NC_084490.1_29738727	NC_084490.1	29738727	29748385	+	MP012668	intact	837	6	1	1	1	no	no	0	cand_0528	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_29751851	NC_084490.1	29751851	29762334	+	MP012665	intact	845	6	1	1	1	no	no	0	cand_0529	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_29772119	NC_084490.1	29772119	29781616	+	MP024360	intact	868	6	1	1	1	no	no	0	cand_0530	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_29780716	NC_084490.1	29780716	29805566	+	MP013134	intact	1116	8	2	1	1	no	yes	0	cand_0531	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Rhiflo_V2R_NC_084490.1_29805335	NC_084490.1	29805335	29815085	+	MP024358	intact	880	6	1	1	1	no	no	0	cand_0532	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_31058083	NC_084490.1	31058083	31067649	+	MP008549	intact	688	4	1	1	1	no	no	0	cand_0533	suspect	INSPECT	len 688; no M-start	
+Rhiflo_V2R_NC_084490.1_31080296	NC_084490.1	31080296	31084318	-	MP024551	intact	416	3	1	0	1	no	no	0	cand_0534	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 416; no M-start	
+Rhiflo_V2R_NC_084490.1_31098926	NC_084490.1	31098926	31131256	+	MP024540	intact	830	6	1	1	1	no	no	0	cand_0535	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_31143882	NC_084490.1	31143882	31153480	-	MP000326	intact	481	4	1	0	1	no	no	0	cand_0536	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 481; no M-start	
+Rhiflo_V2R_NC_084490.1_31177018	NC_084490.1	31177018	31201542	+	MP008545	intact	787	5	1	1	1	no	no	0	cand_0537	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_31234636	NC_084490.1	31234636	31256213	+	MP024541	intact	830	6	1	1	1	no	no	0	cand_0538	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_31266890	NC_084490.1	31266890	31276480	-	MP000324	intact	481	4	1	0	1	no	no	0	cand_0539	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 481; no M-start	
+Rhiflo_V2R_NC_084490.1_31299137	NC_084490.1	31299137	31322615	+	MP008543	intact	787	5	1	1	1	no	no	0	cand_0540	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_32407109	NC_084490.1	32407109	32415726	-	MP002537	intact	875	6	1	1	1	no	no	0	cand_0541	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_35879352	NC_084490.1	35879352	35902398	-	MP024535	intact	829	6	1	1	1	no	yes	0	cand_0543	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_36046144	NC_084490.1	36046144	36056397	-	MP024395	intact	847	6	1	1	1	no	no	0	cand_0544	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_36060185	NC_084490.1	36060185	36074181	-	MP008511	intact	867	6	1	1	1	no	no	0	cand_0545	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_36626125	NC_084490.1	36626125	36649959	-	MP024596	intact	797	5	1	1	1	no	no	0	cand_0547	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_36661466	NC_084490.1	36661466	36671638	-	MP008491	intact	876	6	1	1	1	no	yes	0	cand_0548	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_36673295	NC_084490.1	36673295	36683896	-	MP008492	intact	869	6	1	1	1	no	yes	0	cand_0549	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084490.1_36710906	NC_084490.1	36710906	36736975	-	MP015027	intact	1040	9	1	2	1	no	no	0	cand_0550	suspect	INSPECT	len 1040; no M-start	
+Rhiflo_V2R_NC_084490.1_36735499	NC_084490.1	36735499	36738793	-	MP000091	intact	424	3	0	1	0	no	no	0	cand_0551	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 424; no M-start	
+Rhiflo_V2R_NC_084490.1_36751894	NC_084490.1	36751894	36774338	+	MP017765	intact	803	5	1	1	1	no	no	0	cand_0552	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_36817261	NC_084490.1	36817261	36831777	-	MP017766	intact	801	5	1	1	1	no	no	0	cand_0554	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_36882842	NC_084490.1	36882842	36890054	-	MP008541	intact	784	5	1	1	1	no	no	0	cand_0555	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084490.1_38386290	NC_084490.1	38386290	38402255	+	MP018100	intact	799	5	1	1	1	no	no	0	cand_0557	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084497.1_5901553	NC_084497.1	5901553	5907638	-	MP007823	intact	802	5	1	1	1	no	no	0	cand_0561	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084497.1_5921004	NC_084497.1	5921004	5929894	+	MP007822	intact	812	5	1	1	1	no	no	0	cand_0562	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NW_026902517.1_20853	NW_026902517.1	20853	42867	-	MP021576	intact	828	6	1	1	1	no	no	0	cand_0564	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NW_026902517.1_58637	NW_026902517.1	58637	65625	-	MP006922	intact	444	3	1	0	1	no	no	0	cand_0566	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 444; no M-start	
+Rhiflo_V2R_NW_026902537.1_20926	NW_026902537.1	20926	44493	+	MP002979	intact	534	4	1	1	0	no	no	0	cand_0568	suspect	INSPECT	len 534; no M-start	
+Rhiflo_V2R_NW_026902537.1_82943	NW_026902537.1	82943	105580	-	MP021765	intact	836	6	1	1	1	no	yes	0	cand_0570	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Rhiflo_V2R_NC_084482.1_194634505	NC_084482.1	194634505	194657604	+	MP012032	fragment	433		1	1	0	no	no	0	cand_0006	suspect	INSPECT	len 433; no M-start	
+Rhiflo_V2R_NC_084482.1_194721877	NC_084482.1	194721877	194738293	+	MP011587	fragment	687		1	1	1	no	no	0	cand_0009	suspect	INSPECT	len 687; no M-start	
+Rhiflo_V2R_NC_084482.1_199012343	NC_084482.1	199012343	199014168	+	MP006595	fragment	167		0	0	0	no	no	0	cand_0015	artifact	FAIL	no ANF and no 7TM domain	
+Rhiflo_V2R_NC_084482.1_207327954	NC_084482.1	207327954	207328812	-	MP002199	fragment	288		1	0	0	no	no	0	cand_0016	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 288; no M-start	
+Rhiflo_V2R_NC_084482.1_207377922	NC_084482.1	207377922	207379303	+	MP021616	fragment	298		0	1	0	no	yes	0	cand_0018	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 298	
+Rhiflo_V2R_NC_084482.1_216715977	NC_084482.1	216715977	216735955	+	MP012053	fragment	434		1	1	0	no	no	0	cand_0030	suspect	INSPECT	len 434; no M-start	
+Rhiflo_V2R_NC_084482.1_216866167	NC_084482.1	216866167	216867061	+	MP002273	fragment	303		1	0	0	no	no	0	cand_0034	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 303; no M-start	
+Rhiflo_V2R_NC_084482.1_217386580	NC_084482.1	217386580	217391928	+	MP021456	fragment	345		1	0	1	no	no	0	cand_0043	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 345; no M-start	
+Rhiflo_V2R_NC_084482.1_218761636	NC_084482.1	218761636	218766012	-	MP019085	fragment	220		1	0	0	no	no	0	cand_0065	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 220; no M-start	
+Rhiflo_V2R_NC_084482.1_219016575	NC_084482.1	219016575	219036157	+	MP012024	fragment	432		1	1	0	no	no	0	cand_0074	suspect	INSPECT	len 432; no M-start	
+Rhiflo_V2R_NC_084482.1_219055100	NC_084482.1	219055100	219055553	+	MP018698	fragment	210		1	0	0	no	no	0	cand_0076	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 210; no M-start	
+Rhiflo_V2R_NC_084482.1_219753602	NC_084482.1	219753602	219754367	-	MP006648	fragment	303		1	0	0	no	no	0	cand_0087	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 303; no M-start	
+Rhiflo_V2R_NC_084482.1_220101534	NC_084482.1	220101534	220102419	+	MP012021	fragment	297		1	0	0	no	no	0	cand_0093	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Rhiflo_V2R_NC_084482.1_220153677	NC_084482.1	220153677	220154562	+	MP012022	fragment	297		1	0	0	no	no	0	cand_0094	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Rhiflo_V2R_NC_084482.1_222336323	NC_084482.1	222336323	222359182	+	MP024749	fragment	890		1	2	1	no	no	0	cand_0101	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Rhiflo_V2R_NC_084482.1_222865831	NC_084482.1	222865831	222866698	+	MP021728	fragment	305		0	1	0	no	no	0	cand_0115	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 305; no M-start	
+Rhiflo_V2R_NC_084482.1_224271398	NC_084482.1	224271398	224288495	-	MP012038	fragment	437		1	1	0	no	no	0	cand_0142	suspect	INSPECT	len 437; no M-start	
+Rhiflo_V2R_NC_084482.1_224407380	NC_084482.1	224407380	224429482	+	MP000086	fragment	306		1	0	0	no	no	0	cand_0145	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 306; no M-start	
+Rhiflo_V2R_NC_084482.1_224659952	NC_084482.1	224659952	224661954	-	MP012506	fragment	349		1	0	1	no	no	0	cand_0151	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 349; no M-start	
+Rhiflo_V2R_NC_084482.1_224826175	NC_084482.1	224826175	224826652	-	MP019094	fragment	218		1	0	0	no	no	0	cand_0155	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 218; no M-start	
+Rhiflo_V2R_NC_084482.1_225771933	NC_084482.1	225771933	225773144	+	MP007737	fragment	335		1	0	1	no	no	0	cand_0158	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 335; no M-start	
+Rhiflo_V2R_NC_084482.1_226259541	NC_084482.1	226259541	226285458	-	MP018588	fragment	159		1	0	0	no	no	0	cand_0168	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 159; no M-start	
+Rhiflo_V2R_NC_084490.1_6803314	NC_084490.1	6803314	6806405	+	MP022767	fragment	191		0	1	0	no	yes	0	cand_0198	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 191	
+Rhiflo_V2R_NC_084490.1_7278229	NC_084490.1	7278229	7280710	+	MP018709	fragment	361		0	1	0	no	no	0	cand_0211	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 361; no M-start	
+Rhiflo_V2R_NC_084490.1_7488532	NC_084490.1	7488532	7492299	+	MP020293	fragment	196		0	1	0	no	yes	0	cand_0222	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 196	
+Rhiflo_V2R_NC_084490.1_7505958	NC_084490.1	7505958	7506840	+	MP010926	fragment	298		1	0	0	no	no	0	cand_0224	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298; no M-start	
+Rhiflo_V2R_NC_084490.1_9583988	NC_084490.1	9583988	9586001	-	MP022732	fragment	181		0	1	0	no	yes	0	cand_0236	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 181	
+Rhiflo_V2R_NC_084490.1_9622519	NC_084490.1	9622519	9628251	-	MP022699	fragment	301		1	0	0	no	no	0	cand_0239	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 301; no M-start	
+Rhiflo_V2R_NC_084490.1_9693573	NC_084490.1	9693573	9694997	-	MP022958	fragment	170		0	1	0	no	yes	0	cand_0245	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 170	
+Rhiflo_V2R_NC_084490.1_14275630	NC_084490.1	14275630	14276161	-	MP019690	fragment	250		1	0	0	no	yes	0	cand_0333	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 250	
+Rhiflo_V2R_NC_084490.1_14988299	NC_084490.1	14988299	14989178	-	MP002382	fragment	297		1	0	0	no	no	0	cand_0360	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Rhiflo_V2R_NC_084490.1_15278557	NC_084490.1	15278557	15286753	-	MP000936	fragment	344		0	1	0	no	no	0	cand_0374	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 344; no M-start	
+Rhiflo_V2R_NC_084490.1_15330675	NC_084490.1	15330675	15342082	-	MP000938	fragment	344		0	1	0	no	no	0	cand_0378	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 344; no M-start	
+Rhiflo_V2R_NC_084490.1_15395880	NC_084490.1	15395880	15404076	-	MP000937	fragment	344		0	1	0	no	no	0	cand_0382	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 344; no M-start	
+Rhiflo_V2R_NC_084490.1_24216323	NC_084490.1	24216323	24238076	-	MP005169	fragment	472		0	1	1	no	no	0	cand_0388	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 472; no M-start	
+Rhiflo_V2R_NC_084490.1_26101125	NC_084490.1	26101125	26101419	-	MP020282	fragment	98		0	1	0	no	no	0	cand_0454	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 98; no M-start	
+Rhiflo_V2R_NC_084490.1_26799855	NC_084490.1	26799855	26802526	+	MP017962	fragment	287		1	0	0	no	no	0	cand_0483	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 287; no M-start	
+Rhiflo_V2R_NC_084490.1_27373139	NC_084490.1	27373139	27390323	+	MP007308	fragment	186		0	1	0	no	no	0	cand_0505	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 186; no M-start	
+Rhiflo_V2R_NC_084490.1_27463892	NC_084490.1	27463892	27474273	+	MP007318	fragment	229		0	1	0	no	no	0	cand_0509	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 229; no M-start	
+Rhiflo_V2R_NC_084497.1_2192899	NC_084497.1	2192899	2194054	+	MP019727	fragment	337		1	0	1	no	no	0	cand_0560	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 337; no M-start	
+Rhiflo_V2R_NW_026902517.1_55473	NW_026902517.1	55473	59429	-	MP007760	fragment	208		1	0	0	no	no	0	cand_0565	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 208; no M-start	
+Rhiflo_V2R_NW_026902537.1_105	NW_026902537.1	105	1586	-	MP021607	fragment	352		0	1	0	no	no	0	cand_0567	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 352; no M-start	
+Rhiflo_V2R_NW_026902537.1_64725	NW_026902537.1	64725	65520	+	MP017156	fragment	315		1	0	0	no	no	0	cand_0569	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 315; no M-start	
+Rhiflo_V2R_NC_084481.1_98038778	NC_084481.1	98038778	98051335	-	MP007825	pseudogene	558		1	0	0	yes	no	4	cand_0001	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 55 of 558
+Rhiflo_V2R_NC_084482.1_194834955	NC_084482.1	194834955	194850170	+	MP021189	pseudogene	858		1	1	1	yes	yes	1	cand_0012	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 844 of 858
+Rhiflo_V2R_NC_084482.1_194874488	NC_084482.1	194874488	194891706	+	MP021178	pseudogene	742		1	1	0	yes	yes	2	cand_0013	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 504 of 742
+Rhiflo_V2R_NC_084482.1_207353178	NC_084482.1	207353178	207361737	+	MP021557	pseudogene	821		1	1	1	yes	no	1	cand_0017	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 12 of 821
+Rhiflo_V2R_NC_084482.1_207929846	NC_084482.1	207929846	207940140	+	MP019087	pseudogene	202		1	0	0	yes	no	1	cand_0025	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 201 of 202
+Rhiflo_V2R_NC_084482.1_216754248	NC_084482.1	216754248	216785964	+	MP021377	pseudogene	847		1	1	1	yes	no	1	cand_0032	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 238 of 847
+Rhiflo_V2R_NC_084482.1_216937564	NC_084482.1	216937564	216958225	+	MP012629	pseudogene	730		2	1	1	yes	yes	1	cand_0037	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 392 of 730
+Rhiflo_V2R_NC_084482.1_217396094	NC_084482.1	217396094	217415349	-	MP021901	pseudogene	704		1	1	1	yes	yes	1	cand_0044	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 508 of 704
+Rhiflo_V2R_NC_084482.1_217597395	NC_084482.1	217597395	217615641	-	MP021657	pseudogene	777		1	0	1	yes	no	7	cand_0046	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 166 of 777
+Rhiflo_V2R_NC_084482.1_217612658	NC_084482.1	217612658	217627765	-	MP012045	pseudogene	434		1	1	0	yes	no	3	cand_0047	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 211 of 434
+Rhiflo_V2R_NC_084482.1_217627069	NC_084482.1	217627069	217634138	-	MP002893	pseudogene	627		1	0	1	yes	yes	1	cand_0048	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 296 of 627
+Rhiflo_V2R_NC_084482.1_217859704	NC_084482.1	217859704	217878468	-	MP012444	pseudogene	828		1	1	1	yes	yes	1	cand_0049	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 817 of 828
+Rhiflo_V2R_NC_084482.1_217883205	NC_084482.1	217883205	217899218	-	MP021665	pseudogene	773		1	1	1	yes	no	1	cand_0050	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 409 of 773
+Rhiflo_V2R_NC_084482.1_218012837	NC_084482.1	218012837	218013628	-	MP002215	pseudogene	263		1	0	0	yes	no	2	cand_0054	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 43 of 263
+Rhiflo_V2R_NC_084482.1_218538800	NC_084482.1	218538800	218554709	-	MP021570	pseudogene	829		1	1	1	yes	no	1	cand_0061	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 24 of 829
+Rhiflo_V2R_NC_084482.1_218726877	NC_084482.1	218726877	218749655	-	MP017933	pseudogene	645		1	1	1	yes	yes	4	cand_0064	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 61 of 645
+Rhiflo_V2R_NC_084482.1_219643639	NC_084482.1	219643639	219661257	+	MP021578	pseudogene	825		1	1	1	yes	no	2	cand_0084	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 74 of 825
+Rhiflo_V2R_NC_084482.1_222285048	NC_084482.1	222285048	222318325	+	MP006420	pseudogene	1012		1	2	1	yes	no	1	cand_0099	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 164 of 1012
+Rhiflo_V2R_NC_084482.1_222445421	NC_084482.1	222445421	222461919	-	MP012161	pseudogene	914		1	1	1	yes	no	9	cand_0104	pseudogene	FAIL	9 stop(s)/incomplete arch	9 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 314 of 914
+Rhiflo_V2R_NC_084482.1_222788962	NC_084482.1	222788962	222798850	-	MP021577	pseudogene	773		1	1	1	yes	no	4	cand_0113	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 97 of 773
+Rhiflo_V2R_NC_084482.1_222890925	NC_084482.1	222890925	222900621	+	MP006361	pseudogene	765		1	1	1	yes	no	1	cand_0116	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 657 of 765
+Rhiflo_V2R_NC_084482.1_223667296	NC_084482.1	223667296	223681659	-	MP002267	pseudogene	412		1	0	0	yes	no	2	cand_0130	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 301 of 412
+Rhiflo_V2R_NC_084482.1_224052152	NC_084482.1	224052152	224068077	-	MP013656	pseudogene	839		1	1	0	yes	no	2	cand_0139	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 452 of 839
+Rhiflo_V2R_NC_084482.1_224081196	NC_084482.1	224081196	224114753	+	MP006400	pseudogene	1115		1	2	1	yes	no	5	cand_0140	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 234 of 1115
+Rhiflo_V2R_NC_084482.1_224530079	NC_084482.1	224530079	224542978	+	MP012446	pseudogene	837		1	1	1	yes	yes	1	cand_0147	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 394 of 837
+Rhiflo_V2R_NC_084482.1_224653622	NC_084482.1	224653622	224660663	-	MP006348	pseudogene	401		1	0	0	yes	no	2	cand_0150	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 249 of 401
+Rhiflo_V2R_NC_084482.1_224938548	NC_084482.1	224938548	224944410	-	MP000022	pseudogene	373		0	1	0	yes	no	1	cand_0157	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 286 of 373
+Rhiflo_V2R_NC_084482.1_225926546	NC_084482.1	225926546	225959772	-	MP006345	pseudogene	501		1	0	0	yes	no	1	cand_0160	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 91 of 501
+Rhiflo_V2R_NC_084482.1_226720442	NC_084482.1	226720442	226750634	-	MP006303	pseudogene	986		2	1	1	yes	no	1	cand_0173	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 276 of 986
+Rhiflo_V2R_NC_084482.1_226798070	NC_084482.1	226798070	226814775	-	MP021564	pseudogene	791		1	0	1	yes	no	7	cand_0176	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 187 of 791
+Rhiflo_V2R_NC_084482.1_226865581	NC_084482.1	226865581	226874397	+	MP003399	pseudogene	735		1	1	1	yes	no	2	cand_0178	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 700 of 735
+Rhiflo_V2R_NC_084482.1_226978259	NC_084482.1	226978259	226979788	-	MP021907	pseudogene	272		0	0	0	yes	no	5	cand_0180	artifact	FAIL	no ANF and no 7TM domain	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 65 of 272
+Rhiflo_V2R_NC_084490.1_6545880	NC_084490.1	6545880	6579593	-	MP017561	pseudogene	891		1	2	1	yes	yes	4	cand_0187	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 709 of 891
+Rhiflo_V2R_NC_084490.1_6606927	NC_084490.1	6606927	6629225	-	MP022049	pseudogene	801		1	1	1	yes	yes	1	cand_0191	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 659 of 801
+Rhiflo_V2R_NC_084490.1_6913000	NC_084490.1	6913000	6931654	+	MP022319	pseudogene	1228		1	2	0	yes	no	3	cand_0204	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 382 of 1228
+Rhiflo_V2R_NC_084490.1_7280203	NC_084490.1	7280203	7298843	+	MP017556	pseudogene	948		0	2	0	yes	yes	15	cand_0212	pseudogene	FAIL	15 stop(s)/incomplete arch	15 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 392 of 948
+Rhiflo_V2R_NC_084490.1_7298618	NC_084490.1	7298618	7319479	+	MP017555	pseudogene	937		1	2	1	yes	yes	1	cand_0213	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 836 of 937
+Rhiflo_V2R_NC_084490.1_7491984	NC_084490.1	7491984	7505218	+	MP022326	pseudogene	1261		1	2	1	yes	no	1	cand_0223	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 255 of 1261
+Rhiflo_V2R_NC_084490.1_9415223	NC_084490.1	9415223	9425228	-	MP010736	pseudogene	794		1	1	1	yes	no	1	cand_0227	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 360 of 794
+Rhiflo_V2R_NC_084490.1_9424904	NC_084490.1	9424904	9426697	-	MP007455	pseudogene	182		0	1	0	yes	no	2	cand_0228	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 170 of 182
+Rhiflo_V2R_NC_084490.1_9585782	NC_084490.1	9585782	9608746	-	MP013140	pseudogene	1088		2	2	1	yes	no	11	cand_0237	chimera	INSPECT	fused/chimeric (2x 7TM)	11 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 432 of 1088
+Rhiflo_V2R_NC_084490.1_9824578	NC_084490.1	9824578	9827817	-	MP007109	pseudogene	562		1	1	1	yes	yes	1	cand_0252	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 424 of 562
+Rhiflo_V2R_NC_084490.1_9904818	NC_084490.1	9904818	9922095	-	MP018471	pseudogene	936		1	2	0	yes	yes	4	cand_0258	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 7 recut(s) accepted); first lesion at residue 269 of 936
+Rhiflo_V2R_NC_084490.1_9938549	NC_084490.1	9938549	9956305	-	MP018473	pseudogene	936		0	2	0	yes	yes	8	cand_0260	pseudogene	FAIL	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 7 recut(s) accepted); first lesion at residue 250 of 936
+Rhiflo_V2R_NC_084490.1_10205687	NC_084490.1	10205687	10234539	-	MP023165	pseudogene	1436		1	2	2	yes	no	2	cand_0272	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 985 of 1436
+Rhiflo_V2R_NC_084490.1_10346602	NC_084490.1	10346602	10369964	-	MP017300	pseudogene	635		1	1	0	yes	yes	7	cand_0276	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 340 of 635
+Rhiflo_V2R_NC_084490.1_10428706	NC_084490.1	10428706	10460105	-	MP006214	pseudogene	1122		1	2	0	yes	yes	1	cand_0279	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 769 of 1122
+Rhiflo_V2R_NC_084490.1_10746382	NC_084490.1	10746382	10765648	-	MP018476	pseudogene	973		1	2	0	yes	yes	7	cand_0291	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 261 of 973
+Rhiflo_V2R_NC_084490.1_10973874	NC_084490.1	10973874	11003063	-	MP015288	pseudogene	1069		0	2	0	yes	no	13	cand_0302	pseudogene	FAIL	13 stop(s)/incomplete arch	13 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 505 of 1069
+Rhiflo_V2R_NC_084490.1_11279020	NC_084490.1	11279020	11309144	+	MP023172	pseudogene	1403		1	2	2	yes	no	1	cand_0304	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 969 of 1403
+Rhiflo_V2R_NC_084490.1_11318558	NC_084490.1	11318558	11350041	+	MP023174	pseudogene	1436		1	2	2	yes	no	1	cand_0306	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 964 of 1436
+Rhiflo_V2R_NC_084490.1_13798824	NC_084490.1	13798824	13806973	-	MP001182	pseudogene	598		1	1	1	yes	no	5	cand_0314	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 521 of 598
+Rhiflo_V2R_NC_084490.1_13930381	NC_084490.1	13930381	13931260	-	MP002393	pseudogene	293		1	0	0	yes	yes	1	cand_0320	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 65 of 293
+Rhiflo_V2R_NC_084490.1_14019513	NC_084490.1	14019513	14031968	-	MP023546	pseudogene	706		1	1	0	yes	yes	8	cand_0324	pseudogene	FAIL	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 106 of 706
+Rhiflo_V2R_NC_084490.1_14469186	NC_084490.1	14469186	14495738	+	MP023555	pseudogene	737		1	1	0	yes	yes	5	cand_0341	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 378 of 737
+Rhiflo_V2R_NC_084490.1_14612427	NC_084490.1	14612427	14625090	-	MP010752	pseudogene	885		1	1	1	yes	no	3	cand_0348	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 112 of 885
+Rhiflo_V2R_NC_084490.1_14900203	NC_084490.1	14900203	14926179	+	MP023545	pseudogene	789		1	1	1	yes	no	2	cand_0357	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 50 of 789
+Rhiflo_V2R_NC_084490.1_14934153	NC_084490.1	14934153	14947851	+	MP023617	pseudogene	812		1	1	1	yes	no	1	cand_0358	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 338 of 812
+Rhiflo_V2R_NC_084490.1_15007694	NC_084490.1	15007694	15016827	+	MP009919	pseudogene	769		1	1	1	yes	no	7	cand_0361	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 323 of 769
+Rhiflo_V2R_NC_084490.1_15200726	NC_084490.1	15200726	15202621	+	MP008007	pseudogene	325		1	0	0	yes	no	1	cand_0369	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 59 of 325
+Rhiflo_V2R_NC_084490.1_15221931	NC_084490.1	15221931	15232598	-	MP023601	pseudogene	793		1	1	1	yes	no	1	cand_0371	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 782 of 793
+Rhiflo_V2R_NC_084490.1_15297987	NC_084490.1	15297987	15316903	-	MP017378	pseudogene	611		2	0	1	yes	no	8	cand_0376	chimera	INSPECT	fused/chimeric (2x 7TM)	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 488 of 611
+Rhiflo_V2R_NC_084490.1_24627523	NC_084490.1	24627523	24661583	-	MP006719	pseudogene	1263		1	3	1	yes	no	7	cand_0402	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 648 of 1263
+Rhiflo_V2R_NC_084490.1_24729516	NC_084490.1	24729516	24756784	-	MP003191	pseudogene	412		1	0	1	yes	no	1	cand_0405	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 355 of 412
+Rhiflo_V2R_NC_084490.1_25293550	NC_084490.1	25293550	25294487	-	MP000783	pseudogene	312		0	1	0	yes	yes	8	cand_0421	pseudogene	FAIL	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 143 of 312
+Rhiflo_V2R_NC_084490.1_25396130	NC_084490.1	25396130	25425754	+	MP006728	pseudogene	1242		1	1	1	yes	no	16	cand_0427	pseudogene	FAIL	16 stop(s)/incomplete arch	16 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 589 of 1242
+Rhiflo_V2R_NC_084490.1_25801024	NC_084490.1	25801024	25818334	+	MP018436	pseudogene	774		1	0	1	yes	yes	3	cand_0442	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 127 of 774
+Rhiflo_V2R_NC_084490.1_26293782	NC_084490.1	26293782	26310576	-	MP024218	pseudogene	804		1	1	1	yes	no	7	cand_0461	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 680 of 804
+Rhiflo_V2R_NC_084490.1_26445332	NC_084490.1	26445332	26457633	-	MP018354	pseudogene	331		1	0	1	yes	no	1	cand_0467	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 137 of 331
+Rhiflo_V2R_NC_084490.1_26452791	NC_084490.1	26452791	26463279	-	MP008743	pseudogene	889		1	1	1	yes	no	1	cand_0468	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 650 of 889
+Rhiflo_V2R_NC_084490.1_26593435	NC_084490.1	26593435	26620686	+	MP024291	pseudogene	882		1	1	1	yes	no	1	cand_0473	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 685 of 882
+Rhiflo_V2R_NC_084490.1_26698650	NC_084490.1	26698650	26724640	-	MP018493	pseudogene	1032		1	2	1	yes	yes	1	cand_0478	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 368 of 1032
+Rhiflo_V2R_NC_084490.1_26715247	NC_084490.1	26715247	26734335	-	MP007409	pseudogene	734		1	1	1	yes	no	1	cand_0479	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 458 of 734
+Rhiflo_V2R_NC_084490.1_26770292	NC_084490.1	26770292	26785429	+	MP005145	pseudogene	744		1	2	0	yes	yes	11	cand_0481	pseudogene	FAIL	11 stop(s)/incomplete arch	11 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 99 of 744
+Rhiflo_V2R_NC_084490.1_27255872	NC_084490.1	27255872	27263352	+	MP013911	pseudogene	583		0	1	1	yes	no	7	cand_0500	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 187 of 583
+Rhiflo_V2R_NC_084490.1_27335915	NC_084490.1	27335915	27343811	+	MP008720	pseudogene	653		1	1	0	yes	no	9	cand_0503	pseudogene	FAIL	9 stop(s)/incomplete arch	9 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 184 of 653
+Rhiflo_V2R_NC_084490.1_27575496	NC_084490.1	27575496	27584947	+	MP018370	pseudogene	787		1	1	1	yes	no	11	cand_0515	pseudogene	FAIL	11 stop(s)/incomplete arch	11 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 94 of 787
+Rhiflo_V2R_NC_084490.1_27584044	NC_084490.1	27584044	27602847	+	MP002262	pseudogene	399		1	0	0	yes	no	1	cand_0516	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 303 of 399
+Rhiflo_V2R_NC_084490.1_27621492	NC_084490.1	27621492	27644256	+	MP024265	pseudogene	888		1	1	1	yes	yes	6	cand_0517	pseudogene	FAIL	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 763 of 888
+Rhiflo_V2R_NC_084490.1_33492563	NC_084490.1	33492563	33506811	-	MP008548	pseudogene	741		1	1	1	yes	no	1	cand_0542	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 315 of 741
+Rhiflo_V2R_NC_084490.1_36087096	NC_084490.1	36087096	36099135	+	MP000297	pseudogene	623		1	1	0	yes	no	7	cand_0546	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 296 of 623
+Rhiflo_V2R_NC_084490.1_36788332	NC_084490.1	36788332	36806055	-	MP015030	pseudogene	1009		1	1	1	yes	no	1	cand_0553	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 171 of 1009
+Rhiflo_V2R_NC_084490.1_38357242	NC_084490.1	38357242	38366376	+	MP024702	pseudogene	807		1	1	0	yes	no	3	cand_0556	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 50 of 807
+Rhiflo_V2R_NC_084494.1_26664635	NC_084494.1	26664635	26683626	+	MP001970	pseudogene	586		1	0	0	yes	yes	1	cand_0558	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 347 of 586
+Rhiflo_V2R_NC_084497.1_2175921	NC_084497.1	2175921	2193004	+	MP012694	pseudogene	1385		1	2	2	yes	no	1	cand_0559	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 198 of 1385
+Rhiflo_V2R_NW_026902517.1_2930	NW_026902517.1	2930	27228	-	MP024762	pseudogene	689		1	2	1	yes	no	1	cand_0563	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 568 of 689
+Rhiflo_V2R_NW_026902537.1_111194	NW_026902537.1	111194	127871	-	MP021566	pseudogene	791		1	0	1	yes	no	7	cand_0571	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 187 of 791

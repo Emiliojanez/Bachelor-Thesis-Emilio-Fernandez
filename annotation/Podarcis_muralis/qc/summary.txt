@@ -1,0 +1,14 @@
+== Podarcis_muralis ==  724 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=40, INSPECT=529, PASS=155
+RELIABLE intact (PASS): 155   |   INSPECT worklist: 529   |   FAIL: 40
+
+skill label  ->  verdict bucket:
+  intact      n= 591  PASS= 155  INSPECT= 436  FAIL=   0
+  fragment    n=  66  PASS=   0  INSPECT=  65  FAIL=   1
+  pseudogene  n=  67  PASS=   0  INSPECT=  28  FAIL=  39
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 591; tests auto-confirm 155 (26%); 436 need eyes/demoted
+  skill 'pseudogene' = 67; 28 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  339 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 155 confirmed + up to 529 pending manual review

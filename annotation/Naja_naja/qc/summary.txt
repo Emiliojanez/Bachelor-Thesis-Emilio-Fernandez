@@ -1,0 +1,14 @@
+== Naja_naja ==  1056 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=422, INSPECT=541, PASS=93
+RELIABLE intact (PASS): 93   |   INSPECT worklist: 541   |   FAIL: 422
+
+skill label  ->  verdict bucket:
+  intact      n= 410  PASS=  92  INSPECT= 318  FAIL=   0
+  fragment    n= 125  PASS=   1  INSPECT= 119  FAIL=   5
+  pseudogene  n= 521  PASS=   0  INSPECT= 104  FAIL= 417
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 410; tests auto-confirm 92 (22%); 318 need eyes/demoted
+  skill 'pseudogene' = 521; 104 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  262 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 93 confirmed + up to 541 pending manual review

@@ -1,0 +1,692 @@
+candidate_id	locus	length	ANF	NCD3G	n_7tm	orf	tier_guess	action	final_call_TODO	notes	Checked	interproscan	
+Tel_V2R_0001	NC_045541.1:180731758-180766725	934	Y	N	1	stop	A		intact			v2r	
+Tel_V2R_0002	NC_045541.1:180767661-180788238	907	Y	Y	1	..	B	reconstruct	come back	broken ORF			
+Tel_V2R_0003	NC_045541.1:180793290-180799918	870	Y	Y	1	..	A	reconstruct	intact			v2r	
+Tel_V2R_0004	NC_045541.1:180806285-180812377	915	Y	Y	1	stop	C	log-mutation	pseudogene	broken ORF			
+Tel_V2R_0005	NC_045541.1:180873879-180883214	915	Y	Y	1	stop	A		intact			v2r	
+Tel_V2R_0006	NC_045541.1:181119571-181146889	919	Y	N	1	stop	A		intact			v2r	
+Tel_V2R_0007	NC_045541.1:181136240-181169759	919	Y	N	1	stop	A		intact			v2r	
+Tel_V2R_0008	NC_045541.1:181194675-181201699	919	Y	N	1	stop	A		intact			v2r	
+Tel_V2R_0009	NC_045541.1:181220068-181230750	901	Y	Y	1	..	A		intact			v2r	
+Tel_V2R_0010	NC_045541.1:182136950-182163306	874	Y	Y	1	M..	A		intact			v2r	
+Tel_V2R_0011	NC_045541.1:182218111-182231334	882	Y	Y	1	M..	A		intact			v2r	
+Tel_V2R_0012	NC_045541.1:182241574-182270968	895	Y	N	1	stop	C	log-mutation	pseudogene	stop codon			
+Tel_V2R_0013	NC_045541.1:182269825-182281412	895	Y	N	1	stop	A		intact	existing anot strange state, reconstructed		v2r	
+Tel_V2R_0014	NC_045541.1:182289650-182321823	882	Y	Y	1	M..	A		intact	reconst existing anot			
+Tel_V2R_0015	NC_045541.1:182330513-182338188	882	Y	Y	1	M..	A		intact			v2r	
+Tel_V2R_0016	NC_045541.1:182352223-182375110	936	Y	N	1	stop	C	log-mutation	pseudogene	no_M_start;no_CRD			
+Tel_V2R_0017	NC_045541.1:182366913-182385901	936	Y	N	1	stop	A		intact			v2r	
+Tel_V2R_0018	NC_045541.1:182384965-182403426	925	Y	Y	1	M..			artifact				
+Tel_V2R_0019	NC_045541.1:182398762-182419172	925	Y	Y	1	M..	A	confirm	intact	miniprot correct		v2r	
+Tel_V2R_0020	NC_045541.1:182423270-182433750	862	Y	Y	1	..	A	reconstruct	intact	miniprot correct		v2r	
+Tel_V2R_0021	NC_045541.1:182437882-182464845	852	Y	N	1	stop	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0022	NC_045541.1:182476237-182506396	928	Y	N	1	stop	A		intact	miniprot correct		v2r	
+Tel_V2R_0023	NC_045541.1:182505254-182512430	928	Y	N	1	stop	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0024	NC_045541.1:182522555-182534979	884	Y	Y	1	M..	A	confirm	intact	miniprot/existing anot		v2r	
+Tel_V2R_0025	NC_045541.1:182554797-182560713	884	Y	Y	1	M..	A	confirm	intact	miniprot/existing anot		v2r	
+Tel_V2R_0026	NC_045541.1:182566759-182576012	884	Y	Y	1	M..	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0027	NC_045541.1:182580366-182602792	884	Y	Y	1	M..			artifact	-			
+Tel_V2R_0028	NC_045541.1:182669350-182679855	931	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0029	NC_045541.1:182690313-182698566	931	Y	N	1	..	A		intact	truncated existing anot		v2r	
+Tel_V2R_0030	NC_045541.1:182704476-182716407	931	Y	N	1	..			intact	miniprot		v2r	
+Tel_V2R_0031	NC_045541.1:182728454-182759898	931	Y	N	1	..	A		intact	existing anot (short)		v2r	
+Tel_V2R_0032	NC_045541.1:182769087-182777631	931	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0033	NC_045541.1:182947222-182965715	931	Y	N	1	..	A		intact	existing anot 		v2r	
+Tel_V2R_0034	NC_045541.1:182964832-182971603	912	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0035	NC_045541.1:182979700-183007001	775	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0036	NC_045541.1:183020505-183027579	848	Y	N	1	stop	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0037	NC_045541.1:183051892-183059810	783	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0038	NC_045541.1:183087110-183110939	927	Y	Y	1	..	A	reconstruct	intact	truncated existing anot		v2r	
+Tel_V2R_0039	NC_045541.1:183108474-183120130	940	Y	N	1	stop	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0040	NC_045541.1:183131392-183138329	940	Y	N	1	stop	C		pseudogene	miniprot no start			
+Tel_V2R_0041	NC_045541.1:183143662-183159157	940	Y	N	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0042	NC_045541.1:183163654-183183764	940	Y	N	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0043	NC_045541.1:183213584-183231347	940	Y	N	1	stop	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0044	NC_045541.1:183252319-183264566	940	Y	N	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0045	NC_045541.1:183271002-183281150	940	Y	N	1	stop	A		intact	existing anot		v2r	
+Tel_V2R_0046	NC_045541.1:183287692-183314256	940	Y	N	1	stop	C		pseudogene	stop codon			
+Tel_V2R_0047	NC_045541.1:183324439-183337221	898	Y	Y	1	M..	C	come back	artifact/pseudo	lost domain			
+Tel_V2R_0048	NC_045541.1:183362786-183372683	898	Y	Y	1	M..	C	come back	artifact/pseudo	stop codon			
+Tel_V2R_0049	NC_045541.1:183490295-183496691	744	Y	Y	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0050	NC_045541.1:183554187-183561868	899	Y	Y	1	M..	C	come back	pseudogene	stop codon			
+Tel_V2R_0051	NC_045541.1:183571922-183588597	899	Y	Y	1	M..	A	confirm	intact	miniprot		v2r	
+Tel_V2R_0052	NC_045541.1:183602478-183616595	884	Y	Y	1	stop	C		pseudogene	stop codon			
+Tel_V2R_0053	NC_045541.1:183615656-183636633	884	Y	Y	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0054	NC_045541.1:183639323-183644849	875	Y	Y	1	..	C		pseudogene	miniprot			
+Tel_V2R_0055	NC_045541.1:183651726-183666365	875	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0056	NC_045541.1:183684466-183703923	887	Y	Y	1	M..	C		artifact/pseudo	miniprot			
+Tel_V2R_0057	NC_045541.1:183717165-183729363	943	Y	Y	1	..	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0058	NC_045541.1:183735581-183748071	943	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0059	NC_045541.1:183773658-183786017	943	Y	Y	1	..	C		pseudogene	stop codon			
+Tel_V2R_0060	NC_045541.1:183798298-183805637	943	Y	Y	1	..	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0061	NC_045541.1:183819562-183852409	934	Y	Y	1	stop	A		intact	truncated existing anot			
+Tel_V2R_0062	NC_045541.1:183895746-183908919	769	Y	Y	1	..	C		pseudogene	stop codon			
+Tel_V2R_0063	NC_045541.1:183935876-183967652	892	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0064	NC_045541.1:183975774-183997711	875	Y	N	1	stop	A		intact	miniprot/existing anot			
+Tel_V2R_0064*	NC_045541.1:183975774-183997711	875	Y	N	1	stop	A		intact	miniprot/existing anot			
+Tel_V2R_0065	NC_045541.1:184041085-184055306	894	Y	Y	1	..	C		pseudogene	stop codon			
+Tel_V2R_0066	NC_045541.1:184095686-184111495	894	Y	Y	1	..	C		artifact/pseudo	lost domain			
+Tel_V2R_0067	NC_045541.1:184137542-184157872	917	Y	N	1	stop	A		intact	existing anot (short)			
+Tel_V2R_0068	NC_045541.1:184150564-184173568	917	Y	N	1	stop	A		intact	miniprot/existing anot			
+Tel_V2R_0069	NC_045541.1:184179370-184184900	894	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0070	NC_045541.1:184190749-184201396	894	Y	Y	1	..	C	come back	artifact/pseudo	stop codon ???			
+Tel_V2R_0071	NC_045541.1:184205997-184223816	926	Y	N	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0072	NC_045541.1:184222614-184230236	926	Y	N	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0073	NC_045541.1:184248620-184272517	901	Y	Y	1	stop	A		intact (short)	exiting anot		v2r	
+Tel_V2R_0074	NC_045541.1:184284262-184313790	938	Y	N	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0075	NC_045541.1:184325973-184333460	894	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0076	NC_045541.1:184345239-184354614	894	Y	Y	1	M..	A	confirm	intact	miniprot		v2r	
+Tel_V2R_0077	NC_045541.1:184353453-184368212	911	Y	Y	1	M..	A	confirm	intact	miniprot		v2r	
+Tel_V2R_0078	NC_045541.1:184404607-184435865	923	Y	N	1	..	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0079	NC_045541.1:184429666-184442993	923	Y	N	1	..	C		artifact/pseudo	lost domain			
+Tel_V2R_0080	NC_045541.1:184447707-184457535	894	Y	Y	1	..	A		intact	existing anot		v2r	
+Tel_V2R_0081	NC_045541.1:184461262-184467294	894	Y	Y	1	..	C	come back	artifact/pseudo	stop codon ???			
+Tel_V2R_0082	NC_045541.1:184502836-184522503	936	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0083	NC_045541.1:184521156-184528209	900	Y	Y	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0084	NC_045541.1:184531492-184537192	894	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0085	NC_045541.1:184552933-184561485	894	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0085*	NC_045541.1:184552933-184561485	894	Y	Y	1	..	A		intact	truncated existing anot		v2r	
+Tel_V2R_0086	NC_045541.1:184582571-184599332	846	Y	N	1	..	C		artifact/pseudo	stop codon			
+Tel_V2R_0087	NC_045541.1:184609560-184639174	845	Y	Y	1	M..	C		artifact/pseudo	lost domain			
+Tel_V2R_0088	NC_045541.1:184644750-184653724	745	Y	N	1	..	C		artifact/pseudo	lost domain			
+Tel_V2R_0089	NC_045541.1:184681841-184690110	768	Y	Y	1	stop	A		intact	truncated existing anot		v2r	
+Tel_V2R_0090	NC_045541.1:184767719-184777131	845	Y	Y	1	stop	C		pseudogene	stop codon			
+Tel_V2R_0091	NC_045541.1:184782436-184792012	850	Y	N	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0092	NC_045541.1:184808091-184813793	895	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0093	NC_045541.1:184817738-184824966	895	Y	Y	1	..	C	come back	pseudogene	stop codon			
+Tel_V2R_0094	NC_045541.1:184860347-184884742	895	Y	Y	1	..	C		pseudogene	stop codon			
+Tel_V2R_0095	NC_045541.1:184891257-184900717	845	Y	Y	1	stop	C		pseudogene	stop codon			
+Tel_V2R_0096	NC_045541.1:184904724-184918116	902	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0097	NC_045541.1:184923059-184928765	902	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0098	NC_045541.1:184930616-184943612	902	Y	Y	1	M..	C		pseudogene	miniprot			
+Tel_V2R_0099	NC_045541.1:184950598-184958147	902	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0100	NC_045541.1:184972995-185004083	868	Y	Y	1	..	A		intact	existing anot		v2r	
+Tel_V2R_0101	NC_045541.1:184994790-185018217	868	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0102	NC_045541.1:185022216-185031980	917	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0103	NC_045541.1:185037956-185066010	917	Y	Y	1	M..	A		intact	existing anot		v2r	maybe trim
+Tel_V2R_0104	NC_045541.1:185095038-185110246	917	Y	Y	1	M..	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0105	NC_045541.1:185122987-185131035	901	Y	Y	1	M..	A		intact	existing anot		v2r	
+Tel_V2R_0106	NC_045541.1:185162956-185169730	901	Y	Y	1	M..	C		artifact/pseudo	stop codon			
+Tel_V2R_0107	NC_045541.1:185173608-185189367	912	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0108	NC_045541.1:185190729-185219039	901	Y	Y	1	M..	A		intact	existing anot		v2r	
+Tel_V2R_0108*	NC_045541.1:185190729-185219039	901	Y	Y	1	M..	A		intact	existing anot		v2r	
+Tel_V2R_0109	NC_045542.1:148778593-148791772	703	Y	Y	1	M..	A	confirm	intact	miniprot		v2r	
+Tel_V2R_0110	NC_045542.1:151266326-151281104	737	Y	N	2	M..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0111	NC_045542.1:151288254-151303579	786	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0112	NC_045542.1:151312897-151333100	786	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0113	NC_045542.1:151343888-151351761	786	Y	Y	1	..	B	reconstruct	-	no_M_start			
+Tel_V2R_0114	NC_045542.1:151363631-151380444	786	Y	Y	1	..	C		pseudogene	stop codon 			
+Tel_V2R_0115	NC_045542.1:151531623-151547167	784	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0116	NC_045542.1:151553537-151563974	753	Y	N	2	..	C		artifact/pseudo	miniprot			
+Tel_V2R_0117	NC_045542.1:151566036-151574427	760	Y	N	2	stop	A		intact	miniprot	SAME PROTEIN	v2r	short
+Tel_V2R_0118	NC_045542.1:151591070-151601125	760	Y	N	2	stop	A		intact	miniprot	= 	v2r	short
+Tel_V2R_0119	NC_045542.1:151615703-151629264	760	Y	N	2	stop	A		intact	miniprot	= 	v2r	repeat region
+Tel_V2R_0120	NC_045542.1:151652637-151670778	788	Y	Y	1	..	A		intact	miniprot/existing anot		v2r	short
+Tel_V2R_0121	NC_045542.1:151678432-151691290	760	Y	N	2	stop	A		intact	miniprot/existing anot	=? 	v2r	short
+Tel_V2R_0122	NC_045542.1:151698488-151709355	788	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0123	NC_045542.1:151721178-151729617	760	Y	N	2	stop	C		artifact/pseudo	miniprot			
+Tel_V2R_0124	NC_045542.1:151737884-151750053	788	Y	Y	1	..	A		intact	miniprot	=? 	v2r	short
+Tel_V2R_0125	NC_045542.1:151759942-151775915	788	Y	Y	1	..	A		intact	miniprot/existing anot	=? 	v2r	
+Tel_V2R_0126	NC_045542.1:151787562-151801137	792	Y	Y	1	..	A		intact	miniprot	=? 	v2r	
+Tel_V2R_0127	NC_045542.1:151805708-151817376	792	Y	Y	1	..	A		intact	miniprot/existing anot	=? 		
+Tel_V2R_0128	NC_045542.1:151829275-151843538	792	Y	Y	1	..	C		artifact/pseudo	no_M_start			
+Tel_V2R_0129	NC_045542.1:151847688-151862855	788	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0130	NC_045542.1:151880955-151904458	790	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	short
+Tel_V2R_0131	NC_045542.1:151910577-151925722	790	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0132	NC_045542.1:151945508-151953901	760	Y	N	2	stop	A	reconstruct	intact	miniprot	=? 	v2r	
+Tel_V2R_0133	NC_045542.1:151962070-151974461	760	Y	N	2	stop	A	reconstruct	intact	miniprot	=? 	v2r	
+Tel_V2R_0134	NC_045542.1:151985264-151996696	760	Y	N	2	stop	A	reconstruct	intact	miniprot	=? 	v2r	
+Tel_V2R_0135	NC_045542.1:152002790-152016725	788	Y	Y	1	..	C	reconstruct	pseudogene	miniprot			
+Tel_V2R_0136	NC_045542.1:152020468-152030495	788	Y	Y	1	..	A	reconstruct	intact	miniprot	=? 	v2r	
+Tel_V2R_0137	NC_045542.1:152042117-152051753	760	Y	N	2	stop	A	reconstruct	intact	miniprot	=? 	v2r	short
+Tel_V2R_0138	NC_045542.1:152055374-152068410	753	Y	N	2	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0139	NC_045542.1:152072601-152082290	753	Y	N	2	..	A		intact	existing anot		v2r	
+Tel_V2R_0140	NC_045542.1:152090756-152096825	781	Y	Y	1	..	A		intact	existing anot		v2r	short
+Tel_V2R_0141	NC_045542.1:152101303-152111030	753	Y	N	2	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0142	NC_045542.1:152117465-152132498	753	Y	N	2	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0143	NC_045542.1:152136686-152145596	782	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0144	NC_045542.1:152153324-152165246	781	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0145	NC_045542.1:152182870-152197585	788	Y	Y	1	..	C		artifact/pseudo	lost domain			
+Tel_V2R_0146	NC_045542.1:152211202-152220623	719	Y	Y	1	..	A		intact	existing anot		v2r	short
+Tel_V2R_0147	NC_045542.1:159570652-159579858	733	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0148	NC_045542.1:159603315-159614903	798	Y	Y	1	M..	A	reconstruct	intact	miniprot			
+Tel_V2R_0149	NC_045542.1:162408163-162418652	785	Y	Y	1	..	C	come back	artifact/pseudo	no_M_start			
+Tel_V2R_0150	NC_045542.1:162501739-162512324	761	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0151	NC_045542.1:162600456-162612899	856	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0152	NC_045542.1:162645457-162651679	856	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0153	NC_045542.1:162658426-162677865	856	Y	Y	1	M..	C		artifact/pseudo	miniprot			
+Tel_V2R_0154	NC_045542.1:162673715-162682540	856	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0155	NC_045542.1:162711457-162718789	856	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0156	NC_045542.1:162742793-162758155	856	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0157	NC_045542.1:162764885-162773155	854	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0158	NC_045542.1:162795861-162801446	851	Y	Y	1	M..	C		pseudogene	miniprot			
+Tel_V2R_0159	NC_045542.1:162813341-162826592	854	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0160	NC_045542.1:162831515-162841352	796	Y	Y	1	..	C		artifact/pseudo	miniprot no start			
+Tel_V2R_0161	NC_045542.1:162852072-162868953	833	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0162	NC_045542.1:162918032-162943206	860	Y	Y	1	stop	A		intact	miniprot		v2r	short
+Tel_V2R_0163	NC_045542.1:163041524-163069800	898	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0164	NC_045542.1:163107131-163131449	881	Y	N	1	stop	A	reconstruct	intact	miniprot		GPCR	
+Tel_V2R_0165	NC_045542.1:163124114-163146115	899	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0166	NC_045542.1:163241952-163252347	853	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0167	NC_045542.1:163258889-163271720	793	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0168	NC_045542.1:163308670-163319631	734	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon		v2r	
+Tel_V2R_0169	NC_045542.1:163390194-163415827	917	Y	N	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0170	NC_045542.1:163407473-163437987	921	Y	N	1	..	A		intact	miniprot		v2r	short
+Tel_V2R_0171	NC_045542.1:163427284-163449736	921	Y	N	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0172	NC_045542.1:163486123-163499127	921	Y	N	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0173	NC_045542.1:163606117-163627531	921	Y	N	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0174	NC_045542.1:163626505-163635335	921	Y	N	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0175	NC_045542.1:163638356-163667413	921	Y	N	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0176	NC_045542.1:163676979-163699526	921	Y	N	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0177	NC_045542.1:163754083-163770179	888	Y	N	1	stop	A	reconstruct	intact	miniprot/existing anot		v2r	
+Tel_V2R_0178	NC_045542.1:163798267-163803643	727	Y	N	1	..	C		artifact	miniprot 			
+Tel_V2R_0179	NC_045542.1:163926728-163937274	841	Y	Y	1	stop	C		pseudogene	miniprot 			
+Tel_V2R_0180	NC_045542.1:163976449-163992939	844	Y	Y	1	..	C		artifact	miniprot			
+Tel_V2R_0181	NC_045542.1:164002301-164016183	810	Y	Y	1	stop	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0182	NC_045542.1:164022300-164030989	858	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0183	NC_045542.1:164037984-164052299	860	Y	N	1	..	C		pseudogene	miniprot no start			
+Tel_V2R_0184	NC_045542.1:164063954-164072360	860	Y	N	1	..	C		artifact/pseudo	miniprot no start			
+Tel_V2R_0185	NC_045542.1:164106818-164119121	799	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0186	NC_045542.1:164165032-164178378	669	Y	N	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0187	NC_045542.1:164192377-164209316	803	Y	Y	1	stop	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0188	NC_045542.1:164209826-164231037	803	Y	Y	1	stop	A	reconstruct	intact	miniprot		GPCR	longish
+Tel_V2R_0189	NC_045542.1:164266602-164278631	788	Y	Y	1	..	?	come back	-	miniprot no start			
+Tel_V2R_0190	NC_045542.1:164319173-164330436	908	Y	Y	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0191	NC_045542.1:164428768-164436963	797	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	start_ex found
+Tel_V2R_0192	NC_045542.1:165193964-165221287	894	Y	N	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0193	NC_045542.1:165278657-165291364	894	Y	N	1	..	A	reconstruct	intact	miniprot		GPCR	
+Tel_V2R_0194	NC_045542.1:165354763-165367104	865	Y	Y	1	stop	A		intact	miniprot	!	v2r	
+Tel_V2R_0195	NC_045542.1:165415386-165428341	892	Y	Y	1	stop	A		intact	miniprot	! cluster check	v2r	
+Tel_V2R_0196	NC_045542.1:165446103-165463789	892	Y	Y	1	stop	A		intact	miniprot	! cluster check	v2r	
+Tel_V2R_0197	NC_045542.1:165579183-165612986	860	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0198	NC_045542.1:165616376-165629203	860	Y	Y	1	stop	A		intact	miniprot	! cluster check	v2r	
+Tel_V2R_0199	NC_045542.1:165641142-165669914	860	Y	Y	1	stop	A		intact	miniprot	! cluster check	v2r	
+Tel_V2R_0200	NC_045542.1:165713514-165726393	911	Y	Y	2	stop	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0201	NC_045542.1:165905413-165922766	889	Y	Y	1	stop	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0202	NC_045542.1:166192148-166201896	800	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0203	NC_045542.1:166208597-166219831	704	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0204	NC_045542.1:166276063-166284967	787	Y	Y	1	..	A	reconstruct	intact	miniprot 		v2r	start_ex found
+Tel_V2R_0205	NC_045542.1:166293028-166303217	702	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0206	NC_045542.1:166343374-166362127	702	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0207	NC_045542.1:166370161-166380596	702	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0208	NC_045542.1:167253346-167263006	910	Y	N	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0209	NC_045542.1:167326218-167355492	910	Y	N	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0210	NC_045542.1:167365167-167373555	910	Y	N	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0211	NC_045542.1:167374893-167399250	910	Y	N	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0212	NC_045542.1:167450390-167459147	935	Y	N	1	..	A	reconstruct	intact	miniprot		v2r	start_ex found
+Tel_V2R_0213	NC_045542.1:167486806-167515937	935	Y	N	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0214	NC_045542.1:167521510-167530322	935	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0215	NC_045542.1:167625805-167631552	762	Y	Y	1	M..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0216	NC_045542.1:167711783-167735203	901	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0217	NC_045542.1:167740252-167746740	901	Y	N	1	..	A		intact	miniprot	!	v2r	
+Tel_V2R_0218	NC_045542.1:167766947-167785590	901	Y	N	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0219	NC_045542.1:167783503-167792372	901	Y	N	1	..	A		intact	miniprot	!	v2r	
+Tel_V2R_0220	NC_045542.1:167796933-167804323	901	Y	N	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0221	NC_045542.1:167814691-167825627	901	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0222	NC_045542.1:167837834-167847020	901	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0223	NC_045542.1:167852654-167865087	901	Y	N	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0224	NC_045542.1:167885025-167899959	854	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0225	NC_045542.1:168765479-168784975	814	Y	Y	1	M..	A		intact	existing anot		v2r	
+Tel_V2R_0226	NC_045542.1:170634077-170647709	815	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot		v2r	
+Tel_V2R_0227	NC_045542.1:171618897-171628545	833	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0228	NC_045542.1:171632333-171640880	786	Y	Y	1	M..	A		intact	miniprot		v2r	shortish (ex. 1?)
+Tel_V2R_0229	NC_045542.1:171917654-171923485	921	Y	N	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0230	NC_045542.1:171950543-171960059	921	Y	N	1	..	A		intact	miniprot		GPCR	
+Tel_V2R_0231	NC_045542.1:171965505-171975589	921	Y	N	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0232	NC_045542.1:171982584-171988483	921	Y	N	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0233	NC_045542.1:172020233-172035805	890	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0234	NC_045542.1:172039216-172049652	890	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0235	NC_045542.1:172106399-172117649	803	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0236	NC_045542.1:172201651-172214457	707	Y	N	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0237	NC_045542.1:172226948-172236596	803	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0238	NC_045542.1:173896631-173905974	883	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0239	NC_045542.1:173910573-173920941	883	Y	Y	1	..	A		intact	miniprot/existing anot		v2r	
+Tel_V2R_0240	NC_045542.1:174010548-174022234	734	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0241	NC_045542.1:174023579-174030859	735	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	start_ex found
+Tel_V2R_0242	NC_045542.1:174064609-174074211	734	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	start_ex found
+Tel_V2R_0243	NC_045542.1:174083898-174089937	734	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	start_ex found
+Tel_V2R_0244	NC_045542.1:174103972-174120694	846	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0245	NC_045542.1:174212176-174243587	843	Y	Y	1	M..	C		artifact	miniprot no structure			
+Tel_V2R_0246	NC_045542.1:174269211-174297507	873	Y	Y	1	M..	A		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0247	NC_045542.1:174376895-174390145	848	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0248	NC_045542.1:174415109-174423489	847	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0249	NC_045542.1:174435260-174443677	847	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0250	NC_045542.1:174496895-174517391	749	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0251	NC_045542.1:174663506-174680058	930	Y	Y	1	stop	A		intact	miniprot		v2r	
+Tel_V2R_0252	NC_045542.1:174803342-174815337	910	Y	N	1	..	A		intact	miniprot		v2r	shortish
+Tel_V2R_0253	NC_045542.1:174827639-174847215	910	Y	N	1	..	?		artifact	miniprot no structure			
+Tel_V2R_0254	NC_045550.1:46903153-46936406	918	Y	Y	1	M..	A		intact	existing anot		!GPCR3 CaSR	
+Tel_V2R_0255	NC_045555.1:10651703-10676079	841	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0256	NC_045555.1:33204436-33226289	840	Y	Y	1	..	A	reconstruct	intact	miniprot	!	v2r	
+Tel_V2R_0257	NC_045555.1:33450300-33478360	841	Y	Y	1	..	A	reconstruct	intact	miniprot	!	v2r	
+Tel_V2R_0258	NC_045555.1:33575540-33597339	841	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0259	NC_045555.1:33990368-34014701	841	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0260	NC_045555.1:34236349-34266280	841	Y	Y	1	..	A		intact	miniprot	!	v2r	
+Tel_V2R_0261	NC_045555.1:34412754-34431267	841	Y	Y	1	..	A		intact	miniprot	!	v2r	
+Tel_V2R_0262	NC_045555.1:34642530-34654508	793	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0263	NC_045555.1:34677037-34694613	825	Y	Y	1	..	A		intact	miniprot	!	GPCR3	
+Tel_V2R_0264	NC_045555.1:34712834-34732583	838	Y	Y	1	stop	C		pseudogene	miniprot			
+Tel_V2R_0265	NC_045555.1:34779751-34802727	841	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0266	NC_045555.1:35502236-35526623	843	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0267	NC_045555.1:35541834-35556527	853	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0268	NC_045555.1:35751315-35782971	838	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0269	NC_045555.1:35798956-35824207	841	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0270	NC_045555.1:35889246-35908423	782	Y	Y	1	M..	A		intact	miniprot		v2r	
+Tel_V2R_0271	NC_045555.1:36016500-36041311	833	Y	Y	1	..	A		intact	miniprot		v2r	
+Tel_V2R_0272	NC_045555.1:36061556-36085476	841	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0273	NC_045555.1:36162470-36180479	804	Y	Y	1	stop	A		intact	miniprot		v2r	start_ex found
+Tel_V2R_0274	NC_045555.1:36308571-36327308	842	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0275	NC_045555.1:36503432-36529832	769	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0276	NC_045555.1:36558629-36569961	805	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0277	NC_045555.1:36581300-36591416	807	Y	N	1	stop	A		intact	miniprot	!	v2r	
+Tel_V2R_0278	NC_045555.1:36714037-36731555	838	Y	Y	1	..	A		intact	miniprot	!	v2r	
+Tel_V2R_0279	NC_045555.1:36790744-36802762	801	Y	Y	1	M..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0280	NC_045555.1:36859929-36875570	809	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0281	NC_045555.1:36892005-36926272	841	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0282	NC_045555.1:37009519-37020293	796	Y	Y	1	..	C		artifact/pseudo	miniprot no structure			
+Tel_V2R_0283	NC_045555.1:37070007-37095323	841	Y	Y	1	..	A	reconstruct	intact	miniprot		v2r	
+Tel_V2R_0284	NC_045555.1:37134177-37167948	830	Y	Y	1	M..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0285	NC_045557.1:14389913-14405868	845	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0286	NC_045557.1:14453177-14469675	805	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0287	NC_045558.1:107787070-107793272	840	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0288	NC_045558.1:109557973-109574374	849	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0289	NC_045558.1:109581299-109589228	855	Y	N	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0290	NC_045558.1:109593229-109602489	860	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0291	NC_045558.1:110029789-110038408	834	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0292	NC_045558.1:112269399-112277112	835	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0293	NC_045558.1:113352094-113360708	763	Y	Y	1	..	A		intact	existing anot			short
+Tel_V2R_0294	NC_045558.1:113369446-113381454	766	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0295	NC_045558.1:113384138-113399085	763	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0296	NC_045558.1:113402053-113414037	869	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0297	NC_045558.1:113418663-113430453	867	Y	Y	1	..	A		intact	existing anot			short
+Tel_V2R_0298	NC_045558.1:113435419-113448183	868	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0299	NC_045558.1:113467920-113477113	845	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0300	NC_045558.1:113497334-113514229	845	Y	Y	1	M..	A		intact	existing anot			long-ish
+Tel_V2R_0301	NC_045558.1:113522460-113534260	871	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0302	NC_045558.1:113539047-113552807	868	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0303	NC_045558.1:113566263-113571768	851	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0304	NC_045558.1:113589390-113595184	851	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0305	NC_045558.1:113600589-113613028	851	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0306	NC_045558.1:113636748-113649586	855	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0307	NC_045558.1:113669765-113683609	855	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0308	NC_045558.1:113694078-113706491	855	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0309	NC_045558.1:113714258-113722634	855	Y	Y	1	..	A		intact	existing anot			short
+Tel_V2R_0310	NC_045558.1:113726505-113736315	851	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0311	NC_045558.1:113778002-113785323	695	Y	Y	1	..	A		intact	existing anot			short
+Tel_V2R_0312	NC_045558.1:113798909-113822879	820	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0313	NC_045558.1:113835764-113848415	817	Y	Y	1	..	A		intact	miniprot			anot said pseudo
+Tel_V2R_0314	NC_045558.1:113872000-113882801	846	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0315	NC_045558.1:113895346-113909112	823	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0315'	NC_045558.1:113895346-113909112	823	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0316	NC_045558.1:113944181-113960964	823	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0317	NC_045558.1:113997287-114019828	832	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0318	NC_045558.1:114031502-114060566	845	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0319	NC_045558.1:114070958-114080694	845	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0319''	NC_045558.1:114070958-114080694	845	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0319''	NC_045558.1:114070958-114080694	845	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0320	NC_045558.1:114126033-114138371	796	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			start_ex found
+Tel_V2R_0321	NC_045558.1:114145491-114154114	795	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0322	NC_045558.1:114175859-114195684	850	Y	Y	1	..	A		pseudogene	stop codon | existing anot			
+Tel_V2R_0323	NC_045558.1:114201583-114215888	850	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0324	NC_045558.1:114223250-114237316	850	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0325	NC_045558.1:114240451-114248832	850	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0326	NC_045558.1:114257034-114268111	793	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0326'	NC_045558.1:114257034-114268111	793	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0327	NC_045558.1:114285965-114298597	875	Y	N	1	M..	A		intact	truncated existing anot			
+Tel_V2R_0328	NC_045558.1:114302498-114314925	876	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0329	NC_045558.1:114322762-114338245	801	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0330	NC_045558.1:114343495-114352266	858	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0331	NC_045558.1:114361552-114373982	871	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0332	NC_045558.1:114383128-114403271	955	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0333'	NC_045558.1:114405662-114436919	867	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0333''	NC_045558.1:114405662-114436919	867	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0333'''	NC_045558.1:114405662-114436919	867	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0333''''	NC_045558.1:114405662-114436919	867	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0334	NC_045558.1:114674977-114686836	855	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0335	NC_045558.1:114718310-114731715	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0335'	NC_045558.1:114718310-114731715	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0336	NC_045558.1:114762493-114770385	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0337	NC_045558.1:114777491-114791254	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0338	NC_045558.1:114795321-114804173	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0339	NC_045558.1:114810080-114819392	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0340	NC_045558.1:114870694-114880350	869	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0341	NC_045558.1:114887268-114899375	869	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0342	NC_045558.1:114914189-114923567	874	Y	Y	1	M..	A		intact	existing anot			long
+Tel_V2R_0343	NC_045558.1:114943987-114953042	853	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0344	NC_045558.1:114963046-114974628	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0345	NC_045558.1:114979080-114988386	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0346	NC_045558.1:115015343-115028155	874	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0347	NC_045558.1:115038529-115073044	874	Y	Y	1	M..	A		intact	existing anot			start_ex found
+Tel_V2R_0347'	NC_045558.1:115038529-115073044	874	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0348	NC_045558.1:115077410-115092769	853	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0349	NC_045558.1:122823040-122835053	703	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0350	NC_045558.1:122862863-122874947	799	Y	Y	1	..	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0351	NC_045558.1:124992477-125017967	883	Y	Y	1	stop	C		pseudogene	miniprot			
+Tel_V2R_0351	NC_045558.1:124992477-125017967	883	Y	Y	1	stop	C		intact	miniprot			start_ex found
+Tel_V2R_0352	NC_045558.1:125028306-125036838	880	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0353	NC_045558.1:125047863-125057248	878	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0354	NC_045558.1:125069753-125079592	883	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0354'	NC_045558.1:125069753-125079592	883	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0354''	NC_045558.1:125069753-125079592	883	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0355	NC_045558.1:125269874-125278329	883	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0356	NC_045558.1:125327605-125349950	884	Y	Y	1	M..	C		pseudogene	miniprot/existing anot			
+Tel_V2R_0357	NC_045558.1:125371436-125397120	883	Y	Y	1	M..	A		intact	miniprot/existing anot			start_ex found
+Tel_V2R_0357'	NC_045558.1:125371436-125397120	883	Y	Y	1	M..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0358	NC_045558.1:125419017-125429453	834	Y	Y	1	stop	A		intact	miniprot			
+Tel_V2R_0359	NC_045558.1:125440870-125449418	731	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0360	NC_045558.1:125484022-125497312	880	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0361	NC_045558.1:125576409-125583493	724	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0362	NC_045558.1:127607728-127621887	860	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0363	NC_045558.1:127626034-127639269	832	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0364	NC_045558.1:127661982-127685389	935	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0365	NC_045558.1:127675472-127680756	935	Y	Y	1	M..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0366	NC_045558.1:127710800-127728778	853	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0367	NC_045558.1:127732158-127739763	853	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0368	NC_045558.1:127747648-127755694	862	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0369	NC_045558.1:127769511-127803370	851	Y	Y	1	..	A		intact	miniprot/existing anot			start_ex found
+Tel_V2R_0370	NC_045558.1:127794972-127821173	851	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0370'	NC_045558.1:127794972-127821173	851	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0371	NC_045558.1:127826537-127836692	836	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0372	NC_045558.1:127843056-127852553	852	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0373	NC_045558.1:128238079-128248427	970	Y	Y	1	..	C		artifact/pseudo	miniprot/existing anot			short (partial?)
+Tel_V2R_0374	NC_045558.1:128253649-128262375	970	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0375	NC_045558.1:128266197-128274790	962	Y	Y	1	stop	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0376	NC_045558.1:128280299-128291333	968	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0377	NC_045558.1:128313350-128319339	968	Y	Y	1	..	C		artifact	miniprot no start			
+Tel_V2R_0378	NC_045558.1:128322492-128334983	968	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0379	NC_045558.1:128341335-128347923	968	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0380	NC_045558.1:128352455-128360814	968	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0381	NC_045558.1:128421042-128447683	963	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0382	NC_045558.1:128444418-128466711	963	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0383	NC_045558.1:128499193-128513279	930	Y	Y	1	M..	C		artifact	miniprot lost domain			
+Tel_V2R_0384	NC_045558.1:128543534-128551521	891	Y	Y	1	stop	A		intact	existing anot			
+Tel_V2R_0385	NC_045558.1:128557207-128577327	902	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0386	NC_045558.1:128649075-128664731	772	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0387	NC_045558.1:128672711-128679820	882	Y	Y	1	stop	A	reconstruct	intact	miniprot			maybe shortened 7tm + start_ex
+Tel_V2R_0388	NC_045558.1:128686678-128692519	886	Y	Y	1	stop	A	reconstruct	intact	miniprot			
+Tel_V2R_0389	NC_045558.1:128701868-128710480	808	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0390	NC_045558.1:128727673-128736216	951	Y	Y	1	M..	C		artifact/pseudo	no_M_start			
+Tel_V2R_0391	NC_045558.1:128739388-128747312	951	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0392	NC_045558.1:128756536-128767389	951	Y	Y	1	M..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0393	NC_045558.1:128778101-128789745	951	Y	Y	1	M..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0394	NC_045558.1:128792557-128816727	951	Y	Y	1	M..	C		artifact	miniprot no start			
+Tel_V2R_0395	NC_045558.1:128837748-128845735	909	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0395'	NC_045558.1:128837748-128845735	909	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0396	NC_045558.1:128859994-128878000	909	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0397	NC_045558.1:128887768-128905427	909	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0398	NC_045558.1:128948896-128965241	756	Y	Y	1	..	A	reconstruct	intact	truncated existing anot			
+Tel_V2R_0399	NC_045558.1:128996320-129002948	806	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0400	NC_045558.1:129008796-129017193	898	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0401	NC_045558.1:129027446-129062252	895	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0402	NC_045558.1:129036628-129044078	895	Y	Y	1	..	C		artifact/pseudo	miniprot partial			
+Tel_V2R_0403	NC_045558.1:129067093-129080070	961	Y	Y	2	stop	A		intact	miniprot			
+Tel_V2R_0404	NC_045558.1:129092005-129109445	944	Y	Y	1	M..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0405	NC_045558.1:129121393-129149381	847	Y	Y	1	..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0406	NC_045558.1:129163384-129173087	841	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0407	NC_045558.1:129190155-129199068	841	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0408	NC_045558.1:129212687-129225633	841	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0409	NC_045558.1:129228663-129250745	831	Y	Y	1	M..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0410	NC_045558.1:129293952-129304460	875	Y	Y	1	M..	A		intact	truncated existing anot			
+Tel_V2R_0411	NC_045558.1:129315245-129329366	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0412	NC_045558.1:129352577-129362471	896	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0413	NC_045558.1:129364087-129372379	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0414	NC_045558.1:129375380-129385296	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0415	NC_045558.1:129389255-129397162	875	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0416	NC_045558.1:129405899-129416942	875	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0417	NC_045558.1:129432252-129447594	729	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0418	NC_045558.1:129453232-129463075	881	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0419	NC_045558.1:129499534-129507307	772	Y	Y	1	..	A	reconstruct	intact	miniprot 			start_ex found
+Tel_V2R_0420	NC_045558.1:129511418-129517386	868	Y	Y	1	..	A	reconstruct	intact	truncated existing anot			short
+Tel_V2R_0421	NC_045558.1:129526126-129552541	873	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0422	NC_045558.1:129553940-129568118	881	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0423	NC_045558.1:129581295-129602890	877	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0424	NC_045558.1:129658463-129676993	881	Y	Y	1	stop	A		intact	existing anot			
+Tel_V2R_0425	NC_045558.1:129704536-129717395	881	Y	Y	1	stop	A		intact	existing anot			long
+Tel_V2R_0426	NC_045558.1:129766953-129779702	767	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0427	NC_045558.1:129821806-129830850	872	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0428	NC_045558.1:129835419-129845041	872	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0429	NC_045558.1:129851907-129858853	872	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0430	NC_045558.1:129878697-129888454	872	Y	Y	1	stop	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0431	NC_045558.1:129919889-129944767	872	Y	Y	1	stop	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0432	NC_045558.1:130041022-130050994	882	Y	Y	1	..	A	reconstruct	intact	existing anot			
+Tel_V2R_0433	NC_045558.1:130070215-130080931	882	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0434	NC_045558.1:130122375-130134878	880	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0435	NC_045558.1:130193169-130200970	812	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0436	NC_045558.1:130215664-130249320	874	Y	Y	1	M..	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0437	NC_045558.1:130255251-130265571	860	Y	Y	1	M..	A	reconstruct	intact	miniprot			
+Tel_V2R_0438	NC_045558.1:130283965-130291790	932	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0439	NC_045558.1:130300565-130313992	889	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0440	NC_045558.1:130315382-130327062	834	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0441	NC_045558.1:130339449-130350005	846	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0442	NC_045558.1:130379574-130392253	846	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0443	NC_045558.1:130400803-130417026	855	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0444	NC_045558.1:130422274-130428349	820	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0445	NC_045558.1:130435103-130441182	820	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0446	NC_045558.1:130449658-130463667	820	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0447	NC_045558.1:130467821-130479533	836	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0448	NC_045558.1:130485007-130495007	836	Y	Y	1	M..	C		artifact	miniprot lost domain			
+Tel_V2R_0449	NC_045558.1:130511426-130519065	719	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0450	NC_045558.1:130524727-130534557	726	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0451	NC_045558.1:130551131-130559930	719	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0452	NC_045558.1:130565494-130572439	727	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0453	NC_045558.1:130588542-130595378	727	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0454	NC_045558.1:130600548-130610638	726	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0455	NC_045558.1:130629342-130636184	892	Y	Y	1	stop	A		intact	existing anot			long
+Tel_V2R_0456	NC_045558.1:130648598-130658579	838	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0457	NC_045558.1:130664744-130677109	856	Y	Y	1	stop	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0458	NC_045558.1:130679637-130701927	838	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0459	NC_045558.1:130717610-130730988	838	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0460	NC_045558.1:130741434-130761225	871	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0461	NC_045558.1:130769883-130787797	877	Y	Y	1	stop	C		artifact	miniprot no start			
+Tel_V2R_0462	NC_045558.1:130798106-130815711	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0463	NC_045558.1:130826239-130836905	871	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0464	NC_045558.1:130896621-130914166	871	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0465	NC_045558.1:130940079-130950807	871	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0465'	NC_045558.1:130940079-130950807	871	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0466	NC_045558.1:130957890-130970365	871	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0467	NC_045558.1:130999538-131031479	880	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0468	NC_045558.1:131003404-131013072	880	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0469	NC_045558.1:131069424-131078576	707	Y	Y	1	stop	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0470	NC_045558.1:131104513-131113056	723	Y	Y	1	stop	A		intact	miniprot			
+Tel_V2R_0471	NC_045558.1:131151962-131178992	872	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0472	NC_045558.1:131208619-131222035	872	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0473	NC_045558.1:131248185-131271571	872	Y	Y	1	..	A		intact	partial existing anot			very short
+Tel_V2R_0474	NC_045558.1:131283998-131305985	841	Y	Y	1	..	A		pseudogene	miniprot stop codon			
+Tel_V2R_0475	NC_045558.1:131323868-131337898	896	Y	Y	1	stop	C		artifact	miniprot lost domain			
+Tel_V2R_0476	NC_045558.1:131347359-131358407	894	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0477	NC_045558.1:131391951-131405153	895	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0478	NC_045558.1:131408337-131434225	895	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0479	NC_045558.1:131436880-131448345	752	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0480	NC_045558.1:131452316-131463110	821	Y	N	1	..	A		intact	existing anot			
+Tel_V2R_0481	NC_045558.1:131466966-131486317	882	Y	Y	1	..	A	reconstruct	intact	truncated existing anot			
+Tel_V2R_0482	NC_045558.1:131490783-131501083	882	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0483	NC_045558.1:131517752-131524414	853	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0484	NC_045558.1:131548996-131564662	820	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0485	NC_045558.1:131571608-131581275	820	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0486	NC_045558.1:131604790-131614477	851	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0487	NC_045558.1:131623479-131633184	866	Y	Y	1	M..	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0488	NC_045558.1:131638438-131657739	872	Y	Y	1	M..	C		artifact/pseudo	miniprot stop codon			
+Tel_V2R_0489	NC_045558.1:131672244-131684102	828	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0490	NC_045558.1:131698289-131705014	701	Y	Y	1	stop	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0491	NC_045558.1:131746767-131753130	853	Y	Y	1	stop	A		intact	existing anot			
+Tel_V2R_0492	NC_045558.1:131757858-131767646	703	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0493	NC_045558.1:131960157-131966573	799	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0494	NC_045558.1:131979094-131985491	800	Y	Y	1	M..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0495	NC_045558.1:131997061-132011386	854	Y	Y	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0496	NC_045558.1:132019640-132030011	854	Y	Y	1	..	A	reconstruct	intat	miniprot			start_ex found
+Tel_V2R_0497	NC_045558.1:132031080-132043452	853	Y	Y	1	stop	C		artifact	miniprot stop codon			
+Tel_V2R_0498	NC_045558.1:132046701-132060021	881	Y	Y	1	..	A	reconstruct	intact	miniprot	!		start_ex found
+Tel_V2R_0499	NC_045558.1:132066474-132078444	815	Y	Y	1	..	A	reconstruct	intact	miniprot	!		start_ex found
+Tel_V2R_0500	NC_045558.1:132087668-132113605	887	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0501	NC_045558.1:132119847-132130868	895	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0502	NC_045558.1:132145113-132159220	815	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0503	NC_045558.1:132163242-132174308	815	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0504	NC_045558.1:132178928-132198823	880	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0505	NC_045558.1:132204090-132217295	879	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0506	NC_045558.1:132224834-132239958	871	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0507	NC_045558.1:132249837-132275607	871	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0508	NC_045558.1:132275220-132292132	877	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0509	NC_045558.1:132302180-132324918	877	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0510	NC_045558.1:132328193-132342628	874	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0511	NC_045558.1:132347760-132358346	874	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0512	NC_045558.1:132368419-132388497	876	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0513	NC_045558.1:133806138-133818003	950	Y	Y	1	stop	A		intact	existing anot			
+Tel_V2R_0514	NC_045558.1:133828331-133838100	965	Y	Y	1	M..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0515	NC_045558.1:133847584-133863229	969	Y	Y	1	stop	A		intact	existing anot			long
+Tel_V2R_0516	NC_045558.1:133871569-133885648	854	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0517	NC_045558.1:133890306-133900605	958	Y	N	1	stop	A		intact	existing anot			
+Tel_V2R_0518	NC_045558.1:133906867-133920485	854	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0519	NC_045558.1:133930195-133935124	867	Y	Y	1	..	A	reconstruct	intact	miniprot			long
+Tel_V2R_0520	NC_045558.1:133942725-133947654	802	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0521	NC_045558.1:133958856-133963800	775	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0522	NC_045558.1:133974409-133986628	844	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0523	NC_045558.1:136199544-136213407	816	Y	N	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0524	NC_045558.1:136371398-136384891	870	Y	Y	1	stop	A		intact	miniprot			
+Tel_V2R_0525	NC_045558.1:136576470-136591797	876	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0526	NC_045558.1:136590701-136598822	876	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0527	NC_045558.1:136605643-136612450	894	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0528	NC_045558.1:136618739-136624276	894	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0529	NC_045558.1:136636672-136644689	705	Y	Y	1	M..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0530	NC_045558.1:136665595-136672281	735	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0531	NC_045558.1:136678084-136682437	727	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0532	NC_045558.1:136691590-136701961	861	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0533	NC_045558.1:136714520-136723252	861	Y	Y	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0534	NC_045558.1:136735235-136752963	862	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0535	NC_045558.1:136756880-136770037	883	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0536	NC_045558.1:136787414-136792469	857	Y	Y	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0537	NC_045558.1:136798515-136804045	857	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0538	NC_045558.1:136814078-136821217	861	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0539	NC_045558.1:136827643-136843713	861	Y	Y	1	stop	A		intact	miniprot			
+Tel_V2R_0540	NC_045558.1:136848321-136856359	859	Y	Y	1	stop	A		intact	miniprot/existing anot			
+Tel_V2R_0541	NC_045558.1:136916709-136929449	818	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0542	NC_045558.1:136933232-136942107	881	Y	N	1	stop	A	reconstruct	intact	miniprot/existing anot			was in strange state
+Tel_V2R_0543	NC_045558.1:136960814-136966505	824	Y	N	1	..	A		intact	existing anot			strange C terminus
+Tel_V2R_0544	NC_045558.1:136970946-136979360	876	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0545	NC_045558.1:136991182-136998369	876	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0546	NC_045558.1:137004082-137015624	876	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0547	NC_045558.1:137026190-137049377	876	Y	Y	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0548	NC_045558.1:137061589-137070032	876	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0549	NC_045558.1:137081005-137090931	861	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0550	NC_045558.1:137097904-137110968	896	Y	Y	1	..	C	reconstruct	artifact/pseudo	miniprot stop codon			
+Tel_V2R_0551	NC_045558.1:137138937-137152588	892	Y	Y	1	stop	A		intact	partial existing anot			
+Tel_V2R_0552	NC_045558.1:137170919-137180377	867	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0553	NC_045558.1:137186690-137196031	828	Y	Y	1	stop	A	reconstruct	intact	miniprot			
+Tel_V2R_0554	NC_045558.1:137202258-137213813	868	Y	Y	1	M..	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0555	NC_045558.1:137224575-137236782	868	Y	Y	1	M..	A		intact	existing anot			short
+Tel_V2R_0555'	NC_045558.1:137224575-137236782	868	Y	Y	1	M..	A		intact	existing anot			short
+Tel_V2R_0556	NC_045558.1:137251654-137260925	868	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0557	NC_045558.1:137269476-137295470	868	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0558	NC_045558.1:137298901-137307390	868	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0559	NC_045558.1:137317714-137324752	868	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0560	NC_045558.1:137343994-137363517	868	Y	Y	1	M..	C		artifact	miniprot lost domain			
+Tel_V2R_0561	NC_045558.1:137374362-137408285	868	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0562	NC_045558.1:137451512-137482596	868	Y	Y	1	M..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0563	NC_045558.1:137486367-137498037	875	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0564	NC_045558.1:137501804-137517172	875	Y	Y	1	M..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0565	NC_045558.1:137529817-137560068	875	Y	Y	1	M..	A		artifact	miniprot no structure			
+Tel_V2R_0566	NC_045558.1:137575170-137582948	856	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0567	NC_045558.1:137639921-137654433	876	Y	Y	1	..	A		intact	miniprot/existing anot			
+Tel_V2R_0568	NC_045558.1:137658198-137684399	874	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0569	NC_045558.1:137696324-137702835	868	Y	Y	1	..	A		intact	miniprot			long
+Tel_V2R_0570	NC_045558.1:137848405-137863587	868	Y	Y	1	M..	A		intact	miniprot/existing anot			
+Tel_V2R_0571	NC_045558.1:137969709-137979117	870	Y	N	1	stop	A		intact	miniprot/existing anot			
+Tel_V2R_0571'	NC_045558.1:137969709-137979117	870	Y	N	1	stop	A		intact	miniprot/existing anot			
+Tel_V2R_0572	NC_045558.1:138183666-138202363	860	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0573	NC_045558.1:138211580-138227188	824	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0574	NC_045558.1:138235366-138243612	864	Y	Y	1	M..	A		intact	existing anot			
+Tel_V2R_0575	NC_045558.1:138251387-138275207	862	Y	Y	1	M..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0576	NC_045558.1:138285302-138291260	874	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0577	NC_045558.1:138833482-138837779	744	Y	N	1	stop	A		intact	existing anot			
+Tel_V2R_0578	NC_045558.1:138842446-138847489	868	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			start_ex found
+Tel_V2R_0578'	NC_045558.1:138842446-138847489	868	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0579	NC_045558.1:138861152-138866204	868	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0580	NC_045558.1:138870050-138875646	874	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0581	NC_045558	851	Y	Y	1	M..	C		artifact	miniprot lost domain			
+Tel_V2R_0582	NC_045558	841	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			long
+Tel_V2R_0583	NC_045558	840	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0584	NC_045558	841	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0585	NC_045558	840	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0586	NC_045558	848	Y	Y	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0587	NC_045558	840	Y	Y	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0588	NC_045558	891	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0589	NC_045558	768	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0590	NC_045558	807	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0591	NW_022473585.1:68841-80957	593	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0592	NW_022473592.1:25233-56101	814	Y	Y	1	..	A	reconstruct	intact	miniprot			
+Tel_V2R_0593	NW_022473592.1:91092-112741	874	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0594	NW_022473639.1:5580-28571	874	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0595	NW_022473639	872	Y	Y	1	M..	A		pseudogene	miniprot stop codon			
+Tel_V2R_0596	NW_022473861.1:33260-58061	884	Y	Y	1	M..	A		pseudogene	miniprot stop codon			
+Tel_V2R_0597	NW_022473861.1:61106-74764	884	Y	Y	1	M..	A		intact	miniprot			
+Tel_V2R_0598	NW_022473861.1:86452-95246	884	Y	Y	1	M..	A		pseudogene	miniprot stop codon			
+Tel_V2R_0599	NW_022473861.1:106261-123393	884	Y	Y	1	M..	A		pseudogene	miniprot stop codon			
+Tel_V2R_0600	NW_022473861.1:134996-150645	884	Y	Y	1	M..	A	reconstruct	intact	miniprot			start_ex found
+Tel_V2R_0601	NW_022473861.1:158628-170005	859	Y	Y	1	M..	C		artifact	miniprot lost domain			
+Tel_V2R_0602	NW_022473861.1:195545-201624	864	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0603	NW_022473861.1:255974-271235	867	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0604	NW_022473861.1:284753-293254	866	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0605	NW_022473861.1:300217-324433	834	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0606	NW_022473861.1:330354-341486	834	Y	Y	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0607	NW_022473861.1:441632-476188	834	Y	Y	1	..	A		intact	miniprot			
+Tel_V2R_0608	NW_022473861.1:445264-455375	859	Y	Y	1	stop	A		artifact	miniprot no structure			
+Tel_V2R_0609	NW_022473861.1:485457-499765	753	Y	Y	1	stop	A	reconstruct	intact	miniprot			
+Tel_V2R_0610	NW_022473861.1:501528-510492	837	Y	N	1	stop	C		artifact	miniprot lost domain			
+Tel_V2R_0611	NW_022473861.1:514771-538065	837	Y	N	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0612	NW_022473861.1:543321-555391	837	Y	N	1	stop	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0612'	NW_022473861.1:543321-555391	837	Y	N	1	stop	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0613	NW_022473861.1:573786-588905	840	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0614	NW_022473861.1:598484-606343	840	Y	Y	1	stop	A	reconstruct	intact	miniprot			
+Tel_V2R_0615	NW_022473861.1:612839-625116	870	Y	Y	1		A		intact	existing anot			
+Tel_V2R_0616	NW_022473861.1:674812-688220	716	Y	Y	1	M..	C		artifact	miniprot stop codon			
+Tel_V2R_0617	NW_022473861.1:689991-703143	877	Y	Y	1	..	A		intact	existing anot			
+Tel_V2R_0618	NW_022473861.1:710323-726967	854	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0619	NW_022473861.1:735784-747923	854	Y	Y	1	stop	C		pseudogene	miniprot stop codon			
+Tel_V2R_0620	NW_022473861.1:807862-818003	854	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0621	NW_022473861.1:859063-869535	854	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0622	NW_022473861.1:874550-895118	812	Y	N	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0623	NW_022473861.1:900445-918911	812	Y	N	1	stop	C		artifact	miniprot lost domain			
+Tel_V2R_0624	NW_022473861.1:923020-945206	803	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0625	NW_022473861.1:949660-963185	850	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0626	NW_022473861.1:978059-987450	850	Y	Y	1	..	C		artifact	miniprot no start			
+Tel_V2R_0627	NW_022473861.1:1276403-1294811	850	Y	Y	1	..	C		artifact	miniprot no start			
+Tel_V2R_0628	NW_022473861	850	Y	Y	1	..	C		artifact	miniprot no structure			
+Tel_V2R_0629	NW_022473861	840	Y	Y	1	stop	C	log-mutation	pseudogene	miniprot stop codon			
+Tel_V2R_0630	NW_022473897.1:57892-67408	840	Y	Y	1	stop	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0631	NW_022473897.1:73811-103276	711	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0632	NW_022473897.1:122703-139135	897	Y	Y	2	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0633	NW_022473897.1:146639-161010	897	Y	Y	2	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0634	NW_022473897.1:171922-197968	858	Y	Y	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0635	NW_022473897.1:261057-273441	858	Y	Y	1	stop	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0636	NW_022473897.1:279116-312141	858	Y	Y	1	stop	C		artifact	miniprot no start			
+Tel_V2R_0637	NW_022473897.1:318134-324731	896	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0638	NW_022473897.1:331613-342368	837	Y	Y	1	stop	A		intact	existing anot			
+Tel_V2R_0639	NW_022473897.1:347691-363095	869	Y	Y	1	stop	C		artifact	miniprot lost domain			
+Tel_V2R_0640	NW_022473897.1:370153-382887	841	Y	Y	1	..	C		pseudogene	stop codon | existing anot			
+Tel_V2R_0641	NW_022473897.1:393148-421937	769	Y	Y	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0642	NW_022473897.1:446239-468447	770	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0643	NW_022473897.1:501726-515136	783	Y	Y	1	stop	C		artifact	miniprot stop codon			
+Tel_V2R_0644	NW_022473897.1:609999-622113	854	Y	Y	1	..	C		artifact	miniprot lost domain			
+Tel_V2R_0645	NW_022473897.1:735769-757854	910	Y	N	1	..	A	reconstruct	intact	miniprot/existing anot			
+Tel_V2R_0646	NW_022473897.1:766995-781059	910	Y	N	1	..	A		intact	existing anot			
+Tel_V2R_0647	NW_022473897	910	Y	N	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0648	NW_022473903.1:303664-314592	910	Y	N	1	..	C		pseudogene	miniprot stop codon			
+Tel_V2R_0649	NW_022473903.1:323091-345405	910	Y	N	1	..	C		artifact	miniprot stop codon			
+Tel_V2R_0650	NW_022473903.1:337982-370392	925	Y	N	1	stop	A		intact	miniprot/existing anot			very short
+Tel_V2R_0651	NW_022473903.1:384153-410073	925	Y	N	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0652	NW_022473903.1:417716-430489	925	Y	N	1	stop	A	reconstruct	intact	miniprot			
+Tel_V2R_0653	NW_022473903.1:493759-502877	925	Y	N	1	stop	C		artifact	miniprot no structure			
+Tel_V2R_0654	NW_022473905.1:44788-71631	925					A	reconstruct	intact	miniprot			
+Tel_V2R_0655	NW_022473905.1:301217-324864	925					C		pseudogene	miniprot stop codon			
+Tel_V2R_0656	NW_022473905.1:358651-370445	925					C		artifact	miniprot stop codon			
+Tel_V2R_0657	NW_022473905	925					C		artifact	miniprot lost domain			
+Tel_V2R_0658	NW_022473909.1:34815-61227	925					C		artifact	miniprot no structure			
+Tel_V2R_0659	NW_022473909.1:120057-130676	925					A	reconstruct	intact	miniprot			
+Tel_V2R_0660	NW_022473909.1:164353-176774	925					A	reconstruct	intact	miniprot			
+Tel_V2R_0661	NW_022473909.1:182401-191909	925					A	reconstruct	intact	miniprot			
+Tel_V2R_0662	NW_022473909.1:204103-214993	925					C		pseudogene	miniprot stop codon			
+Tel_V2R_0663	NW_022473909.1:225102-232473	925					C		pseudogene	miniprot stop codon			
+Tel_V2R_0664	NW_022473909.1:243910-265387	925					C		artifact	miniprot no structure			
+Tel_V2R_0665	NW_022473909.1:255044-277188	925					C		artifact	miniprot lost domain			
+Tel_V2R_0666	NW_022473909.1:283703-289792	925					A		intact	miniprot			
+Tel_V2R_0667	NW_022473909.1:294891-311257	925					A		intact	miniprot			
+Tel_V2R_0668	NW_022473909.1:334371-342129						C		pseudogene	miniprot stop codon			

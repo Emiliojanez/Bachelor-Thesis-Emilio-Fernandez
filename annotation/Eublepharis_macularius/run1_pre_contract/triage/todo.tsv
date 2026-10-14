@@ -1,0 +1,9 @@
+locus_id	scaffold	start	end	strand	model_id	cands	tier	skill_label	reason	lesion	reviewed	final_call	notes
+Eubmac_V2R_NC_072794.1_18818431	NC_072794.1	18818431	18830328	+	MP007610	cand_00208;cand_00209	INSPECT	intact	len 706		N		
+Eubmac_V2R_NC_072794.1_15072834	NC_072794.1	15072834	15079108	+	MP007357	cand_00204;cand_00205	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Eubmac_V2R_NC_072802.1_72849713	NC_072802.1	72849713	72860755	+	MP017992	cand_00575	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Eubmac_V2R_NC_072794.1_18884879	NC_072794.1	18884879	18892831	+	MP007617	cand_00213;cand_00214	INSPECT	intact	len 684		N		
+Eubmac_V2R_NW_026559739.1_33139	NW_026559739.1	33139	43877	+	MP016276	cand_00576	INSPECT	intact	len 631; no M-start		N		
+Eubmac_V2R_NW_026559739.1_57157	NW_026559739.1	57157	63381	+	MP016255	cand_00577	INSPECT	intact	len 629; no M-start		N		
+Eubmac_V2R_NW_026559752.1_33641	NW_026559752.1	33641	39704	-	MP006079	cand_00579;cand_00580;cand_00581	INSPECT	intact	missing domain (7TM=1 ANF=0); len 359; no M-start		N		
+Eubmac_V2R_NW_026559752.1_31206	NW_026559752.1	31206	33872	-	MP012132	cand_00578;cand_00579;cand_00580	INSPECT	intact	missing domain (7TM=0 ANF=1); len 453; no M-start		N		

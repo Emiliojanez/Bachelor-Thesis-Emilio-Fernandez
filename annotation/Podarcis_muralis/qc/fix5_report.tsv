@@ -1,0 +1,300 @@
+locus_id	cands	result	detail	new_start	model_id
+Podmur_V2R_NC_135656.1_109601410	cand_0007	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118462434	cand_0015	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118552974	cand_0020	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118561615	cand_0021	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118683058	cand_0026	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118725986	cand_0028	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118769254	cand_0031	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118786852	cand_0032	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118812878	cand_0034	FIXED	+15aa -> 881aa	118812834	MP013438
+Podmur_V2R_NC_135656.1_118840855	cand_0035	FIXED	+27aa -> 858aa	118852101	MP012138
+Podmur_V2R_NC_135656.1_118880177	cand_0037	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_118884387	cand_0038	FIXED	+46aa -> 924aa	118897892	MP010668
+Podmur_V2R_NC_135656.1_118892110	cand_0039	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_120933785	cand_0055	FIXED	+4aa -> 851aa	120933774	MP013201
+Podmur_V2R_NC_135656.1_120999086	cand_0057	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121032102	cand_0058	FIXED	+22aa -> 807aa	121032037	MP013392
+Podmur_V2R_NC_135656.1_121078875	cand_0060	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121114215	cand_0063	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121238152	cand_0071	FIXED	+4aa -> 864aa	121238141	MP013437
+Podmur_V2R_NC_135656.1_121251965	cand_0072	FIXED	+16aa -> 845aa	121263985	MP012136
+Podmur_V2R_NC_135656.1_121373368	cand_0080	FIXED	+2aa -> 857aa	121398840	MP013197
+Podmur_V2R_NC_135656.1_121894027	cand_0085	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121944769	cand_0089	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121997957	cand_0095	FIXED	+28aa -> 881aa	122018531	MP014330
+Podmur_V2R_NC_135656.1_122023269	cand_0097	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_122043985	cand_0098	FIXED	+15aa -> 811aa	122054112	MP007799
+Podmur_V2R_NC_135656.1_122471280	cand_0101	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_122611332	cand_0103	FIXED	+17aa -> 797aa	122611282	MP007801
+Podmur_V2R_NC_135656.1_122769264	cand_0109	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_122820778	cand_0110	FIXED	+4aa -> 857aa	122830687	MP013160
+Podmur_V2R_NC_135656.1_122845886	cand_0111	FIXED	+45aa -> 879aa	122845752	MP014317
+Podmur_V2R_NC_135656.1_122983084	cand_0120	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_123047274	cand_0121	FIXED	+15aa -> 862aa	123047230	MP013181
+Podmur_V2R_NC_135656.1_123146940	cand_0123	FIXED	+3aa -> 841aa	123156969	MP013210
+Podmur_V2R_NC_135656.1_123161896	cand_0124	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_123625448	cand_0129	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_124103142	cand_0131	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_124127432	cand_0132	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_124131816	cand_0133	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_124161721	cand_0137	FIXED	+16aa -> 844aa	124195491	MP014335
+Podmur_V2R_NC_135656.1_124200147	cand_0139	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135666.1_532817	cand_0147	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135666.1_544880	cand_0149	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135666.1_564955	cand_0150	FIXED	+30aa -> 907aa	576238	MP010124
+Podmur_V2R_NC_135666.1_1039805	cand_0151	FIXED	+30aa -> 898aa	1047120	MP021192
+Podmur_V2R_NC_135666.1_1073556	cand_0153	FIXED	+43aa -> 868aa	1083620	MP021191
+Podmur_V2R_NC_135666.1_1117770	cand_0154	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8094991	cand_0168	FIXED	+5aa -> 876aa	8094977	MP002540
+Podmur_V2R_NC_135667.1_8198323	cand_0177	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8235913	cand_0179	FIXED	+13aa -> 873aa	8242076	MP004149
+Podmur_V2R_NC_135667.1_8245489	cand_0180	FIXED	+44aa -> 903aa	8253945	MP021205
+Podmur_V2R_NC_135667.1_8276995	cand_0182	FIXED	+45aa -> 761aa	8276861	MP021215
+Podmur_V2R_NC_135667.1_8352111	cand_0186	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8364386	cand_0187	FIXED	+45aa -> 754aa	8364252	MP021213
+Podmur_V2R_NC_135667.1_8391879	cand_0189	FIXED	+47aa -> 756aa	8391739	MP021216
+Podmur_V2R_NC_135667.1_8411211	cand_0191	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8421679	cand_0192	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8434513	cand_0193	FIXED	+44aa -> 850aa	8434382	MP002447
+Podmur_V2R_NC_135667.1_8459578	cand_0195	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8480783	cand_0196	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8544426	cand_0201	FIXED	+17aa -> 873aa	8544376	MP004107
+Podmur_V2R_NC_135667.1_8564034	cand_0203	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8607647	cand_0207	FIXED	+20aa -> 874aa	8607588	MP004137
+Podmur_V2R_NC_135667.1_8658385	cand_0210	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8662131	cand_0211	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8697943	cand_0214	FIXED	+24aa -> 830aa	8697872	MP007899
+Podmur_V2R_NC_135667.1_8718318	cand_0215	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8736269	cand_0216	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8764739	cand_0217	FIXED	+24aa -> 898aa	8764668	MP008795
+Podmur_V2R_NC_135667.1_8862658	cand_0223	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_8952891	cand_0230	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_9207931	cand_0233	FIXED	+15aa -> 819aa	9207887	MP002436
+Podmur_V2R_NC_135667.1_9348883	cand_0240	FIXED	+12aa -> 888aa	9348848	MP002530
+Podmur_V2R_NC_135667.1_9392525	cand_0244	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_9427408	cand_0247	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_9456664	cand_0250	FIXED	+20aa -> 891aa	9456605	MP004486
+Podmur_V2R_NC_135667.1_9469525	cand_0251	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10138437	cand_0256	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10149297	cand_0257	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10159701	cand_0258	FIXED	+29aa -> 815aa	10163987	MP007939
+Podmur_V2R_NC_135667.1_10206090	cand_0260	FIXED	+11aa -> 889aa	10206058	MP003776
+Podmur_V2R_NC_135667.1_10215284	cand_0261	FIXED	+23aa -> 888aa	10215216	MP005304
+Podmur_V2R_NC_135667.1_10228536	cand_0262	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10241401	cand_0263	FIXED	+11aa -> 885aa	10241369	MP003782
+Podmur_V2R_NC_135667.1_10265223	cand_0264	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10274324	cand_0265	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10299615	cand_0267	FIXED	+32aa -> 909aa	10299520	MP003780
+Podmur_V2R_NC_135667.1_10350420	cand_0269	FIXED	+11aa -> 882aa	10350388	MP003787
+Podmur_V2R_NC_135667.1_10371014	cand_0270	FIXED	+11aa -> 885aa	10370982	MP003790
+Podmur_V2R_NC_135667.1_10382287	cand_0271	FIXED	+11aa -> 885aa	10382255	MP003785
+Podmur_V2R_NC_135667.1_10399554	cand_0272	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_10431441	cand_0273	FIXED	+11aa -> 886aa	10431409	MP003781
+Podmur_V2R_NC_135667.1_10444895	cand_0274	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11331236	cand_0275	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11362080	cand_0276	FIXED	+7aa -> 886aa	11374501	MP003777
+Podmur_V2R_NC_135667.1_11377941	cand_0277	FIXED	+7aa -> 823aa	11384463	MP019012
+Podmur_V2R_NC_135667.1_11401205	cand_0279	FIXED	+27aa -> 889aa	11415828	MP010496
+Podmur_V2R_NC_135667.1_11463384	cand_0281	FIXED	+16aa -> 880aa	11474537	MP010484
+Podmur_V2R_NC_135667.1_11476612	cand_0282	FIXED	+1aa -> 808aa	11484555	MP010422
+Podmur_V2R_NC_135667.1_11488890	cand_0283	FIXED	+18aa -> 878aa	11498463	MP010485
+Podmur_V2R_NC_135667.1_11501306	cand_0284	FIXED	+12aa -> 889aa	11511078	MP003791
+Podmur_V2R_NC_135667.1_11513991	cand_0285	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11532385	cand_0286	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11544522	cand_0287	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11572655	cand_0289	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11600868	cand_0290	FIXED	+10aa -> 819aa	11610622	MP010423
+Podmur_V2R_NC_135667.1_11631015	cand_0293	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11641237	cand_0294	FIXED	+2aa -> 809aa	11641232	MP010271
+Podmur_V2R_NC_135667.1_11685207	cand_0297	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11697639	cand_0299	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11727454	cand_0302	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11880273	cand_0315	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_11908906	cand_0317	FIXED	+10aa -> 877aa	11919176	MP021644
+Podmur_V2R_NC_135667.1_11922082	cand_0318	FIXED	+22aa -> 868aa	11931733	MP019343
+Podmur_V2R_NC_135667.1_12006645	cand_0326	FIXED	+26aa -> 858aa	12006568	MP009390
+Podmur_V2R_NC_135667.1_12088861	cand_0331	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12094325	cand_0332	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12136061	cand_0335	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12156323	cand_0336	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12165477	cand_0337	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12434083	cand_0339	FIXED	+16aa -> 887aa	12442162	MP015779
+Podmur_V2R_NC_135667.1_12434507	cand_0340	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12777492	cand_0343	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12802210	cand_0347	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12839267	cand_0350	FIXED	+3aa -> 869aa	12849477	MP019931
+Podmur_V2R_NC_135667.1_12865305	cand_0352	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_12891534	cand_0353	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13029923	cand_0361	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13072731	cand_0364	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13199507	cand_0365	FIXED	+3aa -> 903aa	13199499	MP009684
+Podmur_V2R_NC_135667.1_13327873	cand_0366	FIXED	+14aa -> 888aa	13337356	MP015778
+Podmur_V2R_NC_135667.1_13369905	cand_0368	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13382643	cand_0369	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13400725	cand_0370	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13496514	cand_0374	FIXED	+17aa -> 801aa	13496464	MP017617
+Podmur_V2R_NC_135667.1_13583227	cand_0379	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_13594133	cand_0380	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_14193843	cand_0386	FIXED	+22aa -> 823aa	14199588	MP021406
+Podmur_V2R_NC_135667.1_14610608	cand_0389	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_14635563	cand_0391	FIXED	+14aa -> 883aa	14635522	MP005860
+Podmur_V2R_NC_135667.1_14641860	cand_0392	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_14660219	cand_0393	FIXED	+9aa -> 888aa	14660193	MP009249
+Podmur_V2R_NC_135667.1_14674673	cand_0394	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_14730708	cand_0398	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21794704	cand_0402	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21829367	cand_0405	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21847903	cand_0406	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21862807	cand_0407	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21888021	cand_0408	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21913122	cand_0411	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21965847	cand_0415	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_21975365	cand_0416	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22044250	cand_0420	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22078479	cand_0422	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22245152	cand_0426	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22254951	cand_0427	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22335427	cand_0432	FIXED	+15aa -> 872aa	22335383	MP000647
+Podmur_V2R_NC_135667.1_22357600	cand_0434	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22392492	cand_0435	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22564056	cand_0443	FIXED	+13aa -> 878aa	22564018	MP017906
+Podmur_V2R_NC_135667.1_22586219	cand_0445	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22610952	cand_0446	FIXED	+15aa -> 875aa	22618311	MP015792
+Podmur_V2R_NC_135667.1_22620606	cand_0447	FIXED	+40aa -> 847aa	22629459	MP016958
+Podmur_V2R_NC_135667.1_22733486	cand_0456	FIXED	+22aa -> 786aa	22739326	MP013986
+Podmur_V2R_NC_135667.1_22744097	cand_0457	FIXED	+15aa -> 838aa	22752237	MP000548
+Podmur_V2R_NC_135667.1_22776973	cand_0459	FIXED	+15aa -> 819aa	22784241	MP000550
+Podmur_V2R_NC_135667.1_22812415	cand_0461	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22855954	cand_0464	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22907022	cand_0468	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22938253	cand_0469	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22952482	cand_0470	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_22964309	cand_0471	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23005297	cand_0472	FIXED	+40aa -> 895aa	23005178	MP009970
+Podmur_V2R_NC_135667.1_23016352	cand_0473	FIXED	+6aa -> 895aa	23016335	MP008426
+Podmur_V2R_NC_135667.1_23031402	cand_0474	FIXED	+6aa -> 895aa	23031385	MP008422
+Podmur_V2R_NC_135667.1_23045038	cand_0475	FIXED	+9aa -> 890aa	23045012	MP010109
+Podmur_V2R_NC_135667.1_23091370	cand_0477	FIXED	+5aa -> 877aa	23091356	MP010155
+Podmur_V2R_NC_135667.1_23103770	cand_0478	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23116618	cand_0479	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23140599	cand_0480	FIXED	+5aa -> 887aa	23140585	MP010121
+Podmur_V2R_NC_135667.1_23153472	cand_0481	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23164161	cand_0482	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23177943	cand_0483	FIXED	+17aa -> 915aa	23177893	MP010094
+Podmur_V2R_NC_135667.1_23192170	cand_0484	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23219425	cand_0485	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23242229	cand_0487	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_23290679	cand_0488	FIXED	+13aa -> 884aa	23290641	MP008566
+Podmur_V2R_NC_135667.1_23673707	cand_0489	FIXED	+21aa -> 874aa	23682564	MP008817
+Podmur_V2R_NC_135667.1_24014359	cand_0490	FIXED	+31aa -> 886aa	24021473	MP021464
+Podmur_V2R_NC_135667.1_24024268	cand_0491	FIXED	+5aa -> 912aa	24040253	MP010118
+Podmur_V2R_NC_135667.1_24302983	cand_0493	FIXED	+35aa -> 950aa	24302879	MP010208
+Podmur_V2R_NC_135667.1_24379824	cand_0495	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_24398021	cand_0496	FIXED	+22aa -> 859aa	24397956	MP012380
+Podmur_V2R_NC_135667.1_24408953	cand_0497	FIXED	+32aa -> 874aa	24408858	MP010305
+Podmur_V2R_NC_135667.1_24420957	cand_0498	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_24431038	cand_0499	FIXED	+5aa -> 871aa	24431024	MP010665
+Podmur_V2R_NC_135667.1_24457692	cand_0501	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_24686876	cand_0505	FIXED	+49aa -> 838aa	24686730	MP008233
+Podmur_V2R_NC_135667.1_24707027	cand_0506	FIXED	+11aa -> 793aa	24706995	MP008235
+Podmur_V2R_NC_135667.1_24720673	cand_0507	FIXED	+8aa -> 800aa	24720650	MP008232
+Podmur_V2R_NC_135667.1_24725765	cand_0508	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_24732444	cand_0509	FIXED	+26aa -> 815aa	24732367	MP008234
+Podmur_V2R_NC_135667.1_25104113	cand_0511	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_25389857	cand_0513	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_25448765	cand_0516	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_25517256	cand_0521	FIXED	+21aa -> 874aa	25526696	MP014206
+Podmur_V2R_NC_135667.1_25563512	cand_0524	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_25586762	cand_0526	FIXED	+3aa -> 875aa	25586754	MP019953
+Podmur_V2R_NC_135667.1_25880356	cand_0533	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_26234054	cand_0534	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_26262777	cand_0537	FIXED	+23aa -> 831aa	26270507	MP000232
+Podmur_V2R_NC_135667.1_26288137	cand_0539	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_26302803	cand_0540	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_26930643	cand_0542	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_26955246	cand_0544	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_27268870	cand_0545	FIXED	+9aa -> 879aa	27268844	MP013066
+Podmur_V2R_NC_135667.1_38712823	cand_0547	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38723055	cand_0548	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38738621	cand_0550	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38748631	cand_0551	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38761938	cand_0552	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38778261	cand_0553	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38798656	cand_0554	FIXED	+7aa -> 867aa	38819253	MP013064
+Podmur_V2R_NC_135667.1_38823125	cand_0555	FIXED	+15aa -> 877aa	38846354	MP013063
+Podmur_V2R_NC_135667.1_38847512	cand_0556	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38857871	cand_0557	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38870331	cand_0558	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38895353	cand_0559	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38919544	cand_0560	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38936634	cand_0561	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38948445	cand_0562	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38957458	cand_0563	FIXED	+7aa -> 807aa	38964651	MP017945
+Podmur_V2R_NC_135667.1_38967881	cand_0564	FIXED	+7aa -> 806aa	38973906	MP017951
+Podmur_V2R_NC_135667.1_38982214	cand_0565	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135667.1_38993301	cand_0567	FIXED	+7aa -> 871aa	39003872	MP013069
+Podmur_V2R_NC_135668.1_55357451	cand_0573	FIXED	+8aa -> 885aa	55357428	MP010154
+Podmur_V2R_NC_135668.1_55369087	cand_0574	FIXED	+3aa -> 888aa	55375860	MP010125
+Podmur_V2R_NC_135668.1_55402506	cand_0575	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135668.1_55419625	cand_0576	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135668.1_55471909	cand_0580	FIXED	+31aa -> 907aa	55483905	MP008420
+Podmur_V2R_NC_135668.1_55490280	cand_0581	FIXED	+39aa -> 928aa	55503980	MP000501
+Podmur_V2R_NC_135668.1_55537314	cand_0582	FIXED	+1aa -> 908aa	55545629	MP009690
+Podmur_V2R_NC_135668.1_55566696	cand_0583	FIXED	+1aa -> 882aa	55574761	MP000503
+Podmur_V2R_NC_135668.1_55585912	cand_0584	FIXED	+23aa -> 915aa	55585844	MP010110
+Podmur_V2R_NC_135668.1_55606082	cand_0586	FIXED	+10aa -> 885aa	55613729	MP010120
+Podmur_V2R_NC_135668.1_55617357	cand_0587	FIXED	+31aa -> 907aa	55617265	MP008417
+Podmur_V2R_NC_135670.1_976996	cand_0590	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_986560	cand_0591	FIXED	+2aa -> 900aa	996221	MP010122
+Podmur_V2R_NC_135670.1_997443	cand_0592	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_1009193	cand_0593	FIXED	+43aa -> 881aa	1020697	MP019283
+Podmur_V2R_NC_135670.1_1022021	cand_0594	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_1092806	cand_0599	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_1101357	cand_0600	FIXED	+6aa -> 891aa	1101340	MP008430
+Podmur_V2R_NC_135670.1_1122402	cand_0603	FIXED	+2aa -> 884aa	1131513	MP003771
+Podmur_V2R_NC_135670.1_1146660	cand_0605	FIXED	+8aa -> 830aa	1146637	MP007311
+Podmur_V2R_NC_135670.1_1192125	cand_0608	FIXED	+17aa -> 831aa	1199080	MP007299
+Podmur_V2R_NC_135670.1_1259784	cand_0614	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_1263314	cand_0615	FIXED	+17aa -> 831aa	1263264	MP007298
+Podmur_V2R_NC_135670.1_1308755	cand_0617	FIXED	+11aa -> 814aa	1315086	MP001231
+Podmur_V2R_NC_135670.1_1318746	cand_0618	FIXED	+17aa -> 839aa	1325381	MP007312
+Podmur_V2R_NC_135670.1_1337308	cand_0621	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_37838637	cand_0624	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_37859471	cand_0626	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_37871341	cand_0627	FIXED	+43aa -> 882aa	37871213	MP019287
+Podmur_V2R_NC_135670.1_37913104	cand_0630	FIXED	+10aa -> 892aa	37913075	MP010157
+Podmur_V2R_NC_135670.1_37923059	cand_0631	FIXED	+2aa -> 876aa	37933378	MP003772
+Podmur_V2R_NC_135670.1_37950454	cand_0633	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_37976867	cand_0635	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_37984064	cand_0636	FIXED	+43aa -> 882aa	37994603	MP019286
+Podmur_V2R_NC_135670.1_37997778	cand_0637	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135670.1_38004575	cand_0638	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_1206630	cand_0643	FIXED	+3aa -> 857aa	1214102	MP014675
+Podmur_V2R_NC_135672.1_1329304	cand_0645	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_1506099	cand_0651	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_3264858	cand_0679	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_3450916	cand_0685	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_3490385	cand_0687	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_3676443	cand_0693	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_3728069	cand_0695	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_5106740	cand_0698	FIXED	+31aa -> 879aa	5106648	MP014398
+Podmur_V2R_NC_135672.1_5147005	cand_0699	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_5334623	cand_0705	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_5370980	cand_0707	FIXED	+6aa -> 860aa	5383067	MP014401
+Podmur_V2R_NC_135672.1_5391649	cand_0708	FIXED	+18aa -> 800aa	5398089	MP013142
+Podmur_V2R_NC_135672.1_7090340	cand_0712	FIXED	+24aa -> 845aa	7114959	MP012150
+Podmur_V2R_NC_135672.1_7121170	cand_0713	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_7134450	cand_0714	FIXED	+18aa -> 799aa	7139126	MP013138
+Podmur_V2R_NC_135672.1_7150631	cand_0715	FIXED	+18aa -> 799aa	7150578	MP013133
+Podmur_V2R_NC_135672.1_7168545	cand_0716	FIXED	+18aa -> 797aa	7168492	MP013135
+Podmur_V2R_NC_135672.1_7203396	cand_0719	FIXED	+18aa -> 799aa	7203343	MP013143
+Podmur_V2R_NC_135672.1_7216119	cand_0721	FIXED	+18aa -> 797aa	7216066	MP013136
+Podmur_V2R_NC_135672.1_7225942	cand_0723	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135672.1_13201931	cand_0724	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_109586422	cand_0006	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_111589894	cand_0011	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121883924	cand_0084	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121932836	cand_0088	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121961575	cand_0091	residual	no clean upstream ATG in window		
+Podmur_V2R_NC_135656.1_121978792	cand_0093	residual	no clean upstream ATG in window		

@@ -1,0 +1,731 @@
+locus_id	scaffold	start	end	strand	model_id	cands	tier	skill_label	reason	lesion	reviewed	final_call	notes
+Liaoli_V2R_CM175371.1_329620027	CM175371.1	329620027	329626205	+	MP005520	cand_0003	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175371.1_331034431	CM175371.1	331034431	331036905	-	MP006587	cand_0004	INSPECT	intact	missing domain (7TM=1 ANF=0); len 420; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_1538299	CM175372.1	1538299	1545674	+	MP010594	cand_0008	INSPECT	intact	len 733		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_1550447	CM175372.1	1550447	1556558	-	MP010593	cand_0009	INSPECT	intact	len 729		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_1569562	CM175372.1	1569562	1585967	+	MP015289	cand_0010	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_1592049	CM175372.1	1592049	1598075	+	MP010591	cand_0011	INSPECT	intact	len 732		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_1605721	CM175372.1	1605721	1611721	-	MP010592	cand_0012	INSPECT	intact	len 735		Y	pseudogene	broken orf
+Liaoli_V2R_CM175372.1_1647741	CM175372.1	1647741	1658253	-	MP011957	cand_0013	INSPECT	intact	len 670		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_1942214	CM175372.1	1942214	1950867	+	MP010737	cand_0020	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_2014716	CM175372.1	2014716	2021592	+	MP010734	cand_0023	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_2030135	CM175372.1	2030135	2035650	-	MP011108	cand_0024	INSPECT	intact	len 575		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_2126708	CM175372.1	2126708	2135329	-	MP016611	cand_0029	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_2192912	CM175372.1	2192912	2201853	+	MP016619	cand_0032	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_2234018	CM175372.1	2234018	2242365	+	MP012640	cand_0033	INSPECT	intact	len 585; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_2265617	CM175372.1	2265617	2273431	+	MP012634	cand_0035	INSPECT	intact	len 585; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_2289170	CM175372.1	2289170	2297542	+	MP012631	cand_0036	INSPECT	intact	len 583; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_2302572	CM175372.1	2302572	2311585	+	MP013343	cand_0037	INSPECT	intact	len 635; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_2322533	CM175372.1	2322533	2334538	+	MP012636	cand_0038	INSPECT	intact	len 570; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_2600761	CM175372.1	2600761	2618042	-	MP004692	cand_0041	INSPECT	intact	len 720; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_2894745	CM175372.1	2894745	2904868	-	MP011264	cand_0042	INSPECT	intact	len 581; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_2943059	CM175372.1	2943059	2949476	-	MP010038	cand_0044	INSPECT	intact	len 579; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_2982093	CM175372.1	2982093	3006337	-	MP004969	cand_0046	INSPECT	intact	len 1001; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_2999039	CM175372.1	2999039	3016430	-	MP012793	cand_0047	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_3061031	CM175372.1	3061031	3093106	-	MP004964	cand_0050	INSPECT	intact	len 1011; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_3121561	CM175372.1	3121561	3127693	-	MP003232	cand_0051	INSPECT	intact	len 747		Y	intact	short + 7 exon
+Liaoli_V2R_CM175372.1_3139760	CM175372.1	3139760	3148329	+	MP010936	cand_0052	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_3183159	CM175372.1	3183159	3192648	+	MP010925	cand_0055	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_3198112	CM175372.1	3198112	3203169	-	MP010695	cand_0056	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_3257587	CM175372.1	3257587	3281254	+	MP004970	cand_0058	INSPECT	intact	len 1014; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_3276560	CM175372.1	3276560	3302549	+	MP017157	cand_0059	INSPECT	intact	missing domain (7TM=0 ANF=1); len 397; no M-start		Y	artifact	chimeric
+Liaoli_V2R_CM175372.1_3287369	CM175372.1	3287369	3293929	-	MP012027	cand_0060	INSPECT	intact	len 629		Y	intact	-
+Liaoli_V2R_CM175372.1_3328813	CM175372.1	3328813	3351142	+	MP004915	cand_0063	INSPECT	intact	len 1270; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_3357362	CM175372.1	3357362	3365980	+	MP011266	cand_0064	INSPECT	intact	len 581; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_3365760	CM175372.1	3365760	3377600	+	MP011265	cand_0065	INSPECT	intact	len 600; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_3383419	CM175372.1	3383419	3391366	+	MP010931	cand_0066	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_3464345	CM175372.1	3464345	3466586	+	MP005356	cand_0071	INSPECT	intact	missing domain (7TM=1 ANF=0); len 417; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_3473990	CM175372.1	3473990	3483629	+	MP010926	cand_0072	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_3491955	CM175372.1	3491955	3494101	+	MP017003	cand_0073	INSPECT	intact	missing domain (7TM=1 ANF=0); len 406; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_3524281	CM175372.1	3524281	3526522	+	MP005352	cand_0075	INSPECT	intact	missing domain (7TM=1 ANF=0); len 417; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_3541309	CM175372.1	3541309	3543550	+	MP005359	cand_0076	INSPECT	intact	missing domain (7TM=1 ANF=0); len 417; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_3546709	CM175372.1	3546709	3553854	+	MP002322	cand_0077	INSPECT	intact	missing domain (7TM=1 ANF=0); len 363; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_3575177	CM175372.1	3575177	3584534	+	MP010939	cand_0079	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_3619523	CM175372.1	3619523	3621773	+	MP005361	cand_0081	INSPECT	intact	missing domain (7TM=1 ANF=0); len 417; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_3665897	CM175372.1	3665897	3685988	+	MP004920	cand_0083	INSPECT	intact	len 1265; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_3680893	CM175372.1	3680893	3702550	+	MP004827	cand_0084	INSPECT	intact	len 1091; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_3693880	CM175372.1	3693880	3717475	+	MP004849	cand_0085	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_3721747	CM175372.1	3721747	3734579	-	MP010937	cand_0086	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_3733015	CM175372.1	3733015	3750473	-	MP005256	cand_0087	INSPECT	intact	len 644; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_3742527	CM175372.1	3742527	3770416	-	MP004955	cand_0088	INSPECT	intact	len 1012; no M-start		Y	pseudogene	broken orf
+Liaoli_V2R_CM175372.1_3797357	CM175372.1	3797357	3805592	-	MP015301	cand_0090	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_3813149	CM175372.1	3813149	3819947	+	MP009950	cand_0091	INSPECT	intact	missing domain (7TM=1 ANF=0); len 642		Y	intact	-
+Liaoli_V2R_CM175372.1_3848896	CM175372.1	3848896	3856797	-	MP010922	cand_0093	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_4239709	CM175372.1	4239709	4266976	+	MP005342	cand_0095	INSPECT	intact	missing domain (7TM=1 ANF=0); len 514; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_4259840	CM175372.1	4259840	4284877	+	MP004842	cand_0097	INSPECT	intact	len 1091; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_4294930	CM175372.1	4294930	4299911	-	MP020537	cand_0098	INSPECT	intact	missing domain (7TM=0 ANF=1); len 445		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_4311870	CM175372.1	4311870	4326620	+	MP016905	cand_0099	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_4336662	CM175372.1	4336662	4343974	+	MP011384	cand_0100	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_4364878	CM175372.1	4364878	4374317	-	MP010929	cand_0102	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_4382797	CM175372.1	4382797	4392982	+	MP016901	cand_0103	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_4399943	CM175372.1	4399943	4406021	-	MP004887	cand_0104	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_4414972	CM175372.1	4414972	4422597	-	MP011385	cand_0105	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_4431352	CM175372.1	4431352	4441976	+	MP009960	cand_0106	INSPECT	intact	len 642; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_4758095	CM175372.1	4758095	4766538	-	MP004468	cand_0108	INSPECT	intact	len 632; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_4967809	CM175372.1	4967809	4976774	-	MP004469	cand_0111	INSPECT	intact	len 602; no M-start		Y	intact	extended N-term
+Liaoli_V2R_CM175372.1_5047087	CM175372.1	5047087	5056964	+	MP009966	cand_0112	INSPECT	intact	missing domain (7TM=1 ANF=0); len 642; no M-start		Y	intact	extended N-term
+Liaoli_V2R_CM175372.1_5152402	CM175372.1	5152402	5174196	+	MP004829	cand_0113	INSPECT	intact	len 1086; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_5274697	CM175372.1	5274697	5281970	-	MP004467	cand_0120	INSPECT	intact	len 622; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_5303638	CM175372.1	5303638	5313428	-	MP004466	cand_0122	INSPECT	intact	len 622; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_5321815	CM175372.1	5321815	5332441	-	MP004892	cand_0123	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_5367423	CM175372.1	5367423	5375529	+	MP011978	cand_0126	INSPECT	intact	len 590		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_5409464	CM175372.1	5409464	5418073	-	MP011689	cand_0127	INSPECT	intact	len 497; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_5425475	CM175372.1	5425475	5450093	-	MP004474	cand_0128	INSPECT	intact	len 626; no M-start		Y	pseudogene	broken orf
+Liaoli_V2R_CM175372.1_5467033	CM175372.1	5467033	5477685	-	MP010714	cand_0130	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_5531521	CM175372.1	5531521	5540585	+	MP004471	cand_0131	INSPECT	intact	len 602; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_5586447	CM175372.1	5586447	5595272	+	MP004464	cand_0133	INSPECT	intact	len 611; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_5639120	CM175372.1	5639120	5648628	-	MP010940	cand_0137	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_5662495	CM175372.1	5662495	5697069	+	MP004460	cand_0138	INSPECT	intact	len 628; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_6363129	CM175372.1	6363129	6372515	+	MP004478	cand_0139	INSPECT	intact	missing domain (7TM=1 ANF=0); len 606; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_7565818	CM175372.1	7565818	7577302	-	MP004556	cand_0141	INSPECT	intact	len 661		Y	fragment	no start exon
+Liaoli_V2R_CM175372.1_7621786	CM175372.1	7621786	7630641	+	MP010188	cand_0142	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_8503172	CM175372.1	8503172	8515714	-	MP004899	cand_0145	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_8510196	CM175372.1	8510196	8538178	-	MP004926	cand_0146	INSPECT	intact	len 1266; no M-start		Y	pseudogene	broken orf
+Liaoli_V2R_CM175372.1_8545933	CM175372.1	8545933	8552657	+	MP003237	cand_0147	INSPECT	intact	len 745; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_8577379	CM175372.1	8577379	8582857	+	MP010876	cand_0148	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_8587413	CM175372.1	8587413	8594745	-	MP016923	cand_0149	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_8597437	CM175372.1	8597437	8615609	-	MP004962	cand_0150	INSPECT	intact	len 1014; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_8618368	CM175372.1	8618368	8627682	-	MP003223	cand_0151	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_8629094	CM175372.1	8629094	8638406	-	MP003218	cand_0152	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_8650366	CM175372.1	8650366	8676434	-	MP002175	cand_0154	INSPECT	intact	missing domain (7TM=1 ANF=0); len 491; no M-start		Y	intact	short
+Liaoli_V2R_CM175372.1_8690646	CM175372.1	8690646	8708982	-	MP004933	cand_0156	INSPECT	intact	len 1266; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_8722458	CM175372.1	8722458	8733882	+	MP004911	cand_0158	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_8794249	CM175372.1	8794249	8803010	-	MP011822	cand_0161	INSPECT	intact	missing domain (7TM=1 ANF=0); len 413; no M-start		Y	fragment	inbetween
+Liaoli_V2R_CM175372.1_8810496	CM175372.1	8810496	8816171	-	MP011775	cand_0163	INSPECT	intact	len 597; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175372.1_8910609	CM175372.1	8910609	8912654	-	MP020558	cand_0167	INSPECT	intact	missing domain (7TM=0 ANF=2); len 450; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_8923928	CM175372.1	8923928	8938427	+	MP002923	cand_0168	INSPECT	intact	len 590; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_8944811	CM175372.1	8944811	8955651	-	MP010671	cand_0169	INSPECT	intact	len 739; no M-start		Y	intact	extended N-term
+Liaoli_V2R_CM175372.1_8962421	CM175372.1	8962421	8989048	+	MP004960	cand_0170	INSPECT	intact	len 1014; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_9020942	CM175372.1	9020942	9027565	-	MP003226	cand_0172	INSPECT	intact	len 745; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9038507	CM175372.1	9038507	9046754	+	MP003225	cand_0173	INSPECT	intact	len 745; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9156500	CM175372.1	9156500	9162599	+	MP011771	cand_0180	INSPECT	intact	len 590; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_9177750	CM175372.1	9177750	9182682	+	MP004900	cand_0182	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9196796	CM175372.1	9196796	9203375	-	MP010874	cand_0183	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_9224453	CM175372.1	9224453	9247228	-	MP004710	cand_0185	INSPECT	intact	len 612; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_9242223	CM175372.1	9242223	9264176	-	MP004940	cand_0186	INSPECT	intact	len 1266; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_9272432	CM175372.1	9272432	9277681	-	MP016779	cand_0187	INSPECT	intact	missing domain (7TM=1 ANF=0); len 506; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175372.1_9290431	CM175372.1	9290431	9309697	+	MP009409	cand_0188	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9307093	CM175372.1	9307093	9336681	+	MP004836	cand_0189	INSPECT	intact	len 1093; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_9330321	CM175372.1	9330321	9361001	+	MP004973	cand_0190	INSPECT	intact	len 1013; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_9390815	CM175372.1	9390815	9396490	-	MP011774	cand_0194	INSPECT	intact	len 597; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175372.1_9401667	CM175372.1	9401667	9414507	+	MP003233	cand_0195	INSPECT	intact	len 745		Y	intact	-
+Liaoli_V2R_CM175372.1_9421823	CM175372.1	9421823	9430356	-	MP005370	cand_0196	INSPECT	intact	missing domain (7TM=1 ANF=0); len 417; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_9439614	CM175372.1	9439614	9466263	+	MP004963	cand_0198	INSPECT	intact	len 1014; no M-start		Y	fragment	broken orf
+Liaoli_V2R_CM175372.1_9459619	CM175372.1	9459619	9482933	+	MP020512	cand_0199	INSPECT	intact	len 909		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_9497920	CM175372.1	9497920	9524709	-	MP010815	cand_0201	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9541872	CM175372.1	9541872	9558035	+	MP017193	cand_0204	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9642332	CM175372.1	9642332	9661627	+	MP009407	cand_0208	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_9659027	CM175372.1	9659027	9664707	+	MP016747	cand_0209	INSPECT	intact	len 606; no M-start		Y	intact	-
+Liaoli_V2R_CM175372.1_9688029	CM175372.1	9688029	9719194	+	MP004972	cand_0210	INSPECT	intact	len 1013; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_9736671	CM175372.1	9736671	9746902	-	MP005280	cand_0212	INSPECT	intact	len 596; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_9752058	CM175372.1	9752058	9758288	-	MP011772	cand_0213	INSPECT	intact	len 590; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_9764620	CM175372.1	9764620	9777821	+	MP012037	cand_0215	INSPECT	intact	len 626		Y	intact	-
+Liaoli_V2R_CM175372.1_9815963	CM175372.1	9815963	9824312	+	MP009973	cand_0218	INSPECT	intact	len 642		Y	intact	-
+Liaoli_V2R_CM175372.1_12812628	CM175372.1	12812628	12824705	+	MP016629	cand_0219	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_12856826	CM175372.1	12856826	12865683	+	MP017025	cand_0220	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_12868589	CM175372.1	12868589	12875043	+	MP013322	cand_0221	INSPECT	intact	len 650; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_12880486	CM175372.1	12880486	12890053	+	MP017040	cand_0222	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_12894785	CM175372.1	12894785	12896490	+	MP016852	cand_0223	INSPECT	intact	missing domain (7TM=0 ANF=1); len 403; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175372.1_12912143	CM175372.1	12912143	12918565	+	MP017030	cand_0224	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_12922922	CM175372.1	12922922	12942792	-	MP012401	cand_0225	INSPECT	intact	len 671		Y	artifact	chimeric
+Liaoli_V2R_CM175372.1_12954541	CM175372.1	12954541	12960935	-	MP017024	cand_0226	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_12963856	CM175372.1	12963856	12974221	-	MP016565	cand_0227	INSPECT	intact	len 502; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_12994445	CM175372.1	12994445	13001630	-	MP013338	cand_0229	INSPECT	intact	len 651		Y	intact	reconstructed
+Liaoli_V2R_CM175372.1_12999984	CM175372.1	12999984	13012179	-	MP002263	cand_0230	INSPECT	intact	len 411; no M-start		Y	fragment	inbetween
+Liaoli_V2R_CM175372.1_13011255	CM175372.1	13011255	13018372	-	MP017022	cand_0231	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_14442681	CM175372.1	14442681	14471765	-	MP011494	cand_0233	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_14458178	CM175372.1	14458178	14491518	-	MP015252	cand_0234	INSPECT	intact	missing domain (7TM=1 ANF=0); len 559; no M-start		Y	pseudogene	broken orf
+Liaoli_V2R_CM175372.1_14498872	CM175372.1	14498872	14511197	-	MP011414	cand_0235	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_14537678	CM175372.1	14537678	14569154	-	MP005500	cand_0236	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_14667430	CM175372.1	14667430	14693968	-	MP011479	cand_0241	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_14698418	CM175372.1	14698418	14711303	-	MP011478	cand_0242	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_14788210	CM175372.1	14788210	14797696	+	MP011495	cand_0246	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_14812258	CM175372.1	14812258	14819404	+	MP005503	cand_0247	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_14831839	CM175372.1	14831839	14844829	+	MP011475	cand_0248	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_14850405	CM175372.1	14850405	14859663	+	MP005511	cand_0249	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_14963895	CM175372.1	14963895	14973936	+	MP005505	cand_0252	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_14975948	CM175372.1	14975948	14987363	+	MP011438	cand_0253	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_14998867	CM175372.1	14998867	15006047	+	MP006322	cand_0254	INSPECT	intact	len 600		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_15028564	CM175372.1	15028564	15041552	+	MP011471	cand_0256	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_15044891	CM175372.1	15044891	15059134	+	MP011493	cand_0257	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15058804	CM175372.1	15058804	15083844	+	MP010325	cand_0258	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15087874	CM175372.1	15087874	15104487	+	MP011486	cand_0259	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15104157	CM175372.1	15104157	15129744	+	MP010338	cand_0260	INSPECT	intact	fused/chimeric (3x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15152454	CM175372.1	15152454	15175705	+	MP011473	cand_0262	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15205948	CM175372.1	15205948	15225003	+	MP011470	cand_0264	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15224688	CM175372.1	15224688	15242432	+	MP010324	cand_0265	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15274227	CM175372.1	15274227	15300860	+	MP010315	cand_0267	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15489594	CM175372.1	15489594	15506670	-	MP011469	cand_0268	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175372.1_15510482	CM175372.1	15510482	15523066	-	MP011428	cand_0269	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175372.1_15543899	CM175372.1	15543899	15553201	-	MP011482	cand_0271	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15661506	CM175372.1	15661506	15667963	-	MP005516	cand_0272	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	extended N-term
+Liaoli_V2R_CM175372.1_15667777	CM175372.1	15667777	15683665	-	MP015185	cand_0273	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15676136	CM175372.1	15676136	15706993	-	MP010378	cand_0274	INSPECT	intact	len 1400; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175372.1_15724376	CM175372.1	15724376	15733596	+	MP011491	cand_0275	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15739011	CM175372.1	15739011	15745590	-	MP005498	cand_0276	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175372.1_15779425	CM175372.1	15779425	15788257	-	MP011484	cand_0278	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15808301	CM175372.1	15808301	15817098	-	MP011487	cand_0279	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15863706	CM175372.1	15863706	15888764	-	MP010316	cand_0282	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	-
+Liaoli_V2R_CM175372.1_15888449	CM175372.1	15888449	15897244	-	MP011472	cand_0283	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15905037	CM175372.1	15905037	15920626	-	MP011497	cand_0284	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_15962850	CM175372.1	15962850	15975381	+	MP011498	cand_0286	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175372.1_17211665	CM175372.1	17211665	17223551	-	MP009722	cand_0287	INSPECT	intact	len 701		Y	intact	extended C-term
+Liaoli_V2R_CM175374.1_85223900	CM175374.1	85223900	85233634	-	MP010638	cand_0288	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_85252968	CM175374.1	85252968	85263951	-	MP013504	cand_0289	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_85273249	CM175374.1	85273249	85286890	-	MP010640	cand_0290	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_86592245	CM175374.1	86592245	86601247	+	MP000130	cand_0291	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_86608770	CM175374.1	86608770	86640483	+	MP000126	cand_0292	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_86645527	CM175374.1	86645527	86652321	+	MP013167	cand_0293	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_86659311	CM175374.1	86659311	86668503	+	MP015606	cand_0294	INSPECT	intact	len 683; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_86674115	CM175374.1	86674115	86683013	+	MP000128	cand_0295	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175374.1_86701250	CM175374.1	86701250	86712483	+	MP013164	cand_0296	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175374.1_86729081	CM175374.1	86729081	86738253	+	MP010545	cand_0297	INSPECT	intact	len 700		Y	intact	-
+Liaoli_V2R_CM175374.1_86752949	CM175374.1	86752949	86762121	+	MP010544	cand_0298	INSPECT	intact	len 700		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_86778290	CM175374.1	86778290	86783056	+	MP006399	cand_0299	INSPECT	intact	len 691; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_87673452	CM175374.1	87673452	87686087	+	MP020213	cand_0301	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_88680129	CM175374.1	88680129	88681873	+	MP020463	cand_0303	INSPECT	intact	missing domain (7TM=0 ANF=1); len 389; no M-start		Y	intact	-
+Liaoli_V2R_CM175374.1_88681075	CM175374.1	88681075	88687005	+	MP004593	cand_0304	INSPECT	intact	len 682		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_88700632	CM175374.1	88700632	88710620	-	MP004345	cand_0305	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_88833397	CM175374.1	88833397	88839395	-	MP004594	cand_0307	INSPECT	intact	len 682		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_88838597	CM175374.1	88838597	88840304	-	MP020466	cand_0308	INSPECT	intact	missing domain (7TM=0 ANF=1); len 389; no M-start		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_89744647	CM175374.1	89744647	89754214	+	MP020008	cand_0309	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_89864508	CM175374.1	89864508	89896713	+	MP010624	cand_0311	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175374.1_89937316	CM175374.1	89937316	89943926	+	MP004549	cand_0313	INSPECT	intact	len 716		Y	intact	-
+Liaoli_V2R_CM175374.1_89972181	CM175374.1	89972181	89978849	+	MP004551	cand_0314	INSPECT	intact	len 716		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_90007166	CM175374.1	90007166	90013820	+	MP004555	cand_0315	INSPECT	intact	len 716		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_90045281	CM175374.1	90045281	90051949	+	MP004554	cand_0316	INSPECT	intact	len 716		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_90080828	CM175374.1	90080828	90086716	+	MP004553	cand_0317	INSPECT	intact	len 716		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_90308797	CM175374.1	90308797	90314549	-	MP019920	cand_0321	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175374.1_90354709	CM175374.1	90354709	90360807	-	MP007328	cand_0323	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_91380885	CM175374.1	91380885	91391006	+	MP011885	cand_0325	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_91513177	CM175374.1	91513177	91523247	+	MP018400	cand_0327	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92080397	CM175374.1	92080397	92092061	-	MP013829	cand_0330	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	-
+Liaoli_V2R_CM175374.1_92115474	CM175374.1	92115474	92122315	-	MP007177	cand_0331	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92127955	CM175374.1	92127955	92135163	-	MP012486	cand_0332	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92136648	CM175374.1	92136648	92143500	-	MP004513	cand_0333	INSPECT	intact	missing domain (7TM=1 ANF=0); len 487; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_92151235	CM175374.1	92151235	92159088	-	MP010636	cand_0334	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92165611	CM175374.1	92165611	92195969	+	MP010627	cand_0335	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_92206068	CM175374.1	92206068	92232461	+	MP010629	cand_0337	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_92231561	CM175374.1	92231561	92243944	+	MP002250	cand_0338	INSPECT	intact	len 404; no M-start		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_92241600	CM175374.1	92241600	92253645	+	MP010615	cand_0339	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92267177	CM175374.1	92267177	92272075	+	MP004540	cand_0340	INSPECT	intact	len 716		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_92308307	CM175374.1	92308307	92333593	+	MP010618	cand_0342	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92412595	CM175374.1	92412595	92419506	+	MP004522	cand_0347	INSPECT	intact	len 743		Y	intact	-
+Liaoli_V2R_CM175374.1_92428734	CM175374.1	92428734	92439334	+	MP004521	cand_0348	INSPECT	intact	len 743		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_92444585	CM175374.1	92444585	92454578	+	MP004525	cand_0349	INSPECT	intact	len 743		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_92463938	CM175374.1	92463938	92470749	+	MP004429	cand_0350	INSPECT	intact	len 715; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92477937	CM175374.1	92477937	92491587	+	MP004426	cand_0351	INSPECT	intact	len 722; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_92495717	CM175374.1	92495717	92512110	+	MP004524	cand_0352	INSPECT	intact	len 743		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_92517916	CM175374.1	92517916	92531692	+	MP004517	cand_0353	INSPECT	intact	len 749		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_92546034	CM175374.1	92546034	92565296	+	MP010560	cand_0355	INSPECT	intact	len 1042; no M-start		Y	pseudogene	broken orf
+Liaoli_V2R_CM175374.1_92619413	CM175374.1	92619413	92640470	+	MP010589	cand_0359	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_92642100	CM175374.1	92642100	92654562	+	MP004514	cand_0360	INSPECT	intact	len 746		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_92660117	CM175374.1	92660117	92672563	+	MP004515	cand_0361	INSPECT	intact	len 746		Y	intact	-
+Liaoli_V2R_CM175374.1_92679972	CM175374.1	92679972	92708477	+	MP010418	cand_0362	INSPECT	intact	len 585		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_92734419	CM175374.1	92734419	92756591	+	MP010586	cand_0364	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_92751274	CM175374.1	92751274	92770432	+	MP010576	cand_0365	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_92771432	CM175374.1	92771432	92794591	+	MP013580	cand_0366	INSPECT	intact	len 1009; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_92831168	CM175374.1	92831168	92841826	+	MP015171	cand_0368	INSPECT	intact	len 525; no M-start		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_92841541	CM175374.1	92841541	92847622	+	MP012521	cand_0369	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_92868146	CM175374.1	92868146	92892784	+	MP013578	cand_0370	INSPECT	intact	len 1008; no M-start		Y	intact	-
+Liaoli_V2R_CM175374.1_92909994	CM175374.1	92909994	92932457	+	MP010584	cand_0372	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	-
+Liaoli_V2R_CM175374.1_92978201	CM175374.1	92978201	92984421	+	MP011971	cand_0374	INSPECT	intact	len 557		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_92993199	CM175374.1	92993199	93002787	-	MP007502	cand_0375	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93019777	CM175374.1	93019777	93031695	-	MP011910	cand_0377	INSPECT	intact	len 716		Y	intact	-
+Liaoli_V2R_CM175374.1_93040884	CM175374.1	93040884	93049571	-	MP011914	cand_0378	INSPECT	intact	len 715		Y	intact	-
+Liaoli_V2R_CM175374.1_93125056	CM175374.1	93125056	93133009	-	MP011915	cand_0379	INSPECT	intact	len 715		Y	fragment	missing domain
+Liaoli_V2R_CM175374.1_93147375	CM175374.1	93147375	93154521	-	MP011913	cand_0380	INSPECT	intact	len 715		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_93159053	CM175374.1	93159053	93190569	-	MP011917	cand_0381	INSPECT	intact	len 705		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_93198193	CM175374.1	93198193	93205239	-	MP011911	cand_0382	INSPECT	intact	len 715		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_93211688	CM175374.1	93211688	93218721	-	MP011912	cand_0383	INSPECT	intact	len 715		Y	intact	-
+Liaoli_V2R_CM175374.1_93223547	CM175374.1	93223547	93233897	-	MP011919	cand_0384	INSPECT	intact	len 715		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_93288650	CM175374.1	93288650	93295332	+	MP004397	cand_0388	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93301910	CM175374.1	93301910	93308997	+	MP004398	cand_0389	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93313875	CM175374.1	93313875	93323877	+	MP004395	cand_0390	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93344430	CM175374.1	93344430	93351899	+	MP004392	cand_0392	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93365058	CM175374.1	93365058	93372173	+	MP004390	cand_0393	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93381647	CM175374.1	93381647	93388759	-	MP004455	cand_0394	INSPECT	intact	len 722; no M-start		Y	intact	extended C-term
+Liaoli_V2R_CM175374.1_93394623	CM175374.1	93394623	93402806	-	MP019250	cand_0395	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_93417946	CM175374.1	93417946	93438400	-	MP004383	cand_0397	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93440831	CM175374.1	93440831	93448001	-	MP011138	cand_0398	INSPECT	intact	missing domain (7TM=1 ANF=0); len 446; no M-start		Y	intact	-
+Liaoli_V2R_CM175374.1_93456646	CM175374.1	93456646	93464517	-	MP004420	cand_0399	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93480518	CM175374.1	93480518	93491215	-	MP004384	cand_0400	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93493519	CM175374.1	93493519	93499852	-	MP001779	cand_0401	INSPECT	intact	len 683		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_93521352	CM175374.1	93521352	93526767	-	MP016005	cand_0402	INSPECT	intact	len 698		Y	intact	-
+Liaoli_V2R_CM175374.1_93534657	CM175374.1	93534657	93545627	-	MP004382	cand_0403	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93550140	CM175374.1	93550140	93564741	-	MP004389	cand_0404	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93569406	CM175374.1	93569406	93577466	-	MP004416	cand_0405	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_93587166	CM175374.1	93587166	93600776	-	MP004391	cand_0406	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93606822	CM175374.1	93606822	93615419	-	MP001780	cand_0407	INSPECT	intact	len 683		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_93647618	CM175374.1	93647618	93660413	-	MP004386	cand_0409	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93663748	CM175374.1	93663748	93678348	-	MP004387	cand_0410	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93682468	CM175374.1	93682468	93700282	-	MP010186	cand_0411	INSPECT	intact	len 628; no M-start		Y	artifact	chimeric
+Liaoli_V2R_CM175374.1_93843168	CM175374.1	93843168	93852189	-	MP004350	cand_0414	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93856201	CM175374.1	93856201	93865538	-	MP004352	cand_0415	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93869558	CM175374.1	93869558	93878896	-	MP004351	cand_0416	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93882916	CM175374.1	93882916	93892566	-	MP004349	cand_0417	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93897849	CM175374.1	93897849	93905046	-	MP011337	cand_0418	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93908137	CM175374.1	93908137	93922358	-	MP013475	cand_0419	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_93927552	CM175374.1	93927552	93936310	+	MP011326	cand_0420	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93941292	CM175374.1	93941292	93951921	-	MP004357	cand_0421	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93973728	CM175374.1	93973728	93986860	+	MP011332	cand_0423	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_93991741	CM175374.1	93991741	94010022	+	MP011333	cand_0424	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94022443	CM175374.1	94022443	94034987	-	MP019312	cand_0425	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94041969	CM175374.1	94041969	94050307	+	MP004360	cand_0426	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94065093	CM175374.1	94065093	94068973	+	MP011320	cand_0427	INSPECT	intact	len 569; no M-start		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_94075182	CM175374.1	94075182	94089513	+	MP011329	cand_0428	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94115145	CM175374.1	94115145	94125454	-	MP011322	cand_0429	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94135032	CM175374.1	94135032	94146225	-	MP011325	cand_0430	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94153913	CM175374.1	94153913	94157074	-	MP014250	cand_0431	INSPECT	intact	len 702; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_94206980	CM175374.1	94206980	94214419	-	MP011324	cand_0433	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94219675	CM175374.1	94219675	94231374	-	MP011321	cand_0434	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94236696	CM175374.1	94236696	94263260	+	MP018947	cand_0435	INSPECT	intact	len 1285		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_94253355	CM175374.1	94253355	94277129	+	MP011340	cand_0436	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94268404	CM175374.1	94268404	94288386	+	MP004644	cand_0437	INSPECT	intact	len 1109		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94302490	CM175374.1	94302490	94325186	+	MP017457	cand_0439	INSPECT	intact	missing domain (7TM=1 ANF=0); len 386; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94317259	CM175374.1	94317259	94343221	+	MP005153	cand_0440	INSPECT	intact	len 1288		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94384288	CM175374.1	94384288	94412517	+	MP019318	cand_0445	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_94405829	CM175374.1	94405829	94425690	+	MP007411	cand_0446	INSPECT	intact	missing domain (7TM=1 ANF=0); len 368; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94418265	CM175374.1	94418265	94439006	+	MP005148	cand_0447	INSPECT	intact	len 1273; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94445057	CM175374.1	94445057	94454226	+	MP004329	cand_0448	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_94491565	CM175374.1	94491565	94522329	+	MP005150	cand_0451	INSPECT	intact	len 1261; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_94512199	CM175374.1	94512199	94539464	+	MP005158	cand_0452	INSPECT	intact	len 1264; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94527605	CM175374.1	94527605	94553174	+	MP005157	cand_0453	INSPECT	intact	len 1273; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_94564552	CM175374.1	94564552	94580445	+	MP004338	cand_0454	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_101385081	CM175374.1	101385081	101391997	-	MP013308	cand_0458	INSPECT	intact	len 657; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_101413990	CM175374.1	101413990	101420843	-	MP019102	cand_0460	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_101488950	CM175374.1	101488950	101496281	-	MP019107	cand_0463	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_101652615	CM175374.1	101652615	101657585	+	MP019087	cand_0468	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_101668683	CM175374.1	101668683	101675599	-	MP019103	cand_0469	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_101688251	CM175374.1	101688251	101695097	-	MP000843	cand_0470	INSPECT	intact	len 637; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_101883334	CM175374.1	101883334	101888317	+	MP019088	cand_0475	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_101900375	CM175374.1	101900375	101919505	+	MP012254	cand_0477	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_101930550	CM175374.1	101930550	101937431	-	MP019006	cand_0478	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102008964	CM175374.1	102008964	102013090	-	MP001012	cand_0482	INSPECT	intact	missing domain (7TM=1 ANF=0); len 375; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_102124455	CM175374.1	102124455	102127368	+	MP009753	cand_0487	INSPECT	intact	missing domain (7TM=1 ANF=0); len 417; no M-start		Y	fragment	missing domain
+Liaoli_V2R_CM175374.1_102133243	CM175374.1	102133243	102143025	-	MP012742	cand_0488	INSPECT	intact	len 555; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_102147777	CM175374.1	102147777	102156209	-	MP004254	cand_0489	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_102163647	CM175374.1	102163647	102169356	+	MP011014	cand_0490	INSPECT	intact	len 730; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102237478	CM175374.1	102237478	102245211	+	MP004530	cand_0494	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102279218	CM175374.1	102279218	102287769	+	MP011640	cand_0497	INSPECT	intact	len 731; no M-start		Y	pseudogene	stop codon
+Liaoli_V2R_CM175374.1_102293117	CM175374.1	102293117	102303359	+	MP004526	cand_0498	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102326226	CM175374.1	102326226	102332732	-	MP019098	cand_0499	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102389298	CM175374.1	102389298	102397726	-	MP011647	cand_0504	INSPECT	intact	len 722; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102405120	CM175374.1	102405120	102410857	+	MP011015	cand_0505	INSPECT	intact	len 730; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102488514	CM175374.1	102488514	102496253	+	MP004529	cand_0509	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102529994	CM175374.1	102529994	102538722	+	MP004292	cand_0511	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102544105	CM175374.1	102544105	102555127	+	MP004532	cand_0512	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102562207	CM175374.1	102562207	102570001	+	MP004527	cand_0513	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102592669	CM175374.1	102592669	102599165	-	MP019100	cand_0514	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102620893	CM175374.1	102620893	102649135	-	MP012768	cand_0516	INSPECT	intact	fused/chimeric (2x 7TM)		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_102648250	CM175374.1	102648250	102658053	-	MP011645	cand_0518	INSPECT	intact	len 726; no M-start		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_102692528	CM175374.1	102692528	102698279	+	MP011011	cand_0521	INSPECT	intact	len 730; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102758424	CM175374.1	102758424	102767130	+	MP004293	cand_0525	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102772515	CM175374.1	102772515	102780286	+	MP004531	cand_0526	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102787383	CM175374.1	102787383	102797596	+	MP004528	cand_0527	INSPECT	intact	len 695; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_102850015	CM175374.1	102850015	102856613	+	MP009864	cand_0531	INSPECT	intact	len 903; no M-start		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_102865216	CM175374.1	102865216	102872925	+	MP005479	cand_0532	INSPECT	intact	len 748		Y	intact	-
+Liaoli_V2R_CM175374.1_102879528	CM175374.1	102879528	102885987	+	MP009865	cand_0533	INSPECT	intact	len 903; no M-start		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_102894627	CM175374.1	102894627	102901841	+	MP001237	cand_0534	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_102922471	CM175374.1	102922471	102929346	-	MP004267	cand_0536	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_104215042	CM175374.1	104215042	104223690	-	MP004236	cand_0538	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_104226894	CM175374.1	104226894	104236018	-	MP010444	cand_0539	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_104247938	CM175374.1	104247938	104271144	-	MP010437	cand_0540	INSPECT	intact	len 1220; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_104270925	CM175374.1	104270925	104292424	-	MP011922	cand_0541	INSPECT	intact	fused/chimeric (2x 7TM)		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_104289281	CM175374.1	104289281	104315067	-	MP018949	cand_0542	INSPECT	intact	len 1275; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_104308254	CM175374.1	104308254	104326348	-	MP010439	cand_0543	INSPECT	intact	len 1211; no M-start		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_104524189	CM175374.1	104524189	104527857	-	MP009774	cand_0545	INSPECT	intact	len 683		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_104526732	CM175374.1	104526732	104530010	-	MP014003	cand_0546	INSPECT	intact	missing domain (7TM=0 ANF=1); len 468; no M-start		Y	fragment	inbetween
+Liaoli_V2R_CM175374.1_104563052	CM175374.1	104563052	104569305	+	MP009873	cand_0550	INSPECT	intact	len 905; no M-start		Y	intact	truncated N-term
+Liaoli_V2R_CM175374.1_104573358	CM175374.1	104573358	104579129	+	MP009877	cand_0551	INSPECT	intact	len 905; no M-start		Y	intact	truncated N-term
+Liaoli_V2R_CM175374.1_104584100	CM175374.1	104584100	104615663	+	MP009863	cand_0552	INSPECT	intact	len 910; no M-start		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_104609396	CM175374.1	104609396	104629927	+	MP009869	cand_0553	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_104624944	CM175374.1	104624944	104650008	+	MP009780	cand_0554	INSPECT	intact	len 535		Y	artifact	inbetween
+Liaoli_V2R_CM175374.1_104648762	CM175374.1	104648762	104666677	+	MP009876	cand_0555	INSPECT	intact	len 915; no M-start		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_104689721	CM175374.1	104689721	104709542	+	MP009870	cand_0557	INSPECT	intact	len 914; no M-start		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_104744789	CM175374.1	104744789	104753000	+	MP003624	cand_0559	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_104756372	CM175374.1	104756372	104765598	+	MP013392	cand_0560	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_104836943	CM175374.1	104836943	104843489	+	MP011701	cand_0564	INSPECT	intact	missing domain (7TM=0 ANF=1); len 402; no M-start		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_104841387	CM175374.1	104841387	104848667	+	MP010983	cand_0565	INSPECT	intact	len 693		Y	artifact	inbetween
+Liaoli_V2R_CM175374.1_104855498	CM175374.1	104855498	104862757	-	MP004454	cand_0566	INSPECT	intact	len 724		Y	intact	-
+Liaoli_V2R_CM175374.1_104872720	CM175374.1	104872720	104875330	-	MP003179	cand_0567	INSPECT	intact	missing domain (7TM=1 ANF=0); len 400		Y	fragment	missing domain
+Liaoli_V2R_CM175374.1_104876247	CM175374.1	104876247	104882457	-	MP011734	cand_0568	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_104899165	CM175374.1	104899165	104914931	-	MP003604	cand_0570	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_104922472	CM175374.1	104922472	104933542	-	MP011030	cand_0571	INSPECT	intact	len 592; no M-start		Y	intact	-
+Liaoli_V2R_CM175374.1_104954442	CM175374.1	104954442	104964245	-	MP003608	cand_0573	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_104982510	CM175374.1	104982510	104997667	-	MP004561	cand_0575	INSPECT	intact	missing domain (7TM=1 ANF=0); len 494		Y	fragment	missing domain
+Liaoli_V2R_CM175374.1_105007673	CM175374.1	105007673	105017257	-	MP013383	cand_0577	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_105048008	CM175374.1	105048008	105058106	+	MP003610	cand_0579	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_105063480	CM175374.1	105063480	105069701	-	MP005480	cand_0580	INSPECT	intact	len 748		Y	intact	-
+Liaoli_V2R_CM175374.1_105079002	CM175374.1	105079002	105086376	-	MP005482	cand_0581	INSPECT	intact	len 747		Y	intact	-
+Liaoli_V2R_CM175374.1_105096817	CM175374.1	105096817	105121856	-	MP009889	cand_0582	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_105120861	CM175374.1	105120861	105144395	-	MP009782	cand_0583	INSPECT	intact	len 527		Y	intact	-
+Liaoli_V2R_CM175374.1_105137668	CM175374.1	105137668	105171835	-	MP012220	cand_0584	INSPECT	intact	fused/chimeric (3x 7TM)		Y	artifact	inbetween
+Liaoli_V2R_CM175374.1_105170935	CM175374.1	105170935	105178634	-	MP008292	cand_0585	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_105198395	CM175374.1	105198395	105206753	-	MP013423	cand_0587	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_105205599	CM175374.1	105205599	105222195	-	MP009795	cand_0588	INSPECT	intact	len 521; no M-start		Y	intact	-
+Liaoli_V2R_CM175374.1_105213921	CM175374.1	105213921	105232748	-	MP001276	cand_0589	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	artifact	inbetween
+Liaoli_V2R_CM175374.1_105227888	CM175374.1	105227888	105262175	-	MP018572	cand_0590	INSPECT	intact	len 1369; no M-start		Y	intact	extended N-term
+Liaoli_V2R_CM175374.1_105276080	CM175374.1	105276080	105282420	-	MP003501	cand_0592	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_105280790	CM175374.1	105280790	105291848	-	MP013890	cand_0593	INSPECT	intact	len 1079		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_105299187	CM175374.1	105299187	105308055	-	MP003504	cand_0594	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105323664	CM175374.1	105323664	105330061	-	MP003515	cand_0595	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105328530	CM175374.1	105328530	105341753	-	MP013889	cand_0596	INSPECT	intact	len 1122		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_105349315	CM175374.1	105349315	105356195	-	MP003516	cand_0597	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105354667	CM175374.1	105354667	105377724	-	MP013878	cand_0598	INSPECT	intact	len 1127		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_105383813	CM175374.1	105383813	105390444	-	MP003499	cand_0599	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105388922	CM175374.1	105388922	105401472	-	MP013879	cand_0600	INSPECT	intact	len 1077		Y	artifact	inbetween
+Liaoli_V2R_CM175374.1_105413412	CM175374.1	105413412	105428193	-	MP013888	cand_0602	INSPECT	intact	len 1072		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_105437497	CM175374.1	105437497	105449327	-	MP003506	cand_0604	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	displaced candidate
+Liaoli_V2R_CM175374.1_105452978	CM175374.1	105452978	105465064	-	MP003512	cand_0605	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_105480777	CM175374.1	105480777	105512739	-	MP013882	cand_0607	INSPECT	intact	len 1075		Y	intact	reconstructed
+Liaoli_V2R_CM175374.1_105522156	CM175374.1	105522156	105529495	-	MP003507	cand_0608	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105535323	CM175374.1	105535323	105542686	-	MP003505	cand_0609	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_105551856	CM175374.1	105551856	105558788	-	MP003513	cand_0610	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105564547	CM175374.1	105564547	105572307	+	MP012073	cand_0611	INSPECT	intact	len 695; no M-start		Y	fragment	no start exon
+Liaoli_V2R_CM175374.1_105578714	CM175374.1	105578714	105591024	-	MP003503	cand_0612	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	artifact	chimeric
+Liaoli_V2R_CM175374.1_105634936	CM175374.1	105634936	105640571	-	MP009445	cand_0615	INSPECT	intact	len 697		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105652230	CM175374.1	105652230	105656156	-	MP004659	cand_0616	INSPECT	intact	len 679		Y	intact	recovered upstream
+Liaoli_V2R_CM175374.1_105694457	CM175374.1	105694457	105703846	-	MP011856	cand_0619	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_105711508	CM175374.1	105711508	105733247	-	MP011851	cand_0620	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_105737807	CM175374.1	105737807	105766236	-	MP004791	cand_0622	INSPECT	intact	len 1179; no M-start		N		
+Liaoli_V2R_CM175374.1_105774661	CM175374.1	105774661	105778769	-	MP012728	cand_0623	INSPECT	intact	len 683		N		
+Liaoli_V2R_CM175374.1_105776899	CM175374.1	105776899	105782636	-	MP011787	cand_0624	INSPECT	intact	missing domain (7TM=0 ANF=1); len 468; no M-start		N		
+Liaoli_V2R_CM175374.1_105789417	CM175374.1	105789417	105797124	-	MP011013	cand_0625	INSPECT	intact	len 730; no M-start		N		
+Liaoli_V2R_CM175374.1_105845989	CM175374.1	105845989	105850603	-	MP011001	cand_0629	INSPECT	intact	len 691		N		
+Liaoli_V2R_CM175374.1_105856298	CM175374.1	105856298	105860560	-	MP010988	cand_0630	INSPECT	intact	len 691		N		
+Liaoli_V2R_CM175374.1_105859735	CM175374.1	105859735	105863213	-	MP011740	cand_0631	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447; no M-start		N		
+Liaoli_V2R_CM175374.1_105870388	CM175374.1	105870388	105874419	+	MP011750	cand_0632	INSPECT	intact	missing domain (7TM=0 ANF=1); len 446; no M-start		N		
+Liaoli_V2R_CM175374.1_105873597	CM175374.1	105873597	105878233	+	MP011003	cand_0633	INSPECT	intact	len 690		N		
+Liaoli_V2R_CM175374.1_105899616	CM175374.1	105899616	105906569	+	MP009571	cand_0635	INSPECT	intact	len 744		N		
+Liaoli_V2R_CM175374.1_105914351	CM175374.1	105914351	105924182	-	MP009572	cand_0636	INSPECT	intact	len 744		N		
+Liaoli_V2R_CM175374.1_105930519	CM175374.1	105930519	105937958	+	MP009577	cand_0637	INSPECT	intact	len 744		N		
+Liaoli_V2R_CM175374.1_105943784	CM175374.1	105943784	105951685	-	MP009574	cand_0638	INSPECT	intact	len 744		N		
+Liaoli_V2R_CM175374.1_105955156	CM175374.1	105955156	105964673	-	MP009580	cand_0639	INSPECT	intact	len 743		N		
+Liaoli_V2R_CM175374.1_105972570	CM175374.1	105972570	105978494	+	MP009573	cand_0640	INSPECT	intact	len 747		N		
+Liaoli_V2R_CM175374.1_106067817	CM175374.1	106067817	106074217	+	MP009576	cand_0646	INSPECT	intact	len 744		N		
+Liaoli_V2R_CM175374.1_106071028	CM175374.1	106071028	106087016	+	MP018685	cand_0647	INSPECT	intact	missing domain (7TM=1 ANF=0); len 365; no M-start		N		
+Liaoli_V2R_CM175374.1_106080574	CM175374.1	106080574	106094752	+	MP011652	cand_0648	INSPECT	intact	missing domain (7TM=0 ANF=2); len 666		N		
+Liaoli_V2R_CM175374.1_106093348	CM175374.1	106093348	106100599	+	MP009579	cand_0649	INSPECT	intact	len 662		N		
+Liaoli_V2R_CM175374.1_106104930	CM175374.1	106104930	106113882	-	MP009578	cand_0650	INSPECT	intact	len 744; no M-start		N		
+Liaoli_V2R_CM175374.1_106120834	CM175374.1	106120834	106129904	+	MP011021	cand_0652	INSPECT	intact	len 730; no M-start		N		
+Liaoli_V2R_CM175374.1_106151016	CM175374.1	106151016	106158119	+	MP011019	cand_0653	INSPECT	intact	len 730; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106164542	CM175374.1	106164542	106170707	+	MP011018	cand_0654	INSPECT	intact	len 730; no M-start		N		
+Liaoli_V2R_CM175374.1_106174229	CM175374.1	106174229	106179903	+	MP011016	cand_0655	INSPECT	intact	len 730; no M-start		N		
+Liaoli_V2R_CM175374.1_106294091	CM175374.1	106294091	106322378	-	MP003074	cand_0663	INSPECT	intact	len 1233; no M-start		N		
+Liaoli_V2R_CM175374.1_106375744	CM175374.1	106375744	106380877	+	MP015850	cand_0667	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_106404468	CM175374.1	106404468	106410499	+	MP011974	cand_0669	INSPECT	intact	len 712		N		
+Liaoli_V2R_CM175374.1_106425313	CM175374.1	106425313	106430790	+	MP011236	cand_0671	INSPECT	intact	missing domain (7TM=0 ANF=1); len 476; no M-start		N		
+Liaoli_V2R_CM175374.1_106429989	CM175374.1	106429989	106436523	+	MP003064	cand_0672	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_106437786	CM175374.1	106437786	106441863	+	MP011237	cand_0673	INSPECT	intact	missing domain (7TM=0 ANF=1); len 476; no M-start		N		
+Liaoli_V2R_CM175374.1_106448853	CM175374.1	106448853	106452938	+	MP011238	cand_0675	INSPECT	intact	missing domain (7TM=0 ANF=1); len 476; no M-start		N		
+Liaoli_V2R_CM175374.1_106452137	CM175374.1	106452137	106458674	+	MP003065	cand_0676	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_106463099	CM175374.1	106463099	106470591	+	MP005471	cand_0677	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_106488049	CM175374.1	106488049	106502079	+	MP004217	cand_0679	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106507432	CM175374.1	106507432	106524058	+	MP013897	cand_0681	INSPECT	intact	len 1077		N		
+Liaoli_V2R_CM175374.1_106544662	CM175374.1	106544662	106551917	-	MP012061	cand_0683	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106558388	CM175374.1	106558388	106562346	+	MP011751	cand_0684	INSPECT	intact	missing domain (7TM=0 ANF=1); len 448		N		
+Liaoli_V2R_CM175374.1_106563150	CM175374.1	106563150	106565589	+	MP003190	cand_0685	INSPECT	intact	missing domain (7TM=1 ANF=0); len 400; no M-start		N		
+Liaoli_V2R_CM175374.1_106568351	CM175374.1	106568351	106596747	+	MP011006	cand_0686	INSPECT	intact	len 687; no M-start		N		
+Liaoli_V2R_CM175374.1_106593119	CM175374.1	106593119	106616143	+	MP007868	cand_0688	INSPECT	intact	len 561; no M-start		N		
+Liaoli_V2R_CM175374.1_106603464	CM175374.1	106603464	106609107	-	MP003167	cand_0689	INSPECT	intact	missing domain (7TM=1 ANF=0); len 421; no M-start		N		
+Liaoli_V2R_CM175374.1_106620759	CM175374.1	106620759	106634870	+	MP013886	cand_0690	INSPECT	intact	len 1066		N		
+Liaoli_V2R_CM175374.1_106632338	CM175374.1	106632338	106640324	+	MP012060	cand_0691	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106667090	CM175374.1	106667090	106676818	+	MP009891	cand_0693	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_106715823	CM175374.1	106715823	106726540	+	MP003606	cand_0696	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106731281	CM175374.1	106731281	106752507	+	MP011676	cand_0697	INSPECT	intact	len 1082; no M-start		N		
+Liaoli_V2R_CM175374.1_106750157	CM175374.1	106750157	106761022	+	MP010948	cand_0698	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_106792680	CM175374.1	106792680	106802758	+	MP003605	cand_0701	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_106809328	CM175374.1	106809328	106816795	+	MP011835	cand_0702	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_106853728	CM175374.1	106853728	106879258	-	MP014865	cand_0705	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_106883138	CM175374.1	106883138	106887510	-	MP010996	cand_0706	INSPECT	intact	len 691		N		
+Liaoli_V2R_CM175374.1_106886685	CM175374.1	106886685	106890564	-	MP011741	cand_0707	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447		N		
+Liaoli_V2R_CM175374.1_106896990	CM175374.1	106896990	106915047	-	MP009562	cand_0708	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106922783	CM175374.1	106922783	106931840	+	MP011748	cand_0709	INSPECT	intact	missing domain (7TM=0 ANF=1); len 446; no M-start		N		
+Liaoli_V2R_CM175374.1_106931015	CM175374.1	106931015	106950351	+	MP010987	cand_0710	INSPECT	intact	len 700		N		
+Liaoli_V2R_CM175374.1_106946576	CM175374.1	106946576	106968529	+	MP009558	cand_0711	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_106970319	CM175374.1	106970319	106975150	+	MP011745	cand_0712	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447; no M-start		N		
+Liaoli_V2R_CM175374.1_106974325	CM175374.1	106974325	106978694	+	MP010989	cand_0713	INSPECT	intact	len 692; no M-start		N		
+Liaoli_V2R_CM175374.1_106979509	CM175374.1	106979509	106984340	+	MP011742	cand_0714	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447; no M-start		N		
+Liaoli_V2R_CM175374.1_106983791	CM175374.1	106983791	106995902	+	MP007699	cand_0715	INSPECT	intact	len 600; no M-start		N		
+Liaoli_V2R_CM175374.1_106997683	CM175374.1	106997683	107002534	+	MP011746	cand_0716	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447; no M-start		N		
+Liaoli_V2R_CM175374.1_107001709	CM175374.1	107001709	107006078	+	MP010993	cand_0717	INSPECT	intact	len 692; no M-start		N		
+Liaoli_V2R_CM175374.1_107011486	CM175374.1	107011486	107014093	+	MP003182	cand_0718	INSPECT	intact	missing domain (7TM=1 ANF=0); len 401		N		
+Liaoli_V2R_CM175374.1_107015877	CM175374.1	107015877	107020728	+	MP011738	cand_0719	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447; no M-start		N		
+Liaoli_V2R_CM175374.1_107019903	CM175374.1	107019903	107024262	+	MP010999	cand_0720	INSPECT	intact	len 691		N		
+Liaoli_V2R_CM175374.1_107033682	CM175374.1	107033682	107038427	+	MP011737	cand_0721	INSPECT	intact	missing domain (7TM=0 ANF=1); len 449; no M-start		N		
+Liaoli_V2R_CM175374.1_107037596	CM175374.1	107037596	107041972	+	MP010994	cand_0722	INSPECT	intact	len 693		N		
+Liaoli_V2R_CM175374.1_107090580	CM175374.1	107090580	107094814	-	MP011002	cand_0726	INSPECT	intact	len 691		N		
+Liaoli_V2R_CM175374.1_107093989	CM175374.1	107093989	107097600	-	MP011735	cand_0727	INSPECT	intact	missing domain (7TM=0 ANF=1); len 447; no M-start		N		
+Liaoli_V2R_CM175374.1_107105980	CM175374.1	107105980	107125054	-	MP011677	cand_0729	INSPECT	intact	len 1084; no M-start		N		
+Liaoli_V2R_CM175374.1_107135696	CM175374.1	107135696	107144948	-	MP003607	cand_0730	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107177821	CM175374.1	107177821	107185318	-	MP005474	cand_0733	INSPECT	intact	len 748		N		
+Liaoli_V2R_CM175374.1_107191453	CM175374.1	107191453	107203174	-	MP018390	cand_0734	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107231128	CM175374.1	107231128	107244507	-	MP013896	cand_0736	INSPECT	intact	len 1063		N		
+Liaoli_V2R_CM175374.1_107294484	CM175374.1	107294484	107302780	-	MP011854	cand_0739	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107379729	CM175374.1	107379729	107402491	-	MP003076	cand_0745	INSPECT	intact	len 1201; no M-start		N		
+Liaoli_V2R_CM175374.1_107416286	CM175374.1	107416286	107424090	-	MP011009	cand_0746	INSPECT	intact	len 730		N		
+Liaoli_V2R_CM175374.1_107450152	CM175374.1	107450152	107453125	+	MP011763	cand_0748	INSPECT	intact	missing domain (7TM=0 ANF=1); len 460		N		
+Liaoli_V2R_CM175374.1_107457459	CM175374.1	107457459	107460773	+	MP003162	cand_0749	INSPECT	intact	missing domain (7TM=1 ANF=0); len 418; no M-start		N		
+Liaoli_V2R_CM175374.1_107500486	CM175374.1	107500486	107520369	+	MP018734	cand_0752	INSPECT	intact	len 694		N		
+Liaoli_V2R_CM175374.1_107546280	CM175374.1	107546280	107555487	+	MP011023	cand_0755	INSPECT	intact	len 730; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107563623	CM175374.1	107563623	107573093	+	MP011012	cand_0756	INSPECT	intact	len 732; no M-start		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107581724	CM175374.1	107581724	107589651	+	MP011022	cand_0757	INSPECT	intact	len 720; no M-start		N		
+Liaoli_V2R_CM175374.1_107590776	CM175374.1	107590776	107601620	+	MP011797	cand_0758	INSPECT	intact	missing domain (7TM=0 ANF=1); len 476; no M-start		N		
+Liaoli_V2R_CM175374.1_107599265	CM175374.1	107599265	107627931	+	MP011010	cand_0759	INSPECT	intact	len 732		N		
+Liaoli_V2R_CM175374.1_107649065	CM175374.1	107649065	107653789	+	MP002271	cand_0761	INSPECT	intact	len 421; no M-start		N		
+Liaoli_V2R_CM175374.1_107652388	CM175374.1	107652388	107660756	+	MP011857	cand_0762	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107665231	CM175374.1	107665231	107693220	+	MP011850	cand_0763	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107739656	CM175374.1	107739656	107748299	+	MP009895	cand_0766	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107750544	CM175374.1	107750544	107770411	+	MP003069	cand_0767	INSPECT	intact	len 1242; no M-start		N		
+Liaoli_V2R_CM175374.1_107768803	CM175374.1	107768803	107772974	+	MP001481	cand_0768	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107779144	CM175374.1	107779144	107782459	+	MP011240	cand_0769	INSPECT	intact	missing domain (7TM=0 ANF=1); len 476; no M-start		N		
+Liaoli_V2R_CM175374.1_107781658	CM175374.1	107781658	107788599	+	MP005470	cand_0770	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_107802406	CM175374.1	107802406	107809332	+	MP010124	cand_0772	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107814272	CM175374.1	107814272	107820824	+	MP003509	cand_0773	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107833102	CM175374.1	107833102	107839308	+	MP005461	cand_0774	INSPECT	intact	len 555		N		
+Liaoli_V2R_CM175374.1_107840911	CM175374.1	107840911	107853412	+	MP003518	cand_0775	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107858070	CM175374.1	107858070	107865437	-	MP004612	cand_0776	INSPECT	intact	len 727		N		
+Liaoli_V2R_CM175374.1_107871585	CM175374.1	107871585	107877813	+	MP012058	cand_0777	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107881121	CM175374.1	107881121	107888972	+	MP012059	cand_0778	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107914688	CM175374.1	107914688	107923379	+	MP009167	cand_0781	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_107944418	CM175374.1	107944418	107953418	+	MP003497	cand_0783	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_107990645	CM175374.1	107990645	107999358	+	MP011245	cand_0787	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_108006177	CM175374.1	108006177	108012521	+	MP001711	cand_0789	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_109679982	CM175374.1	109679982	109684984	-	MP004611	cand_0790	INSPECT	intact	len 745		N		
+Liaoli_V2R_CM175374.1_109699388	CM175374.1	109699388	109705041	-	MP004610	cand_0791	INSPECT	intact	len 745		N		
+Liaoli_V2R_CM175374.1_109865503	CM175374.1	109865503	109873004	+	MP011594	cand_0792	INSPECT	intact	len 712		N		
+Liaoli_V2R_CM175374.1_110279470	CM175374.1	110279470	110287675	-	MP009698	cand_0796	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110294485	CM175374.1	110294485	110304854	-	MP009703	cand_0797	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110327156	CM175374.1	110327156	110332020	-	MP011244	cand_0798	INSPECT	intact	len 684		N		
+Liaoli_V2R_CM175374.1_110334127	CM175374.1	110334127	110339455	-	MP005085	cand_0799	INSPECT	intact	missing domain (7TM=1 ANF=0); len 369; no M-start		N		
+Liaoli_V2R_CM175374.1_110420569	CM175374.1	110420569	110427928	-	MP017511	cand_0801	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110433853	CM175374.1	110433853	110440158	+	MP009704	cand_0803	INSPECT	intact	len 583		N		
+Liaoli_V2R_CM175374.1_110444878	CM175374.1	110444878	110454690	+	MP009700	cand_0804	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110473780	CM175374.1	110473780	110480280	+	MP009701	cand_0806	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110487180	CM175374.1	110487180	110495028	+	MP009702	cand_0807	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110505401	CM175374.1	110505401	110511346	-	MP001689	cand_0808	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110516417	CM175374.1	110516417	110524125	+	MP017516	cand_0809	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110528422	CM175374.1	110528422	110535186	-	MP009697	cand_0810	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110532036	CM175374.1	110532036	110546143	-	MP017554	cand_0811	INSPECT	intact	len 1283; no M-start		N		
+Liaoli_V2R_CM175374.1_110551230	CM175374.1	110551230	110558932	+	MP017515	cand_0812	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110563229	CM175374.1	110563229	110569994	-	MP009699	cand_0813	INSPECT	intact	len 725		N		
+Liaoli_V2R_CM175374.1_110566843	CM175374.1	110566843	110597819	-	MP017536	cand_0814	INSPECT	intact	len 1284; no M-start		N		
+Liaoli_V2R_CM175374.1_110618192	CM175374.1	110618192	110623757	-	MP017736	cand_0816	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110642682	CM175374.1	110642682	110649987	-	MP019691	cand_0818	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed;ceiling_901_950
+Liaoli_V2R_CM175374.1_110654829	CM175374.1	110654829	110688643	-	MP009717	cand_0819	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_110669607	CM175374.1	110669607	110676743	+	MP017483	cand_0820	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110703550	CM175374.1	110703550	110707332	+	MP011847	cand_0824	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_110717525	CM175374.1	110717525	110721302	+	MP011846	cand_0825	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_110740542	CM175374.1	110740542	110747585	-	MP011573	cand_0827	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110797352	CM175374.1	110797352	110804579	+	MP017474	cand_0831	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_110828497	CM175374.1	110828497	110835310	-	MP009714	cand_0832	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_110840091	CM175374.1	110840091	110845697	+	MP011841	cand_0833	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_110880249	CM175374.1	110880249	110886737	+	MP011845	cand_0837	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_110904255	CM175374.1	110904255	110911111	-	MP004668	cand_0840	INSPECT	intact	len 657		N		
+Liaoli_V2R_CM175374.1_111066549	CM175374.1	111066549	111080428	-	MP002570	cand_0850	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111167802	CM175374.1	111167802	111174143	-	MP003452	cand_0856	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111183717	CM175374.1	111183717	111185198	-	MP020449	cand_0857	INSPECT	intact	missing domain (7TM=0 ANF=1); len 412; no M-start		N		
+Liaoli_V2R_CM175374.1_111189285	CM175374.1	111189285	111195375	-	MP004646	cand_0859	INSPECT	intact	len 686		N		
+Liaoli_V2R_CM175374.1_111200794	CM175374.1	111200794	111211416	-	MP003713	cand_0861	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111215104	CM175374.1	111215104	111226245	-	MP004726	cand_0862	INSPECT	intact	len 634; no M-start		N		
+Liaoli_V2R_CM175374.1_111236368	CM175374.1	111236368	111262668	+	MP017723	cand_0863	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111255165	CM175374.1	111255165	111270907	+	MP017537	cand_0864	INSPECT	intact	len 1304; no M-start		N		
+Liaoli_V2R_CM175374.1_111268597	CM175374.1	111268597	111274177	+	MP017334	cand_0865	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_111281470	CM175374.1	111281470	111289143	+	MP003306	cand_0867	INSPECT	intact	len 629		N		
+Liaoli_V2R_CM175374.1_111293534	CM175374.1	111293534	111300548	+	MP003453	cand_0868	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111311804	CM175374.1	111311804	111318842	+	MP004608	cand_0870	INSPECT	intact	len 582		N		
+Liaoli_V2R_CM175374.1_111364550	CM175374.1	111364550	111386869	+	MP003421	cand_0874	INSPECT	intact	len 697		N		
+Liaoli_V2R_CM175374.1_111380809	CM175374.1	111380809	111397464	+	MP017550	cand_0875	INSPECT	intact	len 1244; no M-start		N		
+Liaoli_V2R_CM175374.1_111395706	CM175374.1	111395706	111400744	+	MP011837	cand_0876	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_111407415	CM175374.1	111407415	111412897	+	MP017487	cand_0877	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111440484	CM175374.1	111440484	111444057	-	MP011840	cand_0880	INSPECT	intact	len 684		N		
+Liaoli_V2R_CM175374.1_111464533	CM175374.1	111464533	111471821	+	MP017344	cand_0882	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_111483583	CM175374.1	111483583	111493773	+	MP015464	cand_0883	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_111499760	CM175374.1	111499760	111503457	+	MP002008	cand_0884	INSPECT	intact	len 705; no M-start		N		
+Liaoli_V2R_CM175374.1_111509900	CM175374.1	111509900	111517268	+	MP009713	cand_0885	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_111659164	CM175374.1	111659164	111668468	+	MP003303	cand_0897	INSPECT	intact	len 647		N		
+Liaoli_V2R_CM175374.1_111695461	CM175374.1	111695461	111721854	+	MP011580	cand_0902	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175374.1_111747200	CM175374.1	111747200	111762071	+	MP003300	cand_0904	INSPECT	intact	len 642		N		
+Liaoli_V2R_CM175374.1_111789892	CM175374.1	111789892	111796490	-	MP011843	cand_0907	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_111821639	CM175374.1	111821639	111847008	+	MP003428	cand_0909	INSPECT	intact	len 697		N		
+Liaoli_V2R_CM175374.1_111829236	CM175374.1	111829236	111834927	-	MP011842	cand_0910	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_111841446	CM175374.1	111841446	111859682	+	MP017553	cand_0911	INSPECT	intact	len 1260; no M-start		N		
+Liaoli_V2R_CM175374.1_111876546	CM175374.1	111876546	111882169	-	MP011844	cand_0914	INSPECT	intact	len 685		N		
+Liaoli_V2R_CM175374.1_111900747	CM175374.1	111900747	111907256	+	MP017730	cand_0917	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111914250	CM175374.1	111914250	111945037	+	MP009706	cand_0918	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111927977	CM175374.1	111927977	111935227	-	MP017475	cand_0919	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_111939572	CM175374.1	111939572	111968531	+	MP002499	cand_0920	INSPECT	intact	len 684		N		
+Liaoli_V2R_CM175374.1_111959612	CM175374.1	111959612	111981354	+	MP017548	cand_0921	INSPECT	intact	len 1271; no M-start		N		
+Liaoli_V2R_CM175374.1_112023101	CM175374.1	112023101	112029823	+	MP017942	cand_0924	INSPECT	intact	missing domain (7TM=1 ANF=0); len 400; no M-start		N		
+Liaoli_V2R_CM175374.1_112037586	CM175374.1	112037586	112042567	+	MP011257	cand_0925	INSPECT	intact	len 684; no M-start		N		
+Liaoli_V2R_CM175374.1_112046771	CM175374.1	112046771	112074243	+	MP017731	cand_0926	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_112078454	CM175374.1	112078454	112085895	+	MP017312	cand_0927	INSPECT	intact	no M-start (5'-truncated model?) -> extend to upstream ATG		Y	intact	5prime_fixed
+Liaoli_V2R_CM175374.1_112101934	CM175374.1	112101934	112109108	-	MP011979	cand_0929	INSPECT	intact	len 681		N		
+Liaoli_V2R_CM175376.1_75174568	CM175376.1	75174568	75204768	+	MP015400	cand_0932	INSPECT	intact	len 923		N		
+Liaoli_V2R_JBXAUJ010000023.1_51212	JBXAUJ010000023.1	51212	60177	+	MP004470	cand_0934	INSPECT	intact	len 602; no M-start		N		
+Liaoli_V2R_CM175372.1_1722297	CM175372.1	1722297	1731655	+	MP012548	cand_0017	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 328; no M-start		N		
+Liaoli_V2R_CM175372.1_2117116	CM175372.1	2117116	2117713	+	MP012600	cand_0028	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 204; no M-start		N		
+Liaoli_V2R_CM175372.1_2261528	CM175372.1	2261528	2262125	+	MP012596	cand_0034	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 204; no M-start		N		
+Liaoli_V2R_CM175372.1_3049916	CM175372.1	3049916	3059299	+	MP006103	cand_0049	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 233; no M-start		N		
+Liaoli_V2R_CM175372.1_3161390	CM175372.1	3161390	3185112	+	MP006158	cand_0053	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 180; no M-start		N		
+Liaoli_V2R_CM175372.1_3171589	CM175372.1	3171589	3177094	-	MP010982	cand_0054	INSPECT	fragment	len 548; no M-start		N		
+Liaoli_V2R_CM175372.1_3390577	CM175372.1	3390577	3397670	+	MP006104	cand_0067	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 257; no M-start		N		
+Liaoli_V2R_CM175372.1_4620985	CM175372.1	4620985	4621597	-	MP006132	cand_0107	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 204; no M-start		N		
+Liaoli_V2R_CM175372.1_5228055	CM175372.1	5228055	5228514	+	MP014096	cand_0116	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 207; no M-start		N		
+Liaoli_V2R_CM175372.1_8706097	CM175372.1	8706097	8717198	-	MP020527	cand_0157	INSPECT	fragment	no M-start (5'-truncated model?) -> extend to upstream ATG		N		
+Liaoli_V2R_CM175372.1_8740664	CM175372.1	8740664	8752880	-	MP014632	cand_0159	INSPECT	fragment	len 643; no M-start		N		
+Liaoli_V2R_CM175372.1_8850310	CM175372.1	8850310	8851186	-	MP009538	cand_0165	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 292; no M-start		N		
+Liaoli_V2R_CM175372.1_9155822	CM175372.1	9155822	9157127	+	MP006293	cand_0179	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 322; no M-start		N		
+Liaoli_V2R_CM175372.1_9431662	CM175372.1	9431662	9432508	-	MP016888	cand_0197	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 297; no M-start		N		
+Liaoli_V2R_CM175372.1_9531190	CM175372.1	9531190	9532495	+	MP006294	cand_0202	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 322; no M-start		N		
+Liaoli_V2R_CM175372.1_9757661	CM175372.1	9757661	9758965	-	MP006297	cand_0214	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 322; no M-start		N		
+Liaoli_V2R_CM175372.1_15923103	CM175372.1	15923103	15923871	-	MP002212	cand_0285	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 258; no M-start		N		
+Liaoli_V2R_CM175374.1_88678637	CM175374.1	88678637	88680435	+	MP018311	cand_0302	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 181; no M-start		N		
+Liaoli_V2R_CM175374.1_90317071	CM175374.1	90317071	90323674	-	MP019951	cand_0322	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 299		N		
+Liaoli_V2R_CM175374.1_93409355	CM175374.1	93409355	93410279	-	MP020403	cand_0396	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 308		N		
+Liaoli_V2R_CM175374.1_94338541	CM175374.1	94338541	94357377	+	MP012388	cand_0441	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 293; no M-start		N		
+Liaoli_V2R_CM175374.1_94360788	CM175374.1	94360788	94380966	+	MP006464	cand_0443	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 345; no M-start		N		
+Liaoli_V2R_CM175374.1_102641617	CM175374.1	102641617	102642526	+	MP008069	cand_0517	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 305; no M-start		N		
+Liaoli_V2R_CM175374.1_102806521	CM175374.1	102806521	102807655	+	MP015960	cand_0528	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 331		N		
+Liaoli_V2R_CM175374.1_104529671	CM175374.1	104529671	104532202	-	MP018023	cand_0547	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 205; no M-start		N		
+Liaoli_V2R_CM175374.1_105265902	CM175374.1	105265902	105276983	-	MP015634	cand_0591	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 297; no M-start		N		
+Liaoli_V2R_CM175374.1_105420976	CM175374.1	105420976	105439006	-	MP006449	cand_0603	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 343; no M-start		N		
+Liaoli_V2R_CM175374.1_106031499	CM175374.1	106031499	106032411	-	MP008075	cand_0643	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 303; no M-start		N		
+Liaoli_V2R_CM175374.1_106112557	CM175374.1	106112557	106137850	-	MP016299	cand_0651	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 270		N		
+Liaoli_V2R_CM175374.1_106236836	CM175374.1	106236836	106237736	+	MP019999	cand_0658	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 302; no M-start		N		
+Liaoli_V2R_CM175374.1_107913062	CM175374.1	107913062	107914988	+	MP015558	cand_0780	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 181		N		
+Liaoli_V2R_CM175374.1_107966898	CM175374.1	107966898	107970415	+	MP020408	cand_0785	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 300; no M-start		N		
+Liaoli_V2R_CM175374.1_108004218	CM175374.1	108004218	108006516	+	MP005706	cand_0788	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 189; no M-start		N		
+Liaoli_V2R_CM175374.1_109881771	CM175374.1	109881771	109883264	+	MP005732	cand_0793	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 185; no M-start		N		
+Liaoli_V2R_CM175374.1_110433087	CM175374.1	110433087	110434180	+	MP018048	cand_0802	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 185; no M-start		N		
+Liaoli_V2R_CM175374.1_110697920	CM175374.1	110697920	110698244	-	MP015518	cand_0822	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 111; no M-start		N		
+Liaoli_V2R_CM175374.1_110702080	CM175374.1	110702080	110703262	+	MP017986	cand_0823	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 188		N		
+Liaoli_V2R_CM175374.1_110871177	CM175374.1	110871177	110873921	-	MP005726	cand_0836	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 184; no M-start		N		
+Liaoli_V2R_CM175374.1_110898865	CM175374.1	110898865	110900227	-	MP018041	cand_0839	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 188; no M-start		N		
+Liaoli_V2R_CM175374.1_110929661	CM175374.1	110929661	110930985	-	MP018064	cand_0842	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 175; no M-start		N		
+Liaoli_V2R_CM175374.1_110951252	CM175374.1	110951252	110952705	-	MP018040	cand_0844	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 194; no M-start		N		
+Liaoli_V2R_CM175374.1_111008008	CM175374.1	111008008	111009490	-	MP018055	cand_0847	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 171; no M-start		N		
+Liaoli_V2R_CM175374.1_111161254	CM175374.1	111161254	111163271	-	MP005714	cand_0855	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 174; no M-start		N		
+Liaoli_V2R_CM175374.1_111184886	CM175374.1	111184886	111186592	-	MP018059	cand_0858	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 161		N		
+Liaoli_V2R_CM175374.1_111194874	CM175374.1	111194874	111197099	-	MP014115	cand_0860	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 350; no M-start		N		
+Liaoli_V2R_CM175374.1_111280578	CM175374.1	111280578	111281631	+	MP006042	cand_0866	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 155; no M-start		N		
+Liaoli_V2R_CM175374.1_111299648	CM175374.1	111299648	111302788	+	MP001959	cand_0869	INSPECT	fragment	missing domain (7TM=1 ANF=0); len 300; no M-start		N		
+Liaoli_V2R_CM175374.1_111363427	CM175374.1	111363427	111364715	+	MP018079	cand_0873	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 178; no M-start		N		
+Liaoli_V2R_CM175374.1_111463842	CM175374.1	111463842	111464836	+	MP017982	cand_0881	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 170; no M-start		N		
+Liaoli_V2R_CM175374.1_111551510	CM175374.1	111551510	111552668	-	MP017968	cand_0888	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 170; no M-start		N		
+Liaoli_V2R_CM175374.1_111613757	CM175374.1	111613757	111614599	-	MP018039	cand_0891	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 171; no M-start		N		
+Liaoli_V2R_CM175374.1_111648773	CM175374.1	111648773	111649700	+	MP005580	cand_0894	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 187; no M-start		N		
+Liaoli_V2R_CM175374.1_111658233	CM175374.1	111658233	111659329	+	MP017973	cand_0896	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 170; no M-start		N		
+Liaoli_V2R_CM175374.1_111681408	CM175374.1	111681408	111682642	+	MP018030	cand_0899	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 194; no M-start		N		
+Liaoli_V2R_CM175374.1_111693125	CM175374.1	111693125	111696384	+	MP015565	cand_0901	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 171; no M-start		N		
+Liaoli_V2R_CM175374.1_111888902	CM175374.1	111888902	111890085	+	MP018034	cand_0915	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 200; no M-start		N		
+Liaoli_V2R_CM175374.1_112108607	CM175374.1	112108607	112111884	-	MP014125	cand_0930	INSPECT	fragment	missing domain (7TM=0 ANF=1); len 354; no M-start		N		
+Liaoli_V2R_CM175372.1_1316622	CM175372.1	1316622	1322552	+	MP003211	cand_0007	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 723 of 734	N		
+Liaoli_V2R_CM175372.1_1664916	CM175372.1	1664916	1680733	-	MP010772	cand_0014	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 456 of 759	N		
+Liaoli_V2R_CM175372.1_2372880	CM175372.1	2372880	2382903	-	MP011305	cand_0039	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 418 of 667	N		
+Liaoli_V2R_CM175372.1_3869485	CM175372.1	3869485	3878578	+	MP004465	cand_0094	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 157 of 607	N		
+Liaoli_V2R_CM175372.1_5243491	CM175372.1	5243491	5248997	-	MP004894	cand_0118	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 572 of 767	N		
+Liaoli_V2R_CM175372.1_5453300	CM175372.1	5453300	5462988	-	MP010709	cand_0129	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 429 of 857	N		
+Liaoli_V2R_CM175372.1_6695000	CM175372.1	6695000	6705600	+	MP010702	cand_0140	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 860 of 864	N		
+Liaoli_V2R_CM175372.1_7634143	CM175372.1	7634143	7643584	+	MP004609	cand_0143	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 482 of 603	N		
+Liaoli_V2R_CM175372.1_8635522	CM175372.1	8635522	8645524	-	MP020528	cand_0153	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 294 of 893	N		
+Liaoli_V2R_CM175372.1_8674786	CM175372.1	8674786	8697825	-	MP020521	cand_0155	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 603 of 875	N		
+Liaoli_V2R_CM175372.1_8821344	CM175372.1	8821344	8837393	+	MP011402	cand_0164	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 620 of 777	N		
+Liaoli_V2R_CM175372.1_8993542	CM175372.1	8993542	8999042	-	MP010883	cand_0171	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 690 of 797	N		
+Liaoli_V2R_CM175372.1_9050328	CM175372.1	9050328	9061021	+	MP006365	cand_0174	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 565 of 615	N		
+Liaoli_V2R_CM175372.1_9082580	CM175372.1	9082580	9090913	+	MP005267	cand_0175	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 433 of 579	N		
+Liaoli_V2R_CM175372.1_9116197	CM175372.1	9116197	9149313	-	MP004944	cand_0178	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 314 of 1238	N		
+Liaoli_V2R_CM175372.1_9354390	CM175372.1	9354390	9367888	+	MP004883	cand_0191	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 494 of 528	N		
+Liaoli_V2R_CM175372.1_9470741	CM175372.1	9470741	9477302	-	MP010944	cand_0200	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 755 of 865	N		
+Liaoli_V2R_CM175372.1_9531868	CM175372.1	9531868	9537970	+	MP011773	cand_0203	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 395 of 590	N		
+Liaoli_V2R_CM175372.1_9572155	CM175372.1	9572155	9578768	-	MP010879	cand_0205	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 604 of 758	N		
+Liaoli_V2R_CM175372.1_9787552	CM175372.1	9787552	9817630	-	MP004758	cand_0216	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 323 of 517	N		
+Liaoli_V2R_CM175372.1_14927577	CM175372.1	14927577	14945844	+	MP010343	cand_0251	INSPECT	pseudogene	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 110 of 689	N		
+Liaoli_V2R_CM175372.1_15129414	CM175372.1	15129414	15143649	+	MP010328	cand_0261	INSPECT	pseudogene	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 61 of 700	N		
+Liaoli_V2R_CM175372.1_15175390	CM175372.1	15175390	15202052	+	MP010320	cand_0263	INSPECT	pseudogene	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 106 of 688	N		
+Liaoli_V2R_CM175372.1_15248463	CM175372.1	15248463	15274558	+	MP011476	cand_0266	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 881 of 884	N		
+Liaoli_V2R_CM175372.1_15755723	CM175372.1	15755723	15771193	-	MP010339	cand_0277	INSPECT	pseudogene	fused/chimeric (2x 7TM)	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 24 of 647	N		
+Liaoli_V2R_CM175374.1_88808027	CM175374.1	88808027	88819453	+	MP004346	cand_0306	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 576 of 743	N		
+Liaoli_V2R_CM175374.1_90572431	CM175374.1	90572431	90577062	-	MP004552	cand_0324	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 321 of 715	N		
+Liaoli_V2R_CM175374.1_92540399	CM175374.1	92540399	92549188	+	MP004436	cand_0354	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 457 of 738	N		
+Liaoli_V2R_CM175374.1_92573697	CM175374.1	92573697	92580587	+	MP008792	cand_0356	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 488 of 681	N		
+Liaoli_V2R_CM175374.1_92793697	CM175374.1	92793697	92824849	+	MP010581	cand_0367	INSPECT	pseudogene	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 1096 of 1108	N		
+Liaoli_V2R_CM175374.1_92902983	CM175374.1	92902983	92910923	+	MP004422	cand_0371	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 762 of 771	N		
+Liaoli_V2R_CM175374.1_92955734	CM175374.1	92955734	92968140	+	MP004423	cand_0373	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 758 of 767	N		
+Liaoli_V2R_CM175374.1_93958211	CM175374.1	93958211	93965247	+	MP011334	cand_0422	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 700 of 836	N		
+Liaoli_V2R_CM175374.1_94471113	CM175374.1	94471113	94481328	+	MP004339	cand_0450	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 781 of 802	N		
+Liaoli_V2R_CM175374.1_101398259	CM175374.1	101398259	101406738	-	MP004638	cand_0459	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 243 of 886	N		
+Liaoli_V2R_CM175374.1_101521804	CM175374.1	101521804	101537963	-	MP012785	cand_0464	INSPECT	pseudogene	fused/chimeric (2x 7TM)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 242 of 584	N		
+Liaoli_V2R_CM175374.1_101885978	CM175374.1	101885978	101903914	+	MP012255	cand_0476	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 86 of 905	N		
+Liaoli_V2R_CM175374.1_101950340	CM175374.1	101950340	101958806	-	MP004636	cand_0479	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 483 of 836	N		
+Liaoli_V2R_CM175374.1_101987362	CM175374.1	101987362	102004309	+	MP012256	cand_0481	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 86 of 905	N		
+Liaoli_V2R_CM175374.1_102177897	CM175374.1	102177897	102186465	-	MP004296	cand_0491	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 116 of 840	N		
+Liaoli_V2R_CM175374.1_102819834	CM175374.1	102819834	102826216	-	MP013311	cand_0529	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 95 of 615	N		
+Liaoli_V2R_CM175374.1_102833287	CM175374.1	102833287	102842844	+	MP009874	cand_0530	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 6 of 900	N		
+Liaoli_V2R_CM175374.1_104676051	CM175374.1	104676051	104683575	+	MP009885	cand_0556	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 331 of 907	N		
+Liaoli_V2R_CM175374.1_104772103	CM175374.1	104772103	104779729	+	MP003625	cand_0561	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 357 of 858	N		
+Liaoli_V2R_CM175374.1_104778835	CM175374.1	104778835	104808745	+	MP012200	cand_0562	INSPECT	pseudogene	fused/chimeric (3x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 304 of 1256	N		
+Liaoli_V2R_CM175374.1_104939384	CM175374.1	104939384	104951005	-	MP011028	cand_0572	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 8 of 605	N		
+Liaoli_V2R_CM175374.1_105463537	CM175374.1	105463537	105481566	-	MP013892	cand_0606	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 355 of 1058	N		
+Liaoli_V2R_CM175374.1_105984262	CM175374.1	105984262	106006170	-	MP004640	cand_0641	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 306 of 903	N		
+Liaoli_V2R_CM175374.1_106213588	CM175374.1	106213588	106222730	+	MP009433	cand_0657	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 837 of 842	N		
+Liaoli_V2R_CM175374.1_106262229	CM175374.1	106262229	106271638	+	MP009431	cand_0660	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 837 of 842	N		
+Liaoli_V2R_CM175374.1_106275964	CM175374.1	106275964	106285519	-	MP009430	cand_0661	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 837 of 842	N		
+Liaoli_V2R_CM175374.1_106383547	CM175374.1	106383547	106399289	+	MP011920	cand_0668	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 21 of 895	N		
+Liaoli_V2R_CM175374.1_106441062	CM175374.1	106441062	106447590	+	MP003066	cand_0674	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 368 of 636	N		
+Liaoli_V2R_CM175374.1_106682025	CM175374.1	106682025	106689708	+	MP009866	cand_0694	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 1 of 902	N		
+Liaoli_V2R_CM175374.1_106694224	CM175374.1	106694224	106707451	+	MP003619	cand_0695	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 835 of 855	N		
+Liaoli_V2R_CM175374.1_107068289	CM175374.1	107068289	107072644	+	MP011005	cand_0724	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 149 of 693	N		
+Liaoli_V2R_CM175374.1_107166594	CM175374.1	107166594	107174960	-	MP009888	cand_0732	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 33 of 905	N		
+Liaoli_V2R_CM175374.1_107238561	CM175374.1	107238561	107260210	-	MP003527	cand_0737	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 262 of 788	N		
+Liaoli_V2R_CM175374.1_107259310	CM175374.1	107259310	107281295	-	MP009447	cand_0738	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 406 of 867	N		
+Liaoli_V2R_CM175374.1_107337128	CM175374.1	107337128	107355758	-	MP011855	cand_0742	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 12 of 853	N		
+Liaoli_V2R_CM175374.1_107350959	CM175374.1	107350959	107370043	-	MP009391	cand_0743	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 601 of 883	N		
+Liaoli_V2R_CM175374.1_110338542	CM175374.1	110338542	110345303	-	MP009616	cand_0800	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 817 of 820	N		
+Liaoli_V2R_CM175374.1_110592749	CM175374.1	110592749	110611912	-	MP017541	cand_0815	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 430 of 1265	N		
+Liaoli_V2R_CM175374.1_110628679	CM175374.1	110628679	110632875	-	MP002446	cand_0817	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 396 of 726	N		
+Liaoli_V2R_CM175374.1_110692930	CM175374.1	110692930	110697514	-	MP011249	cand_0821	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 4 of 680	N		
+Liaoli_V2R_CM175374.1_110731062	CM175374.1	110731062	110734834	+	MP011848	cand_0826	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 573 of 685	N		
+Liaoli_V2R_CM175374.1_110751328	CM175374.1	110751328	110757734	+	MP017751	cand_0828	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 1 of 906	N		
+Liaoli_V2R_CM175374.1_110767050	CM175374.1	110767050	110791921	-	MP006722	cand_0829	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 775 of 850	N		
+Liaoli_V2R_CM175374.1_110847356	CM175374.1	110847356	110856225	-	MP009487	cand_0834	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 652 of 757	N		
+Liaoli_V2R_CM175374.1_111051054	CM175374.1	111051054	111057830	-	MP011577	cand_0849	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 525 of 755	N		
+Liaoli_V2R_CM175374.1_111145465	CM175374.1	111145465	111161566	-	MP017560	cand_0854	INSPECT	pseudogene	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 984 of 1266	N		
+Liaoli_V2R_CM175374.1_111417736	CM175374.1	111417736	111423233	+	MP011597	cand_0878	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 93 of 800	N		
+Liaoli_V2R_CM175374.1_111781768	CM175374.1	111781768	111787734	+	MP011940	cand_0906	INSPECT	pseudogene	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 73 of 503	N		
+Liaoli_V2R_CM175372.1_9593732	CM175372.1	9593732	9603091	-	MP011377	cand_0206	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_111001066	CM175374.1	111001066	111008200	-	MP009473	cand_0846	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175372.1_3649777	CM175372.1	3649777	3659862	+	MP011400	cand_0082	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_101730956	CM175374.1	101730956	101739253	-	MP004634	cand_0473	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175372.1_9104104	CM175372.1	9104104	9111628	+	MP010877	cand_0177	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_107375701	CM175374.1	107375701	107382711	-	MP009436	cand_0744	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_106766126	CM175374.1	106766126	106775718	+	MP003568	cand_0699	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_107078997	CM175374.1	107078997	107086144	-	MP004225	cand_0725	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_111994680	CM175374.1	111994680	112017502	+	MP017327	cand_0923	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_105679042	CM175374.1	105679042	105689258	-	MP003557	cand_0618	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_93629223	CM175374.1	93629223	93642469	-	MP004366	cand_0408	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175372.1_5349154	CM175372.1	5349154	5357315	-	MP011383	cand_0125	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_107304985	CM175374.1	107304985	107310684	-	MP009903	cand_0740	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175372.1_2169009	CM175372.1	2169009	2177681	-	MP010731	cand_0031	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_105804948	CM175374.1	105804948	105813092	+	MP003566	cand_0626	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_106416529	CM175374.1	106416529	106422402	+	MP011241	cand_0670	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_111625099	CM175374.1	111625099	111631419	-	MP011601	cand_0892	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175372.1_1222774	CM175372.1	1222774	1242850	-	MP011386	cand_0006	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_106647785	CM175374.1	106647785	106664174	+	MP020596	cand_0692	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175374.1_102064274	CM175374.1	102064274	102072730	-	MP004633	cand_0484	PASS_spotcheck	intact	clean two-domain single-7TM ORF, M-start		N		
+Liaoli_V2R_CM175372.1_14736035	CM175372.1	14736035	14750704	+	MP011437	cand_0244	FAIL_spotcheck	pseudogene	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 126 of 756	N		
+Liaoli_V2R_CM175372.1_3781922	CM175372.1	3781922	3790688	+	MP010868	cand_0089	FAIL_spotcheck	pseudogene	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 362 of 735	N		
+Liaoli_V2R_CM175374.1_92704889	CM175374.1	92704889	92735319	+	MP010546	cand_0363	FAIL_spotcheck	pseudogene	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 522 of 1067	N		
+Liaoli_V2R_CM175371.1_331036361	CM175371.1	331036361	331066281	-	MP010379	cand_0005	FAIL_spotcheck	pseudogene	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 312 of 1346	N		
+Liaoli_V2R_CM175371.1_329225529	CM175371.1	329225529	329233873	+	MP011521	cand_0002	FAIL_spotcheck	pseudogene	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 96 of 861	N		
+Liaoli_V2R_CM175374.1_111979042	CM175374.1	111979042	111988940	+	MP015468	cand_0922	FAIL_spotcheck	pseudogene	9 stop(s)/incomplete arch	9 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 2 of 872	N		
+Liaoli_V2R_CM175371.1_2692955	CM175371.1	2692955	2693827	+	MP015173	cand_0001	FAIL_spotcheck	pseudogene	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 214 of 289	N		
+Liaoli_V2R_CM175374.1_101553432	CM175374.1	101553432	101564193	-	MP004621	cand_0466	FAIL_spotcheck	pseudogene	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 871 of 903	N		
+Liaoli_V2R_CM175372.1_14596161	CM175372.1	14596161	14606530	-	MP005489	cand_0239	FAIL_spotcheck	pseudogene	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 105 of 776	N		
+Liaoli_V2R_CM175374.1_107503248	CM175374.1	107503248	107505219	-	MP005573	cand_0753	FAIL_spotcheck	pseudogene	no ANF and no 7TM domain	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 75 of 152	N		
+Liaoli_V2R_CM175374.1_107925659	CM175374.1	107925659	107939942	+	MP004458	cand_0782	FAIL_spotcheck	pseudogene	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 456 of 814	N		
+Liaoli_V2R_CM175374.1_101362424	CM175374.1	101362424	101363324	-	MP008079	cand_0456	FAIL_spotcheck	pseudogene	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 27 of 299	N		
+Liaoli_V2R_CM175374.1_110449920	CM175374.1	110449920	110475674	+	MP012961	cand_0805	FAIL_spotcheck	pseudogene	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 372 of 911	N		
+Liaoli_V2R_CM175372.1_15847909	CM175372.1	15847909	15870550	-	MP011975	cand_0281	FAIL_spotcheck	pseudogene	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 745 of 765	N		
+Liaoli_V2R_CM175372.1_4248900	CM175372.1	4248900	4250336	-	MP015379	cand_0096	FAIL_spotcheck	pseudogene	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 242 of 348	N		

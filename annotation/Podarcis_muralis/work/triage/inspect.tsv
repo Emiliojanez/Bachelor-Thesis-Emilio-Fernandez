@@ -1,0 +1,530 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Podmur_V2R_NC_135655.1_81475222	NC_135655.1	81475222	81480808	+	MP007463	intact	643	4	1	0	1	no	yes	0	cand_0001	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 643	
+Podmur_V2R_NC_135656.1_109601410	NC_135656.1	109601410	109608738	+	MP001994	intact	533	4	1	1	1	no	no	0	cand_0007	suspect	INSPECT	len 533; no M-start	
+Podmur_V2R_NC_135656.1_111536066	NC_135656.1	111536066	111564759	-	MP021082	intact	926	9	2	2	1	no	no	0	cand_0008	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_111558094	NC_135656.1	111558094	111578069	-	MP012319	intact	685	6	2	1	1	no	yes	0	cand_0009	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_111577757	NC_135656.1	111577757	111591307	-	MP021079	intact	926	9	2	1	1	no	yes	0	cand_0010	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_111595600	NC_135656.1	111595600	111614304	-	MP012316	intact	693	6	2	1	1	no	yes	0	cand_0012	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_111613992	NC_135656.1	111613992	111637590	-	MP021081	intact	926	9	2	1	1	no	no	0	cand_0013	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_118462434	NC_135656.1	118462434	118484776	+	MP006409	intact	1272	9	1	2	1	no	no	0	cand_0015	suspect	INSPECT	len 1272; no M-start	
+Podmur_V2R_NC_135656.1_118477259	NC_135656.1	118477259	118496858	+	MP006328	intact	965	7	2	1	1	no	no	0	cand_0016	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_118496543	NC_135656.1	118496543	118507441	+	MP012325	intact	722	6	2	1	1	no	yes	0	cand_0017	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_118507138	NC_135656.1	118507138	118525072	+	MP012326	intact	738	6	2	1	1	no	yes	0	cand_0018	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_118552974	NC_135656.1	118552974	118559878	+	MP007240	intact	803	5	1	1	1	no	no	0	cand_0020	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118561615	NC_135656.1	118561615	118577407	+	MP013208	intact	854	7	1	1	1	no	no	0	cand_0021	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118618459	NC_135656.1	118618459	118629722	+	MP021090	intact	504	4	1	1	1	no	yes	0	cand_0023	suspect	INSPECT	len 504	
+Podmur_V2R_NC_135656.1_118640801	NC_135656.1	118640801	118658388	-	MP006317	intact	1020	8	2	1	1	no	no	0	cand_0024	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_118683058	NC_135656.1	118683058	118718029	+	MP006278	intact	1086	9	1	1	1	no	no	0	cand_0026	suspect	INSPECT	len 1086; no M-start	
+Podmur_V2R_NC_135656.1_118725986	NC_135656.1	118725986	118746731	+	MP007595	intact	605	5	1	1	0	no	no	0	cand_0028	suspect	INSPECT	len 605; no M-start	
+Podmur_V2R_NC_135656.1_118754100	NC_135656.1	118754100	118788714	+	MP000016	intact	385	2	0	1	0	no	no	0	cand_0030	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 385; no M-start	
+Podmur_V2R_NC_135656.1_118769254	NC_135656.1	118769254	118773540	-	MP013141	intact	777	5	1	1	1	no	no	0	cand_0031	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118786852	NC_135656.1	118786852	118806454	+	MP005369	intact	479	5	1	1	1	no	no	0	cand_0032	suspect	INSPECT	len 479; no M-start	
+Podmur_V2R_NC_135656.1_118812878	NC_135656.1	118812878	118837603	+	MP013438	intact	866	6	1	1	1	no	no	0	cand_0034	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118840855	NC_135656.1	118840855	118852020	-	MP012138	intact	831	6	1	1	1	no	no	0	cand_0035	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118854463	NC_135656.1	118854463	118861264	-	MP016287	intact	638	6	1	1	1	no	yes	0	cand_0036	suspect	INSPECT	len 638	
+Podmur_V2R_NC_135656.1_118880177	NC_135656.1	118880177	118888123	-	MP013375	intact	756	6	1	1	1	no	no	0	cand_0037	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118884387	NC_135656.1	118884387	118897754	-	MP010668	intact	878	8	1	1	1	no	no	0	cand_0038	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_118892110	NC_135656.1	118892110	118917998	-	MP006390	intact	1264	9	1	2	1	no	no	0	cand_0039	suspect	INSPECT	len 1264; no M-start	
+Podmur_V2R_NC_135656.1_118921109	NC_135656.1	118921109	118947987	+	MP006302	intact	1014	7	2	1	1	no	no	0	cand_0040	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_120516584	NC_135656.1	120516584	120523513	-	MP016224	intact	480	4	1	0	1	no	no	0	cand_0043	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 480; no M-start	
+Podmur_V2R_NC_135656.1_120544325	NC_135656.1	120544325	120552171	-	MP002909	intact	585	5	1	1	1	no	yes	0	cand_0045	suspect	INSPECT	len 585	
+Podmur_V2R_NC_135656.1_120933785	NC_135656.1	120933785	120949667	+	MP013201	intact	847	6	1	1	1	no	no	0	cand_0055	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_120999086	NC_135656.1	120999086	121021956	-	MP007485	intact	662	6	1	1	1	no	no	0	cand_0057	suspect	INSPECT	len 662; no M-start	
+Podmur_V2R_NC_135656.1_121032102	NC_135656.1	121032102	121052852	+	MP013392	intact	785	5	1	1	1	no	no	0	cand_0058	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_121078875	NC_135656.1	121078875	121088068	-	MP013241	intact	855	6	1	1	1	no	no	0	cand_0060	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_121089842	NC_135656.1	121089842	121097373	-	MP021117	intact	625	6	1	1	1	no	yes	0	cand_0061	suspect	INSPECT	len 625	
+Podmur_V2R_NC_135656.1_121100950	NC_135656.1	121100950	121107329	-	MP021118	intact	517	4	1	0	1	no	no	0	cand_0062	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 517; no M-start	
+Podmur_V2R_NC_135656.1_121114215	NC_135656.1	121114215	121121606	+	MP002952	intact	543	4	1	1	0	no	no	0	cand_0063	suspect	INSPECT	len 543; no M-start	
+Podmur_V2R_NC_135656.1_121181150	NC_135656.1	121181150	121194571	-	MP012333	intact	706	6	2	1	1	no	yes	0	cand_0067	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_121238152	NC_135656.1	121238152	121247157	+	MP013437	intact	860	6	1	1	1	no	no	0	cand_0071	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_121251965	NC_135656.1	121251965	121263937	-	MP012136	intact	829	6	1	1	1	no	no	0	cand_0072	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_121277443	NC_135656.1	121277443	121282706	+	MP021121	intact	739	5	1	1	1	no	yes	0	cand_0073	suspect	INSPECT	len 739	
+Podmur_V2R_NC_135656.1_121301721	NC_135656.1	121301721	121306977	+	MP021122	intact	739	5	1	1	1	no	yes	0	cand_0075	suspect	INSPECT	len 739	
+Podmur_V2R_NC_135656.1_121348962	NC_135656.1	121348962	121354819	+	MP021123	intact	739	5	1	1	1	no	yes	0	cand_0078	suspect	INSPECT	len 739	
+Podmur_V2R_NC_135656.1_121373368	NC_135656.1	121373368	121398834	-	MP013197	intact	855	6	1	1	1	no	no	0	cand_0080	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_121402795	NC_135656.1	121402795	121412992	+	MP021092	intact	500	4	1	0	1	no	yes	0	cand_0081	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 500	
+Podmur_V2R_NC_135656.1_121412686	NC_135656.1	121412686	121423195	+	MP012317	intact	702	6	2	1	1	no	yes	0	cand_0082	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_121894027	NC_135656.1	121894027	121902925	-	MP007492	intact	680	6	1	1	1	no	no	0	cand_0085	suspect	INSPECT	len 680; no M-start	
+Podmur_V2R_NC_135656.1_121925850	NC_135656.1	121925850	121935035	-	MP021139	intact	516	5	1	1	1	no	yes	0	cand_0087	suspect	INSPECT	len 516	
+Podmur_V2R_NC_135656.1_121944769	NC_135656.1	121944769	121952503	-	MP021143	intact	516	5	1	1	1	no	no	0	cand_0089	suspect	INSPECT	len 516; no M-start	
+Podmur_V2R_NC_135656.1_121955943	NC_135656.1	121955943	121963019	-	MP021144	intact	516	5	1	1	1	no	yes	0	cand_0090	suspect	INSPECT	len 516	
+Podmur_V2R_NC_135656.1_121971309	NC_135656.1	121971309	121980398	-	MP021137	intact	516	5	1	1	1	no	yes	0	cand_0092	suspect	INSPECT	len 516	
+Podmur_V2R_NC_135656.1_121984873	NC_135656.1	121984873	122005667	-	MP006323	intact	1003	8	2	1	1	no	no	0	cand_0094	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_121997957	NC_135656.1	121997957	122018447	-	MP014330	intact	853	6	1	1	1	no	no	0	cand_0095	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_122023269	NC_135656.1	122023269	122040946	-	MP006412	intact	1281	9	1	2	1	no	no	0	cand_0097	suspect	INSPECT	len 1281; no M-start	
+Podmur_V2R_NC_135656.1_122043985	NC_135656.1	122043985	122054067	-	MP007799	intact	796	7	1	1	1	no	no	0	cand_0098	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_122471280	NC_135656.1	122471280	122505113	-	MP006275	intact	1090	9	1	2	1	no	no	0	cand_0101	suspect	INSPECT	len 1090; no M-start	
+Podmur_V2R_NC_135656.1_122486876	NC_135656.1	122486876	122519353	+	MP019834	intact	430	4	1	0	0	no	no	0	cand_0102	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 430; no M-start	
+Podmur_V2R_NC_135656.1_122611332	NC_135656.1	122611332	122620841	+	MP007801	intact	780	7	1	1	1	no	no	0	cand_0103	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_122759159	NC_135656.1	122759159	122777165	+	MP012195	intact	407	3	1	0	1	no	yes	0	cand_0108	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 407	
+Podmur_V2R_NC_135656.1_122769264	NC_135656.1	122769264	122788330	+	MP013123	intact	767	5	1	1	1	no	no	0	cand_0109	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_122820778	NC_135656.1	122820778	122830675	-	MP013160	intact	853	6	1	1	1	no	no	0	cand_0110	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_122845886	NC_135656.1	122845886	122853197	+	MP014317	intact	834	6	1	1	1	no	no	0	cand_0111	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_122905833	NC_135656.1	122905833	122914493	-	MP021177	intact	747	5	1	1	0	no	yes	0	cand_0115	suspect	INSPECT	len 747	
+Podmur_V2R_NC_135656.1_122937497	NC_135656.1	122937497	122946360	-	MP021176	intact	747	5	1	1	0	no	yes	0	cand_0117	suspect	INSPECT	len 747	
+Podmur_V2R_NC_135656.1_122970032	NC_135656.1	122970032	122986699	-	MP006259	intact	562	4	1	1	1	no	yes	0	cand_0119	suspect	INSPECT	len 562	
+Podmur_V2R_NC_135656.1_122983084	NC_135656.1	122983084	123005685	-	MP006413	intact	1256	9	1	2	1	no	no	0	cand_0120	suspect	INSPECT	len 1256; no M-start	
+Podmur_V2R_NC_135656.1_123047274	NC_135656.1	123047274	123054700	+	MP013181	intact	847	6	1	1	1	no	no	0	cand_0121	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_123146940	NC_135656.1	123146940	123156960	-	MP013210	intact	838	6	1	1	1	no	no	0	cand_0123	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_123161896	NC_135656.1	123161896	123169267	+	MP013696	intact	594	5	1	1	1	no	no	0	cand_0124	suspect	INSPECT	len 594; no M-start	
+Podmur_V2R_NC_135656.1_123177059	NC_135656.1	123177059	123185109	+	MP021180	intact	691	5	1	1	1	no	yes	0	cand_0125	suspect	INSPECT	len 691	
+Podmur_V2R_NC_135656.1_123625448	NC_135656.1	123625448	123652796	+	MP012876	intact	735	5	1	1	1	no	no	0	cand_0129	suspect	INSPECT	len 735; no M-start	
+Podmur_V2R_NC_135656.1_124103142	NC_135656.1	124103142	124120716	+	MP006408	intact	1259	9	1	2	1	no	no	0	cand_0131	suspect	INSPECT	len 1259; no M-start	
+Podmur_V2R_NC_135656.1_124127432	NC_135656.1	124127432	124132101	-	MP013122	intact	782	5	1	1	1	no	no	0	cand_0132	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_124131816	NC_135656.1	124131816	124141480	-	MP006347	intact	504	4	1	1	0	no	no	0	cand_0133	suspect	INSPECT	len 504; no M-start	
+Podmur_V2R_NC_135656.1_124136751	NC_135656.1	124136751	124146800	-	MP012344	intact	710	6	2	1	1	no	yes	0	cand_0134	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135656.1_124146671	NC_135656.1	124146671	124151679	-	MP006272	intact	566	4	1	1	1	no	yes	0	cand_0135	suspect	INSPECT	len 566	
+Podmur_V2R_NC_135656.1_124161721	NC_135656.1	124161721	124195443	-	MP014335	intact	828	6	1	1	1	no	no	0	cand_0137	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_124183146	NC_135656.1	124183146	124209985	-	MP014347	intact	732	5	1	1	0	no	yes	0	cand_0138	suspect	INSPECT	len 732	
+Podmur_V2R_NC_135656.1_124200147	NC_135656.1	124200147	124223902	-	MP006414	intact	1265	9	1	2	1	no	no	0	cand_0139	suspect	INSPECT	len 1265; no M-start	
+Podmur_V2R_NC_135660.1_21901924	NC_135660.1	21901924	21934142	-	MP020035	intact	923	6	1	1	1	no	yes	0	cand_0140	suspect	INSPECT	len 923	
+Podmur_V2R_NC_135666.1_532817	NC_135666.1	532817	541651	-	MP013213	intact	874	6	1	1	1	no	no	0	cand_0147	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135666.1_540031	NC_135666.1	540031	545822	-	MP002263	intact	411	2	1	0	0	no	no	0	cand_0148	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 411; no M-start	
+Podmur_V2R_NC_135666.1_544880	NC_135666.1	544880	563526	-	MP008433	intact	955	7	1	1	1	no	no	0	cand_0149	suspect	INSPECT	len 955; no M-start	
+Podmur_V2R_NC_135666.1_564955	NC_135666.1	564955	576148	-	MP010124	intact	877	6	1	1	1	no	no	0	cand_0150	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135666.1_1039805	NC_135666.1	1039805	1047030	-	MP021192	intact	868	6	1	1	1	no	no	0	cand_0151	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135666.1_1073556	NC_135666.1	1073556	1083491	-	MP021191	intact	825	6	1	1	1	no	no	0	cand_0153	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135666.1_1117770	NC_135666.1	1117770	1123080	+	MP013131	intact	786	5	1	1	1	no	no	0	cand_0154	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_7974589	NC_135667.1	7974589	7978799	+	MP021196	intact	685	4	1	1	1	no	yes	0	cand_0157	suspect	INSPECT	len 685	
+Podmur_V2R_NC_135667.1_7981898	NC_135667.1	7981898	7987937	+	MP021194	intact	586	5	1	1	1	no	yes	0	cand_0158	suspect	INSPECT	len 586	
+Podmur_V2R_NC_135667.1_7995653	NC_135667.1	7995653	8000801	+	MP021195	intact	684	4	1	1	1	no	yes	0	cand_0160	suspect	INSPECT	len 684	
+Podmur_V2R_NC_135667.1_8025753	NC_135667.1	8025753	8041398	+	MP007141	intact	1098	9	1	2	1	no	yes	0	cand_0163	suspect	INSPECT	len 1098	
+Podmur_V2R_NC_135667.1_8040501	NC_135667.1	8040501	8056052	+	MP006622	intact	366	2	1	0	0	no	no	0	cand_0164	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 366; no M-start	
+Podmur_V2R_NC_135667.1_8059497	NC_135667.1	8059497	8064617	+	MP002487	intact	684	4	1	1	1	no	yes	0	cand_0165	suspect	INSPECT	len 684	
+Podmur_V2R_NC_135667.1_8094991	NC_135667.1	8094991	8100504	+	MP002540	intact	871	6	1	1	1	no	no	0	cand_0168	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8198323	NC_135667.1	8198323	8205075	-	MP002443	intact	800	5	1	1	1	no	no	0	cand_0177	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8235913	NC_135667.1	8235913	8242037	-	MP004149	intact	860	6	1	1	1	no	no	0	cand_0179	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8245489	NC_135667.1	8245489	8253813	-	MP021205	intact	859	7	1	1	1	no	no	0	cand_0180	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8276995	NC_135667.1	8276995	8291709	+	MP021215	intact	716	7	1	1	1	no	no	0	cand_0182	suspect	INSPECT	len 716; no M-start	
+Podmur_V2R_NC_135667.1_8314372	NC_135667.1	8314372	8325671	+	MP021211	intact	709	6	1	1	1	no	yes	0	cand_0184	suspect	INSPECT	len 709	
+Podmur_V2R_NC_135667.1_8352111	NC_135667.1	8352111	8360342	+	MP004403	intact	727	4	1	1	1	no	no	0	cand_0186	suspect	INSPECT	len 727; no M-start	
+Podmur_V2R_NC_135667.1_8364386	NC_135667.1	8364386	8374211	+	MP021213	intact	709	6	1	1	1	no	no	0	cand_0187	suspect	INSPECT	len 709; no M-start	
+Podmur_V2R_NC_135667.1_8391879	NC_135667.1	8391879	8400626	+	MP021216	intact	709	6	1	1	1	no	no	0	cand_0189	suspect	INSPECT	len 709; no M-start	
+Podmur_V2R_NC_135667.1_8411211	NC_135667.1	8411211	8420129	+	MP002526	intact	878	6	1	1	1	no	no	0	cand_0191	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8421679	NC_135667.1	8421679	8430923	+	MP002524	intact	880	6	1	1	1	no	no	0	cand_0192	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8434513	NC_135667.1	8434513	8441442	+	MP002447	intact	806	5	1	1	1	no	no	0	cand_0193	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8459578	NC_135667.1	8459578	8483311	+	MP021240	intact	1277	9	1	2	1	no	no	0	cand_0195	suspect	INSPECT	len 1277; no M-start	
+Podmur_V2R_NC_135667.1_8480783	NC_135667.1	8480783	8495502	+	MP021237	intact	1313	8	1	2	1	no	no	0	cand_0196	suspect	INSPECT	len 1313; no M-start	
+Podmur_V2R_NC_135667.1_8517058	NC_135667.1	8517058	8534878	+	MP021234	intact	1292	9	1	2	1	no	yes	0	cand_0199	suspect	INSPECT	len 1292	
+Podmur_V2R_NC_135667.1_8529608	NC_135667.1	8529608	8547751	+	MP021239	intact	1286	8	1	2	1	no	yes	0	cand_0200	suspect	INSPECT	len 1286	
+Podmur_V2R_NC_135667.1_8544426	NC_135667.1	8544426	8551403	+	MP004107	intact	856	6	1	1	1	no	no	0	cand_0201	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8564034	NC_135667.1	8564034	8574913	+	MP002522	intact	876	6	1	1	1	no	no	0	cand_0203	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8607647	NC_135667.1	8607647	8638651	+	MP004137	intact	854	6	1	1	1	no	no	0	cand_0207	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8658385	NC_135667.1	8658385	8664376	-	MP020109	intact	824	5	1	1	1	no	no	0	cand_0210	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8662131	NC_135667.1	8662131	8673518	-	MP021245	intact	1316	8	1	2	1	no	no	0	cand_0211	suspect	INSPECT	len 1316; no M-start	
+Podmur_V2R_NC_135667.1_8680145	NC_135667.1	8680145	8684834	+	MP004084	intact	684	4	1	1	1	no	yes	0	cand_0212	suspect	INSPECT	len 684	
+Podmur_V2R_NC_135667.1_8697943	NC_135667.1	8697943	8705964	+	MP007899	intact	806	5	1	1	0	no	no	0	cand_0214	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8718318	NC_135667.1	8718318	8740024	+	MP021243	intact	1320	8	1	2	1	no	no	0	cand_0215	suspect	INSPECT	len 1320; no M-start	
+Podmur_V2R_NC_135667.1_8736269	NC_135667.1	8736269	8755201	+	MP007145	intact	1085	9	1	2	1	no	no	0	cand_0216	suspect	INSPECT	len 1085; no M-start	
+Podmur_V2R_NC_135667.1_8764739	NC_135667.1	8764739	8771495	+	MP008795	intact	874	6	1	1	1	no	no	0	cand_0217	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8862658	NC_135667.1	8862658	8870090	+	MP020105	intact	828	5	1	1	1	no	no	0	cand_0223	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_8902885	NC_135667.1	8902885	8905923	+	MP005928	intact	682	4	1	1	1	no	yes	0	cand_0226	suspect	INSPECT	len 682	
+Podmur_V2R_NC_135667.1_8937676	NC_135667.1	8937676	8948328	+	MP021257	intact	920	6	1	1	1	no	yes	0	cand_0229	suspect	INSPECT	len 920	
+Podmur_V2R_NC_135667.1_8952891	NC_135667.1	8952891	8957829	+	MP016325	intact	681	4	1	1	1	no	no	0	cand_0230	suspect	INSPECT	len 681; no M-start	
+Podmur_V2R_NC_135667.1_9050314	NC_135667.1	9050314	9060592	-	MP021258	intact	589	6	1	0	1	no	yes	0	cand_0231	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 589	
+Podmur_V2R_NC_135667.1_9207931	NC_135667.1	9207931	9212731	+	MP002436	intact	804	5	1	1	1	no	no	0	cand_0233	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_9222377	NC_135667.1	9222377	9228166	+	MP005912	intact	681	4	1	1	1	no	yes	0	cand_0234	suspect	INSPECT	len 681	
+Podmur_V2R_NC_135667.1_9348883	NC_135667.1	9348883	9364973	+	MP002530	intact	876	6	1	1	1	no	no	0	cand_0240	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_9375339	NC_135667.1	9375339	9378144	+	MP002625	intact	683	4	1	1	1	no	yes	0	cand_0242	suspect	INSPECT	len 683	
+Podmur_V2R_NC_135667.1_9382766	NC_135667.1	9382766	9388656	+	MP021265	intact	596	5	1	1	1	no	yes	0	cand_0243	suspect	INSPECT	len 596	
+Podmur_V2R_NC_135667.1_9392525	NC_135667.1	9392525	9396245	+	MP002448	intact	804	5	1	1	1	no	no	0	cand_0244	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_9427408	NC_135667.1	9427408	9432007	+	MP001996	intact	706	4	1	1	1	no	no	0	cand_0247	suspect	INSPECT	len 706; no M-start	
+Podmur_V2R_NC_135667.1_9447261	NC_135667.1	9447261	9451923	+	MP002623	intact	685	4	1	1	1	no	yes	0	cand_0249	suspect	INSPECT	len 685	
+Podmur_V2R_NC_135667.1_9456664	NC_135667.1	9456664	9461937	+	MP004486	intact	871	6	1	1	1	no	no	0	cand_0250	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_9469525	NC_135667.1	9469525	9481571	+	MP002005	intact	710	5	1	1	1	no	no	0	cand_0251	suspect	INSPECT	len 710; no M-start	
+Podmur_V2R_NC_135667.1_10069965	NC_135667.1	10069965	10076818	-	MP015635	intact	685	4	1	1	1	no	yes	0	cand_0253	suspect	INSPECT	len 685	
+Podmur_V2R_NC_135667.1_10103852	NC_135667.1	10103852	10110296	-	MP015688	intact	685	4	1	1	1	no	yes	0	cand_0255	suspect	INSPECT	len 685	
+Podmur_V2R_NC_135667.1_10138437	NC_135667.1	10138437	10143342	-	MP010418	intact	814	5	1	1	1	no	no	0	cand_0256	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10149297	NC_135667.1	10149297	10154346	-	MP002431	intact	803	5	1	1	1	no	no	0	cand_0257	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10159701	NC_135667.1	10159701	10163900	-	MP007939	intact	786	5	1	1	1	no	no	0	cand_0258	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10206090	NC_135667.1	10206090	10212726	+	MP003776	intact	878	6	1	1	1	no	no	0	cand_0260	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10215284	NC_135667.1	10215284	10223588	+	MP005304	intact	865	6	1	1	1	no	no	0	cand_0261	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10228536	NC_135667.1	10228536	10236656	+	MP010394	intact	809	5	1	1	1	no	no	0	cand_0262	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10241401	NC_135667.1	10241401	10266126	+	MP003782	intact	874	6	1	1	1	no	no	0	cand_0263	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10265223	NC_135667.1	10265223	10274630	+	MP002266	intact	420	2	1	1	0	no	no	0	cand_0264	suspect	INSPECT	len 420; no M-start	
+Podmur_V2R_NC_135667.1_10274324	NC_135667.1	10274324	10280657	+	MP010430	intact	804	5	1	1	1	no	no	0	cand_0265	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10288756	NC_135667.1	10288756	10295015	+	MP001611	intact	689	4	1	1	1	no	yes	0	cand_0266	suspect	INSPECT	len 689	
+Podmur_V2R_NC_135667.1_10299615	NC_135667.1	10299615	10311371	+	MP003780	intact	877	6	1	1	1	no	no	0	cand_0267	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10350420	NC_135667.1	10350420	10357427	+	MP003787	intact	871	6	1	1	1	no	no	0	cand_0269	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10371014	NC_135667.1	10371014	10378121	+	MP003790	intact	874	6	1	1	1	no	no	0	cand_0270	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10382287	NC_135667.1	10382287	10392026	+	MP003785	intact	874	6	1	1	1	no	no	0	cand_0271	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10399554	NC_135667.1	10399554	10428775	+	MP017305	intact	961	7	1	2	1	no	no	0	cand_0272	suspect	INSPECT	len 961; no M-start	
+Podmur_V2R_NC_135667.1_10431441	NC_135667.1	10431441	10441133	+	MP003781	intact	875	6	1	1	1	no	no	0	cand_0273	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_10444895	NC_135667.1	10444895	10451403	+	MP017524	intact	816	5	1	1	1	no	no	0	cand_0274	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11331236	NC_135667.1	11331236	11355787	-	MP010388	intact	814	5	1	1	1	no	no	0	cand_0275	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11362080	NC_135667.1	11362080	11374480	-	MP003777	intact	879	6	1	1	1	no	no	0	cand_0276	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11377941	NC_135667.1	11377941	11384442	-	MP019012	intact	816	5	1	1	1	no	no	0	cand_0277	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11390483	NC_135667.1	11390483	11398332	-	MP010463	intact	916	6	1	1	1	no	yes	0	cand_0278	suspect	INSPECT	len 916	
+Podmur_V2R_NC_135667.1_11401205	NC_135667.1	11401205	11415747	-	MP010496	intact	862	6	1	1	1	no	no	0	cand_0279	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11463384	NC_135667.1	11463384	11474489	-	MP010484	intact	864	6	1	1	1	no	no	0	cand_0281	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11476612	NC_135667.1	11476612	11484552	-	MP010422	intact	807	5	1	1	1	no	no	0	cand_0282	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11488890	NC_135667.1	11488890	11498409	-	MP010485	intact	860	6	1	1	1	no	no	0	cand_0283	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11501306	NC_135667.1	11501306	11511042	-	MP003791	intact	877	6	1	1	1	no	no	0	cand_0284	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11513991	NC_135667.1	11513991	11522911	-	MP019020	intact	833	5	1	1	1	no	no	0	cand_0285	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11532385	NC_135667.1	11532385	11554459	-	MP019013	intact	831	5	1	1	1	no	no	0	cand_0286	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11544522	NC_135667.1	11544522	11566673	-	MP017308	intact	978	7	1	2	1	no	no	0	cand_0287	suspect	INSPECT	len 978; no M-start	
+Podmur_V2R_NC_135667.1_11558463	NC_135667.1	11558463	11583777	-	MP017367	intact	733	6	1	1	1	no	yes	0	cand_0288	suspect	INSPECT	len 733	
+Podmur_V2R_NC_135667.1_11572655	NC_135667.1	11572655	11600999	-	MP010431	intact	840	6	1	1	1	no	no	0	cand_0289	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11600868	NC_135667.1	11600868	11610592	-	MP010423	intact	809	5	1	1	1	no	no	0	cand_0290	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11613100	NC_135667.1	11613100	11619137	-	MP021299	intact	691	4	1	1	1	no	yes	0	cand_0291	suspect	INSPECT	len 691	
+Podmur_V2R_NC_135667.1_11631015	NC_135667.1	11631015	11635508	+	MP021300	intact	690	4	1	1	1	no	no	0	cand_0293	suspect	INSPECT	len 690; no M-start	
+Podmur_V2R_NC_135667.1_11641237	NC_135667.1	11641237	11647648	+	MP010271	intact	807	5	1	1	1	no	no	0	cand_0294	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11664754	NC_135667.1	11664754	11670579	+	MP021301	intact	690	4	1	1	1	no	yes	0	cand_0295	suspect	INSPECT	len 690	
+Podmur_V2R_NC_135667.1_11685207	NC_135667.1	11685207	11690129	-	MP021302	intact	690	4	1	1	1	no	no	0	cand_0297	suspect	INSPECT	len 690; no M-start	
+Podmur_V2R_NC_135667.1_11697639	NC_135667.1	11697639	11709053	-	MP021640	intact	521	4	1	1	1	no	no	0	cand_0299	suspect	INSPECT	len 521; no M-start	
+Podmur_V2R_NC_135667.1_11727454	NC_135667.1	11727454	11736852	+	MP017533	intact	817	5	1	1	1	no	no	0	cand_0302	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11760649	NC_135667.1	11760649	11766638	-	MP021304	intact	608	5	1	1	0	no	yes	0	cand_0305	suspect	INSPECT	len 608	
+Podmur_V2R_NC_135667.1_11803093	NC_135667.1	11803093	11808415	-	MP021310	intact	686	4	1	1	1	no	yes	0	cand_0308	suspect	INSPECT	len 686	
+Podmur_V2R_NC_135667.1_11806858	NC_135667.1	11806858	11810590	-	MP018465	intact	509	4	0	1	0	no	yes	0	cand_0309	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 509	
+Podmur_V2R_NC_135667.1_11812816	NC_135667.1	11812816	11822939	-	MP021312	intact	685	4	1	1	1	no	yes	0	cand_0310	suspect	INSPECT	len 685	
+Podmur_V2R_NC_135667.1_11822135	NC_135667.1	11822135	11826081	-	MP020610	intact	366	2	0	1	0	no	no	0	cand_0311	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 366; no M-start	
+Podmur_V2R_NC_135667.1_11834767	NC_135667.1	11834767	11844300	-	MP021314	intact	688	4	1	1	0	no	yes	0	cand_0312	suspect	INSPECT	len 688	
+Podmur_V2R_NC_135667.1_11847930	NC_135667.1	11847930	11858107	-	MP021313	intact	687	4	1	1	0	no	yes	0	cand_0313	suspect	INSPECT	len 687	
+Podmur_V2R_NC_135667.1_11864079	NC_135667.1	11864079	11872686	-	MP021315	intact	656	4	1	1	0	no	yes	0	cand_0314	suspect	INSPECT	len 656	
+Podmur_V2R_NC_135667.1_11880273	NC_135667.1	11880273	11888690	-	MP021316	intact	687	4	1	1	0	no	no	0	cand_0315	suspect	INSPECT	len 687; no M-start	
+Podmur_V2R_NC_135667.1_11897764	NC_135667.1	11897764	11905466	-	MP021317	intact	697	4	1	1	0	no	yes	0	cand_0316	suspect	INSPECT	len 697	
+Podmur_V2R_NC_135667.1_11908906	NC_135667.1	11908906	11919146	-	MP021644	intact	867	6	1	1	1	no	no	0	cand_0317	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11922082	NC_135667.1	11922082	11931667	-	MP019343	intact	846	6	1	1	1	no	no	0	cand_0318	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_11944426	NC_135667.1	11944426	11947625	-	MP006016	intact	683	4	1	1	1	no	yes	0	cand_0320	suspect	INSPECT	len 683	
+Podmur_V2R_NC_135667.1_11946830	NC_135667.1	11946830	11955354	-	MP018321	intact	1070	6	1	2	1	no	yes	0	cand_0321	suspect	INSPECT	len 1070	
+Podmur_V2R_NC_135667.1_12006645	NC_135667.1	12006645	12017824	+	MP009390	intact	832	6	1	1	1	no	no	0	cand_0326	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12036154	NC_135667.1	12036154	12054784	-	MP021325	intact	1424	12	1	2	2	no	yes	0	cand_0328	suspect	INSPECT	len 1424	
+Podmur_V2R_NC_135667.1_12088861	NC_135667.1	12088861	12098288	-	MP013464	intact	770	6	1	1	1	no	no	0	cand_0331	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12094325	NC_135667.1	12094325	12109835	-	MP015072	intact	1080	7	1	2	1	no	no	0	cand_0332	suspect	INSPECT	len 1080; no M-start	
+Podmur_V2R_NC_135667.1_12136061	NC_135667.1	12136061	12159412	-	MP012500	intact	1210	8	1	2	1	no	no	0	cand_0335	suspect	INSPECT	len 1210; no M-start	
+Podmur_V2R_NC_135667.1_12156323	NC_135667.1	12156323	12172298	-	MP003133	intact	1202	8	1	2	1	no	no	0	cand_0336	suspect	INSPECT	len 1202; no M-start	
+Podmur_V2R_NC_135667.1_12165477	NC_135667.1	12165477	12186090	-	MP004669	intact	886	7	1	1	1	no	no	0	cand_0337	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12181434	NC_135667.1	12181434	12186526	+	MP021343	intact	692	4	1	1	1	no	yes	0	cand_0338	suspect	INSPECT	len 692	
+Podmur_V2R_NC_135667.1_12434083	NC_135667.1	12434083	12442114	-	MP015779	intact	871	6	1	1	1	no	no	0	cand_0339	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12434507	NC_135667.1	12434507	12468206	+	MP004666	intact	896	7	1	1	1	no	no	0	cand_0340	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12777492	NC_135667.1	12777492	12783395	-	MP018819	intact	800	5	1	1	1	no	no	0	cand_0343	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12784080	NC_135667.1	12784080	12791922	-	MP006640	intact	358	3	1	0	0	no	no	0	cand_0344	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 358; no M-start	
+Podmur_V2R_NC_135667.1_12797266	NC_135667.1	12797266	12803110	-	MP006624	intact	366	4	1	0	0	no	no	0	cand_0346	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 366; no M-start	
+Podmur_V2R_NC_135667.1_12802210	NC_135667.1	12802210	12812037	-	MP015227	intact	807	5	1	1	1	no	no	0	cand_0347	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12839267	NC_135667.1	12839267	12849468	-	MP019931	intact	866	6	1	1	1	no	no	0	cand_0350	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_12865305	NC_135667.1	12865305	12883656	-	MP005906	intact	1083	7	1	2	1	no	no	0	cand_0352	suspect	INSPECT	len 1083; no M-start	
+Podmur_V2R_NC_135667.1_12891534	NC_135667.1	12891534	12908297	-	MP005899	intact	1122	7	1	2	1	no	no	0	cand_0353	suspect	INSPECT	len 1122; no M-start	
+Podmur_V2R_NC_135667.1_12912817	NC_135667.1	12912817	12926046	-	MP021353	intact	706	6	1	1	1	no	yes	0	cand_0355	suspect	INSPECT	len 706	
+Podmur_V2R_NC_135667.1_12931693	NC_135667.1	12931693	12957531	-	MP018731	intact	1158	9	2	2	1	no	yes	0	cand_0356	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_12971868	NC_135667.1	12971868	12974615	+	MP000104	intact	387	2	0	1	0	no	no	0	cand_0357	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 387; no M-start	
+Podmur_V2R_NC_135667.1_12988130	NC_135667.1	12988130	13002571	-	MP021373	intact	716	6	1	1	1	no	yes	0	cand_0358	suspect	INSPECT	len 716	
+Podmur_V2R_NC_135667.1_13006740	NC_135667.1	13006740	13013535	-	MP021376	intact	716	6	1	1	1	no	yes	0	cand_0359	suspect	INSPECT	len 716	
+Podmur_V2R_NC_135667.1_13016198	NC_135667.1	13016198	13036346	-	MP018738	intact	1152	8	2	2	1	no	no	0	cand_0360	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_13029923	NC_135667.1	13029923	13048425	-	MP006731	intact	1271	9	1	2	1	no	no	0	cand_0361	suspect	INSPECT	len 1271; no M-start	
+Podmur_V2R_NC_135667.1_13042890	NC_135667.1	13042890	13062534	-	MP018728	intact	1158	10	2	2	1	no	no	0	cand_0362	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_13055933	NC_135667.1	13055933	13079146	-	MP018736	intact	1152	8	2	2	1	no	no	0	cand_0363	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_13072731	NC_135667.1	13072731	13101527	-	MP005889	intact	1122	7	1	2	1	no	no	0	cand_0364	suspect	INSPECT	len 1122; no M-start	
+Podmur_V2R_NC_135667.1_13199507	NC_135667.1	13199507	13208094	+	MP009684	intact	900	7	1	1	1	no	no	0	cand_0365	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_13327873	NC_135667.1	13327873	13337314	-	MP015778	intact	874	6	1	1	1	no	no	0	cand_0366	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_13369905	NC_135667.1	13369905	13388606	+	MP006720	intact	1272	8	1	2	1	no	no	0	cand_0368	suspect	INSPECT	len 1272; no M-start	
+Podmur_V2R_NC_135667.1_13382643	NC_135667.1	13382643	13408006	+	MP005905	intact	1122	7	1	2	1	no	no	0	cand_0369	suspect	INSPECT	len 1122; no M-start	
+Podmur_V2R_NC_135667.1_13400725	NC_135667.1	13400725	13434888	+	MP021395	intact	1273	9	1	2	0	no	no	0	cand_0370	suspect	INSPECT	len 1273; no M-start	
+Podmur_V2R_NC_135667.1_13471298	NC_135667.1	13471298	13487007	+	MP021397	intact	1268	8	2	2	1	no	yes	0	cand_0372	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_13487620	NC_135667.1	13487620	13502661	+	MP021394	intact	1264	9	1	2	1	no	yes	0	cand_0373	suspect	INSPECT	len 1264	
+Podmur_V2R_NC_135667.1_13496514	NC_135667.1	13496514	13511130	+	MP017617	intact	784	6	1	1	1	no	no	0	cand_0374	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_13503950	NC_135667.1	13503950	13518520	+	MP021393	intact	1273	9	1	2	1	no	yes	0	cand_0375	suspect	INSPECT	len 1273	
+Podmur_V2R_NC_135667.1_13569632	NC_135667.1	13569632	13592381	+	MP021389	intact	1282	9	1	2	1	no	yes	0	cand_0378	suspect	INSPECT	len 1282	
+Podmur_V2R_NC_135667.1_13583227	NC_135667.1	13583227	13601948	+	MP009561	intact	725	4	1	1	1	no	no	0	cand_0379	suspect	INSPECT	len 725; no M-start	
+Podmur_V2R_NC_135667.1_13594133	NC_135667.1	13594133	13611818	+	MP006718	intact	1266	9	1	2	1	no	no	0	cand_0380	suspect	INSPECT	len 1266; no M-start	
+Podmur_V2R_NC_135667.1_13604246	NC_135667.1	13604246	13623321	+	MP021391	intact	1285	9	1	2	1	no	yes	0	cand_0381	suspect	INSPECT	len 1285	
+Podmur_V2R_NC_135667.1_14193843	NC_135667.1	14193843	14199522	-	MP021406	intact	801	5	1	1	1	no	no	0	cand_0386	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_14587563	NC_135667.1	14587563	14599877	-	MP017205	intact	617	4	2	0	1	no	no	0	cand_0387	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_14610608	NC_135667.1	14610608	14625898	-	MP016705	intact	930	6	1	1	1	no	no	0	cand_0389	suspect	INSPECT	len 930; no M-start	
+Podmur_V2R_NC_135667.1_14635563	NC_135667.1	14635563	14645996	+	MP005860	intact	869	6	1	1	1	no	no	0	cand_0391	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_14641860	NC_135667.1	14641860	14656334	+	MP016704	intact	897	8	1	1	1	no	no	0	cand_0392	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_14660219	NC_135667.1	14660219	14667805	+	MP009249	intact	879	6	1	1	1	no	no	0	cand_0393	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_14674673	NC_135667.1	14674673	14682222	+	MP021408	intact	796	5	1	1	1	no	no	0	cand_0394	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_14730708	NC_135667.1	14730708	14737107	+	MP021407	intact	801	5	1	1	1	no	no	0	cand_0398	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_21794704	NC_135667.1	21794704	21803879	-	MP021411	intact	870	6	1	1	1	no	no	0	cand_0402	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_21806655	NC_135667.1	21806655	21811394	-	MP017988	intact	657	4	1	1	1	no	yes	0	cand_0403	suspect	INSPECT	len 657	
+Podmur_V2R_NC_135667.1_21816587	NC_135667.1	21816587	21830267	-	MP012836	intact	1109	8	2	1	1	no	yes	0	cand_0404	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_21829367	NC_135667.1	21829367	21834166	-	MP021415	intact	573	4	1	1	1	no	no	0	cand_0405	suspect	INSPECT	len 573; no M-start	
+Podmur_V2R_NC_135667.1_21847903	NC_135667.1	21847903	21853812	-	MP021414	intact	573	4	1	1	1	no	no	0	cand_0406	suspect	INSPECT	len 573; no M-start	
+Podmur_V2R_NC_135667.1_21862807	NC_135667.1	21862807	21883398	-	MP006712	intact	1282	9	1	2	1	no	no	0	cand_0407	suspect	INSPECT	len 1282; no M-start	
+Podmur_V2R_NC_135667.1_21888021	NC_135667.1	21888021	21892433	-	MP021413	intact	571	4	1	1	1	no	no	0	cand_0408	suspect	INSPECT	len 571; no M-start	
+Podmur_V2R_NC_135667.1_21890323	NC_135667.1	21890323	21906674	-	MP012054	intact	468	4	0	1	1	no	no	0	cand_0409	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 468; no M-start	
+Podmur_V2R_NC_135667.1_21898679	NC_135667.1	21898679	21917756	-	MP020656	intact	688	5	1	1	1	no	yes	0	cand_0410	suspect	INSPECT	len 688	
+Podmur_V2R_NC_135667.1_21913122	NC_135667.1	21913122	21924970	-	MP017545	intact	874	6	1	1	1	no	no	0	cand_0411	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_21965847	NC_135667.1	21965847	21980028	-	MP018706	intact	703	5	1	2	1	no	no	0	cand_0415	suspect	INSPECT	len 703; no M-start	
+Podmur_V2R_NC_135667.1_21975365	NC_135667.1	21975365	22005542	-	MP006719	intact	1266	9	1	2	1	no	no	0	cand_0416	suspect	INSPECT	len 1266; no M-start	
+Podmur_V2R_NC_135667.1_22044250	NC_135667.1	22044250	22064748	-	MP006722	intact	1263	8	1	2	1	no	no	0	cand_0420	suspect	INSPECT	len 1263; no M-start	
+Podmur_V2R_NC_135667.1_22055648	NC_135667.1	22055648	22075807	-	MP018750	intact	1149	8	2	2	1	no	no	0	cand_0421	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_22078479	NC_135667.1	22078479	22094784	-	MP009132	intact	825	7	1	1	1	no	no	0	cand_0422	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22245152	NC_135667.1	22245152	22262036	+	MP006717	intact	1275	8	1	2	1	no	no	0	cand_0426	suspect	INSPECT	len 1275; no M-start	
+Podmur_V2R_NC_135667.1_22254951	NC_135667.1	22254951	22276745	+	MP006715	intact	1265	9	1	2	1	no	no	0	cand_0427	suspect	INSPECT	len 1265; no M-start	
+Podmur_V2R_NC_135667.1_22269350	NC_135667.1	22269350	22290511	+	MP018735	intact	1161	8	2	2	1	no	no	0	cand_0428	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_22297496	NC_135667.1	22297496	22308380	+	MP021430	intact	802	6	1	0	1	no	yes	0	cand_0430	suspect	INSPECT	missing domain (7TM=1 ANF=0)	
+Podmur_V2R_NC_135667.1_22335427	NC_135667.1	22335427	22342748	+	MP000647	intact	857	6	1	1	1	no	no	0	cand_0432	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22357600	NC_135667.1	22357600	22387814	+	MP005879	intact	1115	8	1	2	1	no	no	0	cand_0434	suspect	INSPECT	len 1115; no M-start	
+Podmur_V2R_NC_135667.1_22392492	NC_135667.1	22392492	22415029	+	MP018762	intact	1013	6	1	2	1	no	no	0	cand_0435	suspect	INSPECT	len 1013; no M-start	
+Podmur_V2R_NC_135667.1_22420058	NC_135667.1	22420058	22432340	+	MP021434	intact	740	6	1	1	1	no	yes	0	cand_0436	suspect	INSPECT	len 740	
+Podmur_V2R_NC_135667.1_22564056	NC_135667.1	22564056	22571525	+	MP017906	intact	865	6	1	1	1	no	no	0	cand_0443	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22572238	NC_135667.1	22572238	22584316	+	MP021458	intact	1001	8	1	1	1	no	yes	0	cand_0444	suspect	INSPECT	len 1001	
+Podmur_V2R_NC_135667.1_22586219	NC_135667.1	22586219	22607731	+	MP021459	intact	634	6	1	1	1	no	no	0	cand_0445	suspect	INSPECT	len 634; no M-start	
+Podmur_V2R_NC_135667.1_22610952	NC_135667.1	22610952	22618266	-	MP015792	intact	860	6	1	1	1	no	no	0	cand_0446	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22620606	NC_135667.1	22620606	22629339	-	MP016958	intact	807	6	1	1	1	no	no	0	cand_0447	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22657034	NC_135667.1	22657034	22662200	-	MP021461	intact	747	5	1	1	1	no	yes	0	cand_0450	suspect	INSPECT	len 747	
+Podmur_V2R_NC_135667.1_22700716	NC_135667.1	22700716	22716087	-	MP015369	intact	565	6	1	1	1	no	yes	0	cand_0454	suspect	INSPECT	len 565	
+Podmur_V2R_NC_135667.1_22733486	NC_135667.1	22733486	22739260	-	MP013986	intact	764	5	1	1	1	no	no	0	cand_0456	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22744097	NC_135667.1	22744097	22752192	-	MP000548	intact	823	5	1	1	1	no	no	0	cand_0457	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22759578	NC_135667.1	22759578	22770578	-	MP009778	intact	466	4	1	0	0	no	yes	0	cand_0458	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 466	
+Podmur_V2R_NC_135667.1_22776973	NC_135667.1	22776973	22784196	-	MP000550	intact	804	5	1	1	1	no	no	0	cand_0459	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22812415	NC_135667.1	22812415	22834049	-	MP021478	intact	1399	11	1	2	1	no	no	0	cand_0461	suspect	INSPECT	len 1399; no M-start	
+Podmur_V2R_NC_135667.1_22836123	NC_135667.1	22836123	22843554	-	MP021479	intact	907	7	1	1	1	no	yes	0	cand_0462	suspect	INSPECT	len 907	
+Podmur_V2R_NC_135667.1_22855954	NC_135667.1	22855954	22866152	-	MP009928	intact	806	5	1	1	1	no	no	0	cand_0464	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22877153	NC_135667.1	22877153	22883709	-	MP021482	intact	621	6	1	1	1	no	yes	0	cand_0466	suspect	INSPECT	len 621	
+Podmur_V2R_NC_135667.1_22893217	NC_135667.1	22893217	22902181	+	MP000340	intact	563	5	1	0	1	no	no	0	cand_0467	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 563; no M-start	
+Podmur_V2R_NC_135667.1_22907022	NC_135667.1	22907022	22915287	+	MP010001	intact	794	5	1	1	1	no	no	0	cand_0468	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22938253	NC_135667.1	22938253	22948361	+	MP019879	intact	701	5	1	1	1	no	no	0	cand_0469	suspect	INSPECT	len 701; no M-start	
+Podmur_V2R_NC_135667.1_22952482	NC_135667.1	22952482	22961237	+	MP010146	intact	884	6	1	1	1	no	no	0	cand_0470	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_22964309	NC_135667.1	22964309	22995089	+	MP010111	intact	898	7	1	1	1	no	no	0	cand_0471	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23005297	NC_135667.1	23005297	23012204	+	MP009970	intact	855	6	1	1	1	no	no	0	cand_0472	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23016352	NC_135667.1	23016352	23029587	+	MP008426	intact	889	6	1	1	1	no	no	0	cand_0473	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23031402	NC_135667.1	23031402	23040701	+	MP008422	intact	889	7	1	1	1	no	no	0	cand_0474	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23045038	NC_135667.1	23045038	23077150	+	MP010109	intact	881	6	1	1	1	no	no	0	cand_0475	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23091370	NC_135667.1	23091370	23099722	+	MP010155	intact	872	6	1	1	1	no	no	0	cand_0477	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23103770	NC_135667.1	23103770	23112989	+	MP000459	intact	797	5	1	1	1	no	no	0	cand_0478	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23116618	NC_135667.1	23116618	23138819	+	MP008415	intact	911	6	1	1	1	no	no	0	cand_0479	suspect	INSPECT	len 911; no M-start	
+Podmur_V2R_NC_135667.1_23140599	NC_135667.1	23140599	23147774	+	MP010121	intact	882	6	1	1	1	no	no	0	cand_0480	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23153472	NC_135667.1	23153472	23160439	+	MP000471	intact	799	5	1	1	1	no	no	0	cand_0481	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23164161	NC_135667.1	23164161	23171410	+	MP008392	intact	700	6	1	1	1	no	no	0	cand_0482	suspect	INSPECT	len 700; no M-start	
+Podmur_V2R_NC_135667.1_23177943	NC_135667.1	23177943	23188044	+	MP010094	intact	898	6	1	1	1	no	no	0	cand_0483	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23192170	NC_135667.1	23192170	23208332	+	MP010144	intact	894	7	1	1	1	no	no	0	cand_0484	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23219425	NC_135667.1	23219425	23225178	+	MP008411	intact	953	6	1	1	1	no	no	0	cand_0485	suspect	INSPECT	len 953; no M-start	
+Podmur_V2R_NC_135667.1_23242229	NC_135667.1	23242229	23250904	+	MP000464	intact	801	5	1	1	1	no	no	0	cand_0487	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23290679	NC_135667.1	23290679	23297832	+	MP008566	intact	871	6	1	1	1	no	no	0	cand_0488	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_23673707	NC_135667.1	23673707	23682501	-	MP008817	intact	853	6	1	1	1	no	no	0	cand_0489	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24014359	NC_135667.1	24014359	24021380	-	MP021464	intact	855	6	1	1	1	no	no	0	cand_0490	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24024268	NC_135667.1	24024268	24040238	-	MP010118	intact	907	7	1	1	1	no	no	0	cand_0491	suspect	INSPECT	len 907; no M-start	
+Podmur_V2R_NC_135667.1_24302983	NC_135667.1	24302983	24309164	+	MP010208	intact	915	7	1	1	1	no	no	0	cand_0493	suspect	INSPECT	len 915; no M-start	
+Podmur_V2R_NC_135667.1_24369093	NC_135667.1	24369093	24378407	-	MP021499	intact	930	8	1	1	1	no	yes	0	cand_0494	suspect	INSPECT	len 930	
+Podmur_V2R_NC_135667.1_24379824	NC_135667.1	24379824	24391506	-	MP021500	intact	875	7	1	1	1	no	no	0	cand_0495	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24398021	NC_135667.1	24398021	24406520	+	MP012380	intact	837	6	1	1	1	no	no	0	cand_0496	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24408953	NC_135667.1	24408953	24417627	+	MP010305	intact	842	6	1	1	1	no	no	0	cand_0497	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24420957	NC_135667.1	24420957	24429196	+	MP004767	intact	791	5	1	1	1	no	no	0	cand_0498	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24431038	NC_135667.1	24431038	24439485	+	MP010665	intact	866	6	1	1	1	no	no	0	cand_0499	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24438588	NC_135667.1	24438588	24466150	+	MP012852	intact	1101	8	2	1	1	no	yes	0	cand_0500	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_24457692	NC_135667.1	24457692	24485144	+	MP012414	intact	1372	10	1	2	2	no	no	0	cand_0501	suspect	INSPECT	len 1372; no M-start	
+Podmur_V2R_NC_135667.1_24686876	NC_135667.1	24686876	24694386	+	MP008233	intact	789	5	1	1	1	no	no	0	cand_0505	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24707027	NC_135667.1	24707027	24714976	+	MP008235	intact	782	5	1	1	1	no	no	0	cand_0506	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24720673	NC_135667.1	24720673	24728024	+	MP008232	intact	792	5	1	1	1	no	no	0	cand_0507	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_24725765	NC_135667.1	24725765	24732723	+	MP019616	intact	516	3	1	1	1	no	no	0	cand_0508	suspect	INSPECT	len 516; no M-start	
+Podmur_V2R_NC_135667.1_24732444	NC_135667.1	24732444	24737758	+	MP008234	intact	789	5	1	1	1	no	no	0	cand_0509	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_25104113	NC_135667.1	25104113	25109358	-	MP008236	intact	696	4	1	1	1	no	no	0	cand_0511	suspect	INSPECT	len 696; no M-start	
+Podmur_V2R_NC_135667.1_25389857	NC_135667.1	25389857	25411005	-	MP006725	intact	1261	8	1	2	1	no	no	0	cand_0513	suspect	INSPECT	len 1261; no M-start	
+Podmur_V2R_NC_135667.1_25424992	NC_135667.1	25424992	25453825	-	MP018747	intact	1152	8	2	2	1	no	no	0	cand_0515	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135667.1_25448765	NC_135667.1	25448765	25476984	-	MP014795	intact	1042	9	1	2	1	no	no	0	cand_0516	suspect	INSPECT	len 1042; no M-start	
+Podmur_V2R_NC_135667.1_25517256	NC_135667.1	25517256	25526633	-	MP014206	intact	853	6	1	1	1	no	no	0	cand_0521	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_25563512	NC_135667.1	25563512	25571644	-	MP018832	intact	799	5	1	1	1	no	no	0	cand_0524	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_25586762	NC_135667.1	25586762	25593359	+	MP019953	intact	872	6	1	1	1	no	no	0	cand_0526	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_25823113	NC_135667.1	25823113	25829718	+	MP021521	intact	528	4	1	1	1	no	yes	0	cand_0532	suspect	INSPECT	len 528	
+Podmur_V2R_NC_135667.1_25880356	NC_135667.1	25880356	25895972	-	MP010116	intact	892	6	1	1	1	no	no	0	cand_0533	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_26234054	NC_135667.1	26234054	26243119	-	MP008108	intact	764	5	1	1	1	no	no	0	cand_0534	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_26262777	NC_135667.1	26262777	26270438	-	MP000232	intact	808	5	1	1	0	no	no	0	cand_0537	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_26288137	NC_135667.1	26288137	26309668	-	MP014793	intact	1035	9	1	2	1	no	no	0	cand_0539	suspect	INSPECT	len 1035; no M-start	
+Podmur_V2R_NC_135667.1_26302803	NC_135667.1	26302803	26323927	-	MP014794	intact	1040	8	1	2	1	no	no	0	cand_0540	suspect	INSPECT	len 1040; no M-start	
+Podmur_V2R_NC_135667.1_26322264	NC_135667.1	26322264	26325759	-	MP000093	intact	450	3	0	1	0	no	no	0	cand_0541	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 450; no M-start	
+Podmur_V2R_NC_135667.1_26930643	NC_135667.1	26930643	26950406	-	MP008414	intact	906	6	1	1	1	no	no	0	cand_0542	suspect	INSPECT	len 906; no M-start	
+Podmur_V2R_NC_135667.1_26955246	NC_135667.1	26955246	26982040	+	MP014792	intact	1054	9	1	2	1	no	no	0	cand_0544	suspect	INSPECT	len 1054; no M-start	
+Podmur_V2R_NC_135667.1_27268870	NC_135667.1	27268870	27275259	+	MP013066	intact	870	6	1	1	1	no	no	0	cand_0545	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38712823	NC_135667.1	38712823	38719056	-	MP015887	intact	705	6	1	1	1	no	no	0	cand_0547	suspect	INSPECT	len 705; no M-start	
+Podmur_V2R_NC_135667.1_38723055	NC_135667.1	38723055	38727787	-	MP017937	intact	799	5	1	1	1	no	no	0	cand_0548	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38731603	NC_135667.1	38731603	38735137	-	MP004249	intact	684	4	1	1	1	no	yes	0	cand_0549	suspect	INSPECT	len 684	
+Podmur_V2R_NC_135667.1_38738621	NC_135667.1	38738621	38745291	-	MP014428	intact	708	3	1	1	0	no	no	0	cand_0550	suspect	INSPECT	len 708; no M-start	
+Podmur_V2R_NC_135667.1_38748631	NC_135667.1	38748631	38758198	-	MP017954	intact	796	5	1	1	1	no	no	0	cand_0551	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38761938	NC_135667.1	38761938	38771777	-	MP019895	intact	681	4	1	1	1	no	no	0	cand_0552	suspect	INSPECT	len 681; no M-start	
+Podmur_V2R_NC_135667.1_38778261	NC_135667.1	38778261	38787738	-	MP017955	intact	794	5	1	1	1	no	no	0	cand_0553	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38798656	NC_135667.1	38798656	38819232	-	MP013064	intact	860	6	1	1	1	no	no	0	cand_0554	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38823125	NC_135667.1	38823125	38846309	-	MP013063	intact	862	6	1	1	1	no	no	0	cand_0555	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38847512	NC_135667.1	38847512	38854418	-	MP017948	intact	798	5	1	1	1	no	no	0	cand_0556	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38857871	NC_135667.1	38857871	38866450	-	MP011130	intact	802	5	1	1	1	no	no	0	cand_0557	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38870331	NC_135667.1	38870331	38888886	-	MP010293	intact	801	5	1	1	1	no	no	0	cand_0558	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38895353	NC_135667.1	38895353	38913397	-	MP017939	intact	799	5	1	1	1	no	no	0	cand_0559	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38919544	NC_135667.1	38919544	38929640	-	MP004459	intact	800	5	1	1	1	no	no	0	cand_0560	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38936634	NC_135667.1	38936634	38944821	-	MP021534	intact	809	5	1	1	1	no	no	0	cand_0561	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38948445	NC_135667.1	38948445	38955374	-	MP021533	intact	809	5	1	1	1	no	no	0	cand_0562	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38957458	NC_135667.1	38957458	38964630	-	MP017945	intact	800	5	1	1	1	no	no	0	cand_0563	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38967881	NC_135667.1	38967881	38973885	-	MP017951	intact	799	5	1	1	1	no	no	0	cand_0564	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38982214	NC_135667.1	38982214	38989571	-	MP017953	intact	799	5	1	1	1	no	no	0	cand_0565	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135667.1_38987518	NC_135667.1	38987518	38998223	-	MP018346	intact	1081	6	1	2	1	no	yes	0	cand_0566	suspect	INSPECT	len 1081	
+Podmur_V2R_NC_135667.1_38993301	NC_135667.1	38993301	39003851	-	MP013069	intact	864	6	1	1	1	no	no	0	cand_0567	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55267863	NC_135668.1	55267863	55280484	-	MP007347	intact	531	5	1	1	1	no	yes	0	cand_0568	suspect	INSPECT	len 531	
+Podmur_V2R_NC_135668.1_55357451	NC_135668.1	55357451	55364932	+	MP010154	intact	877	6	1	1	1	no	no	0	cand_0573	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55369087	NC_135668.1	55369087	55375851	-	MP010125	intact	885	6	1	1	1	no	no	0	cand_0574	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55402506	NC_135668.1	55402506	55412277	+	MP014157	intact	583	5	1	1	1	no	no	0	cand_0575	suspect	INSPECT	len 583; no M-start	
+Podmur_V2R_NC_135668.1_55419625	NC_135668.1	55419625	55426360	+	MP000557	intact	803	5	1	1	1	no	no	0	cand_0576	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55458374	NC_135668.1	55458374	55467583	+	MP007346	intact	531	5	1	1	1	no	yes	0	cand_0579	suspect	INSPECT	len 531	
+Podmur_V2R_NC_135668.1_55471909	NC_135668.1	55471909	55483812	-	MP008420	intact	876	6	1	1	1	no	no	0	cand_0580	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55490280	NC_135668.1	55490280	55503863	-	MP000501	intact	889	6	1	1	1	no	no	0	cand_0581	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55537314	NC_135668.1	55537314	55545626	-	MP009690	intact	907	7	1	1	1	no	no	0	cand_0582	suspect	INSPECT	len 907; no M-start	
+Podmur_V2R_NC_135668.1_55566696	NC_135668.1	55566696	55574758	-	MP000503	intact	881	6	1	1	1	no	no	0	cand_0583	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55585912	NC_135668.1	55585912	55593542	+	MP010110	intact	892	6	1	1	1	no	no	0	cand_0584	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55589744	NC_135668.1	55589744	55622057	+	MP008547	intact	416	4	1	0	1	no	no	0	cand_0585	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 416; no M-start	
+Podmur_V2R_NC_135668.1_55606082	NC_135668.1	55606082	55613699	-	MP010120	intact	875	6	1	1	1	no	no	0	cand_0586	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135668.1_55617357	NC_135668.1	55617357	55631247	+	MP008417	intact	876	6	1	1	1	no	no	0	cand_0587	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_976996	NC_135670.1	976996	983157	+	MP007361	intact	888	6	1	1	1	no	no	0	cand_0590	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_986560	NC_135670.1	986560	996215	-	MP010122	intact	898	6	1	1	1	no	no	0	cand_0591	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_997443	NC_135670.1	997443	1004704	-	MP007359	intact	892	6	1	1	1	no	no	0	cand_0592	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1009193	NC_135670.1	1009193	1020568	-	MP019283	intact	838	6	1	1	1	no	no	0	cand_0593	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1022021	NC_135670.1	1022021	1027767	-	MP007363	intact	892	6	1	1	1	no	no	0	cand_0594	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1092806	NC_135670.1	1092806	1100119	+	MP012081	intact	693	4	1	1	1	no	no	0	cand_0599	suspect	INSPECT	len 693; no M-start	
+Podmur_V2R_NC_135670.1_1101357	NC_135670.1	1101357	1108432	+	MP008430	intact	885	6	1	1	1	no	no	0	cand_0600	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1112224	NC_135670.1	1112224	1118353	-	MP007308	intact	653	3	1	1	0	no	yes	0	cand_0601	suspect	INSPECT	len 653	
+Podmur_V2R_NC_135670.1_1122402	NC_135670.1	1122402	1131507	-	MP003771	intact	882	6	1	1	1	no	no	0	cand_0603	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1146660	NC_135670.1	1146660	1154367	+	MP007311	intact	822	6	1	1	1	no	no	0	cand_0605	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1192125	NC_135670.1	1192125	1199029	-	MP007299	intact	814	6	1	1	1	no	no	0	cand_0608	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1217294	NC_135670.1	1217294	1223361	+	MP020359	intact	691	4	1	1	1	no	yes	0	cand_0610	suspect	INSPECT	len 691	
+Podmur_V2R_NC_135670.1_1225608	NC_135670.1	1225608	1229972	-	MP007314	intact	686	4	1	1	1	no	yes	0	cand_0611	suspect	INSPECT	len 686	
+Podmur_V2R_NC_135670.1_1234333	NC_135670.1	1234333	1240834	-	MP007315	intact	686	4	1	1	1	no	yes	0	cand_0612	suspect	INSPECT	len 686	
+Podmur_V2R_NC_135670.1_1242145	NC_135670.1	1242145	1260690	+	MP007316	intact	905	8	1	1	1	no	yes	0	cand_0613	suspect	INSPECT	len 905	
+Podmur_V2R_NC_135670.1_1259784	NC_135670.1	1259784	1264243	+	MP002269	intact	414	2	1	1	0	no	no	0	cand_0614	suspect	INSPECT	len 414; no M-start	
+Podmur_V2R_NC_135670.1_1263314	NC_135670.1	1263314	1270215	+	MP007298	intact	814	6	1	1	1	no	no	0	cand_0615	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1308755	NC_135670.1	1308755	1315053	-	MP001231	intact	803	5	1	1	1	no	no	0	cand_0617	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1318746	NC_135670.1	1318746	1325330	-	MP007312	intact	822	6	1	1	1	no	no	0	cand_0618	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_1332343	NC_135670.1	1332343	1342229	-	MP018323	intact	1069	6	1	2	1	no	yes	0	cand_0620	suspect	INSPECT	len 1069	
+Podmur_V2R_NC_135670.1_1337308	NC_135670.1	1337308	1356578	-	MP012513	intact	1214	8	1	1	1	no	no	0	cand_0621	suspect	INSPECT	len 1214; no M-start	
+Podmur_V2R_NC_135670.1_37838637	NC_135670.1	37838637	37844420	+	MP007357	intact	892	6	1	1	1	no	no	0	cand_0624	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37843505	NC_135670.1	37843505	37856701	+	MP016668	intact	1005	6	2	1	1	no	no	0	cand_0625	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135670.1_37859471	NC_135670.1	37859471	37867015	+	MP007360	intact	879	6	1	1	1	no	no	0	cand_0626	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37871341	NC_135670.1	37871341	37882901	+	MP019287	intact	839	6	1	1	1	no	no	0	cand_0627	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37913104	NC_135670.1	37913104	37920611	+	MP010157	intact	882	6	1	1	1	no	no	0	cand_0630	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37923059	NC_135670.1	37923059	37933372	-	MP003772	intact	874	6	1	1	1	no	no	0	cand_0631	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37950454	NC_135670.1	37950454	37956807	+	MP007355	intact	892	6	1	1	1	no	no	0	cand_0633	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37976867	NC_135670.1	37976867	37983031	-	MP007362	intact	898	6	1	1	1	no	no	0	cand_0635	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37984064	NC_135670.1	37984064	37994474	-	MP019286	intact	839	6	1	1	1	no	no	0	cand_0636	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_37997778	NC_135670.1	37997778	38005081	-	MP007356	intact	892	6	1	1	1	no	no	0	cand_0637	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135670.1_38004575	NC_135670.1	38004575	38027851	+	MP007367	intact	875	8	1	1	1	no	no	0	cand_0638	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_1206630	NC_135672.1	1206630	1214093	-	MP014675	intact	854	6	1	1	1	no	no	0	cand_0643	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_1316777	NC_135672.1	1316777	1332779	-	MP010697	intact	614	5	1	0	1	no	no	0	cand_0644	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 614; no M-start	
+Podmur_V2R_NC_135672.1_1329304	NC_135672.1	1329304	1359264	-	MP006294	intact	1056	9	1	1	1	no	no	0	cand_0645	suspect	INSPECT	len 1056; no M-start	
+Podmur_V2R_NC_135672.1_1474070	NC_135672.1	1474070	1479248	-	MP000975	intact	372	2	1	0	0	no	no	0	cand_0649	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 372; no M-start	
+Podmur_V2R_NC_135672.1_1496085	NC_135672.1	1496085	1506981	-	MP017230	intact	616	4	2	0	1	no	no	0	cand_0650	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_1506099	NC_135672.1	1506099	1511292	-	MP007479	intact	669	6	1	1	1	no	no	0	cand_0651	suspect	INSPECT	len 669; no M-start	
+Podmur_V2R_NC_135672.1_2239338	NC_135672.1	2239338	2244143	+	MP002323	intact	360	3	1	0	1	no	no	0	cand_0657	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 360; no M-start	
+Podmur_V2R_NC_135672.1_2281601	NC_135672.1	2281601	2284704	+	MP007857	intact	419	3	1	0	1	no	no	0	cand_0660	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 419; no M-start	
+Podmur_V2R_NC_135672.1_2283837	NC_135672.1	2283837	2315308	+	MP017223	intact	616	4	2	0	1	no	no	0	cand_0661	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_2534019	NC_135672.1	2534019	2537120	+	MP007856	intact	419	3	1	0	1	no	no	0	cand_0669	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 419; no M-start	
+Podmur_V2R_NC_135672.1_2536253	NC_135672.1	2536253	2547197	+	MP017218	intact	616	4	2	0	1	no	no	0	cand_0670	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_2564544	NC_135672.1	2564544	2567646	+	MP007852	intact	419	3	1	0	1	no	no	0	cand_0672	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 419; no M-start	
+Podmur_V2R_NC_135672.1_3264858	NC_135672.1	3264858	3271375	-	MP013460	intact	852	7	1	1	1	no	no	0	cand_0679	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_3440543	NC_135672.1	3440543	3451795	-	MP017220	intact	616	4	2	0	1	no	no	0	cand_0684	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_3450916	NC_135672.1	3450916	3456111	-	MP005988	intact	550	4	1	1	1	no	no	0	cand_0685	suspect	INSPECT	len 550; no M-start	
+Podmur_V2R_NC_135672.1_3490385	NC_135672.1	3490385	3496902	-	MP013461	intact	852	7	1	1	1	no	no	0	cand_0687	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_3666070	NC_135672.1	3666070	3677322	-	MP017221	intact	616	4	2	0	1	no	no	0	cand_0692	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_3676443	NC_135672.1	3676443	3681638	-	MP005987	intact	550	4	1	1	1	no	no	0	cand_0693	suspect	INSPECT	len 550; no M-start	
+Podmur_V2R_NC_135672.1_3728069	NC_135672.1	3728069	3734271	-	MP013458	intact	861	6	1	1	1	no	no	0	cand_0695	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_5106740	NC_135672.1	5106740	5113186	+	MP014398	intact	848	6	1	1	1	no	no	0	cand_0698	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_5147005	NC_135672.1	5147005	5171288	-	MP006292	intact	1081	9	1	1	1	no	no	0	cand_0699	suspect	INSPECT	len 1081; no M-start	
+Podmur_V2R_NC_135672.1_5160069	NC_135672.1	5160069	5195031	-	MP017232	intact	616	4	2	0	1	no	no	0	cand_0700	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_5261252	NC_135672.1	5261252	5284807	+	MP006415	intact	1242	9	1	2	1	no	yes	0	cand_0703	suspect	INSPECT	len 1242	
+Podmur_V2R_NC_135672.1_5334623	NC_135672.1	5334623	5356482	-	MP006293	intact	1080	9	1	1	1	no	no	0	cand_0705	suspect	INSPECT	len 1080; no M-start	
+Podmur_V2R_NC_135672.1_5347888	NC_135672.1	5347888	5374572	-	MP007838	intact	421	3	1	0	1	no	no	0	cand_0706	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 421; no M-start	
+Podmur_V2R_NC_135672.1_5370980	NC_135672.1	5370980	5383049	-	MP014401	intact	854	6	1	1	1	no	no	0	cand_0707	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_5391649	NC_135672.1	5391649	5398035	-	MP013142	intact	782	5	1	1	1	no	no	0	cand_0708	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7074863	NC_135672.1	7074863	7095408	-	MP006874	intact	642	5	1	0	0	no	no	0	cand_0711	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 642; no M-start	
+Podmur_V2R_NC_135672.1_7090340	NC_135672.1	7090340	7114887	-	MP012150	intact	821	6	1	1	1	no	no	0	cand_0712	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7121170	NC_135672.1	7121170	7128094	-	MP014136	intact	804	7	1	1	1	no	no	0	cand_0713	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7134450	NC_135672.1	7134450	7139072	-	MP013138	intact	781	5	1	1	1	no	no	0	cand_0714	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7150631	NC_135672.1	7150631	7155256	+	MP013133	intact	781	5	1	1	1	no	no	0	cand_0715	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7168545	NC_135672.1	7168545	7175554	+	MP013135	intact	779	5	1	1	1	no	no	0	cand_0716	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7174687	NC_135672.1	7174687	7186417	+	MP017227	intact	620	4	2	0	1	no	no	0	cand_0717	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_7181302	NC_135672.1	7181302	7197446	+	MP006326	intact	1003	7	2	1	1	no	no	0	cand_0718	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Podmur_V2R_NC_135672.1_7203396	NC_135672.1	7203396	7210005	+	MP013143	intact	781	5	1	1	1	no	no	0	cand_0719	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7209117	NC_135672.1	7209117	7216425	+	MP002267	intact	423	2	1	0	0	no	no	0	cand_0720	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 423; no M-start	
+Podmur_V2R_NC_135672.1_7216119	NC_135672.1	7216119	7221144	+	MP013136	intact	779	5	1	1	1	no	no	0	cand_0721	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135672.1_7220256	NC_135672.1	7220256	7226245	+	MP002262	intact	432	2	1	0	0	no	no	0	cand_0722	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 432; no M-start	
+Podmur_V2R_NC_135672.1_7225942	NC_135672.1	7225942	7260920	+	MP006291	intact	1078	9	1	1	1	no	no	0	cand_0723	suspect	INSPECT	len 1078; no M-start	
+Podmur_V2R_NC_135672.1_13201931	NC_135672.1	13201931	13208305	+	MP007462	intact	805	5	1	1	1	no	no	0	cand_0724	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Podmur_V2R_NC_135656.1_109586422	NC_135656.1	109586422	109597388	+	MP011293	fragment	687		1	1	1	no	no	0	cand_0006	suspect	INSPECT	len 687; no M-start	
+Podmur_V2R_NC_135656.1_111589894	NC_135656.1	111589894	111596317	-	MP011733	fragment	428		1	1	0	no	no	0	cand_0011	suspect	INSPECT	len 428; no M-start	
+Podmur_V2R_NC_135656.1_120485461	NC_135656.1	120485461	120486355	-	MP000080	fragment	303		1	0	0	no	no	0	cand_0041	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 303; no M-start	
+Podmur_V2R_NC_135656.1_120501780	NC_135656.1	120501780	120502674	-	MP000083	fragment	304		1	0	0	no	no	0	cand_0042	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 304; no M-start	
+Podmur_V2R_NC_135656.1_120561728	NC_135656.1	120561728	120584837	-	MP018974	fragment	218		1	0	0	no	no	0	cand_0046	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 218; no M-start	
+Podmur_V2R_NC_135656.1_120701643	NC_135656.1	120701643	120707114	+	MP018982	fragment	200		1	0	0	no	no	0	cand_0053	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 200; no M-start	
+Podmur_V2R_NC_135656.1_121212014	NC_135656.1	121212014	121224882	-	MP018978	fragment	218		1	0	0	no	no	0	cand_0069	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 218; no M-start	
+Podmur_V2R_NC_135656.1_121883924	NC_135656.1	121883924	121894753	-	MP011751	fragment	430		1	1	0	no	no	0	cand_0084	suspect	INSPECT	len 430; no M-start	
+Podmur_V2R_NC_135656.1_121932836	NC_135656.1	121932836	121945510	-	MP011755	fragment	420		1	1	0	no	no	0	cand_0088	suspect	INSPECT	len 420; no M-start	
+Podmur_V2R_NC_135656.1_121961575	NC_135656.1	121961575	121972050	-	MP011758	fragment	422		1	1	0	no	no	0	cand_0091	suspect	INSPECT	len 422; no M-start	
+Podmur_V2R_NC_135656.1_121978792	NC_135656.1	121978792	121985602	-	MP011754	fragment	427		1	1	0	no	no	0	cand_0093	suspect	INSPECT	len 427; no M-start	
+Podmur_V2R_NC_135656.1_124158916	NC_135656.1	124158916	124162363	-	MP018990	fragment	238		1	0	0	no	no	0	cand_0136	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 238; no M-start	
+Podmur_V2R_NC_135664.1_2191224	NC_135664.1	2191224	2192919	-	MP007860	fragment	340		1	0	1	no	no	0	cand_0143	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 340; no M-start	
+Podmur_V2R_NC_135664.1_2195282	NC_135664.1	2195282	2196965	+	MP007381	fragment	331		1	0	1	no	no	0	cand_0144	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135664.1_2196221	NC_135664.1	2196221	2208795	+	MP006505	fragment	274		1	0	0	no	no	0	cand_0145	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 274; no M-start	
+Podmur_V2R_NC_135664.1_2209812	NC_135664.1	2209812	2211077	+	MP007384	fragment	331		1	0	1	no	no	0	cand_0146	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135667.1_7994847	NC_135667.1	7994847	7995144	+	MP020171	fragment	102		0	1	0	no	no	0	cand_0159	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 102; no M-start	
+Podmur_V2R_NC_135667.1_8067858	NC_135667.1	8067858	8069225	-	MP003513	fragment	342		1	0	1	no	no	0	cand_0166	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 342; no M-start	
+Podmur_V2R_NC_135667.1_8121116	NC_135667.1	8121116	8121935	+	MP006597	fragment	279		0	1	0	no	no	0	cand_0170	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 279; no M-start	
+Podmur_V2R_NC_135667.1_8912826	NC_135667.1	8912826	8913651	+	MP020047	fragment	295		0	2	0	no	yes	0	cand_0227	suspect	INSPECT	missing domain (7TM=0 ANF=2); len 295	
+Podmur_V2R_NC_135667.1_9227272	NC_135667.1	9227272	9239948	+	MP010621	fragment	302		1	0	0	no	yes	0	cand_0235	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 302	
+Podmur_V2R_NC_135667.1_9235033	NC_135667.1	9235033	9269035	+	MP017391	fragment	960		1	2	1	no	yes	0	cand_0236	suspect	INSPECT	len 960	
+Podmur_V2R_NC_135667.1_10162796	NC_135667.1	10162796	10167814	-	MP018587	fragment	346		0	1	0	no	no	0	cand_0259	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 346; no M-start	
+Podmur_V2R_NC_135667.1_11619563	NC_135667.1	11619563	11622666	-	MP020180	fragment	176		0	1	0	no	no	0	cand_0292	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 176; no M-start	
+Podmur_V2R_NC_135667.1_11725324	NC_135667.1	11725324	11727799	+	MP007310	fragment	182		0	1	0	no	no	0	cand_0301	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 182; no M-start	
+Podmur_V2R_NC_135667.1_11755918	NC_135667.1	11755918	11756215	-	MP020160	fragment	122		0	1	0	no	no	0	cand_0304	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 122; no M-start	
+Podmur_V2R_NC_135667.1_12903158	NC_135667.1	12903158	12914648	-	MP007738	fragment	342		1	0	1	no	no	0	cand_0354	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 342; no M-start	
+Podmur_V2R_NC_135667.1_14626301	NC_135667.1	14626301	14628319	-	MP000951	fragment	341		0	1	0	no	yes	0	cand_0390	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 341	
+Podmur_V2R_NC_135667.1_22294359	NC_135667.1	22294359	22295088	+	MP020925	fragment	263		0	1	0	no	yes	0	cand_0429	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 263	
+Podmur_V2R_NC_135667.1_24972372	NC_135667.1	24972372	24973185	-	MP020052	fragment	338		0	1	0	no	yes	0	cand_0510	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 338	
+Podmur_V2R_NC_135667.1_25469103	NC_135667.1	25469103	25485407	-	MP000210	fragment	336		1	0	1	no	no	0	cand_0517	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 336; no M-start	
+Podmur_V2R_NC_135668.1_55317647	NC_135668.1	55317647	55318544	-	MP020339	fragment	299		1	0	0	no	no	0	cand_0570	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299; no M-start	
+Podmur_V2R_NC_135670.1_1118856	NC_135670.1	1118856	1120793	-	MP007309	fragment	183		0	1	0	no	yes	0	cand_0602	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 183	
+Podmur_V2R_NC_135672.1_461477	NC_135672.1	461477	462406	+	MP007409	fragment	206		1	0	0	no	yes	0	cand_0639	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 206	
+Podmur_V2R_NC_135672.1_483510	NC_135672.1	483510	484439	+	MP007410	fragment	206		1	0	0	no	yes	0	cand_0640	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 206	
+Podmur_V2R_NC_135672.1_543138	NC_135672.1	543138	544408	+	MP007383	fragment	331		1	0	1	no	no	0	cand_0642	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135672.1_1398391	NC_135672.1	1398391	1399258	-	MP007453	fragment	192		0	1	0	no	no	0	cand_0646	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_1425110	NC_135672.1	1425110	1425977	-	MP007449	fragment	192		0	1	0	no	no	0	cand_0647	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_1467672	NC_135672.1	1467672	1474847	-	MP007422	fragment	206		1	0	0	no	yes	0	cand_0648	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 206	
+Podmur_V2R_NC_135672.1_1528054	NC_135672.1	1528054	1529307	-	MP007386	fragment	326		1	0	1	no	no	0	cand_0652	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 326; no M-start	
+Podmur_V2R_NC_135672.1_1532240	NC_135672.1	1532240	1534845	-	MP007457	fragment	199		0	1	0	no	yes	0	cand_0653	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 199	
+Podmur_V2R_NC_135672.1_1553693	NC_135672.1	1553693	1554221	+	MP007430	fragment	231		1	0	0	no	yes	0	cand_0654	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 231	
+Podmur_V2R_NC_135672.1_2206287	NC_135672.1	2206287	2207969	+	MP007397	fragment	331		1	0	1	no	no	0	cand_0655	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135672.1_2243561	NC_135672.1	2243561	2254553	+	MP007413	fragment	206		1	0	0	no	yes	0	cand_0658	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 206	
+Podmur_V2R_NC_135672.1_2279474	NC_135672.1	2279474	2280341	+	MP007446	fragment	192		0	1	0	no	no	0	cand_0659	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_2364110	NC_135672.1	2364110	2364977	+	MP007456	fragment	192		0	1	0	no	no	0	cand_0662	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_2368569	NC_135672.1	2368569	2370251	+	MP007398	fragment	331		1	0	1	no	no	0	cand_0663	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135672.1_2492294	NC_135672.1	2492294	2493973	+	MP007399	fragment	330		1	0	1	no	no	0	cand_0665	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 330; no M-start	
+Podmur_V2R_NC_135672.1_2508023	NC_135672.1	2508023	2508890	+	MP007437	fragment	192		0	1	0	no	no	0	cand_0666	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_2512436	NC_135672.1	2512436	2514118	+	MP007393	fragment	331		1	0	1	no	no	0	cand_0667	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135672.1_2531890	NC_135672.1	2531890	2532758	+	MP007438	fragment	192		0	1	0	no	no	0	cand_0668	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_2576852	NC_135672.1	2576852	2578534	+	MP007394	fragment	331		1	0	1	no	no	0	cand_0673	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135672.1_2604589	NC_135672.1	2604589	2605518	+	MP007414	fragment	206		1	0	0	no	yes	0	cand_0674	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 206	
+Podmur_V2R_NC_135672.1_2623269	NC_135672.1	2623269	2624137	+	MP007443	fragment	192		0	1	0	no	no	0	cand_0675	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_3131507	NC_135672.1	3131507	3132375	-	MP007441	fragment	192		0	1	0	no	no	0	cand_0676	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_3226337	NC_135672.1	3226337	3227205	-	MP007454	fragment	192		0	1	0	no	no	0	cand_0678	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_3384005	NC_135672.1	3384005	3384873	-	MP007444	fragment	192		0	1	0	no	no	0	cand_0682	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_3411832	NC_135672.1	3411832	3412699	-	MP007451	fragment	192		0	1	0	no	no	0	cand_0683	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_3609532	NC_135672.1	3609532	3610400	-	MP007445	fragment	192		0	1	0	no	no	0	cand_0690	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_3637359	NC_135672.1	3637359	3638226	-	MP007452	fragment	192		0	1	0	no	no	0	cand_0691	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 192; no M-start	
+Podmur_V2R_NC_135672.1_5092246	NC_135672.1	5092246	5093515	-	MP007374	fragment	331		1	0	1	no	no	0	cand_0696	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135672.1_5100930	NC_135672.1	5100930	5102526	+	MP007369	fragment	331		1	0	0	no	yes	0	cand_0697	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331	
+Podmur_V2R_NC_135672.1_5203754	NC_135672.1	5203754	5204594	+	MP002200	fragment	284		1	0	0	no	no	0	cand_0701	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 284; no M-start	
+Podmur_V2R_NC_135672.1_5226677	NC_135672.1	5226677	5227692	+	MP002854	fragment	339		1	0	1	no	no	0	cand_0702	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 339; no M-start	
+Podmur_V2R_NC_135672.1_7069007	NC_135672.1	7069007	7070273	-	MP007373	fragment	331		1	0	1	no	no	0	cand_0710	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 331; no M-start	
+Podmur_V2R_NC_135656.1_120871603	NC_135656.1	120871603	120889420	-	MP012346	pseudogene	688		2	1	0	yes	no	1	cand_0054	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 289 of 688
+Podmur_V2R_NC_135656.1_120971641	NC_135656.1	120971641	120992656	-	MP006327	pseudogene	997		2	2	1	yes	no	3	cand_0056	chimera	INSPECT	fused/chimeric (2x 7TM)	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 307 of 997
+Podmur_V2R_NC_135656.1_121044880	NC_135656.1	121044880	121074851	+	MP006316	pseudogene	1017		2	2	1	yes	no	1	cand_0059	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 336 of 1017
+Podmur_V2R_NC_135656.1_121359672	NC_135656.1	121359672	121366611	+	MP021126	pseudogene	829		1	1	1	yes	yes	1	cand_0079	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 338 of 829
+Podmur_V2R_NC_135656.1_122409208	NC_135656.1	122409208	122413864	-	MP019865	pseudogene	722		1	1	0	yes	no	1	cand_0099	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 406 of 722
+Podmur_V2R_NC_135656.1_122881681	NC_135656.1	122881681	122890186	-	MP021178	pseudogene	747		1	1	0	yes	yes	1	cand_0113	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 129 of 747
+Podmur_V2R_NC_135656.1_122888233	NC_135656.1	122888233	122908205	-	MP019591	pseudogene	485		1	1	1	yes	no	1	cand_0114	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 386 of 485
+Podmur_V2R_NC_135656.1_122912541	NC_135656.1	122912541	122939867	-	MP019590	pseudogene	485		1	1	1	yes	no	1	cand_0116	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 386 of 485
+Podmur_V2R_NC_135656.1_122955578	NC_135656.1	122955578	122977047	-	MP006319	pseudogene	970		2	1	1	yes	no	1	cand_0118	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 289 of 970
+Podmur_V2R_NC_135656.1_123132550	NC_135656.1	123132550	123147252	-	MP012336	pseudogene	697		2	1	1	yes	yes	1	cand_0122	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 106 of 697
+Podmur_V2R_NC_135656.1_123190853	NC_135656.1	123190853	123205515	+	MP012144	pseudogene	823		1	1	1	yes	yes	1	cand_0126	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 189 of 823
+Podmur_V2R_NC_135656.1_123589880	NC_135656.1	123589880	123615731	+	MP006324	pseudogene	996		2	2	1	yes	no	1	cand_0127	chimera	INSPECT	fused/chimeric (2x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 305 of 996
+Podmur_V2R_NC_135666.1_1057853	NC_135666.1	1057853	1069694	-	MP021193	pseudogene	827		1	1	1	yes	no	1	cand_0152	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 815 of 827
+Podmur_V2R_NC_135667.1_8136326	NC_135667.1	8136326	8145508	-	MP017387	pseudogene	972		1	2	1	yes	yes	1	cand_0172	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 684 of 972
+Podmur_V2R_NC_135667.1_8382779	NC_135667.1	8382779	8388791	+	MP011247	pseudogene	727		1	1	1	yes	no	1	cand_0188	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 498 of 727
+Podmur_V2R_NC_135667.1_8633372	NC_135667.1	8633372	8644235	+	MP002658	pseudogene	799		1	2	1	yes	yes	1	cand_0208	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 703 of 799
+Podmur_V2R_NC_135667.1_11436531	NC_135667.1	11436531	11460375	-	MP017297	pseudogene	967		1	1	1	yes	no	2	cand_0280	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 248 of 967
+Podmur_V2R_NC_135667.1_13639612	NC_135667.1	13639612	13647870	+	MP021399	pseudogene	813		1	1	1	yes	yes	1	cand_0383	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 461 of 813
+Podmur_V2R_NC_135667.1_23081310	NC_135667.1	23081310	23089176	+	MP010082	pseudogene	904		1	1	1	yes	no	1	cand_0476	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 276 of 904
+Podmur_V2R_NC_135667.1_24550522	NC_135667.1	24550522	24555228	-	MP019617	pseudogene	464		1	1	1	yes	no	2	cand_0503	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 336 of 464
+Podmur_V2R_NC_135667.1_24554079	NC_135667.1	24554079	24559043	-	MP021502	pseudogene	875		1	1	1	yes	yes	1	cand_0504	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 97 of 875
+Podmur_V2R_NC_135667.1_25578301	NC_135667.1	25578301	25585173	+	MP021512	pseudogene	884		1	1	1	yes	yes	1	cand_0525	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 202 of 884
+Podmur_V2R_NC_135667.1_25650127	NC_135667.1	25650127	25656518	-	MP021519	pseudogene	781		1	1	1	yes	yes	1	cand_0530	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 347 of 781
+Podmur_V2R_NC_135667.1_26242237	NC_135667.1	26242237	26250671	-	MP019614	pseudogene	458		1	1	1	yes	no	2	cand_0535	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 338 of 458
+Podmur_V2R_NC_135670.1_1134661	NC_135670.1	1134661	1143828	+	MP007320	pseudogene	799		1	1	1	yes	yes	1	cand_0604	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 474 of 799
+Podmur_V2R_NC_135672.1_2435439	NC_135672.1	2435439	2442465	+	MP014403	pseudogene	797		1	1	1	yes	no	1	cand_0664	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 362 of 797
+Podmur_V2R_NC_135672.1_3457476	NC_135672.1	3457476	3462671	-	MP005999	pseudogene	550		1	1	1	yes	no	1	cand_0686	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 354 of 550
+Podmur_V2R_NC_135672.1_3683003	NC_135672.1	3683003	3688198	-	MP005998	pseudogene	550		1	1	1	yes	no	1	cand_0694	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 354 of 550
