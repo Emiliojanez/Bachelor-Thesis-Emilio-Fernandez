@@ -1,0 +1,8 @@
+species	status	skill_intact	true_intact	tp	fp	unresolved	missed_by_skill	precision	recall	overcount	precision_human	recall_human	n_human	n_auto_pass	n_auto_fail	n_unresolved
+Crotalus_adamanteus	final	543	469	446	97	0	23	0.82	0.95	0.16	0.76	0.93	609	141	152	0
+Eublepharis_macularius	final	448	374	364	84	0	10	0.81	0.97	0.20	0.76	0.96	465	100	16	0
+Liasis_olivaceus	final	732	617	615	117	0	2	0.84	1.00	0.19	0.80	1.00	730	147	57	0
+Naja_naja	final	410	284	257	153	0	27	0.63	0.90	0.44	0.55	0.88	576	73	407	0
+Podarcis_muralis	final	591	466	463	128	0	3	0.78	0.99	0.27	0.72	0.99	564	135	25	0
+Rhineura_floridana	final	441	418	402	39	0	16	0.91	0.96	0.06	0.89	0.95	458	78	35	0
+Rhinotyphlops_lalandei	final	673	571	551	122	0	20	0.82	0.96	0.18	0.79	0.96	712	98	63	0

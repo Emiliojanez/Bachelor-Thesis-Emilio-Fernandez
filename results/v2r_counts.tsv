@@ -10,7 +10,7 @@ Furcifer_pardalis	iguanian	visual ambush (chameleon)	37	full_manual	final	Furcif
 Varanus_komodoensis	anguimorph	active forager	-	pipeline	pending	-
 Heloderma_suspectum	anguimorph	active forager	-	pipeline	pending	-
 Rhinotyphlops_lalandei	snake (scolecophidian)	blind fossorial	572	pipeline	final	Rhinotyphlops_lalandei_v2r_final.faa
-Liasis_olivaceus	snake (python)	nocturnal ambush	-	pipeline	in progress (trusted floor 320)	-
+Liasis_olivaceus	snake (python)	nocturnal ambush	615	pipeline	final	Liasis_olivaceus_v2r_final.faa
 Crotalus_adamanteus	snake (viper)	ambush, chemo-tracking	468	pipeline	final	Crotalus_adamanteus_v2r_final.faa
 Naja_naja	snake (elapid)	active forager	281	pipeline	final (assembly-limited; LOWER BOUND)	Naja_naja_v2r_final.faa
 Thamnophis_elegans	snake (natricid)	active forager	432	full_manual	final	Thamnophis_v2r_intact_final.faa

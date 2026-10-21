@@ -1671,3 +1671,38 @@ per-species layout (`annotation/<Species>/{<Species>_v2r_intact.faa, qc/, cds/, 
 Old skeleton preserved as tag `v0-draft`.
 
 ---
+
+## 2026-10-21 — Liasis olivaceus V2R finalize (Stage 2) — re-run on CORRECT genome
+
+**Decision:** Liasis olivaceus (olive python) V2R intact finalized at **615** — now the largest in the
+dataset. Written to annotation/finals/Liasis_olivaceus/triage/Liasis_olivaceus_v2r_final.faa (615
+records; 312 manual/IGV + 303 auto). Genome verified correct this time: rLiaOli2 (GCA_057929265.1,
+hap2), candidates on CM1753xx. curation_log: intact 470, fragment 128, pseudogene 99, artifact 33;
+730 reviewed, todo 0. Run with fixed finalize.py. 2 internal-stop candidates excluded (cand_89,
+cand_239 — re-extract or recode). Counts table updated (was pending/floor 320).
+
+**QC (full final set):** length 718–923 (median 860), 4 <750, 18 >900, 4 no-M (non-fatal); 2
+exact-dup sequences (negligible, likely real tandem duplicates); 4 scaffolds, chromosome-concentrated
+(429 on CM175374.1, 183 on CM175372.1), **0% unplaced** → clean chromosome-level assembly, no
+fragmentation inflation (opposite of Naja/Salvator). Class-C 6-mer median 0.72, 2 below 0.5. New
+final_call category "artifact" (33) handled by finalize's demotion override (artifact = not intact).
+
+**Interpretation — this is a pivotal data point against the original hypothesis.** A nocturnal AMBUSH
+python holds the LARGEST measured repertoire (615 > Rhinotyphlops 572 > Crotalus 468). Within
+Serpentes the foraging-mode contrast now reads: active foragers Thamnophis 432, Naja ≥281(floor);
+ambush Crotalus 468, Liasis 615. Ambush species are at/above the active foragers — foraging mode does
+NOT predict repertoire size within snakes, and if anything runs opposite to the active>ambush
+prediction. Consistent with the Crotalus decoupling note (2026-09-24): the snake expansion is a
+clade-level (lineage) amplification, not a foraging-mode signal. Supports reframing the axis to
+clade/VNO-reliance and treating the squamate-wide pattern (iguanian visual ambush 37–49 vs snakes
+400–615) as the real contrast, not within-snake foraging mode.
+
+**Reversibility:** easy — new files only; correct-genome re-run supersedes the Sep-26 Eublepharis
+contamination (that run2 is now the official Eublepharis, 372).
+
+**Open follow-up (carried):** re-finalize Podarcis 466→465 and Rhinotyphlops 572→571 (fixed script)
+to clear the last known-wrong rows; confirm Anolis final file placed in finals/; resolve
+cand_89/239 (Liasis), cand_347/351 (Eub run2), cand_52 (Crotalus), cand_651/462/467 (Naja);
+Salvator excluded (assembly); Pogona manual in progress; Correlophus/Varanus/Heloderma pending.
+
+---

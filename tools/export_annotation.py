@@ -92,7 +92,8 @@ def route(rel: Path, src: Path, sp: str) -> str:
         return f"{sp}_v2r_intact.faa"
     if name in QC_FILES:
         return f"qc/{name}"
-    if name.startswith("manual") and name.endswith((".fasta", ".fa", ".fna")):
+    if name.lower().startswith("manual") and name.lower().endswith((".fasta", ".fa", ".fna", ".faa")) \
+            and "pseudo" not in name.lower() and "intact" not in name.lower():
         if is_nucleotide(src):
             return f"cds/{sp}_manual_cds.fna"
         return f"cds/{sp}_manual_cds_translation.faa"
@@ -168,6 +169,17 @@ def main() -> int:
         w = csv.writer(fh, delimiter="\t")
         w.writerow(["species", "source", "export"])
         w.writerows(manifest)
+
+    # 4b. sanity: every species marked final in the counts table must have an intact file
+    counts = a.bench_root / "results" / "v2r_final_counts.tsv"
+    if counts.exists():
+        with counts.open() as fh:
+            for row in csv.DictReader(fh, delimiter="\t"):
+                if row.get("status", "").lower().startswith("final"):
+                    sp = row["species"]
+                    if not (out / sp / f"{sp}_v2r_intact.faa").exists():
+                        print(f"!! WARNING: {sp} is 'final' in v2r_final_counts.tsv but no intact file was "
+                              f"exported. Name its final set *_v2r_final.faa or *_v2r_intact_final*.faa")
 
     # 5. summary
     per = defaultdict(Counter)

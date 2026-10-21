@@ -25,7 +25,7 @@ rsync -a --delete --exclude='__pycache__/' "$BENCH/tools/" "$REPO/tools/"
 
 # 3. query set and species metadata
 mkdir -p "$REPO/data/query" "$REPO/docs"
-cp "$BENCH/data/external/seeds/v2r_query_balanced.faa" "$BENCH/data/external/seeds/README.md" "$REPO/data/query/"
+cp "$BENCH/data/external/seeds/v2r_query_balanced.faa" "$REPO/data/query/"   # data/query/README.md is repo-owned
 rsync -a --delete "$BENCH/docs/species/" "$REPO/docs/species/"
 if compgen -G "$BENCH/data/external/hmm/*.hmm" >/dev/null; then   # Pfam profiles actually used
   mkdir -p "$REPO/data/hmm"; cp "$BENCH"/data/external/hmm/*.hmm "$REPO/data/hmm/"
@@ -37,6 +37,7 @@ fi
 mkdir -p "$REPO/results/figures"
 cp "$BENCH/results/v2r_final_counts.tsv" "$REPO/results/v2r_counts.tsv"
 cp "$BENCH/v2r_candidate_summary.tsv" "$REPO/results/"
+[ -f "$BENCH/results/skill_reliability.tsv" ] && cp "$BENCH/results/skill_reliability.tsv" "$REPO/results/"
 cp "$BENCH/v2r_final_counts_horizontal.png" "$BENCH/v2r_candidate_counts.png" "$REPO/results/figures/"
 
 # 5. exploratory analyses
