@@ -1706,3 +1706,42 @@ cand_89/239 (Liasis), cand_347/351 (Eub run2), cand_52 (Crotalus), cand_651/462/
 Salvator excluded (assembly); Pogona manual in progress; Correlophus/Varanus/Heloderma pending.
 
 ---
+
+## 2026-10-27 — Pogona vitticeps V2R finalize (Stage 2, FULL MANUAL route)
+
+**Decision:** Pogona vitticeps V2R intact finalized at **165** (full-manual route, not the pipeline;
+different file layout). Cleaned set written to annotation/finals/Pogona_vitticeps/
+Pogona_vitticeps_v2r_final.faa by removing the 9 internal-stop proteins from the 174-seq manual
+translation fasta. Log = annotation/candidates/Pogona_vitticeps/Pogona_vitticeps_candidates.tsv
+(category col: intact 167, pseudogene 30, artifact 68, partial 2). Counts table updated (was pending).
+
+**Layout note (full-manual species):** fasta headers key by Geneious proteinN + scaffold, the TSV log
+by cand_NNNN + coords — no shared id, so no clean id-join (same situation as Furcifer/Anolis). Final
+set produced by sequence-level QC (drop internal-stop) rather than finalize.py.
+
+**QC:** 174 seqs → 165 clean / 9 internal-stop removed; 1 no-M kept as flag (protein185); length
+636–992 (median 847); 0 exact-dup; class-C 6-mer median 0.87 (highest of all species, consistent with
+a small well-resolved iguanian set).
+
+**Reconciliation (2-gene gap, flagged to user):** log intact = 167 vs cleaned fasta = 165. The 9
+removed internal-stop proteins include ~2 that were category=intact but whose export still carries
+stops (protein3 = 2 stops, a borderline splice case). So 165 = 167 − 2 intact-calls-with-stops. If
+those 2 are re-translated/re-modeled clean, count becomes 167; otherwise they are pseudogenes. Left at
+165 (in-hand clean count) pending user re-check.
+
+**Owed to user (verify before thesis):** 4 class-C-low proteins all on scaffold NC_135788.1
+(protein41 0.39, protein50 0.40, protein47 0.45, protein76 0.45) — clustered on one scaffold, possible
+non-V2R class-C GPCR contamination (mGluR/T1R/CaSR); verify by tree/BLAST vs class-C outgroups before
+finalizing the iguanian counts. Small repertoire makes a few contaminants proportionally significant.
+
+**Interpretation:** 165 for a visual, omnivorous agamid is mid-iguanian — far above the chameleon
+Furcifer (37) and Anolis (49), well below all snakes (400–615). Reinforces the squamate-wide pattern
+(clade-level) over within-group foraging mode as the V2R-size driver. Note Pogona's 165 is notably
+higher than the other two iguanians — worth checking whether the 4 class-C-low inflate it.
+
+**Open follow-up (carried):** re-check Pogona 2 stop-intacts + 4 class-C-low; re-finalize Podarcis
+466→465 and Rhinotyphlops 572→571; confirm Anolis final file placed; resolve cand_89/239 (Liasis),
+cand_347/351 (Eub run2), cand_52 (Crotalus), cand_651/462/467 (Naja); Salvator excluded;
+Correlophus/Varanus/Heloderma pending.
+
+---

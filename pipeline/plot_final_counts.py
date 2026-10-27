@@ -9,6 +9,7 @@ Edit FINAL below as you finish more organisms.
 Usage: python plot_final_counts_tree.py     ->    v2r_final_counts_horizontal.png
 """
 import matplotlib
+import csv
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -22,17 +23,16 @@ TREE_ORDER = [
     "Naja_naja", "Thamnophis_elegans",
 ]
 
+FINAL = {}
 # final curated counts (intact, pseudogene, partial). Omit a species = still pending.
-FINAL = {
-    "Podarcis_muralis":       (466, 0, 0),
-    "Rhineura_floridana":     (418, 0, 0),
-    "Anolis_carolinensis":    (49, 0, 0),
-    "Furcifer_pardalis":      (37, 0, 0),
-    "Rhinotyphlops_lalandei": (572, 0, 0),
-    "Crotalus_adamanteus":    (468, 0, 0),
-    "Naja_naja":              (281, 0, 0),
-    "Thamnophis_elegans":     (432, 0, 0),
-}
+with open("""/mnt/c/Users/emili/Desktop/prakt_arbeit/results/v2r_final_counts.tsv""", "r", newline="", encoding="utf-8") as f:
+    reader = csv.DictReader(f, delimiter="\t")
+
+    for row in reader:
+        if row["status"].startswith("final"):
+            FINAL[row["species"]] = (int(row["intact"]), 0, 0)
+
+print(FINAL)
 
 COL = {"intact": "#225ea8", "pseudogene": "#f0a202", "partial": "#bbbbbb"}
 
