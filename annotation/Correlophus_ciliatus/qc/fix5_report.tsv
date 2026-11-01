@@ -1,0 +1,327 @@
+locus_id	cands	result	detail	new_start	model_id
+Corcil_V2R_CM173110.1_135585373	cand_0002	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_136020538	cand_0003	FIXED	+1aa -> 860aa	136020536	MP021602
+Corcil_V2R_CM173110.1_143127502	cand_0005	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_143191610	cand_0007	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_143284692	cand_0012	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_143345992	cand_0014	FIXED	+19aa -> 865aa	143345936	MP022004
+Corcil_V2R_CM173110.1_143421421	cand_0017	FIXED	+20aa -> 865aa	143448819	MP014564
+Corcil_V2R_CM173110.1_143539719	cand_0021	FIXED	+20aa -> 862aa	143556643	MP014566
+Corcil_V2R_CM173110.1_143680653	cand_0027	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_143724541	cand_0028	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_143921254	cand_0033	FIXED	+38aa -> 866aa	143921141	MP022181
+Corcil_V2R_CM173110.1_144002212	cand_0037	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144127216	cand_0043	FIXED	+1aa -> 859aa	144127214	MP014639
+Corcil_V2R_CM173110.1_144184396	cand_0045	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144208482	cand_0047	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144259270	cand_0051	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144305257	cand_0052	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144366564	cand_0054	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144397523	cand_0056	FIXED	+19aa -> 866aa	144410264	MP021990
+Corcil_V2R_CM173110.1_144427456	cand_0057	FIXED	+20aa -> 866aa	144427397	MP022005
+Corcil_V2R_CM173110.1_144451481	cand_0059	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144468100	cand_0060	FIXED	+21aa -> 867aa	144484024	MP022009
+Corcil_V2R_CM173110.1_144501719	cand_0061	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_154861735	cand_0063	FIXED	+38aa -> 900aa	154896603	MP021405
+Corcil_V2R_CM173110.1_154917763	cand_0065	FIXED	+1aa -> 857aa	154928344	MP014642
+Corcil_V2R_CM173110.1_154935788	cand_0066	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_154993473	cand_0067	FIXED	+13aa -> 809aa	154993435	MP007309
+Corcil_V2R_CM173110.1_155255212	cand_0069	FIXED	+58aa -> 922aa	155267948	MP014643
+Corcil_V2R_CM173110.1_155285741	cand_0070	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_155308683	cand_0071	FIXED	+5aa -> 797aa	155308669	MP013645
+Corcil_V2R_CM173110.1_155348229	cand_0073	FIXED	+4aa -> 779aa	155348218	MP008342
+Corcil_V2R_CM173110.1_155376990	cand_0074	FIXED	+2aa -> 763aa	155406736	MP008351
+Corcil_V2R_CM173110.1_157616633	cand_0075	FIXED	+4aa -> 868aa	157631627	MP021583
+Corcil_V2R_CM173110.1_157643798	cand_0076	FIXED	+4aa -> 865aa	157643787	MP021584
+Corcil_V2R_CM173110.1_161012662	cand_0078	FIXED	+3aa -> 857aa	161025043	MP013702
+Corcil_V2R_CM173110.1_161500752	cand_0080	FIXED	+2aa -> 774aa	161500747	MP008352
+Corcil_V2R_CM173110.1_161591909	cand_0083	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_161660970	cand_0085	FIXED	+5aa -> 841aa	161675708	MP021812
+Corcil_V2R_CM173110.1_161747962	cand_0087	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_161779533	cand_0088	FIXED	+5aa -> 912aa	161795575	MP012115
+Corcil_V2R_CM173110.1_161808007	cand_0089	FIXED	+2aa -> 774aa	161824913	MP008347
+Corcil_V2R_CM173110.1_161881314	cand_0092	FIXED	+2aa -> 772aa	161897640	MP008349
+Corcil_V2R_CM173110.1_162003249	cand_0096	FIXED	+3aa -> 839aa	162003241	MP021808
+Corcil_V2R_CM173110.1_162070662	cand_0100	FIXED	+3aa -> 867aa	162087506	MP021577
+Corcil_V2R_CM173110.1_162103470	cand_0101	FIXED	+2aa -> 772aa	162119819	MP008348
+Corcil_V2R_CM173110.1_162146459	cand_0102	FIXED	+1aa -> 866aa	162146457	MP013478
+Corcil_V2R_CM173110.1_162185447	cand_0103	FIXED	+3aa -> 866aa	162185439	MP013593
+Corcil_V2R_CM173110.1_162289832	cand_0107	FIXED	+3aa -> 868aa	162289824	MP021581
+Corcil_V2R_CM173110.1_162349325	cand_0109	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_162384141	cand_0110	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_162415726	cand_0111	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_163989807	cand_0112	FIXED	+4aa -> 777aa	163989796	MP008353
+Corcil_V2R_CM173110.1_164347444	cand_0114	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173112.1_113789968	cand_0118	FIXED	+40aa -> 835aa	113808391	MP007977
+Corcil_V2R_CM173122.1_9685463	cand_0120	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9712573	cand_0121	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9738477	cand_0122	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9767650	cand_0126	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9785083	cand_0127	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9801235	cand_0128	FIXED	+41aa -> 890aa	9801113	MP010266
+Corcil_V2R_CM173122.1_9817516	cand_0129	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9846221	cand_0130	FIXED	+15aa -> 882aa	9846177	MP022688
+Corcil_V2R_CM173122.1_9860543	cand_0131	FIXED	+26aa -> 883aa	9869554	MP022755
+Corcil_V2R_CM173122.1_9860967	cand_0132	FIXED	+1aa -> 893aa	9860965	MP004722
+Corcil_V2R_CM173122.1_9906176	cand_0135	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_9939308	cand_0137	FIXED	+15aa -> 803aa	9948053	MP009941
+Corcil_V2R_CM173122.1_9985488	cand_0139	FIXED	+21aa -> 853aa	9985426	MP009761
+Corcil_V2R_CM173122.1_10016910	cand_0141	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_10051612	cand_0142	FIXED	+9aa -> 880aa	10064060	MP004550
+Corcil_V2R_CM173122.1_10107308	cand_0145	FIXED	+15aa -> 805aa	10107264	MP009942
+Corcil_V2R_CM173122.1_20694360	cand_0150	FIXED	+35aa -> 874aa	20694256	MP025297
+Corcil_V2R_CM173122.1_20770423	cand_0154	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_20860862	cand_0156	FIXED	+35aa -> 874aa	20860758	MP025295
+Corcil_V2R_CM173122.1_20904540	cand_0157	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_20926568	cand_0158	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_20951565	cand_0159	FIXED	+35aa -> 872aa	20951461	MP025296
+Corcil_V2R_CM173122.1_21050751	cand_0163	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_21103847	cand_0165	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_22654131	cand_0170	FIXED	+15aa -> 808aa	22654087	MP008728
+Corcil_V2R_CM173122.1_23290202	cand_0172	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_23310397	cand_0173	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_23602862	cand_0175	FIXED	+31aa -> 896aa	23636461	MP025080
+Corcil_V2R_CM173122.1_23646414	cand_0176	FIXED	+14aa -> 897aa	23646373	MP010335
+Corcil_V2R_CM173122.1_23738413	cand_0179	FIXED	+11aa -> 821aa	23738381	MP024611
+Corcil_V2R_CM173122.1_23902563	cand_0183	FIXED	+1aa -> 870aa	23902561	MP004213
+Corcil_V2R_CM173122.1_24497016	cand_0185	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_24527158	cand_0186	FIXED	+40aa -> 900aa	24534964	MP024862
+Corcil_V2R_CM173122.1_24550220	cand_0187	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_24564736	cand_0188	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_24587561	cand_0189	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_24643254	cand_0191	FIXED	+42aa -> 892aa	24651226	MP000536
+Corcil_V2R_CM173122.1_24670683	cand_0192	FIXED	+44aa -> 906aa	24697544	MP024863
+Corcil_V2R_CM173122.1_24705654	cand_0193	FIXED	+12aa -> 816aa	24713604	MP010239
+Corcil_V2R_CM173122.1_24784799	cand_0195	FIXED	+12aa -> 816aa	24792896	MP010237
+Corcil_V2R_CM173122.1_24815137	cand_0196	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_24852416	cand_0197	FIXED	+26aa -> 898aa	24852339	MP024870
+Corcil_V2R_CM173122.1_24879724	cand_0198	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_24929991	cand_0200	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_25139759	cand_0204	FIXED	+26aa -> 900aa	25139682	MP024865
+Corcil_V2R_CM173122.1_25677553	cand_0205	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26779940	cand_0208	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26794405	cand_0209	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26810642	cand_0210	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26847095	cand_0211	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26864585	cand_0212	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26922476	cand_0213	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26933120	cand_0214	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_26969348	cand_0215	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27036970	cand_0219	FIXED	+20aa -> 893aa	27036911	MP010419
+Corcil_V2R_CM173122.1_27048671	cand_0220	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27064992	cand_0221	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27105576	cand_0225	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27141201	cand_0227	FIXED	+52aa -> 895aa	27141046	MP009164
+Corcil_V2R_CM173122.1_27156743	cand_0228	FIXED	+23aa -> 842aa	27156675	MP019092
+Corcil_V2R_CM173122.1_27184770	cand_0230	FIXED	+26aa -> 828aa	27193739	MP019095
+Corcil_V2R_CM173122.1_27238765	cand_0232	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27255529	cand_0233	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27279343	cand_0234	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27329033	cand_0236	FIXED	+38aa -> 894aa	27328920	MP009228
+Corcil_V2R_CM173122.1_27460866	cand_0242	FIXED	+20aa -> 863aa	27473158	MP019624
+Corcil_V2R_CM173122.1_27489589	cand_0244	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27493798	cand_0245	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27512165	cand_0246	FIXED	+18aa -> 818aa	27512112	MP010648
+Corcil_V2R_CM173122.1_27597205	cand_0251	FIXED	+16aa -> 796aa	27597158	MP009854
+Corcil_V2R_CM173122.1_27607551	cand_0252	FIXED	+7aa -> 805aa	27607531	MP024077
+Corcil_V2R_CM173122.1_27621041	cand_0253	FIXED	+4aa -> 877aa	27621030	MP024204
+Corcil_V2R_CM173122.1_27662896	cand_0255	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27673376	cand_0257	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27791116	cand_0262	FIXED	+14aa -> 878aa	27791075	MP009225
+Corcil_V2R_CM173122.1_27854911	cand_0266	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27872896	cand_0267	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27892318	cand_0269	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27921661	cand_0270	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27933505	cand_0271	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_27958820	cand_0274	FIXED	+50aa -> 839aa	27958671	MP019114
+Corcil_V2R_CM173122.1_28000389	cand_0276	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_28092860	cand_0282	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_28104337	cand_0283	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_28149979	cand_0286	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38372534	cand_0288	FIXED	+12aa -> 786aa	38372499	MP009961
+Corcil_V2R_CM173122.1_38396885	cand_0289	FIXED	+12aa -> 831aa	38396850	MP009950
+Corcil_V2R_CM173122.1_38431514	cand_0290	FIXED	+5aa -> 814aa	38431500	MP024129
+Corcil_V2R_CM173122.1_38446551	cand_0291	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38458323	cand_0292	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38478629	cand_0294	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38497659	cand_0295	FIXED	+1aa -> 839aa	38504685	MP019541
+Corcil_V2R_CM173122.1_38692735	cand_0306	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38704911	cand_0307	FIXED	+6aa -> 840aa	38704894	MP016905
+Corcil_V2R_CM173122.1_38729881	cand_0308	FIXED	+15aa -> 795aa	38729837	MP009860
+Corcil_V2R_CM173122.1_38760763	cand_0309	FIXED	+30aa -> 865aa	38760674	MP009825
+Corcil_V2R_CM173122.1_38778051	cand_0310	FIXED	+16aa -> 796aa	38778004	MP009856
+Corcil_V2R_CM173122.1_38790479	cand_0311	FIXED	+16aa -> 796aa	38790432	MP009865
+Corcil_V2R_CM173122.1_38852809	cand_0316	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38883730	cand_0318	FIXED	+13aa -> 818aa	38883692	MP024056
+Corcil_V2R_CM173122.1_38921017	cand_0320	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38941812	cand_0321	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38968769	cand_0322	FIXED	+21aa -> 883aa	38976254	MP010725
+Corcil_V2R_CM173122.1_38975321	cand_0323	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38982828	cand_0324	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_38995898	cand_0326	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39034749	cand_0328	FIXED	+18aa -> 821aa	39042065	MP010636
+Corcil_V2R_CM173122.1_39065226	cand_0331	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39128779	cand_0337	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39200460	cand_0341	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39249338	cand_0342	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39276021	cand_0343	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39299758	cand_0345	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39323534	cand_0347	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39349211	cand_0348	FIXED	+9aa -> 877aa	39359512	MP013323
+Corcil_V2R_CM173122.1_39363282	cand_0349	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39378342	cand_0350	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39421769	cand_0352	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39437235	cand_0353	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39477625	cand_0356	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39509114	cand_0357	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39523124	cand_0358	FIXED	+17aa -> 793aa	39531716	MP009943
+Corcil_V2R_CM173122.1_39536710	cand_0359	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39557707	cand_0360	FIXED	+28aa -> 882aa	39571429	MP010755
+Corcil_V2R_CM173122.1_39589572	cand_0363	FIXED	+17aa -> 788aa	39589522	MP009963
+Corcil_V2R_CM173122.1_39656427	cand_0367	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_39680103	cand_0369	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40080752	cand_0375	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40094964	cand_0376	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40147813	cand_0378	FIXED	+16aa -> 796aa	40154694	MP009863
+Corcil_V2R_CM173122.1_40169122	cand_0379	FIXED	+30aa -> 892aa	40176389	MP009820
+Corcil_V2R_CM173122.1_40197957	cand_0381	FIXED	+16aa -> 796aa	40205493	MP009868
+Corcil_V2R_CM173122.1_40212759	cand_0382	FIXED	+16aa -> 795aa	40220647	MP009853
+Corcil_V2R_CM173122.1_40228238	cand_0383	FIXED	+16aa -> 795aa	40236210	MP009848
+Corcil_V2R_CM173122.1_40328962	cand_0387	FIXED	+12aa -> 809aa	40337398	MP008836
+Corcil_V2R_CM173122.1_40387994	cand_0390	FIXED	+1aa -> 839aa	40387992	MP019542
+Corcil_V2R_CM173122.1_40419843	cand_0392	FIXED	+31aa -> 831aa	40427722	MP024184
+Corcil_V2R_CM173122.1_40436171	cand_0394	FIXED	+23aa -> 797aa	40442894	MP009956
+Corcil_V2R_CM173122.1_40475498	cand_0396	FIXED	+17aa -> 817aa	40483990	MP024178
+Corcil_V2R_CM173122.1_40545162	cand_0399	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40591913	cand_0401	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40625993	cand_0402	FIXED	+33aa -> 815aa	40632174	MP009948
+Corcil_V2R_CM173122.1_40650937	cand_0404	FIXED	+15aa -> 818aa	40657802	MP009951
+Corcil_V2R_CM173122.1_40693968	cand_0407	FIXED	+15aa -> 822aa	40702516	MP009954
+Corcil_V2R_CM173122.1_40740468	cand_0409	FIXED	+15aa -> 822aa	40749015	MP009958
+Corcil_V2R_CM173122.1_40804083	cand_0413	FIXED	+34aa -> 829aa	40811854	MP009957
+Corcil_V2R_CM173122.1_40835792	cand_0415	FIXED	+17aa -> 804aa	40843956	MP009967
+Corcil_V2R_CM173122.1_40850700	cand_0416	FIXED	+17aa -> 796aa	40850650	MP009952
+Corcil_V2R_CM173122.1_40863197	cand_0418	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40894363	cand_0420	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40912163	cand_0421	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40927704	cand_0422	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_40944481	cand_0423	FIXED	+28aa -> 889aa	40953501	MP024339
+Corcil_V2R_CM173122.1_40963978	cand_0425	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41038380	cand_0431	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41059619	cand_0432	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41080716	cand_0433	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41109519	cand_0435	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41139536	cand_0436	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41187465	cand_0440	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41207030	cand_0441	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41240040	cand_0442	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41271486	cand_0444	FIXED	+1aa -> 839aa	41277951	MP019548
+Corcil_V2R_CM173122.1_41290115	cand_0445	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41302310	cand_0446	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41320309	cand_0447	FIXED	+1aa -> 839aa	41327069	MP019544
+Corcil_V2R_CM173122.1_41339349	cand_0448	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41358916	cand_0450	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41391675	cand_0451	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41405144	cand_0452	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41440860	cand_0454	FIXED	+5aa -> 878aa	41440846	MP020231
+Corcil_V2R_CM173122.1_41454729	cand_0455	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41474185	cand_0456	FIXED	+1aa -> 839aa	41480950	MP019543
+Corcil_V2R_CM173122.1_41491077	cand_0457	FIXED	+25aa -> 835aa	41491003	MP024277
+Corcil_V2R_CM173122.1_41521902	cand_0459	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41531437	cand_0460	FIXED	+15aa -> 871aa	41531393	MP019946
+Corcil_V2R_CM173122.1_41576589	cand_0461	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41586120	cand_0462	FIXED	+15aa -> 871aa	41586076	MP019945
+Corcil_V2R_CM173122.1_41631291	cand_0464	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41658325	cand_0465	FIXED	+8aa -> 794aa	41664309	MP018525
+Corcil_V2R_CM173122.1_41685580	cand_0467	FIXED	+15aa -> 882aa	41694677	MP010730
+Corcil_V2R_CM173122.1_41707997	cand_0468	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41722841	cand_0469	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41741641	cand_0470	FIXED	+34aa -> 901aa	41773056	MP010746
+Corcil_V2R_CM173122.1_41776636	cand_0471	FIXED	+15aa -> 861aa	41786499	MP010017
+Corcil_V2R_CM173122.1_41813925	cand_0473	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41946547	cand_0482	FIXED	+18aa -> 818aa	41946494	MP010635
+Corcil_V2R_CM173122.1_41966500	cand_0483	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_41977509	cand_0485	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_42044165	cand_0489	FIXED	+37aa -> 859aa	42044055	MP010728
+Corcil_V2R_CM173122.1_43147421	cand_0491	FIXED	+4aa -> 872aa	43156766	MP004547
+Corcil_V2R_CM173122.1_43152156	cand_0492	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43179601	cand_0494	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43213414	cand_0496	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43227497	cand_0497	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43246333	cand_0498	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43587471	cand_0499	FIXED	+7aa -> 888aa	43587451	MP008561
+Corcil_V2R_CM173122.1_43602635	cand_0500	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43614809	cand_0501	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43677752	cand_0505	FIXED	+14aa -> 895aa	43677711	MP008567
+Corcil_V2R_CM173122.1_43769975	cand_0512	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43788627	cand_0513	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43825959	cand_0516	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43851907	cand_0517	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43871767	cand_0518	FIXED	+5aa -> 879aa	43871753	MP008565
+Corcil_V2R_CM173122.1_43901443	cand_0520	FIXED	+5aa -> 887aa	43901429	MP022673
+Corcil_V2R_CM173122.1_43929985	cand_0521	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43974806	cand_0524	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_43991267	cand_0525	FIXED	+16aa -> 891aa	43991220	MP004540
+Corcil_V2R_CM173122.1_44019666	cand_0526	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44266239	cand_0529	FIXED	+8aa -> 874aa	44273132	MP002571
+Corcil_V2R_CM173122.1_44312058	cand_0532	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44351114	cand_0534	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44366690	cand_0535	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44380783	cand_0536	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44506210	cand_0537	FIXED	+37aa -> 907aa	44506100	MP004206
+Corcil_V2R_CM173122.1_44517164	cand_0538	FIXED	+24aa -> 903aa	44517093	MP004203
+Corcil_V2R_CM173122.1_44530207	cand_0539	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44586396	cand_0541	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44654176	cand_0545	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44661720	cand_0546	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44689407	cand_0547	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44738417	cand_0549	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44791886	cand_0552	FIXED	+3aa -> 873aa	44812104	MP022863
+Corcil_V2R_CM173122.1_44922940	cand_0555	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_44950456	cand_0556	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45014442	cand_0559	FIXED	+28aa -> 874aa	45043218	MP010841
+Corcil_V2R_CM173122.1_45048149	cand_0560	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45070539	cand_0562	FIXED	+58aa -> 912aa	45077983	MP010834
+Corcil_V2R_CM173122.1_45098739	cand_0565	FIXED	+28aa -> 882aa	45132951	MP010847
+Corcil_V2R_CM173122.1_45146055	cand_0567	FIXED	+15aa -> 882aa	45155159	MP022686
+Corcil_V2R_CM173122.1_45174448	cand_0568	FIXED	+15aa -> 875aa	45174404	MP008540
+Corcil_V2R_CM173122.1_45208276	cand_0570	FIXED	+25aa -> 832aa	45208202	MP022313
+Corcil_V2R_CM173122.1_45221690	cand_0571	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45240433	cand_0572	FIXED	+12aa -> 878aa	45250467	MP004549
+Corcil_V2R_CM173122.1_45256626	cand_0573	FIXED	+12aa -> 882aa	45256591	MP004553
+Corcil_V2R_CM173122.1_45274476	cand_0574	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45299062	cand_0576	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45450428	cand_0583	FIXED	+12aa -> 882aa	45477619	MP004557
+Corcil_V2R_CM173122.1_45510045	cand_0586	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45525353	cand_0587	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45551547	cand_0589	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45643161	cand_0592	FIXED	+20aa -> 876aa	45643102	MP010823
+Corcil_V2R_CM173122.1_45655966	cand_0593	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45702643	cand_0596	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45751961	cand_0600	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45802563	cand_0602	FIXED	+20aa -> 876aa	45802504	MP010830
+Corcil_V2R_CM173122.1_45812854	cand_0603	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45859988	cand_0607	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45921609	cand_0610	FIXED	+22aa -> 875aa	45944590	MP004218
+Corcil_V2R_CM173122.1_45937452	cand_0611	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_45956979	cand_0612	FIXED	+20aa -> 876aa	45978115	MP010819
+Corcil_V2R_CM173122.1_45970484	cand_0613	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_46147728	cand_0617	FIXED	+20aa -> 878aa	46157358	MP010827
+Corcil_V2R_CM173122.1_46305517	cand_0622	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_46316865	cand_0623	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_46342881	cand_0625	FIXED	+14aa -> 840aa	46342840	MP022295
+Corcil_V2R_CM173122.1_46349699	cand_0626	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173122.1_46389967	cand_0628	FIXED	+14aa -> 876aa	46389926	MP022492
+Corcil_V2R_JBBPXQ020000129.1_151508	cand_0630	residual	no clean upstream ATG in window		
+Corcil_V2R_JBBPXQ020000133.1_13411	cand_0632	FIXED	+58aa -> 812aa	13238	MP007276
+Corcil_V2R_JBBPXQ020000133.1_31810	cand_0633	FIXED	+1aa -> 839aa	38570	MP019545
+Corcil_V2R_JBBPXQ020000133.1_47515	cand_0634	FIXED	+2aa -> 878aa	47510	MP017846
+Corcil_V2R_JBBPXQ020000133.1_53385	cand_0635	residual	no clean upstream ATG in window		
+Corcil_V2R_JBBPXQ020000133.1_73001	cand_0636	residual	no clean upstream ATG in window		
+Corcil_V2R_JBBPXQ020000146.1_16468	cand_0637	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_143549895	cand_0022	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144019869	cand_0038	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144051401	cand_0039	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144212072	cand_0048	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_144376896	cand_0055	residual	no clean upstream ATG in window		
+Corcil_V2R_CM173110.1_161573050	cand_0082	residual	no clean upstream ATG in window		

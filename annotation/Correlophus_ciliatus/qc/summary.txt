@@ -1,0 +1,14 @@
+== Correlophus_ciliatus ==  638 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=68, INSPECT=508, PASS=62
+RELIABLE intact (PASS): 62   |   INSPECT worklist: 508   |   FAIL: 68
+
+skill label  ->  verdict bucket:
+  intact      n= 466  PASS=  62  INSPECT= 404  FAIL=   0
+  fragment    n=  52  PASS=   0  INSPECT=  51  FAIL=   1
+  pseudogene  n= 120  PASS=   0  INSPECT=  53  FAIL=  67
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 466; tests auto-confirm 62 (13%); 404 need eyes/demoted
+  skill 'pseudogene' = 120; 53 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  362 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 62 confirmed + up to 508 pending manual review

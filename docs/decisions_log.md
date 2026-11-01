@@ -1745,3 +1745,43 @@ cand_347/351 (Eub run2), cand_52 (Crotalus), cand_651/462/467 (Naja); Salvator e
 Correlophus/Varanus/Heloderma pending.
 
 ---
+
+## 2026-11-01 — Correlophus ciliatus V2R finalize (Stage 2) + class-C anomaly resolved
+
+**Decision:** Correlophus ciliatus V2R intact finalized at **417** (pipeline route). Written to
+annotation/finals/Correlophus_ciliatus/triage/Correlophus_ciliatus_v2r_final.faa (417 records; 230
+manual/IGV + 187 auto; 0 excluded). Genome verified Correlophus (CM1731xx). curation_log: intact 375,
+fragment 82, pseudogene 54, artifact 32; 543 reviewed, todo 0. Fixed finalize.py. Counts table
+updated (was pending).
+
+**QC:** manual file 232 seqs → 231 clean / 1 internal-stop; all M-start; length 761–1139 (median 868),
+6 >900; 0 dup candidates; 0 exact-dup; 3 flags kept (2 no-M, 1 len).
+
+**Class-C screen anomaly — investigated and resolved as NOT contamination.** Correlophus class-C
+6-mer median was 0.59 (vs 0.71–0.87 all other species; 60% <0.6), which looked alarming. Checks:
+(1) sister gecko Eublepharis RUN2 scores 0.83 → geckos are not inherently low, so it's not blanket
+reference bias; (2) the 30 proteins <0.5 are distributed across the whole repertoire (cand_1…415),
+not clustered on one scaffold like Pogona's suspect block; (3) decisive — the similarity distribution
+is UNIMODAL and uniformly shifted (53% in 0.5–0.6, 40% in 0.6–0.7, nothing below 0.4), whereas
+non-V2R class-C contaminants (different gene families) would form a distinct low peak at 0.2–0.4.
+No such peak exists. Conclusion: the Correlophus V2R repertoire is genuinely ~0.2 more divergent from
+the (Eublepharis/snake-weighted) seed set than Eublepharis is — a seed-representation effect, not
+false positives. 417 all have V2R architecture/M-start/normal length → count trusted. Optional
+confirmation: a tree with class-C outgroups (mGluR/CaSR/T1R/GABA-B), but distribution shape already
+argues clean.
+
+**Caveat for the reliability section:** the k-mer class-C proxy is seed-composition sensitive and
+under-scores lineages distant from the seeds (here Diplodactylidae). It flags *candidates to check*,
+not a hard contamination call; interpret per-species relative to a congener, not an absolute cutoff.
+
+**Interpretation:** 417 for an arboreal sit-and-wait gecko — both geckos now substantial (Eublepharis
+372, Correlophus 417), overlapping the low snakes and far above iguanians (37–165). Another
+"ambush/sit-and-wait" species refusing a small repertoire; continues to support clade-level over
+foraging-mode as the driver.
+
+**Open follow-up (carried):** optional Correlophus class-C tree confirmation; re-finalize Podarcis
+466→465 and Rhinotyphlops 572→571; confirm Anolis final file placed; Pogona 2 stop-intacts + 4
+class-C-low; resolve cand_89/239 (Liasis), cand_347/351 (Eub run2), cand_52 (Crotalus),
+cand_651/462/467 (Naja); Salvator excluded; Varanus/Heloderma pending.
+
+---

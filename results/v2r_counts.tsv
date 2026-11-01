@@ -1,6 +1,6 @@
 species	clade	ecology_note	intact	method	status	source_file
 Eublepharis_macularius	gecko	nocturnal ground forager	372	pipeline	final	Eublepharis_macularius_v2r_final.faa (run 2 = official; run 1 = 320, superseded)
-Correlophus_ciliatus	gecko	arboreal sit-and-wait	-	pipeline	pending	-
+Correlophus_ciliatus	gecko	arboreal sit-and-wait	417	pipeline	final	Correlophus_ciliatus_v2r_final.faa
 Salvator_merianae	teiid	active forager	-	pipeline	excluded (assembly unusable for V2R: array shattered on small scaffolds)	-
 Podarcis_muralis	lacertid	active forager	466	pipeline	final	Podarcis_muralis_v2r_final.faa
 Rhineura_floridana	amphisbaenian	fossorial	418	pipeline	final	Rhineura_floridana_v2r_final.faa

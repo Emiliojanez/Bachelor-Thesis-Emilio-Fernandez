@@ -5,7 +5,7 @@ skill_reliability.py — how reliable is the annotation skill's first-pass label
 For every pipeline species (annotation/finals/<Species>/triage/ with triage.tsv and
 curation_log.tsv) each locus is counted once and its ORIGINAL skill label is compared
 with its FINAL outcome:
-    final = curation_log final_call (human)      if present
+    final = curation_log final_call               if present (human, unless its note marks a fix5 auto call)
           = intact                                if triage bucket == PASS
           = not intact                            if triage bucket == FAIL
           = unresolved                            otherwise (still in the worklist)
@@ -27,10 +27,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import re
 from collections import Counter
 from pathlib import Path
 
 RENAME = {"Eublepharis_RUN2": "Eublepharis_macularius"}
+# curation_log rows written automatically for 5'-recovered loci (fix_5prime.py), not by a person.
+# Older runs used several wordings; promote_5prime.py now always writes "fix5_auto".
+AUTO_NOTE = re.compile(r"fix5|5prime|fix_5prime|5' recovered", re.I)
 
 
 def read_tsv(path: Path) -> list[dict[str, str]]:
@@ -53,7 +57,10 @@ def species_stats(tri_path: Path, log_path: Path) -> dict[str, object]:
         if skill == "MISSED":    # candidate the skill never placed: no skill label to judge
             continue
         call = (log.get(t["locus_id"], {}).get("final_call") or "").strip().lower()
-        if call:
+        note = log.get(t["locus_id"], {}).get("notes") or ""
+        if call and AUTO_NOTE.search(note):
+            final, how = ("intact" if call == "intact" else "not"), "auto_fix5"
+        elif call:
             final, how = ("intact" if call == "intact" else "not"), "human"
         elif t.get("bucket") == "PASS":
             final, how = "intact", "auto_pass"
@@ -81,7 +88,7 @@ def species_stats(tri_path: Path, log_path: Path) -> dict[str, object]:
         "precision": ratio(tp, tp + fp), "recall": ratio(tp, ti),
         "overcount": (ratio(tp + fp + unres, ti) - 1) if ti else None,
         "precision_human": ratio(htp, htp + hfp), "recall_human": ratio(htp, hti),
-        "n_human": src["human"], "n_auto_pass": src["auto_pass"],
+        "n_human": src["human"], "n_auto_pass": src["auto_pass"], "n_auto_fix5": src["auto_fix5"],
         "n_auto_fail": src["auto_fail"], "n_unresolved": src["unresolved"],
     }
 
@@ -116,7 +123,7 @@ def main() -> int:
 
     cols = ["species", "status", "skill_intact", "true_intact", "tp", "fp", "unresolved", "missed_by_skill",
             "precision", "recall", "overcount", "precision_human", "recall_human",
-            "n_human", "n_auto_pass", "n_auto_fail", "n_unresolved"]
+            "n_human", "n_auto_pass", "n_auto_fix5", "n_auto_fail", "n_unresolved"]
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")

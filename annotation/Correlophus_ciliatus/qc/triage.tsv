@@ -1,0 +1,639 @@
+locus_id	scaffold	start	end	strand	model_id	skill_label	len	n_exons	n_7TM	n_ANF	n_NCD3G	internal_stop	m_start	n_stops	cands	verdict	bucket	reason	lesion
+Corcil_V2R_CM173110.1_135563780	CM173110.1	135563780	135596158	-	MP021483	intact	936	8	2	2	1	no	no	0	cand_0001	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_135585373	CM173110.1	135585373	135618849	-	MP006477	intact	1284	9	1	2	1	no	no	0	cand_0002	suspect	INSPECT	len 1284; no M-start	
+Corcil_V2R_CM173110.1_136020538	CM173110.1	136020538	136030747	+	MP021602	intact	859	6	1	1	1	no	no	0	cand_0003	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143127502	CM173110.1	143127502	143151823	-	MP006470	intact	1263	9	1	2	1	no	no	0	cand_0005	suspect	INSPECT	len 1263; no M-start	
+Corcil_V2R_CM173110.1_143141434	CM173110.1	143141434	143168962	-	MP021464	intact	931	8	2	2	1	no	no	0	cand_0006	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_143191610	CM173110.1	143191610	143212977	-	MP007285	intact	796	5	1	1	1	no	no	0	cand_0007	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143226370	CM173110.1	143226370	143253427	-	MP014624	intact	865	6	1	1	1	no	yes	0	cand_0008	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173110.1_143279481	CM173110.1	143279481	143288393	-	MP021679	intact	421	3	1	0	1	no	no	0	cand_0011	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 421; no M-start	
+Corcil_V2R_CM173110.1_143284692	CM173110.1	143284692	143299546	-	MP022002	intact	840	6	1	1	1	no	no	0	cand_0012	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143345992	CM173110.1	143345992	143366479	+	MP022004	intact	846	6	1	1	1	no	no	0	cand_0014	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143421421	CM173110.1	143421421	143448759	-	MP014564	intact	845	6	1	1	1	no	no	0	cand_0017	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143539719	CM173110.1	143539719	143556583	-	MP014566	intact	842	6	1	1	1	no	no	0	cand_0021	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143568310	CM173110.1	143568310	143598844	-	MP012574	intact	697	6	2	1	1	no	yes	0	cand_0023	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_143649154	CM173110.1	143649154	143655388	-	MP016517	intact	484	4	1	1	1	no	yes	0	cand_0025	suspect	INSPECT	len 484	
+Corcil_V2R_CM173110.1_143680653	CM173110.1	143680653	143696512	-	MP014634	intact	865	6	1	1	1	no	no	0	cand_0027	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143724541	CM173110.1	143724541	143748921	-	MP014629	intact	865	6	1	1	1	no	no	0	cand_0028	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_143812141	CM173110.1	143812141	143830558	+	MP007002	intact	449	4	1	0	1	no	no	0	cand_0031	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 449; no M-start	
+Corcil_V2R_CM173110.1_143825882	CM173110.1	143825882	143859749	+	MP021485	intact	837	8	2	1	1	no	no	0	cand_0032	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_143921254	CM173110.1	143921254	143945624	+	MP022181	intact	828	6	1	1	1	no	no	0	cand_0033	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144002212	CM173110.1	144002212	144034828	-	MP021872	intact	794	5	1	1	1	no	no	0	cand_0037	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144127216	CM173110.1	144127216	144143959	+	MP014639	intact	858	6	1	1	1	no	no	0	cand_0043	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144154114	CM173110.1	144154114	144177282	+	MP012581	intact	721	6	2	1	1	no	yes	0	cand_0044	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_144184396	CM173110.1	144184396	144196930	+	MP006658	intact	556	4	1	1	0	no	no	0	cand_0045	suspect	INSPECT	len 556; no M-start	
+Corcil_V2R_CM173110.1_144208482	CM173110.1	144208482	144212384	-	MP012018	intact	443	4	1	1	0	no	no	0	cand_0047	suspect	INSPECT	len 443; no M-start	
+Corcil_V2R_CM173110.1_144259270	CM173110.1	144259270	144273436	-	MP021768	intact	744	5	1	1	1	no	no	0	cand_0051	suspect	INSPECT	len 744; no M-start	
+Corcil_V2R_CM173110.1_144305257	CM173110.1	144305257	144322537	-	MP005832	intact	611	5	1	1	1	no	no	0	cand_0052	suspect	INSPECT	len 611; no M-start	
+Corcil_V2R_CM173110.1_144366564	CM173110.1	144366564	144378812	-	MP021869	intact	796	5	1	1	1	no	no	0	cand_0054	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144397523	CM173110.1	144397523	144410207	-	MP021990	intact	847	6	1	1	1	no	no	0	cand_0056	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144427456	CM173110.1	144427456	144443988	+	MP022005	intact	846	6	1	1	1	no	no	0	cand_0057	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144451481	CM173110.1	144451481	144468841	-	MP012016	intact	457	3	1	1	0	no	no	0	cand_0059	suspect	INSPECT	len 457; no M-start	
+Corcil_V2R_CM173110.1_144468100	CM173110.1	144468100	144483961	-	MP022009	intact	846	6	1	1	1	no	no	0	cand_0060	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_144501719	CM173110.1	144501719	144514420	-	MP022003	intact	847	6	1	1	1	no	no	0	cand_0061	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_154861735	CM173110.1	154861735	154896489	-	MP021405	intact	862	6	1	1	1	no	no	0	cand_0063	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_154883660	CM173110.1	154883660	154910080	-	MP021370	intact	563	5	0	1	1	no	no	0	cand_0064	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 563; no M-start	
+Corcil_V2R_CM173110.1_154917763	CM173110.1	154917763	154928341	-	MP014642	intact	856	6	1	1	1	no	no	0	cand_0065	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_154935788	CM173110.1	154935788	154965350	+	MP006500	intact	1028	8	1	2	1	no	no	0	cand_0066	suspect	INSPECT	len 1028; no M-start	
+Corcil_V2R_CM173110.1_154993473	CM173110.1	154993473	155002885	+	MP007309	intact	796	5	1	1	1	no	no	0	cand_0067	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_155255212	CM173110.1	155255212	155267774	-	MP014643	intact	864	6	1	1	1	no	no	0	cand_0069	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_155285741	CM173110.1	155285741	155301129	+	MP021603	intact	868	6	1	1	1	no	no	0	cand_0070	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_155308683	CM173110.1	155308683	155324768	+	MP013645	intact	792	5	1	1	1	no	no	0	cand_0071	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_155348229	CM173110.1	155348229	155365039	+	MP008342	intact	775	7	1	1	1	no	no	0	cand_0073	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_155376990	CM173110.1	155376990	155406730	-	MP008351	intact	761	7	1	1	1	no	no	0	cand_0074	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_157616633	CM173110.1	157616633	157631615	-	MP021583	intact	864	6	1	1	1	no	no	0	cand_0075	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_157643798	CM173110.1	157643798	157659021	+	MP021584	intact	861	6	1	1	1	no	no	0	cand_0076	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161012662	CM173110.1	161012662	161025034	-	MP013702	intact	854	7	1	1	1	no	no	0	cand_0078	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161500752	CM173110.1	161500752	161515236	+	MP008352	intact	772	7	1	1	1	no	no	0	cand_0080	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161553803	CM173110.1	161553803	161576981	-	MP019481	intact	618	6	1	1	1	no	yes	0	cand_0081	suspect	INSPECT	len 618	
+Corcil_V2R_CM173110.1_161591909	CM173110.1	161591909	161615751	-	MP019479	intact	634	6	1	1	1	no	no	0	cand_0083	suspect	INSPECT	len 634; no M-start	
+Corcil_V2R_CM173110.1_161646434	CM173110.1	161646434	161667031	-	MP016458	intact	634	4	1	1	1	no	yes	0	cand_0084	suspect	INSPECT	len 634	
+Corcil_V2R_CM173110.1_161660970	CM173110.1	161660970	161675693	-	MP021812	intact	836	6	1	1	1	no	no	0	cand_0085	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161688280	CM173110.1	161688280	161721357	-	MP021488	intact	936	8	2	1	1	no	no	0	cand_0086	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_161747962	CM173110.1	161747962	161772508	+	MP021582	intact	866	6	1	1	1	no	no	0	cand_0087	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161779533	CM173110.1	161779533	161795560	-	MP012115	intact	907	7	1	1	1	no	no	0	cand_0088	suspect	INSPECT	len 907; no M-start	
+Corcil_V2R_CM173110.1_161808007	CM173110.1	161808007	161824907	-	MP008347	intact	772	7	1	1	1	no	no	0	cand_0089	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161833452	CM173110.1	161833452	161849775	-	MP021991	intact	846	6	1	1	1	no	yes	0	cand_0090	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173110.1_161862217	CM173110.1	161862217	161871290	-	MP019486	intact	636	6	1	0	1	no	yes	0	cand_0091	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 636	
+Corcil_V2R_CM173110.1_161881314	CM173110.1	161881314	161897634	-	MP008349	intact	770	7	1	1	1	no	no	0	cand_0092	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_161951534	CM173110.1	161951534	161985417	-	MP021489	intact	936	8	2	1	1	no	no	0	cand_0095	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_162003249	CM173110.1	162003249	162021745	+	MP021808	intact	836	6	1	1	1	no	no	0	cand_0096	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_162070662	CM173110.1	162070662	162087497	-	MP021577	intact	864	6	1	1	1	no	no	0	cand_0100	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_162103470	CM173110.1	162103470	162119813	-	MP008348	intact	770	7	1	1	1	no	no	0	cand_0101	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_162146459	CM173110.1	162146459	162172561	+	MP013478	intact	865	6	1	1	1	no	no	0	cand_0102	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_162185447	CM173110.1	162185447	162199552	+	MP013593	intact	863	6	1	1	1	no	no	0	cand_0103	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_162257922	CM173110.1	162257922	162264651	+	MP016439	intact	598	3	1	1	1	no	yes	0	cand_0106	suspect	INSPECT	len 598	
+Corcil_V2R_CM173110.1_162289832	CM173110.1	162289832	162301015	+	MP021581	intact	865	6	1	1	1	no	no	0	cand_0107	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_162327725	CM173110.1	162327725	162357086	+	MP006381	intact	1033	8	2	1	1	no	no	0	cand_0108	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173110.1_162349325	CM173110.1	162349325	162365571	+	MP021921	intact	530	6	1	1	1	no	no	0	cand_0109	suspect	INSPECT	len 530; no M-start	
+Corcil_V2R_CM173110.1_162384141	CM173110.1	162384141	162399887	+	MP016278	intact	673	4	1	1	1	no	no	0	cand_0110	suspect	INSPECT	len 673; no M-start	
+Corcil_V2R_CM173110.1_162415726	CM173110.1	162415726	162433052	+	MP006130	intact	706	6	1	1	1	no	no	0	cand_0111	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173110.1_163989807	CM173110.1	163989807	164004995	+	MP008353	intact	773	7	1	1	1	no	no	0	cand_0112	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173110.1_164253618	CM173110.1	164253618	164256297	-	MP020282	intact	370	2	0	1	0	no	no	0	cand_0113	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 370; no M-start	
+Corcil_V2R_CM173110.1_164347444	CM173110.1	164347444	164353857	+	MP021605	intact	692	4	1	1	1	no	no	0	cand_0114	suspect	INSPECT	len 692; no M-start	
+Corcil_V2R_CM173110.1_164744015	CM173110.1	164744015	164764662	+	MP021995	intact	848	6	1	1	1	no	yes	0	cand_0115	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173112.1_113789968	CM173112.1	113789968	113808271	-	MP007977	intact	795	5	1	1	1	no	no	0	cand_0118	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9685463	CM173122.1	9685463	9702450	+	MP024618	intact	1019	8	1	1	1	no	no	0	cand_0120	suspect	INSPECT	len 1019; no M-start	
+Corcil_V2R_CM173122.1_9712573	CM173122.1	9712573	9731777	-	MP005947	intact	1113	7	1	2	1	no	no	0	cand_0121	suspect	INSPECT	len 1113; no M-start	
+Corcil_V2R_CM173122.1_9738477	CM173122.1	9738477	9747364	-	MP010632	intact	798	5	1	1	1	no	no	0	cand_0122	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9767650	CM173122.1	9767650	9771540	+	MP010634	intact	796	5	1	1	1	no	no	0	cand_0126	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9785083	CM173122.1	9785083	9789698	+	MP010621	intact	779	4	1	1	0	no	no	0	cand_0127	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9801235	CM173122.1	9801235	9808758	+	MP010266	intact	849	6	1	1	1	no	no	0	cand_0128	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9817516	CM173122.1	9817516	9826395	-	MP009324	intact	790	5	1	1	1	no	no	0	cand_0129	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9846221	CM173122.1	9846221	9855639	+	MP022688	intact	867	6	1	1	1	no	no	0	cand_0130	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9860543	CM173122.1	9860543	9869476	-	MP022755	intact	857	6	1	1	1	no	no	0	cand_0131	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9860967	CM173122.1	9860967	9891759	+	MP004722	intact	892	7	1	1	1	no	no	0	cand_0132	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9886773	CM173122.1	9886773	9906476	+	MP011712	intact	524	5	1	1	1	no	yes	0	cand_0133	suspect	INSPECT	len 524	
+Corcil_V2R_CM173122.1_9906176	CM173122.1	9906176	9916675	+	MP009923	intact	731	4	1	1	1	no	no	0	cand_0135	suspect	INSPECT	len 731; no M-start	
+Corcil_V2R_CM173122.1_9939308	CM173122.1	9939308	9948008	-	MP009941	intact	788	5	1	1	1	no	no	0	cand_0137	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9985488	CM173122.1	9985488	9995104	+	MP009761	intact	832	6	1	1	1	no	no	0	cand_0139	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_9990741	CM173122.1	9990741	10013645	+	MP005757	intact	412	4	1	0	1	no	no	0	cand_0140	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 412; no M-start	
+Corcil_V2R_CM173122.1_10016910	CM173122.1	10016910	10035002	+	MP007202	intact	1106	10	1	2	1	no	no	0	cand_0141	suspect	INSPECT	len 1106; no M-start	
+Corcil_V2R_CM173122.1_10051612	CM173122.1	10051612	10064033	-	MP004550	intact	871	6	1	1	1	no	no	0	cand_0142	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_10090201	CM173122.1	10090201	10102819	+	MP010014	intact	906	7	1	1	1	no	yes	0	cand_0144	suspect	INSPECT	len 906	
+Corcil_V2R_CM173122.1_10107308	CM173122.1	10107308	10115216	+	MP009942	intact	790	5	1	1	1	no	no	0	cand_0145	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_10174923	CM173122.1	10174923	10176711	+	MP023801	intact	399	2	0	1	0	no	yes	0	cand_0148	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 399	
+Corcil_V2R_CM173122.1_20694360	CM173122.1	20694360	20709034	+	MP025297	intact	839	6	1	1	1	no	no	0	cand_0150	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_20722500	CM173122.1	20722500	20740644	+	MP000327	intact	557	6	1	0	1	no	no	0	cand_0151	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 557; no M-start	
+Corcil_V2R_CM173122.1_20733958	CM173122.1	20733958	20751191	+	MP000336	intact	558	5	1	0	1	no	no	0	cand_0152	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 558; no M-start	
+Corcil_V2R_CM173122.1_20770423	CM173122.1	20770423	20778997	+	MP025351	intact	819	5	1	1	1	no	no	0	cand_0154	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_20821037	CM173122.1	20821037	20850876	+	MP000355	intact	827	5	2	1	0	no	no	0	cand_0155	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_20860862	CM173122.1	20860862	20894454	+	MP025295	intact	839	6	1	1	1	no	no	0	cand_0156	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_20904540	CM173122.1	20904540	20918903	+	MP008654	intact	536	4	1	1	0	no	no	0	cand_0157	suspect	INSPECT	len 536; no M-start	
+Corcil_V2R_CM173122.1_20926568	CM173122.1	20926568	20943982	+	MP008644	intact	536	4	1	1	0	no	no	0	cand_0158	suspect	INSPECT	len 536; no M-start	
+Corcil_V2R_CM173122.1_20951565	CM173122.1	20951565	20963344	+	MP025296	intact	837	6	1	1	1	no	no	0	cand_0159	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_20977218	CM173122.1	20977218	20985676	+	MP000330	intact	552	5	1	0	1	no	no	0	cand_0160	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 552; no M-start	
+Corcil_V2R_CM173122.1_21002622	CM173122.1	21002622	21011041	+	MP000332	intact	554	5	1	0	1	no	no	0	cand_0161	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 554; no M-start	
+Corcil_V2R_CM173122.1_21050751	CM173122.1	21050751	21067945	+	MP008647	intact	532	4	1	1	0	no	no	0	cand_0163	suspect	INSPECT	len 532; no M-start	
+Corcil_V2R_CM173122.1_21084425	CM173122.1	21084425	21092132	+	MP000329	intact	554	5	1	0	1	no	no	0	cand_0164	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 554; no M-start	
+Corcil_V2R_CM173122.1_21103847	CM173122.1	21103847	21117772	+	MP008646	intact	532	4	1	1	0	no	no	0	cand_0165	suspect	INSPECT	len 532; no M-start	
+Corcil_V2R_CM173122.1_21200293	CM173122.1	21200293	21211240	+	MP012107	intact	869	6	1	1	1	no	yes	0	cand_0166	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_22654131	CM173122.1	22654131	22661262	+	MP008728	intact	793	5	1	1	1	no	no	0	cand_0170	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_23290202	CM173122.1	23290202	23296034	-	MP025425	intact	785	5	1	1	1	no	no	0	cand_0172	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_23310397	CM173122.1	23310397	23328071	+	MP025077	intact	907	7	1	1	1	no	no	0	cand_0173	suspect	INSPECT	len 907; no M-start	
+Corcil_V2R_CM173122.1_23602862	CM173122.1	23602862	23636368	-	MP025080	intact	865	7	1	1	1	no	no	0	cand_0175	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_23646414	CM173122.1	23646414	23662252	+	MP010335	intact	883	6	1	1	1	no	no	0	cand_0176	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_23738413	CM173122.1	23738413	23761105	+	MP024611	intact	810	5	1	1	1	no	no	0	cand_0179	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_23768515	CM173122.1	23768515	23781988	+	MP006682	intact	381	2	1	0	0	no	no	0	cand_0181	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 381; no M-start	
+Corcil_V2R_CM173122.1_23781748	CM173122.1	23781748	23795389	+	MP010338	intact	879	6	1	1	1	no	yes	0	cand_0182	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_23902563	CM173122.1	23902563	23909720	+	MP004213	intact	869	6	1	2	1	no	no	0	cand_0183	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24464561	CM173122.1	24464561	24471301	+	MP004524	intact	802	5	1	1	1	no	yes	0	cand_0184	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_24497016	CM173122.1	24497016	24507012	-	MP024923	intact	800	5	1	1	1	no	no	0	cand_0185	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24527158	CM173122.1	24527158	24534844	-	MP024862	intact	860	6	1	1	1	no	no	0	cand_0186	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24550220	CM173122.1	24550220	24558327	-	MP013022	intact	791	5	1	1	1	no	no	0	cand_0187	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24564736	CM173122.1	24564736	24594575	-	MP003251	intact	616	3	1	1	1	no	no	0	cand_0188	suspect	INSPECT	len 616; no M-start	
+Corcil_V2R_CM173122.1_24587561	CM173122.1	24587561	24610165	-	MP000570	intact	809	5	1	1	1	no	no	0	cand_0189	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24624866	CM173122.1	24624866	24628518	-	MP020907	intact	368	2	0	1	0	no	no	0	cand_0190	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 368; no M-start	
+Corcil_V2R_CM173122.1_24643254	CM173122.1	24643254	24651100	-	MP000536	intact	850	6	1	1	1	no	no	0	cand_0191	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24670683	CM173122.1	24670683	24697412	-	MP024863	intact	862	6	1	1	1	no	no	0	cand_0192	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24705654	CM173122.1	24705654	24713568	-	MP010239	intact	804	5	1	1	1	no	no	0	cand_0193	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24784799	CM173122.1	24784799	24792860	-	MP010237	intact	804	5	1	1	1	no	no	0	cand_0195	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24815137	CM173122.1	24815137	24822871	-	MP000568	intact	809	5	1	1	1	no	no	0	cand_0196	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24852416	CM173122.1	24852416	24863925	+	MP024870	intact	872	6	1	1	1	no	no	0	cand_0197	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24879724	CM173122.1	24879724	24907448	-	MP000572	intact	807	5	1	1	1	no	no	0	cand_0198	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24913494	CM173122.1	24913494	24923473	-	MP001576	intact	878	6	1	1	1	no	yes	0	cand_0199	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_24929991	CM173122.1	24929991	24938841	-	MP013028	intact	791	5	1	1	1	no	no	0	cand_0200	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_24946483	CM173122.1	24946483	24972196	-	MP008734	intact	759	5	1	1	1	no	yes	0	cand_0201	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_24963196	CM173122.1	24963196	24987635	-	MP000546	intact	850	6	1	1	1	no	yes	0	cand_0202	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_25139759	CM173122.1	25139759	25149576	+	MP024865	intact	874	6	1	1	1	no	no	0	cand_0204	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_25677553	CM173122.1	25677553	25688838	+	MP004198	intact	880	6	1	1	1	no	no	0	cand_0205	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26756293	CM173122.1	26756293	26766392	+	MP008823	intact	801	5	1	1	1	no	yes	0	cand_0206	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_26779940	CM173122.1	26779940	26791085	-	MP008888	intact	877	6	1	1	1	no	no	0	cand_0208	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26794405	CM173122.1	26794405	26805727	-	MP008891	intact	877	6	1	1	1	no	no	0	cand_0209	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26810642	CM173122.1	26810642	26844129	-	MP008897	intact	821	5	1	1	0	no	no	0	cand_0210	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26847095	CM173122.1	26847095	26872715	-	MP008889	intact	877	6	1	1	1	no	no	0	cand_0211	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26864585	CM173122.1	26864585	26887224	-	MP008893	intact	877	6	1	1	1	no	no	0	cand_0212	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26922476	CM173122.1	26922476	26929600	-	MP008884	intact	872	6	1	1	1	no	no	0	cand_0213	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26933120	CM173122.1	26933120	26961405	-	MP008883	intact	876	6	1	1	1	no	no	0	cand_0214	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26969348	CM173122.1	26969348	26980678	-	MP008892	intact	884	6	1	1	1	no	no	0	cand_0215	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_26986364	CM173122.1	26986364	26994523	-	MP008930	intact	856	6	1	1	1	no	yes	0	cand_0216	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_27003200	CM173122.1	27003200	27011222	-	MP008934	intact	856	6	1	1	1	no	yes	0	cand_0217	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_27022042	CM173122.1	27022042	27030596	+	MP008932	intact	854	6	1	1	1	no	yes	0	cand_0218	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_27036970	CM173122.1	27036970	27043316	+	MP010419	intact	873	6	1	1	1	no	no	0	cand_0219	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27048671	CM173122.1	27048671	27057362	-	MP009002	intact	874	6	1	1	1	no	no	0	cand_0220	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27064992	CM173122.1	27064992	27071796	-	MP009541	intact	822	5	1	1	1	no	no	0	cand_0221	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27093795	CM173122.1	27093795	27099332	+	MP009133	intact	693	4	1	1	1	no	yes	0	cand_0224	suspect	INSPECT	len 693	
+Corcil_V2R_CM173122.1_27105576	CM173122.1	27105576	27113615	-	MP010308	intact	698	4	1	1	1	no	no	0	cand_0225	suspect	INSPECT	len 698; no M-start	
+Corcil_V2R_CM173122.1_27121421	CM173122.1	27121421	27128245	-	MP015672	intact	519	4	1	0	1	no	no	0	cand_0226	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 519; no M-start	
+Corcil_V2R_CM173122.1_27141201	CM173122.1	27141201	27149589	+	MP009164	intact	843	6	1	1	1	no	no	0	cand_0227	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27156743	CM173122.1	27156743	27165078	+	MP019092	intact	819	6	1	1	1	no	no	0	cand_0228	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27184770	CM173122.1	27184770	27193661	-	MP019095	intact	802	5	1	1	1	no	no	0	cand_0230	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27202467	CM173122.1	27202467	27230239	+	MP009326	intact	797	5	1	1	1	no	yes	0	cand_0231	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_27238765	CM173122.1	27238765	27245135	+	MP010225	intact	710	4	1	1	1	no	no	0	cand_0232	suspect	INSPECT	len 710; no M-start	
+Corcil_V2R_CM173122.1_27255529	CM173122.1	27255529	27276684	+	MP005960	intact	1112	7	1	2	1	no	no	0	cand_0233	suspect	INSPECT	len 1112; no M-start	
+Corcil_V2R_CM173122.1_27279343	CM173122.1	27279343	27306156	-	MP006766	intact	1271	8	1	2	1	no	no	0	cand_0234	suspect	INSPECT	len 1271; no M-start	
+Corcil_V2R_CM173122.1_27329033	CM173122.1	27329033	27340744	+	MP009228	intact	856	6	1	1	1	no	no	0	cand_0236	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27354600	CM173122.1	27354600	27377306	+	MP019027	intact	1148	8	2	2	1	no	no	0	cand_0238	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_27386649	CM173122.1	27386649	27406714	-	MP004207	intact	861	6	1	1	1	no	yes	0	cand_0239	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_27460866	CM173122.1	27460866	27473098	-	MP019624	intact	843	6	1	1	1	no	no	0	cand_0242	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27489589	CM173122.1	27489589	27496767	+	MP002305	intact	390	3	1	1	0	no	no	0	cand_0244	suspect	INSPECT	len 390; no M-start	
+Corcil_V2R_CM173122.1_27493798	CM173122.1	27493798	27504899	+	MP010641	intact	810	6	1	1	1	no	no	0	cand_0245	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27512165	CM173122.1	27512165	27520487	+	MP010648	intact	800	5	1	1	1	no	no	0	cand_0246	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27541577	CM173122.1	27541577	27549112	+	MP019607	intact	705	5	1	1	0	no	yes	0	cand_0248	suspect	INSPECT	len 705	
+Corcil_V2R_CM173122.1_27564048	CM173122.1	27564048	27582587	-	MP010015	intact	908	7	1	1	1	no	yes	0	cand_0250	suspect	INSPECT	len 908	
+Corcil_V2R_CM173122.1_27597205	CM173122.1	27597205	27613247	+	MP009854	intact	780	5	1	1	1	no	no	0	cand_0251	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27607551	CM173122.1	27607551	27631265	+	MP024077	intact	798	6	1	1	1	no	no	0	cand_0252	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27621041	CM173122.1	27621041	27652452	+	MP024204	intact	873	6	1	1	1	no	no	0	cand_0253	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27637671	CM173122.1	27637671	27645736	-	MP009378	intact	694	4	1	1	1	no	yes	0	cand_0254	suspect	INSPECT	len 694	
+Corcil_V2R_CM173122.1_27662896	CM173122.1	27662896	27669299	+	MP009409	intact	748	5	1	1	1	no	no	0	cand_0255	suspect	INSPECT	len 748; no M-start	
+Corcil_V2R_CM173122.1_27672100	CM173122.1	27672100	27674651	+	MP015236	intact	459	3	0	1	0	no	no	0	cand_0256	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 459; no M-start	
+Corcil_V2R_CM173122.1_27673376	CM173122.1	27673376	27698713	+	MP006764	intact	1293	9	1	2	1	no	no	0	cand_0257	suspect	INSPECT	len 1293; no M-start	
+Corcil_V2R_CM173122.1_27697828	CM173122.1	27697828	27731187	+	MP017520	intact	620	4	2	0	1	no	no	0	cand_0258	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_27738196	CM173122.1	27738196	27770419	+	MP009330	intact	800	5	1	1	1	no	yes	0	cand_0260	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_27791116	CM173122.1	27791116	27800818	+	MP009225	intact	864	6	1	1	1	no	no	0	cand_0262	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27844926	CM173122.1	27844926	27860584	-	MP018649	intact	1065	6	1	2	1	no	yes	0	cand_0265	suspect	INSPECT	len 1065	
+Corcil_V2R_CM173122.1_27854911	CM173122.1	27854911	27880226	-	MP023739	intact	799	5	1	1	1	no	no	0	cand_0266	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_27872896	CM173122.1	27872896	27899582	-	MP005953	intact	1127	8	1	2	1	no	no	0	cand_0267	suspect	INSPECT	len 1127; no M-start	
+Corcil_V2R_CM173122.1_27892318	CM173122.1	27892318	27909954	-	MP024044	intact	1275	9	1	2	1	no	no	0	cand_0269	suspect	INSPECT	len 1275; no M-start	
+Corcil_V2R_CM173122.1_27921661	CM173122.1	27921661	27926286	+	MP010307	intact	698	4	1	1	1	no	no	0	cand_0270	suspect	INSPECT	len 698; no M-start	
+Corcil_V2R_CM173122.1_27933505	CM173122.1	27933505	27937465	+	MP010310	intact	701	4	1	1	1	no	no	0	cand_0271	suspect	INSPECT	len 701; no M-start	
+Corcil_V2R_CM173122.1_27945716	CM173122.1	27945716	27951239	-	MP009132	intact	693	4	1	1	1	no	yes	0	cand_0272	suspect	INSPECT	len 693	
+Corcil_V2R_CM173122.1_27950399	CM173122.1	27950399	27955029	-	MP015158	intact	473	3	0	1	0	no	no	0	cand_0273	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 473; no M-start	
+Corcil_V2R_CM173122.1_27958820	CM173122.1	27958820	27967095	+	MP019114	intact	789	6	1	1	1	no	no	0	cand_0274	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_28000389	CM173122.1	28000389	28008975	+	MP009003	intact	874	6	1	1	1	no	no	0	cand_0276	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_28022007	CM173122.1	28022007	28031705	-	MP008931	intact	854	6	1	1	1	no	yes	0	cand_0277	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_28041111	CM173122.1	28041111	28048578	+	MP008933	intact	854	6	1	1	1	no	yes	0	cand_0278	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_28092860	CM173122.1	28092860	28101462	+	MP008886	intact	873	6	1	1	1	no	no	0	cand_0282	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_28104337	CM173122.1	28104337	28116126	+	MP008882	intact	873	6	1	1	1	no	no	0	cand_0283	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_28127990	CM173122.1	28127990	28145559	-	MP023900	intact	872	6	1	1	1	no	yes	0	cand_0284	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_28149979	CM173122.1	28149979	28170856	-	MP018906	intact	986	9	1	1	1	no	no	0	cand_0286	suspect	INSPECT	len 986; no M-start	
+Corcil_V2R_CM173122.1_38372534	CM173122.1	38372534	38383646	+	MP009961	intact	774	5	1	1	1	no	no	0	cand_0288	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38396885	CM173122.1	38396885	38419078	+	MP009950	intact	819	5	1	1	1	no	no	0	cand_0289	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38431514	CM173122.1	38431514	38438630	+	MP024129	intact	809	5	1	1	1	no	no	0	cand_0290	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38446551	CM173122.1	38446551	38456130	+	MP000834	intact	640	3	1	1	0	no	no	0	cand_0291	suspect	INSPECT	len 640; no M-start	
+Corcil_V2R_CM173122.1_38458323	CM173122.1	38458323	38473397	-	MP010003	intact	776	7	1	1	1	no	no	0	cand_0292	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38478629	CM173122.1	38478629	38490416	-	MP009922	intact	732	4	1	1	1	no	no	0	cand_0294	suspect	INSPECT	len 732; no M-start	
+Corcil_V2R_CM173122.1_38497659	CM173122.1	38497659	38504682	-	MP019541	intact	838	6	1	1	1	no	no	0	cand_0295	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38511990	CM173122.1	38511990	38518078	+	MP009319	intact	796	5	1	1	1	no	yes	0	cand_0296	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38523639	CM173122.1	38523639	38533449	+	MP008838	intact	797	5	1	1	1	no	yes	0	cand_0297	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38552183	CM173122.1	38552183	38559161	+	MP009318	intact	797	5	1	1	1	no	yes	0	cand_0299	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38568893	CM173122.1	38568893	38578228	+	MP009321	intact	798	5	1	1	1	no	yes	0	cand_0300	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38584214	CM173122.1	38584214	38589994	+	MP009320	intact	798	5	1	1	1	no	yes	0	cand_0301	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38622602	CM173122.1	38622602	38639145	-	MP009878	intact	834	6	1	1	1	no	yes	0	cand_0303	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38692735	CM173122.1	38692735	38710348	+	MP024037	intact	1277	9	1	2	1	no	no	0	cand_0306	suspect	INSPECT	len 1277; no M-start	
+Corcil_V2R_CM173122.1_38704911	CM173122.1	38704911	38731426	+	MP016905	intact	834	5	1	1	1	no	no	0	cand_0307	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38729881	CM173122.1	38729881	38736602	+	MP009860	intact	780	5	1	1	1	no	no	0	cand_0308	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38760763	CM173122.1	38760763	38767507	+	MP009825	intact	835	6	1	1	1	no	no	0	cand_0309	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38778051	CM173122.1	38778051	38784324	+	MP009856	intact	780	5	1	1	1	no	no	0	cand_0310	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38790479	CM173122.1	38790479	38798268	+	MP009865	intact	780	5	1	1	1	no	no	0	cand_0311	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38822858	CM173122.1	38822858	38842799	+	MP020774	intact	385	2	0	1	0	no	no	0	cand_0314	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 385; no M-start	
+Corcil_V2R_CM173122.1_38839821	CM173122.1	38839821	38849106	+	MP009787	intact	841	6	1	1	1	no	yes	0	cand_0315	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_38852809	CM173122.1	38852809	38861814	+	MP017566	intact	841	6	1	1	1	no	no	0	cand_0316	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38859789	CM173122.1	38859789	38882418	+	MP016205	intact	1162	9	2	1	2	no	no	0	cand_0317	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_38883730	CM173122.1	38883730	38891998	+	MP024056	intact	805	5	1	1	1	no	no	0	cand_0318	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38889982	CM173122.1	38889982	38921137	+	MP016201	intact	1160	9	2	1	2	no	no	0	cand_0319	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_38921017	CM173122.1	38921017	38949316	+	MP024031	intact	1275	9	1	2	1	no	no	0	cand_0320	suspect	INSPECT	len 1275; no M-start	
+Corcil_V2R_CM173122.1_38941812	CM173122.1	38941812	38960575	+	MP006775	intact	1272	9	1	2	1	no	no	0	cand_0321	suspect	INSPECT	len 1272; no M-start	
+Corcil_V2R_CM173122.1_38968769	CM173122.1	38968769	38976191	-	MP010725	intact	862	6	1	1	1	no	no	0	cand_0322	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38975321	CM173122.1	38975321	38985271	-	MP019887	intact	497	4	1	1	1	no	no	0	cand_0323	suspect	INSPECT	len 497; no M-start	
+Corcil_V2R_CM173122.1_38982828	CM173122.1	38982828	38990991	-	MP010633	intact	802	5	1	1	1	no	no	0	cand_0324	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_38995898	CM173122.1	38995898	39023766	-	MP006777	intact	1266	9	1	2	1	no	no	0	cand_0326	suspect	INSPECT	len 1266; no M-start	
+Corcil_V2R_CM173122.1_39034749	CM173122.1	39034749	39042011	-	MP010636	intact	803	5	1	1	1	no	no	0	cand_0328	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39047183	CM173122.1	39047183	39057553	-	MP010579	intact	784	6	1	1	1	no	yes	0	cand_0329	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_39065226	CM173122.1	39065226	39075961	+	MP010696	intact	874	6	1	1	1	no	no	0	cand_0331	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39114112	CM173122.1	39114112	39117120	+	MP018764	intact	491	3	0	1	0	no	no	0	cand_0335	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 491; no M-start	
+Corcil_V2R_CM173122.1_39115708	CM173122.1	39115708	39119532	+	MP007621	intact	694	4	1	1	1	no	yes	0	cand_0336	suspect	INSPECT	len 694	
+Corcil_V2R_CM173122.1_39128779	CM173122.1	39128779	39132949	+	MP010671	intact	812	5	1	1	1	no	no	0	cand_0337	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39147611	CM173122.1	39147611	39153059	+	MP007620	intact	694	4	1	1	1	no	yes	0	cand_0338	suspect	INSPECT	len 694	
+Corcil_V2R_CM173122.1_39200460	CM173122.1	39200460	39224490	+	MP010277	intact	796	5	1	1	1	no	no	0	cand_0341	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39249338	CM173122.1	39249338	39270557	-	MP010209	intact	748	5	1	1	1	no	no	0	cand_0342	suspect	INSPECT	len 748; no M-start	
+Corcil_V2R_CM173122.1_39276021	CM173122.1	39276021	39296195	-	MP010206	intact	748	5	1	1	1	no	no	0	cand_0343	suspect	INSPECT	len 748; no M-start	
+Corcil_V2R_CM173122.1_39290088	CM173122.1	39290088	39308187	-	MP011078	intact	464	6	1	0	0	no	no	0	cand_0344	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 464; no M-start	
+Corcil_V2R_CM173122.1_39299758	CM173122.1	39299758	39319967	-	MP010205	intact	748	5	1	1	1	no	no	0	cand_0345	suspect	INSPECT	len 748; no M-start	
+Corcil_V2R_CM173122.1_39313823	CM173122.1	39313823	39330345	-	MP009145	intact	712	5	1	1	1	no	yes	0	cand_0346	suspect	INSPECT	len 712	
+Corcil_V2R_CM173122.1_39323534	CM173122.1	39323534	39343752	-	MP010208	intact	748	5	1	1	1	no	no	0	cand_0347	suspect	INSPECT	len 748; no M-start	
+Corcil_V2R_CM173122.1_39349211	CM173122.1	39349211	39359485	-	MP013323	intact	868	6	1	1	1	no	no	0	cand_0348	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39363282	CM173122.1	39363282	39372614	-	MP002644	intact	516	4	1	1	1	no	no	0	cand_0349	suspect	INSPECT	len 516; no M-start	
+Corcil_V2R_CM173122.1_39378342	CM173122.1	39378342	39385171	-	MP010221	intact	706	4	1	1	1	no	no	0	cand_0350	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_39421769	CM173122.1	39421769	39427651	+	MP010187	intact	797	5	1	1	1	no	no	0	cand_0352	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39437235	CM173122.1	39437235	39450420	-	MP010179	intact	802	5	1	1	1	no	no	0	cand_0353	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39458116	CM173122.1	39458116	39464913	+	MP023957	intact	585	6	1	1	0	no	yes	0	cand_0354	suspect	INSPECT	len 585	
+Corcil_V2R_CM173122.1_39477625	CM173122.1	39477625	39483607	+	MP010189	intact	797	5	1	1	1	no	no	0	cand_0356	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39509114	CM173122.1	39509114	39515307	+	MP009338	intact	797	5	1	1	1	no	no	0	cand_0357	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39523124	CM173122.1	39523124	39531665	-	MP009943	intact	776	5	1	1	1	no	no	0	cand_0358	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39536710	CM173122.1	39536710	39543803	+	MP024126	intact	818	5	1	1	1	no	no	0	cand_0359	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39557707	CM173122.1	39557707	39571345	-	MP010755	intact	854	6	1	1	1	no	no	0	cand_0360	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39581256	CM173122.1	39581256	39597118	+	MP009658	intact	887	7	1	1	1	no	yes	0	cand_0362	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_39589572	CM173122.1	39589572	39623793	+	MP009963	intact	771	5	1	1	1	no	no	0	cand_0363	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_39603267	CM173122.1	39603267	39609100	-	MP019606	intact	717	5	1	1	1	no	yes	0	cand_0364	suspect	INSPECT	len 717	
+Corcil_V2R_CM173122.1_39616120	CM173122.1	39616120	39640072	+	MP009656	intact	886	6	1	1	1	no	yes	0	cand_0365	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_39656427	CM173122.1	39656427	39662177	+	MP019823	intact	637	4	1	1	1	no	no	0	cand_0367	suspect	INSPECT	len 637; no M-start	
+Corcil_V2R_CM173122.1_39680103	CM173122.1	39680103	39686077	+	MP019834	intact	634	4	1	1	1	no	no	0	cand_0369	suspect	INSPECT	len 634; no M-start	
+Corcil_V2R_CM173122.1_39685198	CM173122.1	39685198	39703063	+	MP017515	intact	601	3	2	0	1	no	no	0	cand_0370	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_40032430	CM173122.1	40032430	40042022	+	MP009763	intact	840	6	1	1	1	no	yes	0	cand_0372	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40048557	CM173122.1	40048557	40058272	-	MP023629	intact	875	6	1	1	1	no	yes	0	cand_0373	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40062865	CM173122.1	40062865	40071211	-	MP009790	intact	838	6	1	1	1	no	yes	0	cand_0374	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40080752	CM173122.1	40080752	40105579	-	MP012760	intact	1214	8	1	2	1	no	no	0	cand_0375	suspect	INSPECT	len 1214; no M-start	
+Corcil_V2R_CM173122.1_40094964	CM173122.1	40094964	40121815	-	MP004726	intact	895	7	1	1	1	no	no	0	cand_0376	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40147813	CM173122.1	40147813	40154646	-	MP009863	intact	780	5	1	1	1	no	no	0	cand_0378	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40169122	CM173122.1	40169122	40176299	-	MP009820	intact	862	7	1	1	1	no	no	0	cand_0379	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40180309	CM173122.1	40180309	40185492	-	MP009406	intact	696	4	1	1	1	no	yes	0	cand_0380	suspect	INSPECT	len 696	
+Corcil_V2R_CM173122.1_40197957	CM173122.1	40197957	40205445	-	MP009868	intact	780	5	1	1	1	no	no	0	cand_0381	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40212759	CM173122.1	40212759	40220599	-	MP009853	intact	779	5	1	1	1	no	no	0	cand_0382	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40228238	CM173122.1	40228238	40236162	-	MP009848	intact	779	5	1	1	1	no	no	0	cand_0383	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40232305	CM173122.1	40232305	40240579	-	MP015569	intact	447	3	0	1	0	no	no	0	cand_0384	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 447; no M-start	
+Corcil_V2R_CM173122.1_40251708	CM173122.1	40251708	40266285	+	MP009879	intact	834	6	1	1	1	no	yes	0	cand_0385	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40328962	CM173122.1	40328962	40337362	-	MP008836	intact	797	5	1	1	1	no	no	0	cand_0387	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40346242	CM173122.1	40346242	40358895	-	MP009317	intact	797	5	1	1	1	no	yes	0	cand_0388	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40368334	CM173122.1	40368334	40375294	-	MP009322	intact	797	5	1	1	1	no	yes	0	cand_0389	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40387994	CM173122.1	40387994	40395162	+	MP019542	intact	838	6	1	1	1	no	no	0	cand_0390	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40419843	CM173122.1	40419843	40427629	-	MP024184	intact	800	5	1	1	1	no	no	0	cand_0392	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40436171	CM173122.1	40436171	40442825	-	MP009956	intact	774	5	1	1	1	no	no	0	cand_0394	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40453480	CM173122.1	40453480	40454979	-	MP000972	intact	350	2	0	1	0	no	no	0	cand_0395	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 350; no M-start	
+Corcil_V2R_CM173122.1_40475498	CM173122.1	40475498	40483939	-	MP024178	intact	800	5	1	1	1	no	no	0	cand_0396	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40545162	CM173122.1	40545162	40550715	-	MP019824	intact	637	4	1	1	1	no	no	0	cand_0399	suspect	INSPECT	len 637; no M-start	
+Corcil_V2R_CM173122.1_40574259	CM173122.1	40574259	40592792	-	MP017504	intact	614	4	2	0	1	no	no	0	cand_0400	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_40591913	CM173122.1	40591913	40615804	-	MP024123	intact	817	5	1	1	1	no	no	0	cand_0401	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40625993	CM173122.1	40625993	40632075	-	MP009948	intact	782	5	1	1	1	no	no	0	cand_0402	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40650937	CM173122.1	40650937	40657757	-	MP009951	intact	803	5	1	1	1	no	no	0	cand_0404	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40693968	CM173122.1	40693968	40702471	-	MP009954	intact	807	5	1	1	1	no	no	0	cand_0407	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40723887	CM173122.1	40723887	40732393	-	MP024131	intact	817	5	1	1	1	no	yes	0	cand_0408	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40740468	CM173122.1	40740468	40748970	-	MP009958	intact	807	5	1	1	1	no	no	0	cand_0409	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40760448	CM173122.1	40760448	40784319	-	MP009641	intact	886	6	1	1	1	no	yes	0	cand_0410	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40789498	CM173122.1	40789498	40792748	+	MP016108	intact	531	4	0	1	0	no	no	0	cand_0411	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 531; no M-start	
+Corcil_V2R_CM173122.1_40791309	CM173122.1	40791309	40797136	+	MP019604	intact	717	5	1	1	1	no	yes	0	cand_0412	suspect	INSPECT	len 717	
+Corcil_V2R_CM173122.1_40804083	CM173122.1	40804083	40811752	-	MP009957	intact	795	5	1	1	1	no	no	0	cand_0413	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40817305	CM173122.1	40817305	40824821	-	MP009762	intact	840	6	1	1	1	no	yes	0	cand_0414	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_40835792	CM173122.1	40835792	40843905	-	MP009967	intact	787	5	1	1	1	no	no	0	cand_0415	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40850700	CM173122.1	40850700	40859239	+	MP009952	intact	779	5	1	1	1	no	no	0	cand_0416	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40858357	CM173122.1	40858357	40890116	+	MP017527	intact	620	3	2	0	0	no	no	0	cand_0417	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_40863197	CM173122.1	40863197	40868979	-	MP010191	intact	795	5	1	1	1	no	no	0	cand_0418	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40894363	CM173122.1	40894363	40900144	-	MP010190	intact	795	5	1	1	1	no	no	0	cand_0420	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40912163	CM173122.1	40912163	40918197	-	MP019143	intact	796	5	1	1	1	no	no	0	cand_0421	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40927704	CM173122.1	40927704	40934981	-	MP011499	intact	722	4	1	1	1	no	no	0	cand_0422	suspect	INSPECT	len 722; no M-start	
+Corcil_V2R_CM173122.1_40944481	CM173122.1	40944481	40953417	-	MP024339	intact	861	6	1	1	1	no	no	0	cand_0423	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_40953252	CM173122.1	40953252	40964881	-	MP006695	intact	360	3	1	0	0	no	no	0	cand_0424	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 360; no M-start	
+Corcil_V2R_CM173122.1_40963978	CM173122.1	40963978	40975128	-	MP010181	intact	801	5	1	1	1	no	no	0	cand_0425	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41004572	CM173122.1	41004572	41010622	-	MP000102	intact	452	3	0	1	0	no	no	0	cand_0428	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 452; no M-start	
+Corcil_V2R_CM173122.1_41015093	CM173122.1	41015093	41040305	-	MP016226	intact	1100	8	2	1	2	no	no	0	cand_0429	chimera	INSPECT	fused/chimeric (2x 7TM)	
+Corcil_V2R_CM173122.1_41038380	CM173122.1	41038380	41065248	-	MP015048	intact	1043	8	1	2	1	no	no	0	cand_0431	suspect	INSPECT	len 1043; no M-start	
+Corcil_V2R_CM173122.1_41059619	CM173122.1	41059619	41071010	-	MP009468	intact	682	6	1	1	1	no	no	0	cand_0432	suspect	INSPECT	len 682; no M-start	
+Corcil_V2R_CM173122.1_41080716	CM173122.1	41080716	41104628	+	MP015044	intact	1041	8	1	2	1	no	no	0	cand_0433	suspect	INSPECT	len 1041; no M-start	
+Corcil_V2R_CM173122.1_41103731	CM173122.1	41103731	41106779	+	MP006694	intact	361	3	1	0	0	no	no	0	cand_0434	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 361; no M-start	
+Corcil_V2R_CM173122.1_41109519	CM173122.1	41109519	41118043	+	MP010175	intact	802	5	1	1	1	no	no	0	cand_0435	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41139536	CM173122.1	41139536	41147549	+	MP010219	intact	706	4	1	1	1	no	no	0	cand_0436	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41187465	CM173122.1	41187465	41200516	+	MP010222	intact	706	4	1	1	1	no	no	0	cand_0440	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41207030	CM173122.1	41207030	41231354	+	MP000404	intact	803	5	1	1	1	no	no	0	cand_0441	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41240040	CM173122.1	41240040	41247593	+	MP010217	intact	706	4	1	1	1	no	no	0	cand_0442	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41271486	CM173122.1	41271486	41277948	-	MP019548	intact	838	6	1	1	1	no	no	0	cand_0444	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41290115	CM173122.1	41290115	41294877	+	MP010230	intact	706	4	1	1	1	no	no	0	cand_0445	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41302310	CM173122.1	41302310	41314085	+	MP000771	intact	720	5	1	1	1	no	no	0	cand_0446	suspect	INSPECT	len 720; no M-start	
+Corcil_V2R_CM173122.1_41320309	CM173122.1	41320309	41327066	-	MP019544	intact	838	6	1	1	1	no	no	0	cand_0447	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41339349	CM173122.1	41339349	41344140	+	MP010227	intact	706	4	1	1	1	no	no	0	cand_0448	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41345390	CM173122.1	41345390	41367927	+	MP017930	intact	435	3	1	0	1	no	no	0	cand_0449	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 435; no M-start	
+Corcil_V2R_CM173122.1_41358916	CM173122.1	41358916	41383237	+	MP000403	intact	803	5	1	1	1	no	no	0	cand_0450	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41391675	CM173122.1	41391675	41399233	+	MP010216	intact	706	4	1	1	1	no	no	0	cand_0451	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41405144	CM173122.1	41405144	41417311	+	MP016606	intact	678	4	1	1	1	no	no	0	cand_0452	suspect	INSPECT	len 678; no M-start	
+Corcil_V2R_CM173122.1_41440860	CM173122.1	41440860	41449080	+	MP020231	intact	873	6	1	1	1	no	no	0	cand_0454	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41454729	CM173122.1	41454729	41467905	+	MP023460	intact	672	4	1	1	0	no	no	0	cand_0455	suspect	INSPECT	len 672; no M-start	
+Corcil_V2R_CM173122.1_41474185	CM173122.1	41474185	41480947	-	MP019543	intact	838	6	1	1	1	no	no	0	cand_0456	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41491077	CM173122.1	41491077	41498306	+	MP024277	intact	810	5	1	1	1	no	no	0	cand_0457	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41521902	CM173122.1	41521902	41529153	+	MP010210	intact	706	4	1	1	1	no	no	0	cand_0459	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41531437	CM173122.1	41531437	41565278	+	MP019946	intact	856	6	1	1	1	no	no	0	cand_0460	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41576589	CM173122.1	41576589	41583837	+	MP010212	intact	706	4	1	1	1	no	no	0	cand_0461	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41586120	CM173122.1	41586120	41619980	+	MP019945	intact	856	6	1	1	1	no	no	0	cand_0462	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41625368	CM173122.1	41625368	41634529	+	MP015755	intact	527	3	0	1	0	no	no	0	cand_0463	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 527; no M-start	
+Corcil_V2R_CM173122.1_41631291	CM173122.1	41631291	41638120	+	MP010211	intact	706	4	1	1	1	no	no	0	cand_0464	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_CM173122.1_41658325	CM173122.1	41658325	41664285	-	MP018525	intact	786	5	1	1	1	no	no	0	cand_0465	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41685580	CM173122.1	41685580	41694632	-	MP010730	intact	867	6	1	1	1	no	no	0	cand_0467	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41707997	CM173122.1	41707997	41714392	-	MP010651	intact	815	5	1	1	1	no	no	0	cand_0468	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41722841	CM173122.1	41722841	41729254	-	MP010672	intact	812	5	1	1	1	no	no	0	cand_0469	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41741641	CM173122.1	41741641	41772954	-	MP010746	intact	867	6	1	1	1	no	no	0	cand_0470	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41776636	CM173122.1	41776636	41786454	-	MP010017	intact	846	6	1	1	1	no	no	0	cand_0471	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41796758	CM173122.1	41796758	41805216	+	MP010479	intact	926	7	1	1	1	no	yes	0	cand_0472	suspect	INSPECT	len 926	
+Corcil_V2R_CM173122.1_41813925	CM173122.1	41813925	41835712	-	MP006782	intact	1275	9	1	2	1	no	no	0	cand_0473	suspect	INSPECT	len 1275; no M-start	
+Corcil_V2R_CM173122.1_41841917	CM173122.1	41841917	41851501	-	MP010751	intact	851	6	1	1	1	no	yes	0	cand_0474	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_41879864	CM173122.1	41879864	41887694	-	MP010754	intact	851	6	1	1	1	no	yes	0	cand_0478	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_41891143	CM173122.1	41891143	41900686	-	MP010745	intact	850	7	1	1	1	no	yes	0	cand_0479	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_41930588	CM173122.1	41930588	41941336	+	MP010578	intact	784	6	1	1	1	no	yes	0	cand_0481	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_41946547	CM173122.1	41946547	41954187	+	MP010635	intact	800	5	1	1	1	no	no	0	cand_0482	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41966500	CM173122.1	41966500	41972722	+	MP010508	intact	816	5	1	1	1	no	no	0	cand_0483	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_41977509	CM173122.1	41977509	42007481	+	MP010645	intact	810	6	1	1	1	no	no	0	cand_0485	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_42020008	CM173122.1	42020008	42027376	+	MP019602	intact	717	5	1	1	1	no	yes	0	cand_0487	suspect	INSPECT	len 717	
+Corcil_V2R_CM173122.1_42044165	CM173122.1	42044165	42054117	+	MP010728	intact	822	6	1	1	0	no	no	0	cand_0489	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43147421	CM173122.1	43147421	43156754	-	MP004547	intact	868	6	1	1	1	no	no	0	cand_0491	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43152156	CM173122.1	43152156	43172928	-	MP022570	intact	1264	8	1	2	1	no	no	0	cand_0492	suspect	INSPECT	len 1264; no M-start	
+Corcil_V2R_CM173122.1_43163457	CM173122.1	43163457	43189377	-	MP008574	intact	872	6	1	1	1	no	yes	0	cand_0493	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43179601	CM173122.1	43179601	43203566	-	MP019118	intact	799	5	1	1	1	no	no	0	cand_0494	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43193981	CM173122.1	43193981	43219724	-	MP022692	intact	872	6	1	1	1	no	yes	0	cand_0495	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43213414	CM173122.1	43213414	43231186	-	MP022572	intact	1264	8	1	2	1	no	no	0	cand_0496	suspect	INSPECT	len 1264; no M-start	
+Corcil_V2R_CM173122.1_43227497	CM173122.1	43227497	43243491	-	MP022571	intact	1264	8	1	2	1	no	no	0	cand_0497	suspect	INSPECT	len 1264; no M-start	
+Corcil_V2R_CM173122.1_43246333	CM173122.1	43246333	43260721	+	MP025095	intact	893	8	1	1	1	no	no	0	cand_0498	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43587471	CM173122.1	43587471	43609042	+	MP008561	intact	881	6	1	1	1	no	no	0	cand_0499	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43602635	CM173122.1	43602635	43619936	+	MP022549	intact	1290	8	1	2	1	no	no	0	cand_0500	suspect	INSPECT	len 1290; no M-start	
+Corcil_V2R_CM173122.1_43614809	CM173122.1	43614809	43632467	+	MP022548	intact	1287	8	1	2	1	no	no	0	cand_0501	suspect	INSPECT	len 1287; no M-start	
+Corcil_V2R_CM173122.1_43630114	CM173122.1	43630114	43636180	+	MP004143	intact	691	4	1	1	1	no	yes	0	cand_0502	suspect	INSPECT	len 691	
+Corcil_V2R_CM173122.1_43677752	CM173122.1	43677752	43685896	+	MP008567	intact	881	6	1	1	1	no	no	0	cand_0505	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43700561	CM173122.1	43700561	43712625	+	MP010822	intact	856	6	1	1	1	no	yes	0	cand_0506	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43718011	CM173122.1	43718011	43723052	+	MP004154	intact	691	4	1	1	1	no	yes	0	cand_0508	suspect	INSPECT	len 691	
+Corcil_V2R_CM173122.1_43754770	CM173122.1	43754770	43764556	+	MP002585	intact	860	6	1	1	1	no	yes	0	cand_0511	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43769975	CM173122.1	43769975	43791984	+	MP022547	intact	1277	8	1	2	1	no	no	0	cand_0512	suspect	INSPECT	len 1277; no M-start	
+Corcil_V2R_CM173122.1_43788627	CM173122.1	43788627	43803426	+	MP022546	intact	1279	8	1	2	1	no	no	0	cand_0513	suspect	INSPECT	len 1279; no M-start	
+Corcil_V2R_CM173122.1_43800297	CM173122.1	43800297	43806929	+	MP004453	intact	726	4	1	1	1	no	yes	0	cand_0514	suspect	INSPECT	len 726	
+Corcil_V2R_CM173122.1_43821437	CM173122.1	43821437	43830044	-	MP022515	intact	879	6	1	1	1	no	yes	0	cand_0515	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43825959	CM173122.1	43825959	43859237	-	MP022550	intact	1315	8	1	2	1	no	no	0	cand_0516	suspect	INSPECT	len 1315; no M-start	
+Corcil_V2R_CM173122.1_43851907	CM173122.1	43851907	43874751	-	MP013249	intact	763	5	1	1	1	no	no	0	cand_0517	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43871767	CM173122.1	43871767	43881370	+	MP008565	intact	874	6	1	1	1	no	no	0	cand_0518	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43883439	CM173122.1	43883439	43909351	+	MP022489	intact	860	6	1	1	1	no	yes	0	cand_0519	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43901443	CM173122.1	43901443	43923638	+	MP022673	intact	882	7	1	1	1	no	no	0	cand_0520	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_43929985	CM173122.1	43929985	43950425	+	MP022543	intact	1303	8	1	2	1	no	no	0	cand_0521	suspect	INSPECT	len 1303; no M-start	
+Corcil_V2R_CM173122.1_43949216	CM173122.1	43949216	43954201	+	MP004141	intact	684	4	1	1	1	no	yes	0	cand_0522	suspect	INSPECT	len 684	
+Corcil_V2R_CM173122.1_43958097	CM173122.1	43958097	43968441	+	MP022524	intact	880	6	1	1	1	no	yes	0	cand_0523	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_43974806	CM173122.1	43974806	43995271	+	MP022542	intact	1303	8	1	2	1	no	no	0	cand_0524	suspect	INSPECT	len 1303; no M-start	
+Corcil_V2R_CM173122.1_43991267	CM173122.1	43991267	44013296	+	MP004540	intact	875	7	1	1	1	no	no	0	cand_0525	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44019666	CM173122.1	44019666	44037091	+	MP022544	intact	1302	8	1	2	1	no	no	0	cand_0526	suspect	INSPECT	len 1302; no M-start	
+Corcil_V2R_CM173122.1_44034622	CM173122.1	44034622	44040389	+	MP004268	intact	685	4	1	1	1	no	yes	0	cand_0527	suspect	INSPECT	len 685	
+Corcil_V2R_CM173122.1_44266239	CM173122.1	44266239	44273108	-	MP002571	intact	866	6	1	1	1	no	no	0	cand_0529	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44280643	CM173122.1	44280643	44284142	-	MP006008	intact	684	4	1	1	1	no	yes	0	cand_0530	suspect	INSPECT	len 684	
+Corcil_V2R_CM173122.1_44312058	CM173122.1	44312058	44318963	-	MP004210	intact	879	6	1	1	1	no	no	0	cand_0532	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44335598	CM173122.1	44335598	44342483	-	MP022858	intact	874	6	1	1	1	no	yes	0	cand_0533	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44351114	CM173122.1	44351114	44358044	-	MP004202	intact	887	6	1	1	1	no	no	0	cand_0534	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44366690	CM173122.1	44366690	44374157	-	MP004204	intact	887	6	1	1	1	no	no	0	cand_0535	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44380783	CM173122.1	44380783	44390214	-	MP004215	intact	879	6	1	1	1	no	no	0	cand_0536	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44506210	CM173122.1	44506210	44512905	+	MP004206	intact	870	6	1	2	1	no	no	0	cand_0537	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44517164	CM173122.1	44517164	44524624	+	MP004203	intact	879	6	1	1	1	no	no	0	cand_0538	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44530207	CM173122.1	44530207	44546743	+	MP004200	intact	881	6	1	1	1	no	no	0	cand_0539	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44571370	CM173122.1	44571370	44578764	+	MP008522	intact	866	6	1	2	1	no	yes	0	cand_0540	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44586396	CM173122.1	44586396	44596183	+	MP025566	intact	802	5	1	2	1	no	no	0	cand_0541	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44604653	CM173122.1	44604653	44611226	+	MP022865	intact	870	6	1	1	1	no	yes	0	cand_0542	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44627784	CM173122.1	44627784	44647517	+	MP025576	intact	802	5	1	1	1	no	yes	0	cand_0544	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44654176	CM173122.1	44654176	44658990	+	MP001950	intact	682	4	1	2	1	no	no	0	cand_0545	suspect	INSPECT	len 682; no M-start	
+Corcil_V2R_CM173122.1_44661720	CM173122.1	44661720	44667884	+	MP004216	intact	867	6	1	1	1	no	no	0	cand_0546	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44689407	CM173122.1	44689407	44721375	-	MP004205	intact	880	6	1	1	1	no	no	0	cand_0547	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44728006	CM173122.1	44728006	44733046	-	MP022363	intact	802	5	1	1	1	no	yes	0	cand_0548	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44738417	CM173122.1	44738417	44758028	-	MP004209	intact	879	6	1	2	1	no	no	0	cand_0549	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44763982	CM173122.1	44763982	44788492	-	MP008564	intact	873	6	1	1	1	no	yes	0	cand_0551	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44791886	CM173122.1	44791886	44812095	-	MP022863	intact	870	6	1	1	1	no	no	0	cand_0552	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_44904374	CM173122.1	44904374	44909138	-	MP002710	intact	680	4	1	1	1	no	yes	0	cand_0553	suspect	INSPECT	len 680	
+Corcil_V2R_CM173122.1_44907810	CM173122.1	44907810	44925565	-	MP022560	intact	1270	8	1	2	1	no	yes	0	cand_0554	suspect	INSPECT	len 1270	
+Corcil_V2R_CM173122.1_44922940	CM173122.1	44922940	44956406	-	MP022568	intact	1280	9	1	2	1	no	no	0	cand_0555	suspect	INSPECT	len 1280; no M-start	
+Corcil_V2R_CM173122.1_44950456	CM173122.1	44950456	44983362	-	MP022224	intact	574	5	1	1	1	no	no	0	cand_0556	suspect	INSPECT	len 574; no M-start	
+Corcil_V2R_CM173122.1_44973393	CM173122.1	44973393	44998285	-	MP008466	intact	806	6	1	1	0	no	yes	0	cand_0557	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_44990384	CM173122.1	44990384	45021880	-	MP006791	intact	1263	8	1	2	1	no	yes	0	cand_0558	suspect	INSPECT	len 1263	
+Corcil_V2R_CM173122.1_45014442	CM173122.1	45014442	45043134	-	MP010841	intact	846	6	1	1	1	no	no	0	cand_0559	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45048149	CM173122.1	45048149	45054263	-	MP001311	intact	800	5	1	1	1	no	no	0	cand_0560	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45070539	CM173122.1	45070539	45077809	-	MP010834	intact	854	6	1	1	1	no	no	0	cand_0562	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45098739	CM173122.1	45098739	45132867	-	MP010847	intact	854	6	1	1	1	no	no	0	cand_0565	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45139504	CM173122.1	45139504	45141209	+	MP016550	intact	409	2	0	1	0	no	yes	0	cand_0566	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 409	
+Corcil_V2R_CM173122.1_45146055	CM173122.1	45146055	45155114	-	MP022686	intact	867	6	1	1	1	no	no	0	cand_0567	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45174448	CM173122.1	45174448	45182360	+	MP008540	intact	860	6	1	1	1	no	no	0	cand_0568	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45208276	CM173122.1	45208276	45216874	+	MP022313	intact	807	5	1	1	0	no	no	0	cand_0570	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45221690	CM173122.1	45221690	45232378	+	MP004588	intact	503	4	1	1	1	no	no	0	cand_0571	suspect	INSPECT	len 503; no M-start	
+Corcil_V2R_CM173122.1_45240433	CM173122.1	45240433	45250431	-	MP004549	intact	866	6	1	1	1	no	no	0	cand_0572	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45256626	CM173122.1	45256626	45269985	+	MP004553	intact	870	6	1	1	1	no	no	0	cand_0573	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45274476	CM173122.1	45274476	45281994	-	MP012964	intact	702	4	1	1	1	no	no	0	cand_0574	suspect	INSPECT	len 702; no M-start	
+Corcil_V2R_CM173122.1_45299062	CM173122.1	45299062	45329879	+	MP022565	intact	1282	9	1	2	1	no	no	0	cand_0576	suspect	INSPECT	len 1282; no M-start	
+Corcil_V2R_CM173122.1_45328260	CM173122.1	45328260	45357377	+	MP017686	intact	1019	8	1	3	1	no	yes	0	cand_0577	suspect	INSPECT	len 1019	
+Corcil_V2R_CM173122.1_45398471	CM173122.1	45398471	45404624	-	MP015911	intact	685	4	1	1	1	no	yes	0	cand_0580	suspect	INSPECT	len 685	
+Corcil_V2R_CM173122.1_45450428	CM173122.1	45450428	45477583	-	MP004557	intact	870	7	1	1	1	no	no	0	cand_0583	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45495662	CM173122.1	45495662	45504195	-	MP004166	intact	862	6	1	1	1	no	yes	0	cand_0585	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_45510045	CM173122.1	45510045	45518186	-	MP008550	intact	873	6	1	1	1	no	no	0	cand_0586	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45525353	CM173122.1	45525353	45536388	+	MP008548	intact	873	6	1	1	1	no	no	0	cand_0587	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45548318	CM173122.1	45548318	45554766	-	MP022272	intact	776	5	1	1	1	no	yes	0	cand_0588	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_45551547	CM173122.1	45551547	45568182	-	MP022562	intact	1240	8	1	2	1	no	no	0	cand_0589	suspect	INSPECT	len 1240; no M-start	
+Corcil_V2R_CM173122.1_45622526	CM173122.1	45622526	45647130	+	MP022563	intact	1347	8	1	2	1	no	yes	0	cand_0591	suspect	INSPECT	len 1347	
+Corcil_V2R_CM173122.1_45643161	CM173122.1	45643161	45660915	+	MP010823	intact	856	6	1	1	1	no	no	0	cand_0592	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45655966	CM173122.1	45655966	45668994	+	MP022564	intact	1285	8	1	2	1	no	no	0	cand_0593	suspect	INSPECT	len 1285; no M-start	
+Corcil_V2R_CM173122.1_45702643	CM173122.1	45702643	45708492	+	MP002575	intact	879	6	1	1	1	no	no	0	cand_0596	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45714069	CM173122.1	45714069	45719111	+	MP002539	intact	686	4	1	1	1	no	yes	0	cand_0597	suspect	INSPECT	len 686	
+Corcil_V2R_CM173122.1_45751961	CM173122.1	45751961	45769845	+	MP022559	intact	1286	8	1	2	1	no	no	0	cand_0600	suspect	INSPECT	len 1286; no M-start	
+Corcil_V2R_CM173122.1_45802563	CM173122.1	45802563	45808346	+	MP010830	intact	856	6	1	1	1	no	no	0	cand_0602	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45812854	CM173122.1	45812854	45833744	+	MP022551	intact	1269	8	1	2	1	no	no	0	cand_0603	suspect	INSPECT	len 1269; no M-start	
+Corcil_V2R_CM173122.1_45830573	CM173122.1	45830573	45836916	+	MP022281	intact	804	5	1	1	1	no	yes	0	cand_0604	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_45840928	CM173122.1	45840928	45847631	+	MP004475	intact	870	6	1	1	1	no	yes	0	cand_0606	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_45859988	CM173122.1	45859988	45876867	-	MP022556	intact	1286	8	1	2	1	no	no	0	cand_0607	suspect	INSPECT	len 1286; no M-start	
+Corcil_V2R_CM173122.1_45921609	CM173122.1	45921609	45944524	-	MP004218	intact	853	7	1	1	1	no	no	0	cand_0610	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45937452	CM173122.1	45937452	45966364	-	MP018428	intact	697	6	1	1	1	no	no	0	cand_0611	suspect	INSPECT	len 697; no M-start	
+Corcil_V2R_CM173122.1_45956979	CM173122.1	45956979	45978055	-	MP010819	intact	856	6	1	1	1	no	no	0	cand_0612	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45970484	CM173122.1	45970484	45992997	-	MP022267	intact	802	6	1	1	1	no	no	0	cand_0613	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_45997819	CM173122.1	45997819	46004069	-	MP008490	intact	785	5	1	1	1	no	yes	0	cand_0614	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_46007707	CM173122.1	46007707	46013027	-	MP008428	intact	685	4	1	1	1	no	yes	0	cand_0615	suspect	INSPECT	len 685	
+Corcil_V2R_CM173122.1_46147728	CM173122.1	46147728	46157298	-	MP010827	intact	858	6	1	1	1	no	no	0	cand_0617	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_46283133	CM173122.1	46283133	46299095	-	MP022862	intact	872	6	1	1	1	no	yes	0	cand_0620	intact	PASS	clean two-domain single-7TM ORF, M-start	
+Corcil_V2R_CM173122.1_46305517	CM173122.1	46305517	46319744	+	MP022553	intact	1275	8	1	2	1	no	no	0	cand_0622	suspect	INSPECT	len 1275; no M-start	
+Corcil_V2R_CM173122.1_46316865	CM173122.1	46316865	46323342	+	MP002483	intact	805	5	1	1	1	no	no	0	cand_0623	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_46342881	CM173122.1	46342881	46355650	+	MP022295	intact	826	5	1	1	0	no	no	0	cand_0625	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_CM173122.1_46349699	CM173122.1	46349699	46382982	+	MP022554	intact	1269	9	1	2	1	no	no	0	cand_0626	suspect	INSPECT	len 1269; no M-start	
+Corcil_V2R_CM173122.1_46382850	CM173122.1	46382850	46384927	+	MP022471	intact	386	3	1	0	1	no	yes	0	cand_0627	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 386	
+Corcil_V2R_CM173122.1_46389967	CM173122.1	46389967	46399583	+	MP022492	intact	862	6	1	1	1	no	no	0	cand_0628	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_JBBPXQ020000129.1_151508	JBBPXQ020000129.1	151508	155681	-	MP008729	intact	689	4	1	1	1	no	no	0	cand_0630	suspect	INSPECT	len 689; no M-start	
+Corcil_V2R_JBBPXQ020000133.1_2	JBBPXQ020000133.1	2	7500	+	MP010229	intact	686	4	1	1	1	no	yes	0	cand_0631	suspect	INSPECT	len 686	
+Corcil_V2R_JBBPXQ020000133.1_13411	JBBPXQ020000133.1	13411	25587	+	MP007276	intact	754	5	1	1	1	no	no	0	cand_0632	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_JBBPXQ020000133.1_31810	JBBPXQ020000133.1	31810	38567	-	MP019545	intact	838	6	1	1	1	no	no	0	cand_0633	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_JBBPXQ020000133.1_47515	JBBPXQ020000133.1	47515	58174	+	MP017846	intact	876	6	1	1	1	no	no	0	cand_0634	5prime_incomplete	INSPECT	no M-start (5'-truncated model?) -> extend to upstream ATG	
+Corcil_V2R_JBBPXQ020000133.1_53385	JBBPXQ020000133.1	53385	66442	+	MP010224	intact	706	4	1	1	1	no	no	0	cand_0635	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_JBBPXQ020000133.1_73001	JBBPXQ020000133.1	73001	81961	+	MP007437	intact	512	4	1	1	1	no	no	0	cand_0636	suspect	INSPECT	len 512; no M-start	
+Corcil_V2R_JBBPXQ020000146.1_16468	JBBPXQ020000146.1	16468	23302	-	MP010213	intact	706	4	1	1	1	no	no	0	cand_0637	suspect	INSPECT	len 706; no M-start	
+Corcil_V2R_JBBPXQ020000146.1_30533	JBBPXQ020000146.1	30533	34875	-	MP015670	intact	420	3	1	0	1	no	no	0	cand_0638	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 420; no M-start	
+Corcil_V2R_CM173110.1_141088152	CM173110.1	141088152	141096432	-	MP014087	fragment	337		1	0	1	no	no	0	cand_0004	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 337; no M-start	
+Corcil_V2R_CM173110.1_143372813	CM173110.1	143372813	143373626	-	MP021629	fragment	284		0	1	0	no	no	0	cand_0015	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 284; no M-start	
+Corcil_V2R_CM173110.1_143435442	CM173110.1	143435442	143467213	-	MP006566	fragment	333		1	0	0	no	no	0	cand_0018	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 333; no M-start	
+Corcil_V2R_CM173110.1_143506932	CM173110.1	143506932	143507481	-	MP002380	fragment	256		1	0	0	no	no	0	cand_0020	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 256; no M-start	
+Corcil_V2R_CM173110.1_143549895	CM173110.1	143549895	143569051	-	MP012000	fragment	436		1	1	0	no	no	0	cand_0022	suspect	INSPECT	len 436; no M-start	
+Corcil_V2R_CM173110.1_144019869	CM173110.1	144019869	144051713	-	MP012015	fragment	398		1	1	0	no	no	0	cand_0038	suspect	INSPECT	len 398; no M-start	
+Corcil_V2R_CM173110.1_144051401	CM173110.1	144051401	144068780	-	MP019338	fragment	644		1	1	1	no	no	0	cand_0039	suspect	INSPECT	len 644; no M-start	
+Corcil_V2R_CM173110.1_144212072	CM173110.1	144212072	144225695	-	MP019350	fragment	647		1	1	1	no	no	0	cand_0048	suspect	INSPECT	len 647; no M-start	
+Corcil_V2R_CM173110.1_144256093	CM173110.1	144256093	144257234	-	MP007970	fragment	206		0	1	0	no	no	0	cand_0050	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 206; no M-start	
+Corcil_V2R_CM173110.1_144376896	CM173110.1	144376896	144398264	-	MP012002	fragment	436		1	1	0	no	no	0	cand_0055	suspect	INSPECT	len 436; no M-start	
+Corcil_V2R_CM173110.1_144443193	CM173110.1	144443193	144445525	+	MP007917	fragment	211		1	0	0	no	no	0	cand_0058	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 211; no M-start	
+Corcil_V2R_CM173110.1_145681396	CM173110.1	145681396	145683935	+	MP006666	fragment	166		0	0	0	no	no	0	cand_0062	artifact	FAIL	no ANF and no 7TM domain	
+Corcil_V2R_CM173110.1_155178527	CM173110.1	155178527	155179043	+	MP019290	fragment	218		1	0	0	no	no	0	cand_0068	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 218; no M-start	
+Corcil_V2R_CM173110.1_155324054	CM173110.1	155324054	155353048	+	MP012005	fragment	444		1	1	0	no	yes	0	cand_0072	suspect	INSPECT	len 444	
+Corcil_V2R_CM173110.1_161382546	CM173110.1	161382546	161383014	+	MP018721	fragment	158		1	0	0	no	no	0	cand_0079	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 158; no M-start	
+Corcil_V2R_CM173110.1_161573050	CM173110.1	161573050	161592650	-	MP012012	fragment	437		1	1	0	no	no	0	cand_0082	suspect	INSPECT	len 437; no M-start	
+Corcil_V2R_CM173110.1_162028658	CM173110.1	162028658	162029240	-	MP017340	fragment	199		1	0	0	no	no	0	cand_0097	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 199; no M-start	
+Corcil_V2R_CM173110.1_162052975	CM173110.1	162052975	162053860	-	MP011229	fragment	297		1	0	0	no	no	0	cand_0099	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297; no M-start	
+Corcil_V2R_CM173110.1_164764017	CM173110.1	164764017	164771949	+	MP019284	fragment	209		1	0	0	no	no	0	cand_0116	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 209; no M-start	
+Corcil_V2R_CM173122.1_9747067	CM173122.1	9747067	9749644	-	MP020448	fragment	199		0	1	0	no	no	0	cand_0123	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 199; no M-start	
+Corcil_V2R_CM173122.1_9765625	CM173122.1	9765625	9767947	+	MP023131	fragment	178		0	1	0	no	yes	0	cand_0125	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 178	
+Corcil_V2R_CM173122.1_10066881	CM173122.1	10066881	10067757	-	MP002425	fragment	294		1	0	0	no	no	0	cand_0143	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 294; no M-start	
+Corcil_V2R_CM173122.1_22785779	CM173122.1	22785779	22788753	-	MP002120	fragment	324		1	0	1	no	no	0	cand_0171	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 324; no M-start	
+Corcil_V2R_CM173122.1_26770539	CM173122.1	26770539	26771436	-	MP021109	fragment	299		1	0	0	no	yes	0	cand_0207	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Corcil_V2R_CM173122.1_27091779	CM173122.1	27091779	27094626	+	MP016376	fragment	345		0	1	0	no	yes	0	cand_0223	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 345	
+Corcil_V2R_CM173122.1_27178166	CM173122.1	27178166	27178964	-	MP022443	fragment	285		0	1	0	no	yes	0	cand_0229	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 285	
+Corcil_V2R_CM173122.1_27822474	CM173122.1	27822474	27823386	-	MP020527	fragment	307		1	0	0	no	no	0	cand_0263	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 307; no M-start	
+Corcil_V2R_CM173122.1_27887002	CM173122.1	27887002	27889451	+	MP008247	fragment	343		1	0	1	no	no	0	cand_0268	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 343; no M-start	
+Corcil_V2R_CM173122.1_38473379	CM173122.1	38473379	38479532	-	MP006700	fragment	341		1	0	0	no	no	0	cand_0293	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 341; no M-start	
+Corcil_V2R_CM173122.1_38536399	CM173122.1	38536399	38537862	-	MP023065	fragment	209		0	1	0	no	no	0	cand_0298	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 209; no M-start	
+Corcil_V2R_CM173122.1_38990694	CM173122.1	38990694	38992961	-	MP020447	fragment	170		0	1	0	no	no	0	cand_0325	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 170; no M-start	
+Corcil_V2R_CM173122.1_39055002	CM173122.1	39055002	39061220	-	MP007382	fragment	207		0	1	0	no	no	0	cand_0330	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 207; no M-start	
+Corcil_V2R_CM173122.1_39075070	CM173122.1	39075070	39076881	+	MP021276	fragment	299		1	0	0	no	yes	0	cand_0332	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 299	
+Corcil_V2R_CM173122.1_40433151	CM173122.1	40433151	40437077	-	MP009699	fragment	297		1	0	0	no	yes	0	cand_0393	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 297	
+Corcil_V2R_CM173122.1_41029401	CM173122.1	41029401	41030298	+	MP001042	fragment	301		1	0	0	no	no	0	cand_0430	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 301; no M-start	
+Corcil_V2R_CM173122.1_41180385	CM173122.1	41180385	41192247	+	MP004380	fragment	303		1	0	0	no	yes	0	cand_0439	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 303	
+Corcil_V2R_CM173122.1_41854342	CM173122.1	41854342	41856153	-	MP021285	fragment	302		1	0	0	no	yes	0	cand_0475	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 302	
+Corcil_V2R_CM173122.1_41975658	CM173122.1	41975658	41977842	+	MP007515	fragment	223		0	1	0	no	no	0	cand_0484	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 223; no M-start	
+Corcil_V2R_CM173122.1_42031717	CM173122.1	42031717	42032614	+	MP024812	fragment	298		1	0	0	no	no	0	cand_0488	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 298; no M-start	
+Corcil_V2R_CM173122.1_43715678	CM173122.1	43715678	43717394	+	MP007848	fragment	156		0	1	0	no	no	0	cand_0507	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 156; no M-start	
+Corcil_V2R_CM173122.1_43726564	CM173122.1	43726564	43727840	+	MP023050	fragment	182		0	1	0	no	no	0	cand_0509	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 182; no M-start	
+Corcil_V2R_CM173122.1_45060164	CM173122.1	45060164	45071427	-	MP004379	fragment	300		1	0	0	no	no	0	cand_0561	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 300; no M-start	
+Corcil_V2R_CM173122.1_45297331	CM173122.1	45297331	45299365	+	MP020469	fragment	185		0	1	0	no	no	0	cand_0575	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 185; no M-start	
+Corcil_V2R_CM173122.1_45372930	CM173122.1	45372930	45379906	-	MP007526	fragment	182		0	1	0	no	yes	0	cand_0579	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 182	
+Corcil_V2R_CM173122.1_45429567	CM173122.1	45429567	45456645	-	MP017684	fragment	969		1	3	1	no	yes	0	cand_0582	suspect	INSPECT	len 969	
+Corcil_V2R_CM173122.1_45487277	CM173122.1	45487277	45489764	-	MP023403	fragment	174		0	1	0	no	no	0	cand_0584	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 174; no M-start	
+Corcil_V2R_CM173122.1_45567849	CM173122.1	45567849	45569409	-	MP023119	fragment	188		0	1	0	no	no	0	cand_0590	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 188; no M-start	
+Corcil_V2R_CM173122.1_45750532	CM173122.1	45750532	45752273	+	MP023140	fragment	166		0	1	0	no	no	0	cand_0599	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 166; no M-start	
+Corcil_V2R_CM173122.1_45836013	CM173122.1	45836013	45841123	+	MP006693	fragment	347		1	0	0	no	no	0	cand_0605	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 347; no M-start	
+Corcil_V2R_CM173122.1_46014243	CM173122.1	46014243	46016561	-	MP020476	fragment	200		0	1	0	no	no	0	cand_0616	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 200; no M-start	
+Corcil_V2R_CM173122.1_46304431	CM173122.1	46304431	46305820	+	MP023147	fragment	190		0	1	0	no	no	0	cand_0621	suspect	INSPECT	missing domain (7TM=0 ANF=1); len 190; no M-start	
+Corcil_V2R_JBBPXQ020000129.1_22698	JBBPXQ020000129.1	22698	25673	+	MP002119	fragment	324		1	0	1	no	no	0	cand_0629	suspect	INSPECT	missing domain (7TM=1 ANF=0); len 324; no M-start	
+Corcil_V2R_CM173110.1_143242108	CM173110.1	143242108	143272289	-	MP016431	pseudogene	668		1	1	0	yes	no	1	cand_0009	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 76 of 668
+Corcil_V2R_CM173110.1_143274241	CM173110.1	143274241	143275138	-	MP002146	pseudogene	299		1	0	0	yes	no	1	cand_0010	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 183 of 299
+Corcil_V2R_CM173110.1_143322898	CM173110.1	143322898	143325317	-	MP008092	pseudogene	370		1	0	0	yes	no	4	cand_0013	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 5 of 370
+Corcil_V2R_CM173110.1_143373383	CM173110.1	143373383	143387547	-	MP012011	pseudogene	394		1	1	0	yes	no	2	cand_0016	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 1 of 394
+Corcil_V2R_CM173110.1_143466445	CM173110.1	143466445	143497938	-	MP014580	pseudogene	846		1	1	1	yes	no	1	cand_0019	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 521 of 846
+Corcil_V2R_CM173110.1_143625892	CM173110.1	143625892	143649484	-	MP012583	pseudogene	701		2	1	1	yes	yes	6	cand_0024	chimera	INSPECT	fused/chimeric (2x 7TM)	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 262 of 701
+Corcil_V2R_CM173110.1_143671009	CM173110.1	143671009	143671826	-	MP021863	pseudogene	272		0	1	0	yes	no	1	cand_0026	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 44 of 272
+Corcil_V2R_CM173110.1_143769155	CM173110.1	143769155	143793700	-	MP006356	pseudogene	1040		1	1	1	yes	no	5	cand_0029	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 817 of 1040
+Corcil_V2R_CM173110.1_143784279	CM173110.1	143784279	143813082	-	MP021492	pseudogene	814		1	1	1	yes	no	1	cand_0030	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 103 of 814
+Corcil_V2R_CM173110.1_143944898	CM173110.1	143944898	143968530	+	MP012020	pseudogene	423		1	1	0	yes	no	1	cand_0034	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 340 of 423
+Corcil_V2R_CM173110.1_143968281	CM173110.1	143968281	143969095	+	MP022144	pseudogene	271		0	1	0	yes	no	7	cand_0035	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 151 of 271
+Corcil_V2R_CM173110.1_143991941	CM173110.1	143991941	144002935	-	MP012014	pseudogene	433		1	1	0	yes	no	2	cand_0036	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 219 of 433
+Corcil_V2R_CM173110.1_144085619	CM173110.1	144085619	144086071	-	MP018873	pseudogene	150		1	0	0	yes	no	1	cand_0040	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 136 of 150
+Corcil_V2R_CM173110.1_144085861	CM173110.1	144085861	144096084	-	MP019348	pseudogene	647		1	1	1	yes	no	2	cand_0041	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 4 of 647
+Corcil_V2R_CM173110.1_144091780	CM173110.1	144091780	144105225	-	MP000012	pseudogene	367		0	1	0	yes	no	1	cand_0042	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 351 of 367
+Corcil_V2R_CM173110.1_144207152	CM173110.1	144207152	144209360	-	MP021862	pseudogene	292		0	1	0	yes	yes	1	cand_0046	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 243 of 292
+Corcil_V2R_CM173110.1_144233642	CM173110.1	144233642	144246090	+	MP020078	pseudogene	556		1	0	1	yes	no	2	cand_0049	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 432 of 556
+Corcil_V2R_CM173110.1_144340128	CM173110.1	144340128	144355310	-	MP005416	pseudogene	576		1	1	0	yes	no	4	cand_0053	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 309 of 576
+Corcil_V2R_CM173110.1_160676379	CM173110.1	160676379	160706455	+	MP022010	pseudogene	787		1	1	1	yes	yes	3	cand_0077	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 5 recut(s) accepted); first lesion at residue 389 of 787
+Corcil_V2R_CM173110.1_161902410	CM173110.1	161902410	161935585	-	MP006392	pseudogene	997		1	1	1	yes	no	5	cand_0093	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 145 of 997
+Corcil_V2R_CM173110.1_161932955	CM173110.1	161932955	161952254	-	MP012008	pseudogene	402		1	1	0	yes	no	1	cand_0094	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 204 of 402
+Corcil_V2R_CM173110.1_162032221	CM173110.1	162032221	162047371	-	MP011298	pseudogene	488		0	1	1	yes	no	1	cand_0098	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 158 of 488
+Corcil_V2R_CM173110.1_162219635	CM173110.1	162219635	162236317	+	MP008344	pseudogene	721		1	0	1	yes	no	4	cand_0104	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 165 of 721
+Corcil_V2R_CM173110.1_162235594	CM173110.1	162235594	162258111	+	MP012013	pseudogene	402		1	1	0	yes	no	1	cand_0105	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 204 of 402
+Corcil_V2R_CM173111.1_96573130	CM173111.1	96573130	96574235	+	MP019337	pseudogene	246		1	0	0	yes	no	1	cand_0117	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 218 of 246
+Corcil_V2R_CM173115.1_82853108	CM173115.1	82853108	82874772	+	MP012387	pseudogene	490		0	1	0	yes	no	1	cand_0119	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 5 of 490
+Corcil_V2R_CM173122.1_9755288	CM173122.1	9755288	9763477	+	MP010655	pseudogene	697		1	1	0	yes	no	2	cand_0124	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 205 of 697
+Corcil_V2R_CM173122.1_9898962	CM173122.1	9898962	9900786	-	MP019773	pseudogene	342		1	0	0	yes	no	3	cand_0134	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 58 of 342
+Corcil_V2R_CM173122.1_9926318	CM173122.1	9926318	9936439	+	MP010002	pseudogene	774		1	1	1	yes	no	4	cand_0136	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 280 of 774
+Corcil_V2R_CM173122.1_9957077	CM173122.1	9957077	9969964	-	MP010016	pseudogene	835		1	1	0	yes	yes	8	cand_0138	pseudogene	FAIL	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 464 of 835
+Corcil_V2R_CM173122.1_10119491	CM173122.1	10119491	10125319	-	MP010004	pseudogene	687		1	0	1	yes	no	11	cand_0146	pseudogene	FAIL	11 stop(s)/incomplete arch	11 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 46 of 687
+Corcil_V2R_CM173122.1_10149602	CM173122.1	10149602	10166180	+	MP009325	pseudogene	765		1	1	1	yes	no	1	cand_0147	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 260 of 765
+Corcil_V2R_CM173122.1_20144692	CM173122.1	20144692	20161102	+	MP025292	pseudogene	745		1	1	0	yes	yes	1	cand_0149	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 465 of 745
+Corcil_V2R_CM173122.1_20755243	CM173122.1	20755243	20761833	+	MP000887	pseudogene	596		1	1	0	yes	no	4	cand_0153	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 224 of 596
+Corcil_V2R_CM173122.1_21028110	CM173122.1	21028110	21040336	+	MP008656	pseudogene	525		1	0	0	yes	no	2	cand_0162	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 47 of 525
+Corcil_V2R_CM173122.1_22158399	CM173122.1	22158399	22167397	+	MP008696	pseudogene	882		1	1	1	yes	no	1	cand_0167	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 6 of 882
+Corcil_V2R_CM173122.1_22203651	CM173122.1	22203651	22212093	+	MP008695	pseudogene	882		1	1	1	yes	no	1	cand_0168	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 6 of 882
+Corcil_V2R_CM173122.1_22254040	CM173122.1	22254040	22263617	-	MP025375	pseudogene	527		1	1	1	yes	no	1	cand_0169	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 93 of 527
+Corcil_V2R_CM173122.1_23584188	CM173122.1	23584188	23611842	-	MP001548	pseudogene	744		1	1	1	yes	yes	2	cand_0174	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 487 of 744
+Corcil_V2R_CM173122.1_23710389	CM173122.1	23710389	23717819	+	MP010281	pseudogene	778		1	1	1	yes	no	9	cand_0177	pseudogene	FAIL	9 stop(s)/incomplete arch	9 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 111 of 778
+Corcil_V2R_CM173122.1_23726433	CM173122.1	23726433	23735477	+	MP005117	pseudogene	872		1	1	1	yes	yes	10	cand_0178	pseudogene	FAIL	10 stop(s)/incomplete arch	10 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 152 of 872
+Corcil_V2R_CM173122.1_23753980	CM173122.1	23753980	23769415	+	MP004507	pseudogene	802		1	1	1	yes	yes	1	cand_0180	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 328 of 802
+Corcil_V2R_CM173122.1_24736767	CM173122.1	24736767	24762276	-	MP024832	pseudogene	1275		0	2	0	yes	no	5	cand_0194	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 10 recut(s) accepted); first lesion at residue 402 of 1275
+Corcil_V2R_CM173122.1_24981721	CM173122.1	24981721	25002425	-	MP024830	pseudogene	1228		0	2	0	yes	no	5	cand_0203	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 8 recut(s) accepted); first lesion at residue 422 of 1228
+Corcil_V2R_CM173122.1_27077726	CM173122.1	27077726	27086152	-	MP018570	pseudogene	889		1	1	1	yes	no	1	cand_0222	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 652 of 889
+Corcil_V2R_CM173122.1_27316102	CM173122.1	27316102	27322911	-	MP009354	pseudogene	578		1	0	1	yes	no	2	cand_0235	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 141 of 578
+Corcil_V2R_CM173122.1_27339853	CM173122.1	27339853	27362760	+	MP016948	pseudogene	1259		3	1	1	yes	yes	3	cand_0237	chimera	INSPECT	fused/chimeric (3x 7TM)	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 283 of 1259
+Corcil_V2R_CM173122.1_27417846	CM173122.1	27417846	27428872	-	MP004691	pseudogene	575		1	1	0	yes	yes	1	cand_0240	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 8 recut(s) accepted); first lesion at residue 279 of 575
+Corcil_V2R_CM173122.1_27424333	CM173122.1	27424333	27457271	-	MP010726	pseudogene	779		1	1	0	yes	no	1	cand_0241	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 457 of 779
+Corcil_V2R_CM173122.1_27480182	CM173122.1	27480182	27490483	+	MP010709	pseudogene	887		1	1	1	yes	no	3	cand_0243	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 142 of 887
+Corcil_V2R_CM173122.1_27524242	CM173122.1	27524242	27534330	+	MP010708	pseudogene	888		1	1	1	yes	no	3	cand_0247	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 142 of 888
+Corcil_V2R_CM173122.1_27550643	CM173122.1	27550643	27561997	-	MP010480	pseudogene	849		1	0	1	yes	no	11	cand_0249	pseudogene	FAIL	11 stop(s)/incomplete arch	11 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 123 of 849
+Corcil_V2R_CM173122.1_27716671	CM173122.1	27716671	27748168	+	MP010177	pseudogene	805		1	1	1	yes	no	1	cand_0259	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 688 of 805
+Corcil_V2R_CM173122.1_27761255	CM173122.1	27761255	27785470	+	MP005782	pseudogene	410		1	0	1	yes	no	1	cand_0261	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 253 of 410
+Corcil_V2R_CM173122.1_27824230	CM173122.1	27824230	27849529	-	MP024860	pseudogene	1382		1	2	1	yes	no	1	cand_0264	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 879 of 1382
+Corcil_V2R_CM173122.1_27977089	CM173122.1	27977089	27977995	+	MP021108	pseudogene	302		1	0	0	yes	yes	1	cand_0275	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 60 of 302
+Corcil_V2R_CM173122.1_28046803	CM173122.1	28046803	28067182	+	MP019883	pseudogene	483		1	1	1	yes	no	1	cand_0279	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 135 of 483
+Corcil_V2R_CM173122.1_28065098	CM173122.1	28065098	28089088	+	MP008890	pseudogene	863		1	1	0	yes	no	3	cand_0280	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 599 of 863
+Corcil_V2R_CM173122.1_28086310	CM173122.1	28086310	28095148	+	MP019873	pseudogene	475		1	1	0	yes	yes	3	cand_0281	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 57 of 475
+Corcil_V2R_CM173122.1_28145412	CM173122.1	28145412	28150882	-	MP006696	pseudogene	329		1	0	0	yes	no	2	cand_0285	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 278 of 329
+Corcil_V2R_CM173122.1_28180129	CM173122.1	28180129	28181059	+	MP020537	pseudogene	309		1	0	0	yes	no	2	cand_0287	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 40 of 309
+Corcil_V2R_CM173122.1_38595247	CM173122.1	38595247	38616590	-	MP023665	pseudogene	1327		1	1	1	yes	no	11	cand_0302	pseudogene	FAIL	11 stop(s)/incomplete arch	11 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 707 of 1327
+Corcil_V2R_CM173122.1_38651630	CM173122.1	38651630	38681060	+	MP016927	pseudogene	1286		3	1	1	yes	no	1	cand_0304	chimera	INSPECT	fused/chimeric (3x 7TM)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 443 of 1286
+Corcil_V2R_CM173122.1_38675010	CM173122.1	38675010	38690323	+	MP009869	pseudogene	710		1	0	1	yes	yes	8	cand_0305	pseudogene	FAIL	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 139 of 710
+Corcil_V2R_CM173122.1_38805098	CM173122.1	38805098	38806597	+	MP023789	pseudogene	376		0	1	0	yes	yes	1	cand_0312	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 192 of 376
+Corcil_V2R_CM173122.1_38812027	CM173122.1	38812027	38828516	+	MP023664	pseudogene	1381		1	2	2	yes	no	1	cand_0313	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 963 of 1381
+Corcil_V2R_CM173122.1_39028493	CM173122.1	39028493	39031339	-	MP009756	pseudogene	633		1	0	1	yes	no	6	cand_0327	pseudogene	FAIL	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 195 of 633
+Corcil_V2R_CM173122.1_39080314	CM173122.1	39080314	39093049	+	MP010750	pseudogene	832		1	1	1	yes	yes	5	cand_0333	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 119 of 832
+Corcil_V2R_CM173122.1_39096369	CM173122.1	39096369	39107500	+	MP010698	pseudogene	882		1	1	1	yes	no	3	cand_0334	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 137 of 882
+Corcil_V2R_CM173122.1_39167060	CM173122.1	39167060	39175878	+	MP010731	pseudogene	801		1	1	1	yes	no	6	cand_0339	pseudogene	FAIL	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 98 of 801
+Corcil_V2R_CM173122.1_39185495	CM173122.1	39185495	39205530	+	MP010395	pseudogene	866		1	1	1	yes	no	7	cand_0340	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 745 of 866
+Corcil_V2R_CM173122.1_39391786	CM173122.1	39391786	39403256	-	MP010233	pseudogene	707		1	1	0	yes	no	1	cand_0351	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 314 of 707
+Corcil_V2R_CM173122.1_39473857	CM173122.1	39473857	39493224	-	MP010192	pseudogene	794		1	1	1	yes	no	2	cand_0355	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 166 of 794
+Corcil_V2R_CM173122.1_39572598	CM173122.1	39572598	39576420	+	MP015182	pseudogene	376		0	1	0	yes	no	2	cand_0361	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 190 of 376
+Corcil_V2R_CM173122.1_39632764	CM173122.1	39632764	39648738	+	MP004887	pseudogene	880		1	1	1	yes	yes	1	cand_0366	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 586 of 880
+Corcil_V2R_CM173122.1_39667234	CM173122.1	39667234	39672427	+	MP020583	pseudogene	289		1	0	0	yes	no	1	cand_0368	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 8 of 289
+Corcil_V2R_CM173122.1_39789460	CM173122.1	39789460	39792280	+	MP007852	pseudogene	170		0	0	0	yes	no	1	cand_0371	artifact	FAIL	no ANF and no 7TM domain	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 111 of 170
+Corcil_V2R_CM173122.1_40128823	CM173122.1	40128823	40137462	-	MP009867	pseudogene	779		1	1	1	yes	no	1	cand_0377	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 625 of 779
+Corcil_V2R_CM173122.1_40274005	CM173122.1	40274005	40301485	+	MP023661	pseudogene	1379		1	1	2	yes	no	12	cand_0386	pseudogene	FAIL	12 stop(s)/incomplete arch	12 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 738 of 1379
+Corcil_V2R_CM173122.1_40394262	CM173122.1	40394262	40412546	+	MP013094	pseudogene	1091		2	1	0	yes	yes	9	cand_0391	chimera	INSPECT	fused/chimeric (2x 7TM)	9 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 703 of 1091
+Corcil_V2R_CM173122.1_40498247	CM173122.1	40498247	40511383	-	MP009944	pseudogene	812		1	1	1	yes	no	3	cand_0397	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 402 of 812
+Corcil_V2R_CM173122.1_40504990	CM173122.1	40504990	40536176	-	MP024127	pseudogene	793		1	1	1	yes	yes	2	cand_0398	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 407 of 793
+Corcil_V2R_CM173122.1_40637076	CM173122.1	40637076	40643411	-	MP009940	pseudogene	816		1	1	1	yes	no	1	cand_0403	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 396 of 816
+Corcil_V2R_CM173122.1_40666139	CM173122.1	40666139	40673104	-	MP004829	pseudogene	780		1	1	0	yes	no	3	cand_0405	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 530 of 780
+Corcil_V2R_CM173122.1_40680697	CM173122.1	40680697	40687254	-	MP009953	pseudogene	795		1	1	0	yes	no	1	cand_0406	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 417 of 795
+Corcil_V2R_CM173122.1_40882119	CM173122.1	40882119	40884037	-	MP008269	pseudogene	341		1	0	1	yes	no	1	cand_0419	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 112 of 341
+Corcil_V2R_CM173122.1_40981436	CM173122.1	40981436	40994584	-	MP010184	pseudogene	791		1	1	1	yes	no	1	cand_0426	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 653 of 791
+Corcil_V2R_CM173122.1_40997871	CM173122.1	40997871	41007488	-	MP010204	pseudogene	767		1	1	1	yes	no	1	cand_0427	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 700 of 767
+Corcil_V2R_CM173122.1_41152618	CM173122.1	41152618	41181249	+	MP017466	pseudogene	674		1	1	1	yes	yes	1	cand_0437	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 550 of 674
+Corcil_V2R_CM173122.1_41168706	CM173122.1	41168706	41174308	-	MP023724	pseudogene	811		1	1	1	yes	no	1	cand_0438	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 34 of 811
+Corcil_V2R_CM173122.1_41252866	CM173122.1	41252866	41283731	+	MP002337	pseudogene	281		1	0	0	yes	no	1	cand_0443	pseudogene	FAIL	1 stop(s)/incomplete arch	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 216 of 281
+Corcil_V2R_CM173122.1_41423550	CM173122.1	41423550	41430723	-	MP019549	pseudogene	813		1	1	1	yes	no	2	cand_0453	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 428 of 813
+Corcil_V2R_CM173122.1_41503650	CM173122.1	41503650	41512892	+	MP016611	pseudogene	658		1	1	1	yes	no	1	cand_0458	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 285 of 658
+Corcil_V2R_CM173122.1_41670192	CM173122.1	41670192	41680740	-	MP010406	pseudogene	858		1	1	0	yes	no	8	cand_0466	pseudogene	FAIL	8 stop(s)/incomplete arch	8 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 3 of 858
+Corcil_V2R_CM173122.1_41855262	CM173122.1	41855262	41864194	-	MP010704	pseudogene	887		1	1	1	yes	no	2	cand_0476	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 142 of 887
+Corcil_V2R_CM173122.1_41868479	CM173122.1	41868479	41876270	-	MP003839	pseudogene	860		1	1	1	yes	no	6	cand_0477	pseudogene	FAIL	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 785 of 860
+Corcil_V2R_CM173122.1_41905028	CM173122.1	41905028	41924393	-	MP010703	pseudogene	869		1	1	1	yes	no	3	cand_0480	pseudogene	FAIL	3 stop(s)/incomplete arch	3 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 107 of 869
+Corcil_V2R_CM173122.1_42002693	CM173122.1	42002693	42013712	+	MP017434	pseudogene	679		1	1	1	yes	yes	4	cand_0486	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 663 of 679
+Corcil_V2R_CM173122.1_42924955	CM173122.1	42924955	42935268	-	MP010729	pseudogene	834		1	1	0	yes	no	4	cand_0490	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 557 of 834
+Corcil_V2R_CM173122.1_43647221	CM173122.1	43647221	43663808	+	MP004519	pseudogene	762		1	1	0	yes	yes	4	cand_0503	pseudogene	FAIL	4 stop(s)/incomplete arch	4 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 2 recut(s) accepted); first lesion at residue 388 of 762
+Corcil_V2R_CM173122.1_43669208	CM173122.1	43669208	43679970	+	MP017705	pseudogene	908		0	2	0	yes	yes	6	cand_0504	pseudogene	FAIL	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 399 of 908
+Corcil_V2R_CM173122.1_43727534	CM173122.1	43727534	43746154	+	MP022286	pseudogene	777		1	2	1	yes	yes	10	cand_0510	pseudogene	FAIL	10 stop(s)/incomplete arch	10 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 136 of 777
+Corcil_V2R_CM173122.1_44044144	CM173122.1	44044144	44052504	+	MP008572	pseudogene	873		1	1	1	yes	yes	5	cand_0528	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 831 of 873
+Corcil_V2R_CM173122.1_44301866	CM173122.1	44301866	44309382	-	MP008530	pseudogene	881		1	1	1	yes	yes	1	cand_0531	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 200 of 881
+Corcil_V2R_CM173122.1_44625934	CM173122.1	44625934	44628130	+	MP023039	pseudogene	187		0	1	0	yes	yes	2	cand_0543	pseudogene	FAIL	2 stop(s)/incomplete arch	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 179 of 187
+Corcil_V2R_CM173122.1_44755467	CM173122.1	44755467	44768703	-	MP017692	pseudogene	971		0	2	0	yes	yes	15	cand_0550	pseudogene	FAIL	15 stop(s)/incomplete arch	15 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 434 of 971
+Corcil_V2R_CM173122.1_45074476	CM173122.1	45074476	45086980	-	MP022569	pseudogene	1271		1	2	1	yes	no	1	cand_0563	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 243 of 1271
+Corcil_V2R_CM173122.1_45085593	CM173122.1	45085593	45104423	-	MP018654	pseudogene	1049		1	2	1	yes	yes	1	cand_0564	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 924 of 1049
+Corcil_V2R_CM173122.1_45189235	CM173122.1	45189235	45198205	+	MP004535	pseudogene	745		1	1	1	yes	yes	2	cand_0569	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 4 recut(s) accepted); first lesion at residue 275 of 745
+Corcil_V2R_CM173122.1_45364632	CM173122.1	45364632	45375230	-	MP004564	pseudogene	821		1	1	1	yes	no	2	cand_0578	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 7 recut(s) accepted); first lesion at residue 371 of 821
+Corcil_V2R_CM173122.1_45413694	CM173122.1	45413694	45432215	-	MP010845	pseudogene	845		2	1	1	yes	no	5	cand_0581	chimera	INSPECT	fused/chimeric (2x 7TM)	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 645 of 845
+Corcil_V2R_CM173122.1_45666501	CM173122.1	45666501	45681099	+	MP022557	pseudogene	1117		1	2	0	yes	no	5	cand_0594	pseudogene	FAIL	5 stop(s)/incomplete arch	5 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 6 recut(s) accepted); first lesion at residue 321 of 1117
+Corcil_V2R_CM173122.1_45678458	CM173122.1	45678458	45696290	+	MP019054	pseudogene	1143		1	2	1	yes	no	7	cand_0595	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 107 of 1143
+Corcil_V2R_CM173122.1_45736189	CM173122.1	45736189	45744529	+	MP011361	pseudogene	803		1	1	1	yes	yes	1	cand_0598	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 288 of 803
+Corcil_V2R_CM173122.1_45766589	CM173122.1	45766589	45796141	+	MP019053	pseudogene	1172		1	2	1	yes	no	7	cand_0601	pseudogene	FAIL	7 stop(s)/incomplete arch	7 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 136 of 1172
+Corcil_V2R_CM173122.1_45898160	CM173122.1	45898160	45903678	-	MP004464	pseudogene	724		1	1	1	yes	yes	6	cand_0608	pseudogene	FAIL	6 stop(s)/incomplete arch	6 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 673 of 724
+Corcil_V2R_CM173122.1_45911900	CM173122.1	45911900	45930879	-	MP022561	pseudogene	1262		1	2	1	yes	yes	1	cand_0609	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 1060 of 1262
+Corcil_V2R_CM173122.1_46266714	CM173122.1	46266714	46273867	-	MP004661	pseudogene	685		1	1	1	yes	yes	2	cand_0618	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 0 recut(s) accepted); first lesion at residue 672 of 685
+Corcil_V2R_CM173122.1_46273690	CM173122.1	46273690	46289900	-	MP017704	pseudogene	894		1	2	1	yes	yes	1	cand_0619	rescue?	INSPECT	full arch, only 1 stop(s)	1 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 3 recut(s) accepted); first lesion at residue 807 of 894
+Corcil_V2R_CM173122.1_46329806	CM173122.1	46329806	46339342	+	MP004506	pseudogene	791		1	1	1	yes	no	2	cand_0624	rescue?	INSPECT	full arch, only 2 stop(s)	2 disruptive stop(s) remain after iterative splice-site reinvestigation (+/-50 nt, 1 recut(s) accepted); first lesion at residue 70 of 791
