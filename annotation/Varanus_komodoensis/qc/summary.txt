@@ -1,0 +1,14 @@
+== Varanus_komodoensis ==  909 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=182, INSPECT=673, PASS=54
+RELIABLE intact (PASS): 54   |   INSPECT worklist: 673   |   FAIL: 182
+
+skill label  ->  verdict bucket:
+  intact      n= 469  PASS=  52  INSPECT= 417  FAIL=   0
+  fragment    n= 144  PASS=   2  INSPECT= 140  FAIL=   2
+  pseudogene  n= 296  PASS=   0  INSPECT= 116  FAIL= 180
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 469; tests auto-confirm 52 (11%); 417 need eyes/demoted
+  skill 'pseudogene' = 296; 116 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  324 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 54 confirmed + up to 673 pending manual review

@@ -1785,3 +1785,52 @@ class-C-low; resolve cand_89/239 (Liasis), cand_347/351 (Eub run2), cand_52 (Cro
 cand_651/462/467 (Naja); Salvator excluded; Varanus/Heloderma pending.
 
 ---
+
+## 2026-11-09 — Heloderma suspectum V2R finalize (Stage 2) — count CLEAN but EXCEPTIONAL
+
+**Decision:** Heloderma suspectum V2R intact finalized at **883** (pipeline route). Written to
+annotation/finals/Heloderma_suspectum/triage/Heloderma_suspectum_v2r_final.faa (883 records; 422
+manual/IGV + 461 auto). Genome verified Heloderma (NC_1394xx). curation_log: intact 708, fragment 272,
+pseudogene 114, artifact 116; 1210 reviewed, todo 0. 3 internal-stop excluded (cand_1187, 1209, 143).
+Counts table updated with EXCEPTIONAL caveat.
+
+**Batch-header normalization (user worked in batches, names kept as proteinX):** headers are
+scaffold-qualified (NC_xxx_-_proteinN_translation) and proteinN is globally unique EXCEPT one
+collision — NC_139459.1_-_protein13_translation appeared twice as two DIFFERENT genes (850 vs 855 aa,
+both clean). Renamed the 2nd to protein13_2 (→ cand_13_2 via chimera-suffix logic) in a
+*.normalized.fasta copy (original untouched); finalize run off the normalized file so both genes are
+kept. FLAG: confirm cand_13_2's true candidate identity/coords (it falls back to locus).
+
+**QC (sanity battery, because 883 is a dataset outlier):**
+- Redundancy LOW: 9 exact-dup (1%), 74 near-dup (8%) — not assembly-duplication inflation.
+- Placement CLEAN: 0% unplaced, all 883 on chromosomes; two carry huge tandem arrays (NC_139463.1 =
+  467, NC_139459.1 = 355).
+- class-C median 0.59–0.61 but UNIMODAL + shifted (nothing <0.3, 2% <0.5) → same seed-divergence
+  effect as Correlophus (anguimorph distant from snake-weighted seeds), NOT bimodal contamination.
+=> Internally the 883 is clean and reproducible.
+
+**External reality check (the real caveat):** 883 is ~2x the highest published squamate V2R count
+(eastern diamondback = Crotalus adamanteus = 430 full-length, Vonk/Schield-type genome studies;
+terrestrial snakes mean ~350). Same-species calibration: our Crotalus = 468 vs published 430 → pipeline
+runs ~+10% over published full-length. A +10% offset does NOT explain a 2x gap. Even our manual-only
+intact (708) and strict auto-trusted floor (480) each exceed the published record. So 883 is either a
+genuine unprecedented anguimorph V2R expansion OR the pipeline's inclusive counting (manual +
+5'-recovered + auto-trusted, recent near-dup paralogs retained) compounds in a very large array.
+**Do NOT use 883 as a load-bearing/headline number without validation:** (a) phylogenetic check —
+build a V2R tree for Heloderma with class-C outgroups (mGluR/CaSR/T1R/GABA-B) to confirm all 883 are
+V2R and not an inflated mix; (b) literature check for any anguimorph/helodermatid-specific V2R count;
+(c) decide a consistent "intact" definition (full-length-strict vs inclusive) and apply it uniformly —
+our counts (Liasis 615, Rhinotyphlops 572, Heloderma 883) all exceed published maxima, suggesting a
+systematic inclusivity offset worth quantifying across the whole dataset before cross-study comparison.
+
+**Interpretation:** Heloderma is a high-VNO active-forager anguimorph, so a large repertoire is
+ecologically expected and consistent with the clade-level pattern — but the magnitude is a separate
+claim needing the validation above. Pair with Varanus (last species) before concluding on Anguimorpha.
+
+**Open follow-up (carried):** Heloderma phylogenetic validation + dataset-wide intact-definition
+audit vs published counts; confirm cand_13_2 identity; re-finalize Podarcis 466->465 &
+Rhinotyphlops 572->571; confirm Anolis final placed; resolve stop-codon flags (Heloderma
+1187/1209/143, Liasis 89/239, Eub 347/351, Crotalus 52, Naja 651/462/467); Pogona 2 stop-intacts + 4
+class-C-low; Correlophus optional tree; Salvator excluded; Varanus pending (last).
+
+---

@@ -1,0 +1,630 @@
+locus_id	cands	result	detail	new_start	model_id
+Helsus_V2R_NC_139459.1_173489705	cand_0004	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_340384691	cand_0007	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_344729755	cand_0008	FIXED	+1aa -> 862aa	344729753	MP021417
+Helsus_V2R_NC_139459.1_348842748	cand_0010	FIXED	+43aa -> 883aa	348865555	MP014762
+Helsus_V2R_NC_139459.1_348876126	cand_0011	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_348972332	cand_0013	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349013409	cand_0014	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349033366	cand_0015	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349193262	cand_0018	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349238526	cand_0019	FIXED	+17aa -> 858aa	349238476	MP014770
+Helsus_V2R_NC_139459.1_349423481	cand_0021	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349520097	cand_0022	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349586894	cand_0023	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_349870478	cand_0026	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350051020	cand_0029	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350094459	cand_0030	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350391713	cand_0033	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350431026	cand_0034	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350473498	cand_0036	FIXED	+1aa -> 859aa	350496397	MP014838
+Helsus_V2R_NC_139459.1_350490633	cand_0037	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350662535	cand_0040	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350859729	cand_0044	FIXED	+1aa -> 859aa	350877886	MP014842
+Helsus_V2R_NC_139459.1_351321530	cand_0046	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_351608181	cand_0050	FIXED	+17aa -> 854aa	351608131	MP014773
+Helsus_V2R_NC_139459.1_351963983	cand_0055	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_352215934	cand_0061	FIXED	+3aa -> 860aa	352225632	MP014850
+Helsus_V2R_NC_139459.1_352480988	cand_0064	FIXED	+18aa -> 854aa	352491259	MP014771
+Helsus_V2R_NC_139459.1_352879771	cand_0067	FIXED	+18aa -> 854aa	352892421	MP014776
+Helsus_V2R_NC_139459.1_353043653	cand_0071	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353196007	cand_0074	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353251267	cand_0075	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353340828	cand_0076	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353606373	cand_0078	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353633677	cand_0079	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353689341	cand_0080	FIXED	+1aa -> 857aa	353689339	MP014831
+Helsus_V2R_NC_139459.1_353821877	cand_0083	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353909574	cand_0085	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353997639	cand_0088	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_354143130	cand_0091	FIXED	+17aa -> 859aa	354158741	MP014763
+Helsus_V2R_NC_139459.1_354204490	cand_0093	FIXED	+17aa -> 859aa	354219913	MP014780
+Helsus_V2R_NC_139459.1_354273804	cand_0095	FIXED	+1aa -> 859aa	354290087	MP014826
+Helsus_V2R_NC_139459.1_354298506	cand_0096	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_354559592	cand_0099	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_354619092	cand_0100	FIXED	+1aa -> 859aa	354619090	MP014841
+Helsus_V2R_NC_139459.1_354740838	cand_0101	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_355086956	cand_0103	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_355142887	cand_0104	FIXED	+15aa -> 797aa	355142843	MP007246
+Helsus_V2R_NC_139459.1_355197624	cand_0105	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_355261791	cand_0106	FIXED	+17aa -> 859aa	355261741	MP014782
+Helsus_V2R_NC_139459.1_355534392	cand_0112	FIXED	+5aa -> 875aa	355567504	MP014847
+Helsus_V2R_NC_139459.1_355578342	cand_0113	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_355676243	cand_0115	FIXED	+17aa -> 855aa	355676193	MP014789
+Helsus_V2R_NC_139459.1_355742096	cand_0116	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_355835122	cand_0117	FIXED	+17aa -> 859aa	355835072	MP014785
+Helsus_V2R_NC_139459.1_356377407	cand_0120	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_356607583	cand_0125	FIXED	+48aa -> 923aa	356632543	MP014844
+Helsus_V2R_NC_139463.1_112933982	cand_1177	FIXED	+12aa -> 879aa	112968343	MP001425
+Helsus_V2R_NC_139463.1_113027216	cand_1180	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_113061862	cand_1181	FIXED	+11aa -> 812aa	113061830	MP001456
+Helsus_V2R_NC_139463.1_113111890	cand_1182	FIXED	+18aa -> 894aa	113111837	MP023629
+Helsus_V2R_NC_139463.1_113150518	cand_1183	FIXED	+12aa -> 846aa	113150483	MP019556
+Helsus_V2R_NC_139463.1_113242927	cand_1185	FIXED	+48aa -> 885aa	113242784	MP007578
+Helsus_V2R_NC_139463.1_113340759	cand_1186	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_113378937	cand_1187	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_113546667	cand_1191	FIXED	+28aa -> 869aa	113546584	MP007576
+Helsus_V2R_NC_139463.1_113575212	cand_1192	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_113630948	cand_1194	FIXED	+16aa -> 791aa	113630901	MP004744
+Helsus_V2R_NC_139463.1_113664481	cand_1195	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_113809609	cand_1198	FIXED	+20aa -> 863aa	113809550	MP019641
+Helsus_V2R_NC_139463.1_113877756	cand_1200	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_113940378	cand_1202	FIXED	+49aa -> 880aa	113940232	MP023479
+Helsus_V2R_NC_139463.1_114098085	cand_1207	FIXED	+15aa -> 827aa	114098041	MP019270
+Helsus_V2R_NC_139463.1_114125297	cand_1209	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_114187936	cand_1211	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_114249667	cand_1212	FIXED	+13aa -> 876aa	114249629	MP005293
+Helsus_V2R_NC_139463.1_114291669	cand_1213	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_114416264	cand_1218	FIXED	+54aa -> 930aa	114416103	MP003767
+Helsus_V2R_NC_139463.1_114442024	cand_1219	FIXED	+30aa -> 909aa	114441935	MP003758
+Helsus_V2R_NC_139463.1_114546731	cand_1221	FIXED	+10aa -> 889aa	114546702	MP003759
+Helsus_V2R_NC_139463.1_114622922	cand_1224	FIXED	+18aa -> 883aa	114622869	MP010971
+Helsus_V2R_NC_139463.1_114705786	cand_1227	FIXED	+16aa -> 895aa	114705739	MP003771
+Helsus_V2R_NC_139463.1_114749117	cand_1228	FIXED	+18aa -> 787aa	114749064	MP023301
+Helsus_V2R_NC_139463.1_114817346	cand_1231	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_114872603	cand_1232	FIXED	+9aa -> 887aa	114872577	MP003770
+Helsus_V2R_NC_139463.1_114918062	cand_1234	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_114992534	cand_1237	FIXED	+18aa -> 787aa	114992481	MP023303
+Helsus_V2R_NC_139463.1_115036393	cand_1238	FIXED	+3aa -> 881aa	115036385	MP003774
+Helsus_V2R_NC_139463.1_115057599	cand_1239	FIXED	+15aa -> 893aa	115057555	MP003763
+Helsus_V2R_NC_139463.1_115100693	cand_1241	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_115122454	cand_1242	FIXED	+15aa -> 893aa	115122410	MP003764
+Helsus_V2R_NC_139463.1_115213532	cand_1243	FIXED	+22aa -> 791aa	115213467	MP023304
+Helsus_V2R_NC_139463.1_115314228	cand_1250	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_115346641	cand_1252	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_115362309	cand_1253	FIXED	+31aa -> 901aa	115362217	MP010964
+Helsus_V2R_NC_139463.1_117842948	cand_1255	FIXED	+32aa -> 905aa	117842853	MP022366
+Helsus_V2R_NC_139463.1_117867533	cand_1256	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_118129207	cand_1259	FIXED	+18aa -> 898aa	118129154	MP022906
+Helsus_V2R_NC_139463.1_118183939	cand_1260	FIXED	+21aa -> 898aa	118183877	MP004419
+Helsus_V2R_NC_139463.1_118215994	cand_1261	FIXED	+7aa -> 800aa	118215974	MP008462
+Helsus_V2R_NC_139463.1_118264767	cand_1262	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_118290926	cand_1263	FIXED	+12aa -> 875aa	118290891	MP004119
+Helsus_V2R_NC_139463.1_118318985	cand_1264	FIXED	+17aa -> 890aa	118318935	MP022580
+Helsus_V2R_NC_139463.1_118369574	cand_1266	FIXED	+3aa -> 822aa	118369566	MP001685
+Helsus_V2R_NC_139463.1_118403164	cand_1267	FIXED	+30aa -> 892aa	118403075	MP022788
+Helsus_V2R_NC_139463.1_118430452	cand_1268	FIXED	+22aa -> 893aa	118430387	MP022762
+Helsus_V2R_NC_139463.1_118464365	cand_1270	FIXED	+52aa -> 783aa	118464210	MP018791
+Helsus_V2R_NC_139463.1_118514653	cand_1271	FIXED	+25aa -> 754aa	118514579	MP018792
+Helsus_V2R_NC_139463.1_118564842	cand_1274	FIXED	+39aa -> 843aa	118564726	MP022414
+Helsus_V2R_NC_139463.1_118635174	cand_1275	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_118794040	cand_1279	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_118891321	cand_1282	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_118968825	cand_1284	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119017582	cand_1285	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119056762	cand_1286	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119092871	cand_1287	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119116371	cand_1288	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119155239	cand_1289	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119178739	cand_1290	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119214923	cand_1291	FIXED	+17aa -> 893aa	119214873	MP002485
+Helsus_V2R_NC_139463.1_119300405	cand_1295	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119418801	cand_1296	FIXED	+17aa -> 836aa	119428681	MP001672
+Helsus_V2R_NC_139463.1_119704355	cand_1298	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_119734653	cand_1299	FIXED	+20aa -> 875aa	119742165	MP022751
+Helsus_V2R_NC_139463.1_119783571	cand_1300	FIXED	+7aa -> 877aa	119789974	MP022740
+Helsus_V2R_NC_139463.1_119805101	cand_1301	FIXED	+3aa -> 877aa	119834999	MP003644
+Helsus_V2R_NC_139463.1_119869425	cand_1302	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_120012496	cand_1306	FIXED	+40aa -> 843aa	120016072	MP022315
+Helsus_V2R_NC_139463.1_120088445	cand_1308	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_120123750	cand_1310	FIXED	+13aa -> 873aa	120133196	MP022770
+Helsus_V2R_NC_139463.1_120147685	cand_1311	FIXED	+30aa -> 891aa	120166078	MP022525
+Helsus_V2R_NC_139463.1_120177612	cand_1312	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_120243111	cand_1314	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_120395650	cand_1317	FIXED	+15aa -> 890aa	120419046	MP022883
+Helsus_V2R_NC_139463.1_120506087	cand_1322	FIXED	+41aa -> 923aa	120530079	MP003635
+Helsus_V2R_NC_139463.1_120916384	cand_1325	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_120973452	cand_1328	FIXED	+22aa -> 901aa	120990723	MP022893
+Helsus_V2R_NC_139463.1_121031674	cand_1330	FIXED	+21aa -> 870aa	121031612	MP022561
+Helsus_V2R_NC_139463.1_121675505	cand_1333	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_121735218	cand_1334	FIXED	+37aa -> 892aa	121755783	MP011068
+Helsus_V2R_NC_139463.1_121828663	cand_1336	FIXED	+24aa -> 892aa	121828592	MP022908
+Helsus_V2R_NC_139463.1_121925387	cand_1340	FIXED	+47aa -> 849aa	121934212	MP011623
+Helsus_V2R_NC_139463.1_121963264	cand_1342	FIXED	+10aa -> 830aa	121975727	MP001683
+Helsus_V2R_NC_139463.1_122011339	cand_1343	FIXED	+27aa -> 829aa	122023267	MP001681
+Helsus_V2R_NC_139463.1_122157054	cand_1349	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_122352789	cand_1354	FIXED	+45aa -> 904aa	122360283	MP004135
+Helsus_V2R_NC_139463.1_122383378	cand_1355	FIXED	+27aa -> 901aa	122393785	MP022884
+Helsus_V2R_NC_139463.1_122455424	cand_1358	FIXED	+37aa -> 933aa	122473943	MP022805
+Helsus_V2R_NC_139463.1_122520749	cand_1360	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_122572326	cand_1361	FIXED	+14aa -> 875aa	122572285	MP022531
+Helsus_V2R_NC_139463.1_122599660	cand_1362	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_123080074	cand_1377	FIXED	+16aa -> 895aa	123093847	MP022569
+Helsus_V2R_NC_139475.1_1825412	cand_1385	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139475.1_1838061	cand_1386	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139475.1_2060414	cand_1389	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139475.1_2096141	cand_1390	FIXED	+3aa -> 846aa	2096133	MP015137
+Helsus_V2R_NC_139475.1_2186508	cand_1394	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139475.1_53692383	cand_1397	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139475.1_55729062	cand_1398	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_1747038	cand_1399	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_1761757	cand_1400	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_1789061	cand_1401	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_2024425	cand_1404	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_2060152	cand_1405	FIXED	+3aa -> 846aa	2060144	MP015136
+Helsus_V2R_NC_139476.1_2103536	cand_1407	FIXED	+5aa -> 865aa	2103522	MP015145
+Helsus_V2R_NC_139476.1_2130310	cand_1408	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_2150683	cand_1409	FIXED	+1aa -> 876aa	2150681	MP012318
+Helsus_V2R_NC_139476.1_2191013	cand_1411	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_2286925	cand_1414	FIXED	+5aa -> 830aa	2302300	MP015083
+Helsus_V2R_NC_139476.1_4903342	cand_1416	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_5380550	cand_1419	FIXED	+26aa -> 836aa	5380473	MP008535
+Helsus_V2R_NC_139476.1_5415761	cand_1420	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_5425127	cand_1421	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_5445389	cand_1422	FIXED	+43aa -> 844aa	5445261	MP008533
+Helsus_V2R_NC_139476.1_5474690	cand_1424	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_6771914	cand_1425	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_6795822	cand_1426	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_6803112	cand_1427	FIXED	+16aa -> 873aa	6817846	MP014962
+Helsus_V2R_NC_139476.1_6858077	cand_1430	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_10737117	cand_1433	FIXED	+6aa -> 869aa	10737100	MP014959
+Helsus_V2R_NC_139476.1_10750676	cand_1434	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_10790115	cand_1436	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_10800805	cand_1437	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_10838494	cand_1438	FIXED	+1aa -> 866aa	10838492	MP012319
+Helsus_V2R_NC_139476.1_10923728	cand_1440	FIXED	+3aa -> 832aa	10923720	MP015098
+Helsus_V2R_NC_139476.1_10978338	cand_1443	FIXED	+1aa -> 884aa	10989154	MP014985
+Helsus_V2R_NC_139476.1_11138622	cand_1446	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_12082161	cand_1449	FIXED	+4aa -> 838aa	12082150	MP014986
+Helsus_V2R_NC_139476.1_12107957	cand_1450	FIXED	+1aa -> 864aa	12107955	MP012326
+Helsus_V2R_NC_139476.1_17472539	cand_1451	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_17525677	cand_1452	FIXED	+41aa -> 813aa	17538511	MP015209
+Helsus_V2R_NC_139476.1_17545103	cand_1453	FIXED	+6aa -> 839aa	17565157	MP015093
+Helsus_V2R_NC_139476.1_17583582	cand_1454	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_17629874	cand_1455	FIXED	+7aa -> 851aa	17638286	MP014989
+Helsus_V2R_NC_139476.1_17793180	cand_1459	FIXED	+23aa -> 779aa	17793112	MP007282
+Helsus_V2R_NC_139476.1_17862245	cand_1460	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_18159223	cand_1467	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_18231350	cand_1469	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_18547541	cand_1470	FIXED	+28aa -> 890aa	18577774	MP012341
+Helsus_V2R_NC_139476.1_18646591	cand_1471	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_18799235	cand_1476	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_18842906	cand_1477	FIXED	+13aa -> 867aa	18853404	MP014915
+Helsus_V2R_NC_139476.1_18999873	cand_1480	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_19150402	cand_1482	FIXED	+14aa -> 780aa	19157785	MP015220
+Helsus_V2R_NC_139476.1_19181452	cand_1483	FIXED	+9aa -> 867aa	19195362	MP012336
+Helsus_V2R_NC_139476.1_19305285	cand_1485	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_357010881	cand_0131	FIXED	+59aa -> 846aa	357025950	MP021416
+Helsus_V2R_NC_139459.1_357379969	cand_0139	FIXED	+17aa -> 854aa	357379919	MP014772
+Helsus_V2R_NC_139459.1_357469587	cand_0141	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_357565996	cand_0143	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_357624017	cand_0144	FIXED	+17aa -> 859aa	357623967	MP014769
+Helsus_V2R_NC_139459.1_360264426	cand_0149	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_360409714	cand_0153	FIXED	+28aa -> 885aa	360409631	MP014956
+Helsus_V2R_NC_139459.1_360442147	cand_0155	FIXED	+22aa -> 850aa	360442082	MP015094
+Helsus_V2R_NC_139459.1_360549569	cand_0157	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_360630479	cand_0158	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_360752220	cand_0160	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_360977976	cand_0163	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_361200209	cand_0164	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_361394435	cand_0166	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_361681126	cand_0168	FIXED	+4aa -> 865aa	361696683	MP014913
+Helsus_V2R_NC_139459.1_361807415	cand_0169	FIXED	+28aa -> 810aa	361814003	MP007933
+Helsus_V2R_NC_139459.1_361827740	cand_0170	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_361892385	cand_0172	FIXED	+15aa -> 843aa	361911467	MP015084
+Helsus_V2R_NC_139459.1_361974379	cand_0173	FIXED	+21aa -> 878aa	361992907	MP012331
+Helsus_V2R_NC_139459.1_362006341	cand_0174	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_366854473	cand_0176	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_366944670	cand_0178	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_366971972	cand_0179	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_366977584	cand_0180	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_366997353	cand_0181	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_367022313	cand_0182	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_367093807	cand_0184	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_367112301	cand_0185	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_367140916	cand_0186	FIXED	+1aa -> 810aa	367140914	MP018821
+Helsus_V2R_NC_139459.1_371001763	cand_0188	FIXED	+7aa -> 847aa	371001743	MP018419
+Helsus_V2R_NC_139459.1_371119897	cand_0191	FIXED	+5aa -> 859aa	371119883	MP015062
+Helsus_V2R_NC_139459.1_371164098	cand_0192	FIXED	+38aa -> 828aa	371163985	MP007925
+Helsus_V2R_NC_139459.1_371200547	cand_0193	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_376183249	cand_0198	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_376248050	cand_0199	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_376289352	cand_0200	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_376394371	cand_0202	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_378811840	cand_0207	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_378867842	cand_0208	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_379176769	cand_0214	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_379303404	cand_0218	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_379540282	cand_0222	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_380036609	cand_0234	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_380160155	cand_0235	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_380356757	cand_0238	FIXED	+4aa -> 807aa	380356746	MP014591
+Helsus_V2R_NC_139459.1_380603371	cand_0242	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_380832205	cand_0244	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_381021128	cand_0246	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_381140045	cand_0248	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_381183964	cand_0249	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_381325930	cand_0251	FIXED	+4aa -> 866aa	381325919	MP014590
+Helsus_V2R_NC_139459.1_381548400	cand_0254	FIXED	+39aa -> 859aa	381548284	MP022228
+Helsus_V2R_NC_139459.1_381847694	cand_0261	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_382852115	cand_0276	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_382949207	cand_0278	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_383214689	cand_0283	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_383482461	cand_0287	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_383848027	cand_0292	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_384038290	cand_0297	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_384086646	cand_0298	FIXED	+27aa -> 755aa	384086566	MP022084
+Helsus_V2R_NC_139459.1_384112399	cand_0299	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_384157601	cand_0300	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_384450128	cand_0304	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_384535928	cand_0305	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_384677658	cand_0307	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_385040873	cand_0311	FIXED	+24aa -> 858aa	385040802	MP022221
+Helsus_V2R_NC_139459.1_385072667	cand_0312	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_385410066	cand_0320	FIXED	+4aa -> 840aa	385431584	MP021816
+Helsus_V2R_NC_139459.1_385449997	cand_0321	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_385655188	cand_0325	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_385744128	cand_0329	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_385802277	cand_0330	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_386094487	cand_0338	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_386633957	cand_0345	FIXED	+37aa -> 858aa	386633847	MP022223
+Helsus_V2R_NC_139459.1_387114124	cand_0349	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_387220538	cand_0350	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_387481285	cand_0354	FIXED	+37aa -> 858aa	387503785	MP022222
+Helsus_V2R_NC_139459.1_387769115	cand_0356	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_388180702	cand_0362	FIXED	+37aa -> 858aa	388180592	MP022224
+Helsus_V2R_NC_139459.1_388589309	cand_0366	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_388649902	cand_0367	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_389422713	cand_0377	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_389633884	cand_0380	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_389960474	cand_0383	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_390273488	cand_0389	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_390309075	cand_0390	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_390612042	cand_0400	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_390733512	cand_0403	FIXED	+37aa -> 858aa	390764535	MP022213
+Helsus_V2R_NC_139459.1_391678215	cand_0416	FIXED	+38aa -> 859aa	391678102	MP022215
+Helsus_V2R_NC_139459.1_391995768	cand_0421	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_392217205	cand_0426	FIXED	+37aa -> 852aa	392241906	MP022217
+Helsus_V2R_NC_139459.1_392408919	cand_0430	FIXED	+37aa -> 858aa	392435355	MP022220
+Helsus_V2R_NC_139459.1_392446379	cand_0431	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_392931555	cand_0439	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_393264277	cand_0447	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_393356304	cand_0449	FIXED	+3aa -> 781aa	393364166	MP020161
+Helsus_V2R_NC_139459.1_393777309	cand_0458	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_393799330	cand_0459	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_393959298	cand_0461	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_393991398	cand_0462	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_394025622	cand_0463	FIXED	+46aa -> 886aa	394025485	MP022004
+Helsus_V2R_NC_139459.1_394064777	cand_0464	FIXED	+46aa -> 885aa	394064640	MP022005
+Helsus_V2R_NC_139459.1_394109964	cand_0465	FIXED	+30aa -> 908aa	394109875	MP013909
+Helsus_V2R_NC_139459.1_394138843	cand_0466	FIXED	+28aa -> 887aa	394138760	MP013805
+Helsus_V2R_NC_139459.1_394167705	cand_0467	FIXED	+24aa -> 901aa	394167634	MP021592
+Helsus_V2R_NC_139459.1_394196603	cand_0468	FIXED	+32aa -> 891aa	394196508	MP013802
+Helsus_V2R_NC_139459.1_394251186	cand_0470	FIXED	+28aa -> 906aa	394251103	MP013912
+Helsus_V2R_NC_139459.1_394275326	cand_0471	FIXED	+1aa -> 801aa	394275324	MP021898
+Helsus_V2R_NC_139459.1_394291459	cand_0472	FIXED	+4aa -> 875aa	394291448	MP021594
+Helsus_V2R_NC_139459.1_394702948	cand_0475	FIXED	+15aa -> 806aa	394713939	MP014562
+Helsus_V2R_NC_139459.1_394773727	cand_0477	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_395457975	cand_0480	FIXED	+1aa -> 948aa	395457973	MP012354
+Helsus_V2R_NC_139459.1_395534616	cand_0482	FIXED	+1aa -> 910aa	395557381	MP012362
+Helsus_V2R_NC_139459.1_395572254	cand_0484	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_395674467	cand_0488	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_395742589	cand_0490	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_395799301	cand_0491	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_395860139	cand_0492	FIXED	+31aa -> 779aa	395860047	MP013370
+Helsus_V2R_NC_139459.1_396238032	cand_0494	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396292877	cand_0496	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396316142	cand_0497	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396340612	cand_0498	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396366919	cand_0499	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396400800	cand_0500	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396454820	cand_0501	FIXED	+5aa -> 795aa	396454806	MP021878
+Helsus_V2R_NC_139459.1_396512624	cand_0502	FIXED	+5aa -> 795aa	396512610	MP021877
+Helsus_V2R_NC_139459.1_396899484	cand_0508	FIXED	+4aa -> 768aa	396899473	MP014584
+Helsus_V2R_NC_139459.1_397118218	cand_0511	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397245606	cand_0513	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397279963	cand_0514	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397404900	cand_0516	FIXED	+8aa -> 832aa	397404877	MP021806
+Helsus_V2R_NC_139459.1_397438730	cand_0517	FIXED	+8aa -> 832aa	397438707	MP021802
+Helsus_V2R_NC_139459.1_397469584	cand_0518	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397489586	cand_0519	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397548205	cand_0521	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397591185	cand_0522	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397735554	cand_0526	FIXED	+5aa -> 849aa	397735540	MP021807
+Helsus_V2R_NC_139459.1_397760198	cand_0527	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397796909	cand_0528	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_397875634	cand_0530	FIXED	+4aa -> 854aa	397875623	MP021814
+Helsus_V2R_NC_139459.1_398077950	cand_0533	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398184897	cand_0535	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398257078	cand_0538	FIXED	+38aa -> 934aa	398284893	MP011152
+Helsus_V2R_NC_139459.1_398274949	cand_0539	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398318331	cand_0540	FIXED	+2aa -> 835aa	398332984	MP021789
+Helsus_V2R_NC_139459.1_398348955	cand_0541	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398533371	cand_0544	FIXED	+15aa -> 857aa	398533327	MP014790
+Helsus_V2R_NC_139459.1_398558667	cand_0545	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398718510	cand_0547	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398790800	cand_0549	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_398932429	cand_0552	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_399237706	cand_0558	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_399269642	cand_0559	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_399470939	cand_0564	FIXED	+31aa -> 802aa	399470847	MP020158
+Helsus_V2R_NC_139459.1_399506098	cand_0565	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_399537937	cand_0566	FIXED	+9aa -> 857aa	399553258	MP013700
+Helsus_V2R_NC_139459.1_399562973	cand_0567	FIXED	+9aa -> 795aa	399582889	MP021880
+Helsus_V2R_NC_139459.1_399854644	cand_0573	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_399875705	cand_0574	FIXED	+21aa -> 861aa	399875643	MP012609
+Helsus_V2R_NC_139459.1_399923047	cand_0575	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_400030435	cand_0576	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_400205085	cand_0579	FIXED	+22aa -> 866aa	400216682	MP022007
+Helsus_V2R_NC_139459.1_400338669	cand_0582	FIXED	+10aa -> 785aa	400348098	MP021904
+Helsus_V2R_NC_139459.1_400374065	cand_0583	FIXED	+6aa -> 869aa	400389943	MP021581
+Helsus_V2R_NC_139459.1_400399715	cand_0584	FIXED	+24aa -> 862aa	400415923	MP012636
+Helsus_V2R_NC_139459.1_400606958	cand_0588	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_400764047	cand_0591	FIXED	+1aa -> 914aa	400764045	MP012368
+Helsus_V2R_NC_139459.1_401304747	cand_0603	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_401455029	cand_0605	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_401573168	cand_0608	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402270597	cand_0622	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402403803	cand_0627	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402550233	cand_0630	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402621774	cand_0632	FIXED	+35aa -> 808aa	402629131	MP006393
+Helsus_V2R_NC_139459.1_402695986	cand_0633	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402784107	cand_0635	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402816141	cand_0636	FIXED	+12aa -> 875aa	402828966	MP013900
+Helsus_V2R_NC_139459.1_402885268	cand_0638	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_402912488	cand_0639	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403122749	cand_0646	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403252251	cand_0649	FIXED	+17aa -> 871aa	403252201	MP013628
+Helsus_V2R_NC_139459.1_403427793	cand_0654	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403450750	cand_0655	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403503533	cand_0658	FIXED	+12aa -> 869aa	403514457	MP021575
+Helsus_V2R_NC_139459.1_403540459	cand_0661	FIXED	+11aa -> 869aa	403567404	MP021580
+Helsus_V2R_NC_139459.1_403571860	cand_0662	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403666784	cand_0664	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403709082	cand_0665	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_403778385	cand_0667	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_404135761	cand_0674	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_405318316	cand_0678	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_405660603	cand_0683	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_405975147	cand_0688	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_406069032	cand_0689	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_406239608	cand_0692	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_406602073	cand_0694	FIXED	+12aa -> 867aa	406602038	MP021582
+Helsus_V2R_NC_139459.1_406742362	cand_0696	FIXED	+3aa -> 856aa	406776228	MP021588
+Helsus_V2R_NC_139459.1_406783970	cand_0697	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_406934705	cand_0699	FIXED	+3aa -> 851aa	406934697	MP021591
+Helsus_V2R_NC_139459.1_407100243	cand_0701	FIXED	+15aa -> 846aa	407100199	MP012610
+Helsus_V2R_NC_139459.1_407154592	cand_0702	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_407187024	cand_0703	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_58225510	cand_0709	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_58254297	cand_0710	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_59274979	cand_0717	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_59817145	cand_0724	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_59894036	cand_0725	FIXED	+3aa -> 788aa	59894028	MP007939
+Helsus_V2R_NC_139463.1_59981157	cand_0726	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_60432565	cand_0732	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_60572613	cand_0734	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_60733383	cand_0736	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_61168414	cand_0739	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_61409514	cand_0742	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_61528906	cand_0744	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_61605004	cand_0745	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_61752543	cand_0748	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_61834653	cand_0750	FIXED	+4aa -> 855aa	61849087	MP015003
+Helsus_V2R_NC_139463.1_61950649	cand_0753	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_62108894	cand_0754	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_62245204	cand_0756	FIXED	+24aa -> 772aa	62268924	MP007279
+Helsus_V2R_NC_139463.1_62304203	cand_0757	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_62462734	cand_0759	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_62611846	cand_0762	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_62678350	cand_0764	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_62768412	cand_0766	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_76425027	cand_0769	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_76488815	cand_0771	FIXED	+6aa -> 809aa	76502263	MP018353
+Helsus_V2R_NC_139463.1_76523054	cand_0772	FIXED	+7aa -> 876aa	76545243	MP013519
+Helsus_V2R_NC_139463.1_76595311	cand_0775	FIXED	+16aa -> 817aa	76604362	MP018356
+Helsus_V2R_NC_139463.1_76612058	cand_0776	FIXED	+8aa -> 877aa	76631004	MP013520
+Helsus_V2R_NC_139463.1_77155778	cand_0777	FIXED	+6aa -> 804aa	77155761	MP008563
+Helsus_V2R_NC_139463.1_78768962	cand_0779	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_78861928	cand_0780	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_78931826	cand_0781	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_78988457	cand_0782	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79065293	cand_0784	FIXED	+34aa -> 871aa	79065192	MP025259
+Helsus_V2R_NC_139463.1_79133505	cand_0786	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79262538	cand_0789	FIXED	+47aa -> 871aa	79262398	MP025264
+Helsus_V2R_NC_139463.1_79329537	cand_0790	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79563734	cand_0795	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79596949	cand_0796	FIXED	+16aa -> 825aa	79596902	MP018044
+Helsus_V2R_NC_139463.1_79629086	cand_0797	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79673567	cand_0798	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79698647	cand_0799	FIXED	+20aa -> 822aa	79698588	MP018045
+Helsus_V2R_NC_139463.1_79713823	cand_0800	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_79739008	cand_0802	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_80793322	cand_0803	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_80910118	cand_0806	FIXED	+48aa -> 816aa	80930655	MP017278
+Helsus_V2R_NC_139463.1_81011646	cand_0809	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_81099748	cand_0810	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_81140202	cand_0811	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_84718376	cand_0819	FIXED	+22aa -> 872aa	84729491	MP012857
+Helsus_V2R_NC_139463.1_84741329	cand_0820	FIXED	+16aa -> 942aa	84773158	MP025067
+Helsus_V2R_NC_139463.1_84821174	cand_0823	FIXED	+32aa -> 886aa	84829683	MP025065
+Helsus_V2R_NC_139463.1_84833838	cand_0824	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_84946074	cand_0825	FIXED	+41aa -> 876aa	84945952	MP025254
+Helsus_V2R_NC_139463.1_85091950	cand_0826	FIXED	+31aa -> 944aa	85109790	MP010691
+Helsus_V2R_NC_139463.1_85562829	cand_0827	FIXED	+16aa -> 893aa	85575040	MP024224
+Helsus_V2R_NC_139463.1_85857066	cand_0829	FIXED	+31aa -> 889aa	85856974	MP009305
+Helsus_V2R_NC_139463.1_86003472	cand_0833	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_86731843	cand_0835	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_86752095	cand_0837	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_86860872	cand_0838	FIXED	+55aa -> 847aa	86870817	MP018592
+Helsus_V2R_NC_139463.1_86924778	cand_0840	FIXED	+9aa -> 890aa	86937081	MP024984
+Helsus_V2R_NC_139463.1_86943775	cand_0841	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_86976902	cand_0843	FIXED	+27aa -> 833aa	86976822	MP010473
+Helsus_V2R_NC_139463.1_87000601	cand_0844	FIXED	+9aa -> 867aa	87000575	MP008960
+Helsus_V2R_NC_139463.1_87075452	cand_0845	FIXED	+45aa -> 846aa	87075318	MP000366
+Helsus_V2R_NC_139463.1_87192238	cand_0847	FIXED	+48aa -> 798aa	87192095	MP024705
+Helsus_V2R_NC_139463.1_87229774	cand_0848	FIXED	+34aa -> 848aa	87229673	MP017438
+Helsus_V2R_NC_139463.1_87303821	cand_0849	FIXED	+50aa -> 850aa	87303672	MP010478
+Helsus_V2R_NC_139463.1_87354072	cand_0850	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_87391061	cand_0851	FIXED	+34aa -> 847aa	87390960	MP017433
+Helsus_V2R_NC_139463.1_87451921	cand_0852	FIXED	+35aa -> 845aa	87468763	MP008677
+Helsus_V2R_NC_139463.1_87502813	cand_0853	FIXED	+34aa -> 843aa	87520174	MP017435
+Helsus_V2R_NC_139463.1_87569478	cand_0854	FIXED	+9aa -> 866aa	87592822	MP008961
+Helsus_V2R_NC_139463.1_87693884	cand_0855	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_87748300	cand_0856	FIXED	+17aa -> 894aa	87771086	MP010999
+Helsus_V2R_NC_139463.1_87783050	cand_0857	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_87924055	cand_0860	FIXED	+7aa -> 817aa	87940615	MP008668
+Helsus_V2R_NC_139463.1_87954885	cand_0861	FIXED	+5aa -> 933aa	87979266	MP010709
+Helsus_V2R_NC_139463.1_88028405	cand_0863	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_88132152	cand_0864	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_88169378	cand_0865	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_88218997	cand_0866	FIXED	+7aa -> 819aa	88240867	MP008666
+Helsus_V2R_NC_139463.1_88255665	cand_0867	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_88301726	cand_0868	FIXED	+48aa -> 863aa	88322415	MP017437
+Helsus_V2R_NC_139463.1_88342380	cand_0869	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_88569522	cand_0873	FIXED	+16aa -> 816aa	88585167	MP008809
+Helsus_V2R_NC_139463.1_88638207	cand_0874	FIXED	+10aa -> 886aa	88659079	MP010543
+Helsus_V2R_NC_139463.1_88677779	cand_0875	FIXED	+18aa -> 817aa	88694119	MP010476
+Helsus_V2R_NC_139463.1_88738525	cand_0876	FIXED	+57aa -> 867aa	88760406	MP008671
+Helsus_V2R_NC_139463.1_88873847	cand_0877	FIXED	+55aa -> 918aa	88902687	MP010536
+Helsus_V2R_NC_139463.1_88956652	cand_0878	FIXED	+7aa -> 816aa	88971718	MP008672
+Helsus_V2R_NC_139463.1_88993584	cand_0879	FIXED	+16aa -> 816aa	89009232	MP008808
+Helsus_V2R_NC_139463.1_89062272	cand_0880	FIXED	+10aa -> 886aa	89083146	MP010542
+Helsus_V2R_NC_139463.1_89101843	cand_0881	FIXED	+18aa -> 817aa	89118183	MP010477
+Helsus_V2R_NC_139463.1_89292163	cand_0884	FIXED	+55aa -> 918aa	89321014	MP010537
+Helsus_V2R_NC_139463.1_89374978	cand_0885	FIXED	+18aa -> 816aa	89390056	MP010472
+Helsus_V2R_NC_139463.1_89484500	cand_0888	FIXED	+16aa -> 815aa	89501642	MP008807
+Helsus_V2R_NC_139463.1_89731072	cand_0892	FIXED	+5aa -> 809aa	89763296	MP018625
+Helsus_V2R_NC_139463.1_90055896	cand_0899	FIXED	+38aa -> 866aa	90068134	MP017427
+Helsus_V2R_NC_139463.1_90099777	cand_0900	FIXED	+45aa -> 854aa	90119372	MP017428
+Helsus_V2R_NC_139463.1_90130795	cand_0901	FIXED	+38aa -> 850aa	90145975	MP017429
+Helsus_V2R_NC_139463.1_90179114	cand_0902	FIXED	+27aa -> 838aa	90192199	MP017431
+Helsus_V2R_NC_139463.1_90235157	cand_0904	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_90367265	cand_0907	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_90413270	cand_0908	FIXED	+15aa -> 883aa	90413226	MP024890
+Helsus_V2R_NC_139463.1_90444973	cand_0909	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_90517714	cand_0911	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_90906803	cand_0922	FIXED	+8aa -> 888aa	90927797	MP024738
+Helsus_V2R_NC_139463.1_91095895	cand_0927	FIXED	+4aa -> 869aa	91095884	MP005048
+Helsus_V2R_NC_139463.1_91167143	cand_0929	FIXED	+17aa -> 870aa	91167093	MP009170
+Helsus_V2R_NC_139463.1_91261829	cand_0931	FIXED	+23aa -> 868aa	91261761	MP009233
+Helsus_V2R_NC_139463.1_91336278	cand_0932	FIXED	+33aa -> 832aa	91336180	MP000572
+Helsus_V2R_NC_139463.1_91876939	cand_0947	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_91926189	cand_0948	FIXED	+34aa -> 875aa	91948346	MP009241
+Helsus_V2R_NC_139463.1_91963599	cand_0949	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_92082148	cand_0952	FIXED	+1aa -> 799aa	92096350	MP019115
+Helsus_V2R_NC_139463.1_92185343	cand_0953	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_92336622	cand_0956	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_92444609	cand_0957	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_92538344	cand_0959	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93056035	cand_0969	FIXED	+17aa -> 873aa	93086844	MP009316
+Helsus_V2R_NC_139463.1_93187390	cand_0972	FIXED	+24aa -> 882aa	93205338	MP009321
+Helsus_V2R_NC_139463.1_93407333	cand_0977	FIXED	+2aa -> 874aa	93427545	MP024469
+Helsus_V2R_NC_139463.1_93455587	cand_0978	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93615079	cand_0983	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93788299	cand_0987	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93822774	cand_0989	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93858849	cand_0990	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93889718	cand_0991	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_93959760	cand_0993	FIXED	+3aa -> 873aa	93972223	MP024219
+Helsus_V2R_NC_139463.1_93993126	cand_0994	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_94037240	cand_0995	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_94482511	cand_1004	FIXED	+2aa -> 874aa	94482506	MP024217
+Helsus_V2R_NC_139463.1_94545451	cand_1006	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_94624785	cand_1008	FIXED	+14aa -> 895aa	94624744	MP025238
+Helsus_V2R_NC_139463.1_94882120	cand_1013	FIXED	+14aa -> 875aa	94882079	MP024345
+Helsus_V2R_NC_139463.1_94918719	cand_1014	FIXED	+2aa -> 874aa	94918714	MP024222
+Helsus_V2R_NC_139463.1_94960346	cand_1015	FIXED	+13aa -> 875aa	94960308	MP024324
+Helsus_V2R_NC_139463.1_95010433	cand_1016	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_95119933	cand_1019	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_95195578	cand_1021	FIXED	+30aa -> 829aa	95195489	MP019099
+Helsus_V2R_NC_139463.1_105933506	cand_1026	FIXED	+26aa -> 826aa	105933429	MP024138
+Helsus_V2R_NC_139463.1_105944632	cand_1027	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106011941	cand_1028	FIXED	+23aa -> 824aa	106011873	MP024140
+Helsus_V2R_NC_139463.1_106059973	cand_1029	FIXED	+22aa -> 891aa	106059908	MP009729
+Helsus_V2R_NC_139463.1_106137974	cand_1031	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106163199	cand_1032	FIXED	+14aa -> 935aa	106196176	MP017195
+Helsus_V2R_NC_139463.1_106218788	cand_1033	FIXED	+13aa -> 814aa	106232658	MP024201
+Helsus_V2R_NC_139463.1_106284699	cand_1034	FIXED	+52aa -> 853aa	106284544	MP024200
+Helsus_V2R_NC_139463.1_106380211	cand_1036	FIXED	+9aa -> 932aa	106400720	MP017205
+Helsus_V2R_NC_139463.1_106510048	cand_1039	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106628032	cand_1042	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106657269	cand_1043	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106679098	cand_1044	FIXED	+19aa -> 895aa	106679042	MP004818
+Helsus_V2R_NC_139463.1_106848105	cand_1049	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106870065	cand_1050	FIXED	+16aa -> 806aa	106878336	MP010091
+Helsus_V2R_NC_139463.1_106905822	cand_1051	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_106963551	cand_1052	FIXED	+36aa -> 913aa	106997437	MP005859
+Helsus_V2R_NC_139463.1_107009312	cand_1053	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_107044770	cand_1054	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_107366966	cand_1060	FIXED	+10aa -> 881aa	107373952	MP000852
+Helsus_V2R_NC_139463.1_107493499	cand_1063	FIXED	+1aa -> 826aa	107493497	MP010071
+Helsus_V2R_NC_139463.1_107699560	cand_1068	FIXED	+54aa -> 932aa	107699399	MP009748
+Helsus_V2R_NC_139463.1_107861049	cand_1073	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_108880603	cand_1086	FIXED	+23aa -> 872aa	108901160	MP024147
+Helsus_V2R_NC_139463.1_108911868	cand_1087	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_109719235	cand_1092	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_109789004	cand_1094	FIXED	+14aa -> 798aa	109806087	MP024083
+Helsus_V2R_NC_139463.1_109817001	cand_1095	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_109873266	cand_1097	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_109904092	cand_1098	FIXED	+2aa -> 883aa	109928032	MP004805
+Helsus_V2R_NC_139463.1_109934031	cand_1099	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_109970879	cand_1100	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_110114706	cand_1104	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_110221755	cand_1106	FIXED	+18aa -> 902aa	110238943	MP023648
+Helsus_V2R_NC_139463.1_110284920	cand_1108	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_110341875	cand_1109	FIXED	+40aa -> 815aa	110356828	MP004728
+Helsus_V2R_NC_139463.1_110457522	cand_1114	FIXED	+39aa -> 848aa	110470892	MP017164
+Helsus_V2R_NC_139463.1_110486830	cand_1115	FIXED	+31aa -> 893aa	110504376	MP013009
+Helsus_V2R_NC_139463.1_110517388	cand_1116	FIXED	+38aa -> 855aa	110542559	MP023843
+Helsus_V2R_NC_139463.1_110566173	cand_1118	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_110968830	cand_1122	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_110982784	cand_1123	FIXED	+17aa -> 851aa	110982734	MP018240
+Helsus_V2R_NC_139463.1_111031231	cand_1124	FIXED	+34aa -> 871aa	111031130	MP005571
+Helsus_V2R_NC_139463.1_111091289	cand_1125	FIXED	+51aa -> 877aa	111091137	MP018261
+Helsus_V2R_NC_139463.1_111138652	cand_1127	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_111172606	cand_1128	FIXED	+27aa -> 885aa	111172526	MP001272
+Helsus_V2R_NC_139463.1_111208222	cand_1129	FIXED	+19aa -> 849aa	111208166	MP016040
+Helsus_V2R_NC_139463.1_111250983	cand_1130	FIXED	+14aa -> 851aa	111250942	MP011220
+Helsus_V2R_NC_139463.1_111392317	cand_1134	FIXED	+29aa -> 814aa	111392231	MP007642
+Helsus_V2R_NC_139463.1_111428745	cand_1135	FIXED	+17aa -> 823aa	111428695	MP023719
+Helsus_V2R_NC_139463.1_111488847	cand_1138	FIXED	+14aa -> 816aa	111488806	MP007638
+Helsus_V2R_NC_139463.1_111522264	cand_1139	FIXED	+20aa -> 884aa	111522205	MP004009
+Helsus_V2R_NC_139463.1_111572895	cand_1140	FIXED	+17aa -> 894aa	111572845	MP011133
+Helsus_V2R_NC_139463.1_111672136	cand_1142	FIXED	+10aa -> 888aa	111672107	MP016249
+Helsus_V2R_NC_139463.1_111712983	cand_1143	FIXED	+46aa -> 894aa	111712846	MP023972
+Helsus_V2R_NC_139463.1_111971459	cand_1148	FIXED	+23aa -> 889aa	111971391	MP023647
+Helsus_V2R_NC_139463.1_112027712	cand_1151	FIXED	+39aa -> 887aa	112042595	MP023977
+Helsus_V2R_NC_139463.1_112090285	cand_1155	FIXED	+21aa -> 865aa	112113103	MP009896
+Helsus_V2R_NC_139463.1_112221133	cand_1157	FIXED	+21aa -> 866aa	112247041	MP009895
+Helsus_V2R_NC_139463.1_112373966	cand_1161	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_112432121	cand_1163	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139463.1_112532387	cand_1167	FIXED	+25aa -> 879aa	112546653	MP023965
+Helsus_V2R_NC_139463.1_112715214	cand_1172	FIXED	+58aa -> 895aa	112715041	MP004671
+Helsus_V2R_NC_139463.1_112779908	cand_1173	FIXED	+16aa -> 853aa	112779861	MP023513
+Helsus_V2R_NC_139463.1_112844083	cand_1175	FIXED	+27aa -> 843aa	112844003	MP007789
+Helsus_V2R_NC_139459.1_349956782	cand_0027	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_350444865	cand_0035	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_351785202	cand_0053	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_351802067	cand_0054	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_352030642	cand_0057	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_352300188	cand_0062	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_352774377	cand_0066	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_352970756	cand_0069	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353003906	cand_0070	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353876247	cand_0084	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_353972746	cand_0087	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_356451936	cand_0122	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_396850169	cand_0507	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139459.1_400524902	cand_0586	residual	no clean upstream ATG in window		
+Helsus_V2R_NC_139476.1_10928887	cand_1441	residual	no clean upstream ATG in window		

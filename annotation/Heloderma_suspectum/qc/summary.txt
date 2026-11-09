@@ -1,0 +1,14 @@
+== Heloderma_suspectum ==  1486 loci (0 skill-missed candidates added)
+verdict buckets: FAIL=113, INSPECT=1175, PASS=198
+RELIABLE intact (PASS): 198   |   INSPECT worklist: 1175   |   FAIL: 113
+
+skill label  ->  verdict bucket:
+  intact      n=1124  PASS= 198  INSPECT= 925  FAIL=   1
+  fragment    n= 157  PASS=   0  INSPECT= 156  FAIL=   1
+  pseudogene  n= 205  PASS=   0  INSPECT=  94  FAIL= 111
+
+-- how much you'd be trusting the raw skill --
+  skill 'intact' = 1124; tests auto-confirm 198 (18%); 926 need eyes/demoted
+  skill 'pseudogene' = 205; 94 rescueable (full arch, <= 2 stops) -> potential missed intacts
+  770 skill-'intact' proteins lack M-start (5'-truncated models) -> now INSPECT, not PASS
+  => reliable count is 198 confirmed + up to 1175 pending manual review

@@ -1,0 +1,241 @@
+locus_id	cands	result	detail	new_start	model_id
+Varkom_V2R_NW_025335276.1_6558	cand_0001	FIXED	+3aa -> 839aa	6550	MP010721
+Varkom_V2R_NW_025335292.1_8225	cand_0006	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335297.1_1181966	cand_0008	FIXED	+16aa -> 873aa	1195344	MP017363
+Varkom_V2R_NW_025335303.1_114	cand_0010	FIXED	+15aa -> 901aa	10716	MP009148
+Varkom_V2R_NW_025335307.1_42955	cand_0013	FIXED	+12aa -> 793aa	54255	MP013054
+Varkom_V2R_NW_025335307.1_129669	cand_0018	FIXED	+52aa -> 821aa	157102	MP005071
+Varkom_V2R_NW_025335307.1_203298	cand_0020	FIXED	+15aa -> 869aa	211494	MP017526
+Varkom_V2R_NW_025335307.1_298910	cand_0023	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_458674	cand_0026	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_478152	cand_0027	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_776699	cand_0035	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_796704	cand_0036	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_812651	cand_0037	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_894615	cand_0039	FIXED	+43aa -> 819aa	894487	MP006563
+Varkom_V2R_NW_025335307.1_1153391	cand_0045	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335324.1_4720	cand_0052	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335324.1_21621	cand_0053	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335325.1_250436	cand_0055	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335326.1_5994	cand_0057	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335331.1_62	cand_0058	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335331.1_18955	cand_0059	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335337.1_310	cand_0062	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335350.1_14940	cand_0066	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335350.1_41720	cand_0067	FIXED	+14aa -> 847aa	62226	MP013372
+Varkom_V2R_NW_025335350.1_305809	cand_0075	FIXED	+1aa -> 834aa	305807	MP013378
+Varkom_V2R_NW_025335350.1_337721	cand_0077	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335350.1_523521	cand_0079	FIXED	+42aa -> 868aa	523396	MP018089
+Varkom_V2R_NW_025335350.1_581534	cand_0082	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335350.1_636338	cand_0084	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335350.1_769017	cand_0090	FIXED	+18aa -> 859aa	768964	MP017717
+Varkom_V2R_NW_025335353.1_329394	cand_0101	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335353.1_371014	cand_0103	FIXED	+3aa -> 856aa	382545	MP013283
+Varkom_V2R_NW_025335353.1_402538	cand_0105	FIXED	+26aa -> 840aa	402461	MP013377
+Varkom_V2R_NW_025335353.1_462101	cand_0106	FIXED	+1aa -> 828aa	470746	MP013365
+Varkom_V2R_NW_025335353.1_569777	cand_0110	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335353.1_600675	cand_0111	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335353.1_622842	cand_0112	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335353.1_671472	cand_0114	FIXED	+1aa -> 828aa	671470	MP013358
+Varkom_V2R_NW_025335353.1_706796	cand_0115	FIXED	+21aa -> 801aa	706734	MP021051
+Varkom_V2R_NW_025335363.1_243984	cand_0124	FIXED	+5aa -> 880aa	243970	MP000806
+Varkom_V2R_NW_025335363.1_270044	cand_0126	FIXED	+15aa -> 803aa	270000	MP019786
+Varkom_V2R_NW_025335368.1_24	cand_0128	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335378.1_1630	cand_0132	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335395.1_294468	cand_0148	FIXED	+26aa -> 867aa	310231	MP013084
+Varkom_V2R_NW_025335395.1_365488	cand_0151	FIXED	+50aa -> 871aa	377695	MP018079
+Varkom_V2R_NW_025335395.1_397445	cand_0153	FIXED	+53aa -> 879aa	426253	MP017723
+Varkom_V2R_NW_025335395.1_453358	cand_0155	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335395.1_493346	cand_0156	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335410.1_137535	cand_0165	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335410.1_157265	cand_0166	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335425.1_8643	cand_0182	FIXED	+21aa -> 804aa	8581	MP012100
+Varkom_V2R_NW_025335425.1_46408	cand_0183	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335425.1_100415	cand_0185	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335425.1_157734	cand_0187	FIXED	+6aa -> 865aa	157717	MP012019
+Varkom_V2R_NW_025335431.1_8086	cand_0191	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335431.1_94032	cand_0195	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335434.1_161277	cand_0203	FIXED	+1aa -> 752aa	161275	MP012013
+Varkom_V2R_NW_025335434.1_192615	cand_0204	FIXED	+4aa -> 837aa	192604	MP017719
+Varkom_V2R_NW_025335434.1_208466	cand_0206	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335434.1_256876	cand_0208	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335434.1_312375	cand_0209	FIXED	+4aa -> 863aa	312364	MP013280
+Varkom_V2R_NW_025335441.1_210	cand_0210	FIXED	+8aa -> 834aa	187	MP013357
+Varkom_V2R_NW_025335441.1_37483	cand_0211	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335441.1_72529	cand_0212	FIXED	+34aa -> 814aa	72428	MP006557
+Varkom_V2R_NW_025335441.1_193430	cand_0218	FIXED	+10aa -> 854aa	201711	MP017733
+Varkom_V2R_NW_025335459.1_208443	cand_0227	FIXED	+15aa -> 869aa	208399	MP013120
+Varkom_V2R_NW_025335465.1_572	cand_0231	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335465.1_127416	cand_0233	FIXED	+11aa -> 794aa	137054	MP013047
+Varkom_V2R_NW_025335465.1_169907	cand_0234	FIXED	+10aa -> 790aa	169878	MP013042
+Varkom_V2R_NW_025335467.1_878	cand_0236	FIXED	+46aa -> 887aa	11742	MP014598
+Varkom_V2R_NW_025335472.1_30902	cand_0245	FIXED	+4aa -> 869aa	30891	MP017524
+Varkom_V2R_NW_025335472.1_86761	cand_0246	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335472.1_120382	cand_0247	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335472.1_202179	cand_0251	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335472.1_223246	cand_0252	FIXED	+7aa -> 867aa	234228	MP013122
+Varkom_V2R_NW_025335484.1_5281	cand_0256	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335492.1_1280	cand_0258	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335492.1_21139	cand_0259	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335492.1_59796	cand_0261	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335494.1_16590	cand_0263	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335495.1_42639	cand_0266	FIXED	+13aa -> 870aa	55167	MP017537
+Varkom_V2R_NW_025335495.1_91610	cand_0267	FIXED	+13aa -> 870aa	91572	MP017519
+Varkom_V2R_NW_025335495.1_194410	cand_0268	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335498.1_170179	cand_0275	FIXED	+12aa -> 796aa	178312	MP013046
+Varkom_V2R_NW_025335498.1_205120	cand_0276	FIXED	+25aa -> 821aa	205046	MP016216
+Varkom_V2R_NW_025335538.1_59133	cand_0293	FIXED	+1aa -> 829aa	71610	MP013427
+Varkom_V2R_NW_025335541.1_109854	cand_0298	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335541.1_139012	cand_0299	FIXED	+5aa -> 847aa	152418	MP013430
+Varkom_V2R_NW_025335544.1_18754	cand_0303	FIXED	+13aa -> 814aa	18716	MP019824
+Varkom_V2R_NW_025335544.1_52095	cand_0306	FIXED	+32aa -> 855aa	59088	MP015170
+Varkom_V2R_NW_025335544.1_174275	cand_0313	FIXED	+2aa -> 927aa	190468	MP015172
+Varkom_V2R_NW_025335544.1_187084	cand_0314	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335544.1_231705	cand_0316	FIXED	+13aa -> 829aa	236505	MP019842
+Varkom_V2R_NW_025335544.1_246906	cand_0317	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335551.1_7321	cand_0319	FIXED	+7aa -> 813aa	14116	MP003613
+Varkom_V2R_NW_025335551.1_102065	cand_0322	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335551.1_131721	cand_0324	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335558.1_73454	cand_0329	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335564.1_113070	cand_0332	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335572.1_21090	cand_0337	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335572.1_231927	cand_0341	FIXED	+1aa -> 825aa	231925	MP013360
+Varkom_V2R_NW_025335579.1_23910	cand_0346	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335579.1_95855	cand_0347	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335584.1_19259	cand_0349	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335591.1_18456	cand_0355	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335591.1_28126	cand_0356	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335591.1_37065	cand_0357	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335607.1_19072	cand_0359	FIXED	+36aa -> 802aa	25423	MP013477
+Varkom_V2R_NW_025335607.1_81484	cand_0361	FIXED	+6aa -> 798aa	89721	MP005696
+Varkom_V2R_NW_025335607.1_86984	cand_0362	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335607.1_96285	cand_0363	FIXED	+1aa -> 857aa	121995	MP015036
+Varkom_V2R_NW_025335611.1_61388	cand_0364	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335611.1_142680	cand_0367	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335611.1_155694	cand_0368	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335611.1_196500	cand_0370	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335624.1_22653	cand_0377	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335624.1_59113	cand_0380	FIXED	+48aa -> 792aa	58970	MP011679
+Varkom_V2R_NW_025335624.1_98506	cand_0383	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335639.1_1725	cand_0384	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335640.1_57064	cand_0389	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335642.1_65004	cand_0393	FIXED	+4aa -> 864aa	76771	MP013417
+Varkom_V2R_NW_025335650.1_54912	cand_0398	FIXED	+2aa -> 875aa	54907	MP020131
+Varkom_V2R_NW_025335650.1_79475	cand_0399	FIXED	+47aa -> 808aa	79335	MP020045
+Varkom_V2R_NW_025335651.1_5225	cand_0400	FIXED	+25aa -> 845aa	23662	MP000668
+Varkom_V2R_NW_025335651.1_29294	cand_0401	FIXED	+7aa -> 875aa	42767	MP003805
+Varkom_V2R_NW_025335652.1_2973	cand_0402	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335665.1_20085	cand_0407	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335665.1_57445	cand_0409	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335665.1_86222	cand_0410	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335673.1_20651	cand_0412	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335676.1_1442	cand_0419	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335676.1_87770	cand_0421	FIXED	+24aa -> 887aa	87699	MP009054
+Varkom_V2R_NW_025335680.1_13009	cand_0423	FIXED	+12aa -> 819aa	19220	MP019840
+Varkom_V2R_NW_025335680.1_79335	cand_0427	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335683.1_39118	cand_0429	FIXED	+44aa -> 817aa	38987	MP005082
+Varkom_V2R_NW_025335690.1_8769	cand_0431	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335690.1_48272	cand_0433	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335690.1_73933	cand_0434	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335691.1_65479	cand_0436	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335693.1_2882	cand_0437	FIXED	+9aa -> 868aa	13563	MP017514
+Varkom_V2R_NW_025335704.1_41386	cand_0449	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335709.1_83902	cand_0461	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335742.1_1793	cand_0478	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335774.1_4053	cand_0491	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335799.1_16409	cand_0504	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335801.1_80618	cand_0508	FIXED	+13aa -> 880aa	80580	MP011964
+Varkom_V2R_NW_025335803.1_1616	cand_0509	FIXED	+3aa -> 880aa	1608	MP002704
+Varkom_V2R_NW_025335803.1_58376	cand_0513	FIXED	+3aa -> 855aa	58368	MP002707
+Varkom_V2R_NW_025335803.1_67334	cand_0514	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335816.1_6562	cand_0518	FIXED	+1aa -> 878aa	6560	MP020645
+Varkom_V2R_NW_025335823.1_17274	cand_0523	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335825.1_45571	cand_0528	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335830.1_34912	cand_0530	FIXED	+31aa -> 908aa	34820	MP002708
+Varkom_V2R_NW_025335830.1_44816	cand_0531	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335834.1_80655	cand_0535	FIXED	+28aa -> 861aa	80572	MP011001
+Varkom_V2R_NW_025335836.1_58902	cand_0536	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335838.1_54878	cand_0539	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335845.1_7081	cand_0545	FIXED	+17aa -> 908aa	7031	MP020632
+Varkom_V2R_NW_025335851.1_11875	cand_0553	FIXED	+15aa -> 889aa	11831	MP009109
+Varkom_V2R_NW_025335870.1_64046	cand_0559	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335883.1_3103	cand_0569	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335883.1_22548	cand_0570	FIXED	+43aa -> 899aa	38465	MP009547
+Varkom_V2R_NW_025335888.1_25506	cand_0575	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335897.1_29133	cand_0580	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335910.1_19284	cand_0584	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335913.1_5642	cand_0588	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335913.1_17535	cand_0589	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335938.1_27863	cand_0599	FIXED	+17aa -> 790aa	27813	MP005075
+Varkom_V2R_NW_025335939.1_701	cand_0600	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335940.1_1	cand_0603	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335959.1_2443	cand_0619	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335981.1_44215	cand_0627	FIXED	+28aa -> 878aa	51729	MP019202
+Varkom_V2R_NW_025335983.1_30661	cand_0632	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335989.1_2513	cand_0635	FIXED	+8aa -> 875aa	2490	MP019861
+Varkom_V2R_NW_025335995.1_15337	cand_0639	FIXED	+1aa -> 830aa	15335	MP013369
+Varkom_V2R_NW_025336012.1_7598	cand_0646	FIXED	+49aa -> 807aa	7452	MP002294
+Varkom_V2R_NW_025336050.1_11482	cand_0654	FIXED	+40aa -> 880aa	11363	MP017918
+Varkom_V2R_NW_025336066.1_1622	cand_0656	FIXED	+1aa -> 828aa	1620	MP013379
+Varkom_V2R_NW_025336070.1_5012	cand_0658	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336090.1_8404	cand_0666	FIXED	+29aa -> 800aa	8318	MP005143
+Varkom_V2R_NW_025336097.1_2925	cand_0668	FIXED	+9aa -> 834aa	2899	MP017724
+Varkom_V2R_NW_025336097.1_15617	cand_0669	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336106.1_10310	cand_0675	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336129.1_10506	cand_0679	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336135.1_17372	cand_0683	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336149.1_9535	cand_0687	FIXED	+5aa -> 883aa	9521	MP013260
+Varkom_V2R_NW_025336196.1_2769	cand_0696	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336213.1_50700	cand_0706	FIXED	+42aa -> 864aa	59221	MP018087
+Varkom_V2R_NW_025336220.1_12889	cand_0711	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336224.1_2705	cand_0712	FIXED	+13aa -> 870aa	2667	MP017535
+Varkom_V2R_NW_025336225.1_12488	cand_0714	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336234.1_18290	cand_0717	FIXED	+29aa -> 871aa	26932	MP017915
+Varkom_V2R_NW_025336237.1_1640	cand_0718	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336248.1_1077875	cand_0720	FIXED	+47aa -> 855aa	1077735	MP020915
+Varkom_V2R_NW_025336248.1_1939571	cand_0724	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336248.1_2001359	cand_0725	FIXED	+5aa -> 889aa	2009315	MP020635
+Varkom_V2R_NW_025336248.1_2035321	cand_0728	FIXED	+11aa -> 892aa	2035289	MP020636
+Varkom_V2R_NW_025336248.1_3651620	cand_0733	FIXED	+18aa -> 821aa	3657846	MP007397
+Varkom_V2R_NW_025336248.1_3702152	cand_0737	FIXED	+33aa -> 849aa	3708272	MP000389
+Varkom_V2R_NW_025336248.1_3747381	cand_0740	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336248.1_3779286	cand_0741	FIXED	+22aa -> 814aa	3788556	MP015318
+Varkom_V2R_NW_025336248.1_3818427	cand_0744	FIXED	+29aa -> 821aa	3825490	MP015319
+Varkom_V2R_NW_025336248.1_3869185	cand_0746	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336276.1_9969	cand_0763	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336280.1_60587	cand_0768	FIXED	+28aa -> 890aa	60504	MP000268
+Varkom_V2R_NW_025336287.1_10162	cand_0774	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336325.1_16018	cand_0789	FIXED	+4aa -> 856aa	16007	MP011992
+Varkom_V2R_NW_025336439.1_21612	cand_0804	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336446.1_1224	cand_0807	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336554.1_232536	cand_0840	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336554.1_334374	cand_0846	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336554.1_373254	cand_0848	FIXED	+22aa -> 838aa	381762	MP003727
+Varkom_V2R_NW_025336554.1_444758	cand_0852	FIXED	+14aa -> 879aa	453233	MP019989
+Varkom_V2R_NW_025336554.1_1428394	cand_0860	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336554.1_1466551	cand_0862	FIXED	+10aa -> 875aa	1466522	MP003810
+Varkom_V2R_NW_025336554.1_1490452	cand_0863	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336554.1_2101960	cand_0865	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336554.1_2161708	cand_0867	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336567.1_192	cand_0877	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336587.1_2219524	cand_0887	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336659.1_527	cand_0896	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336660.1_9651	cand_0898	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336673.1_1390	cand_0904	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336676.1_347135	cand_0907	FIXED	+38aa -> 835aa	347022	MP007103
+Varkom_V2R_NW_025336676.1_1369009	cand_0908	FIXED	+2aa -> 834aa	1376256	MP013371
+Varkom_V2R_NW_025336677.1_4499	cand_0909	FIXED	+11aa -> 869aa	14774	MP017527
+Varkom_V2R_NW_025335307.1_51938	cand_0014	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335307.1_88951	cand_0016	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335334.1_2	cand_0061	FIXED	+3aa -> 825aa	15865	MP019872
+Varkom_V2R_NW_025335350.1_660927	cand_0086	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335418.1_205297	cand_0174	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335434.1_201624	cand_0205	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335441.1_142765	cand_0216	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335472.1_145775	cand_0249	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335766.1_7720	cand_0488	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335933.1_14934	cand_0593	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025335939.1_9613	cand_0601	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336105.1_63241	cand_0674	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336220.1_5762	cand_0710	residual	no clean upstream ATG in window		
+Varkom_V2R_NW_025336357.1_32839	cand_0791	FIXED	+27aa -> 856aa	32759	MP018080

@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import os
 import re
 import shutil
 import sys
@@ -31,9 +32,10 @@ from pathlib import Path
 RENAME = {"Eublepharis_RUN2": "Eublepharis_macularius"}
 # superseded runs kept under annotation/archive/<key>/{finals,candidates};
 # exported as-is into <Species>/<subfolder>/ for comparison, not as results
-ARCHIVE = {"Eublepharis_macularius_run1_pre_contract": ("Eublepharis_macularius", "run1_pre_contract")}
+ARCHIVE = {"Eublepharis_macularius_run1_pre_contract": ("Eublepharis_macularius", "run1_pre_contract"),
+           "Varanus_komodoensis_early_method_2026-08": ("Varanus_komodoensis", "early_method_2026-08")}
 # species processed with the early, unfinished method: everything goes to work/
-LEGACY_UNFINISHED = {"Varanus_komodoensis"}
+LEGACY_UNFINISHED: set[str] = set()
 
 NOTES = {
     "Eublepharis_macularius": (
@@ -49,8 +51,12 @@ NOTES = {
     ),
     "Varanus_komodoensis": (
         "# Varanus komodoensis\n\n"
-        "- Processed only with the early method (HMM search + domain tables), before the standard "
-        "pipeline existed. Not curated, not final. Everything is in `work/`.\n"
+        "- The top-level folder is the standard pipeline run (render -> triage -> fix5 -> curation), "
+        "started 2026-11-02.\n"
+        "- `early_method_2026-08/` holds the first attempt with the early HMM-search method (August 2026). "
+        "Superseded, not curated; kept for the record only.\n"
+        "- Most fragmented assembly in the panel (scaffold N50 23.8 Mb, 1,411 sequences): check how many "
+        "candidates sit on small scaffolds before interpreting the count.\n"
     ),
 }
 
@@ -94,6 +100,11 @@ def route(rel: Path, src: Path, sp: str) -> str:
         return f"qc/{name}"
     if name.lower().startswith("manual") and name.lower().endswith((".fasta", ".fa", ".fna", ".faa")) \
             and "pseudo" not in name.lower() and "intact" not in name.lower():
+        # a *.normalized.* copy (headers fixed for finalize.py) supersedes its original:
+        # the normalized file goes to cds/, the untouched original to work/
+        stem, ext = os.path.splitext(name)
+        if ".normalized" not in name and (src.parent / f"{stem}.normalized{ext}").exists():
+            return f"work/{rel}"
         if is_nucleotide(src):
             return f"cds/{sp}_manual_cds.fna"
         return f"cds/{sp}_manual_cds_translation.faa"
