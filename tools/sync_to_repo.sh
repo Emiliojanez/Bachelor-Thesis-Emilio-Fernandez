@@ -2,7 +2,9 @@
 # Copy the deliverable parts of the working folder (bench) into the git repo.
 #   bench = where you work (prakt_arbeit)   repo = what gets pushed (thesis-repo, next to it)
 # Bench-owned files are overwritten in the repo on every run; never edit them there.
-# Repo-only files (README.md, STATUS.md, .gitignore, environment.yml) are never touched.
+# README.md and STATUS.md of the repo are written here, in docs/repo/, and copied to the repo root.
+# Repo-only files (.gitignore, data/query/README.md) are never touched.
+# Never copied: genomes, _local/ (personal notes), docs/repo/_previous/, large alignments and logs.
 #
 # usage: bash tools/sync_to_repo.sh [repo_dir]      (default: ../thesis-repo, a sibling of the bench)
 set -euo pipefail
@@ -47,6 +49,8 @@ rsync -a --delete --exclude='intermediate/' --exclude='logs/' \
       "$BENCH/results/synvoy_ltb4r/" "$REPO/analysis/synvoy_ltb4r/"
 
 # 6. documentation
+cp "$BENCH/docs/repo/README.md" "$BENCH/docs/repo/STATUS.md" "$REPO/"          # front page of the repo
+cp "$BENCH/docs/decisions_summary.md" "$REPO/docs/"
 cp "$BENCH/docs/decisions_log.md" "$BENCH/docs/gene_curation_output_contract.md" \
    "$BENCH/docs/eublepharis_curation_workflow.md" "$BENCH/data/Filtering_decisions.md" \
    "$BENCH/annotation_process.png" "$REPO/docs/"
@@ -54,8 +58,23 @@ rsync -a --delete "$BENCH/docs/trait_analysis/" "$REPO/docs/trait_analysis/"
 mkdir -p "$REPO/docs/literature"
 cp "$BENCH"/papers/*.md "$REPO/docs/literature/"
 
+# 7. evolution: dataset, quality checks, gene tree, tests, lineages
+#    left out: raw miniprot output, the big alignment and tool logs (all can be regenerated),
+#    single-species trial tables, the placeholder species tree
+rsync -a --delete \
+      --exclude='03_locus_check/miniprot/' --exclude='locus_*.*_*.tsv' \
+      --exclude='04_gene_tree/tree_input.*' --exclude='04_gene_tree/*.log' \
+      --exclude='config/species_tree_provisional.nwk' --exclude='__pycache__/' \
+      "$BENCH/evolution/" "$REPO/evolution/"
+
+# 8. conda environments
+mkdir -p "$REPO/envs"
+cp "$BENCH/envs/main.yaml" "$BENCH/envs/evolution.yaml" "$REPO/envs/"
+
 echo
 echo "repo size (without .git): $(du -sh --exclude=.git "$REPO" | cut -f1)"
 big=$(find "$REPO" -path "$REPO/.git" -prune -o -type f -size +20M -print)
 [ -n "$big" ] && { echo "!! files over 20 MB (do not commit):"; echo "$big"; }
 echo "changes: $(git -C "$REPO" status --short | wc -l) paths  (inspect with: git -C $REPO status)"
+echo
+echo "next:  cd $REPO && git status && git add -A && git commit -m '...' && git push"

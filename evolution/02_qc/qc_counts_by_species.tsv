@@ -1,0 +1,14 @@
+species	tier	method	inclusive	strict_provisional	strict_fraction	no_start_M	internal_stop	too_short	too_long	no_ANF	no_NCD3G	no_7tm3	multiple_7tm3	partial_7tm3	domain_order	identical_copies	with_span_overlap
+Eublepharis_macularius	comparable	pipeline	372	358	0.962	2	0	1	1	1	10	0	0	0	0	5	47
+Correlophus_ciliatus	comparable	pipeline	417	399	0.957	2	0	1	1	0	15	0	1	1	0	0	88
+Podarcis_muralis	comparable	pipeline	465	443	0.953	5	0	3	0	1	10	0	2	1	3	1	66
+Rhineura_floridana	comparable	pipeline	418	409	0.978	3	0	2	0	3	4	0	3	0	2	1	99
+Anolis_carolinensis	comparable	full_manual	49	45	0.918	0	0	0	0	0	4	0	0	0	0	0	0
+Pogona_vitticeps	comparable	full_manual	165	151	0.915	1	0	2	2	0	8	0	0	1	1	0	0
+Furcifer_pardalis	comparable	full_manual	37	35	0.946	0	0	0	1	0	1	0	0	0	0	0	0
+Heloderma_suspectum	comparable	pipeline	883	838	0.949	0	0	2	0	1	39	1	2	1	3	9	55
+Rhinotyphlops_lalandei	comparable	pipeline	571	525	0.919	0	0	2	1	1	39	1	0	4	5	3	73
+Liasis_olivaceus	comparable	pipeline	615	569	0.925	4	0	0	0	1	24	0	1	15	2	2	91
+Crotalus_adamanteus	comparable	pipeline	468	426	0.91	1	0	1	1	0	31	1	1	9	1	6	55
+Naja_naja	lower_bound	pipeline	281	252	0.897	1	0	0	0	0	24	0	0	4	0	0	12
+Thamnophis_elegans	comparable	full_manual	432	396	0.917	4	0	7	3	1	24	0	0	2	0	0	0

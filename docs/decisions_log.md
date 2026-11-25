@@ -1834,3 +1834,297 @@ Rhinotyphlops 572->571; confirm Anolis final placed; resolve stop-codon flags (H
 class-C-low; Correlophus optional tree; Salvator excluded; Varanus pending (last).
 
 ---
+
+## 2026-11-14 — Assembly tiers: one rule for Naja, Varanus and Salvator
+
+**Decision:** Species are assigned to one of three tiers by a single criterion, how well the
+assembly resolves the V2R array (share of V2R candidates on unplaced or small scaffolds), instead of
+case-by-case decisions.
+- **comparable** (12 species): used in all figures and statistical tests.
+- **lower_bound** (*Naja naja*, 281): 322/1056 candidates (30 %) on unplaced scaffolds vs 0–2 % in the
+  other chromosome-level snakes. Reported and plotted with a distinct marker, kept in the gene tree,
+  left out of statistical tests on counts.
+- **not curated** (*Salvator merianae*, *Varanus komodoensis*): no final set. Salvator: 1,863/1,934
+  candidates on unplaced scaffolds, spread over 509 scaffolds (entry 2026-10-09). Varanus: scaffold-level
+  assembly, 906/909 candidates on unplaced scaffolds spread over 339 scaffolds (318 candidates on
+  scaffolds holding ≤ 2 candidates); triage left 54 auto-confirmed and 673 loci to inspect. Curation
+  was stopped there: the result would be a loose lower bound, not a repertoire estimate.
+
+**Rationale:** An intact gene on a fragmented assembly is still a real gene, so fragmentation can only
+undercount intact genes; all three species are lower bounds in principle. The previous handling used
+three different criteria (Naja kept as "final", Salvator excluded, Varanus left "pending"), which is
+hard to defend. This entry also records the Varanus decision, which had no entry so far.
+
+**Consequence / limitation:** two of the three active-foraging lizards planned as the high-reliance
+test (Varanus, Salvator) are lost; Anguimorpha is represented by Heloderma alone.
+
+**Recorded in:** `evolution/config/species_sets.tsv` (column `tier`).
+
+**Reversibility:** easy — a better assembly moves a species up a tier.
+
+---
+
+## 2026-11-14 — Frozen dataset v1 (5,173 proteins, 13 species)
+
+**Decision:** All downstream analyses read one frozen dataset,
+`evolution/01_frozen_set/v2r_intact_v1.faa`, built by `workflow/scripts/evo_01_freeze_set.py` from
+the per-species finals listed in `evolution/config/species_sets.tsv`. Sequences are copied unchanged;
+IDs are made unique with a 6-letter species code; the manifest maps every frozen ID to its original
+record and source file; `freeze_report.tsv` holds the md5 of each input.
+
+**Records left out (2), listed in `evolution/config/freeze_exclusions.tsv`:** Podarcis `cand_68` and
+Rhinotyphlops `cand_859`, the two loci re-added by `finalize.py` bug #2 (entry 2026-09-17). This
+applies the logged corrections 466 → 465 and 572 → 571 at freeze time. The per-species final FASTAs
+were NOT re-finalized or edited.
+
+**Not changed:** Podarcis `cand_1` (possible non-V2R class C receptor, entry 2026-09-16) and
+Eublepharis `cand_526` (1,321 aa, probable fusion) stay in v1; the QC table and the outgroup tree
+decide on them.
+
+**Reversibility:** easy — new files only; a changed final set gives v2, v1 is not overwritten.
+
+---
+
+## 2026-11-14 — Two definitions of "intact": inclusive and strict (provisional)
+
+**Decision:** Counts are reported under two definitions, both derived by rule from
+`evolution/02_qc/qc_table.tsv` (`workflow/scripts/evo_02_qc_table.py`, pyhmmer 0.12.3 = HMMER 3.4,
+`--cut_ga`):
+- **inclusive** = every frozen protein (curation definition: no internal stop; start codon and length
+  are flags).
+- **strict** = starts with M; 700–950 aa; ANF (PF01094) + NCD3G (PF07562) present; exactly one 7tm_3
+  (PF00003) covering ≥ 80 % of the model; domain order ANF–NCD3G–7tm_3.
+The same tests are applied to pipeline and full-manual species (the domain test had not been run on
+the full-manual sets before).
+
+**Alternatives considered:** (a) keep one inclusive definition — leaves 472–1,321 aa proteins in sets
+described as 750–900 aa; (b) apply the triage window 750–900 — would drop ~6 % of proteins, and the
+> 900 aa group occurs at a similar rate in every species; the 700–950 window already used as the
+`finalize.py` QC flag was taken instead, so no new threshold was tuned on the results. The 80 %
+7tm_3 coverage threshold IS a new choice.
+
+**Result (v1):** inclusive 5,173, strict 4,846 (93.7 %); per species 89.7–97.8 %. Species order is
+almost unchanged (Spearman rho = 0.98 between inclusive and strict counts). 233 of the 327 strict
+failures are "no NCD3G hit at the gathering threshold" alone or in combination — to be checked
+whether these are real V2Rs with a divergent cysteine-rich domain before NCD3G is kept as a hard
+criterion.
+
+**Still provisional:** "one protein per locus" (exon-level mapping) and "inside the V2R clade"
+(tree with class C outgroups) are not part of the strict definition yet.
+
+**Reversibility:** easy — flags only, no protein removed.
+
+---
+
+## 2026-11-14 — NCD3G stays a hard criterion of the strict definition
+
+**Decision:** A protein without an NCD3G (PF07562) hit at the gathering threshold is not counted as
+strict-intact. Confirms the provisional rule of the previous entry; strict v1 = 4,846 of 5,173.
+
+**Rationale:** the remaining set is large enough for every planned analysis, and the criterion is
+objective and identical for all species. The 233 proteins concerned stay in the frozen set and in the
+gene tree (flag only), so their placement can still be inspected.
+
+**Reversibility:** easy — rule in `evo_02_qc_table.py`, no protein removed.
+
+---
+
+## 2026-11-14 — Gene tree with class C outgroups: method
+
+**Decision:** One tree of all 5,173 frozen proteins plus 15 reviewed human class C receptors
+(`evolution/config/outgroups.tsv`: CaSR, GPRC6A, T1R1–3, mGluR1–8, GABA-B1/2), built by
+`evo_04a_outgroups.py` → `evo_04b_gene_tree.sh` → `evo_04c_classify_tree.py`.
+- Alignment: MAFFT `--auto` (Katoh & Standley 2013). L-INS-i is more accurate but does not scale to
+  ~5,200 sequences on a 16 GB laptop.
+- Trimming: trimAl `-gappyout` (Capella-Gutiérrez et al. 2009); automated, no hand-picked threshold.
+- Tree: FastTree `-lg -gamma` (Price et al. 2010), SH-like local supports. IQ-TREE 2 with model
+  selection and bootstraps is the stronger method but not feasible on all sequences on this machine;
+  it remains an option on clustered representatives if a better-supported backbone is needed.
+- Rooting: on the GABA-B receptors, the most divergent class C family.
+- V2R clade: the largest clade containing no outgroup protein. Frozen proteins outside it are flagged
+  `in_v2r_clade = 0`. Species-specific clade: a clade of ≥ 2 proteins from a single species.
+
+**Alternatives considered:** outgroups taken from the RefSeq proteomes in `data/raw` — rejected
+because NCBI names many V2Rs "extracellular calcium-sensing receptor-like", so product names are not a
+safe outgroup definition; reviewed human proteins are unambiguous. Tree on the 7TM region only — not
+used; full-length alignment after trimming keeps the ligand-binding domain signal.
+
+**Status:** scripts written; classification logic tested on a toy tree only. Not yet run on the data.
+
+**Reversibility:** easy — new files only.
+
+---
+
+## 2026-11-14 — Gene tree: squamate outgroups and reference V2Rs added (before the first run)
+
+**Decision:** The tree input now holds, besides the frozen proteins and the 15 human outgroups:
+- 6 squamate class C outgroups from the *Thamnophis elegans* RefSeq proteome
+  (`evolution/config/outgroups_squamate.tsv`: CaSR, GPRC6A, mGluR2/7/8, GABA-B1), selected by accession
+  and exact product name (no "-like", no "LOW QUALITY"). No squamate T1R: the *Thamnophis* T1R records
+  are fragments (380 and 171 aa).
+- 3 mouse V2Rs (`evolution/config/reference_v2r.tsv`: Vmn2r1, Vmn2r26, Vmn2r116) as positive control.
+  They do not define the V2R clade; `evo_04c_classify_tree.py` reports how many fall inside it.
+
+**Rationale:** with human outgroups only, every outgroup sits on a long branch and "largest
+outgroup-free clade" is a definition without a control. This amends the method entry above (which
+rejected RefSeq outgroups by product name in general); exact-name records listed by accession are safe.
+
+**Reversibility:** easy — config tables.
+
+---
+
+## 2026-11-14 — Recent duplication: nearest-paralog identity is the primary measure
+
+**Decision:** The primary per-species measure of recent expansion is the identity of each protein to
+its closest paralog in the same species (`evo_04d_paralog_identity.py`, computed from the tree
+alignment; pairs must share ≥ 400 alignment columns). The share of the repertoire in species-specific
+clades (`evo_04c`) is kept as a secondary description.
+
+**Rationale:** the species-specific clade share depends on taxon sampling: a species with no close
+relative in the dataset (*Heloderma*, *Rhineura*, *Rhinotyphlops*) gets a high share by construction,
+species with close relatives (*Naja*, *Crotalus*, *Thamnophis*) a low one. Nearest-paralog identity
+does not depend on which other species are sampled.
+
+**Caveats:** gene conversion between tandem copies and assembly collapse/duplication also affect the
+top of the identity distribution; identity from a large multiple alignment is slightly lower than
+pairwise identity. The 400-column minimum is a new threshold.
+
+**Reversibility:** easy — new files only.
+
+---
+
+## 2026-11-14 — Locus check (step 03): design
+
+**Decision:** `evo_03_locus_check.py` aligns each species' frozen proteins to its own genome with
+miniprot (`--outs 0.97 -N 20`) and picks one alignment per protein: inside the candidate window
+(pipeline species), else on the stated scaffold (full-manual species), else the best one; identical
+tandem copies are assigned to distinct loci where a clean alternative exists. `locus_ok` requires
+identity and coverage ≥ 0.99, no frameshift, no stop codon, expected place, and coding exons not
+shared with another frozen protein. Number of coding exons and the number of exons spanned by the
+7tm_3 domain are reported per gene as descriptive checks of the gene model, not as exclusion criteria.
+
+**Rationale:** header coordinates are candidate windows (343 same-strand neighbours overlap), so "one
+protein per gene" could not be shown; protein-to-genome alignment can hide frameshifts in short
+introns, so exon structure has to be visible.
+
+**Not included:** CDS extraction (not needed for the planned analyses). The benchmark against
+published counts is a template only (`evolution/config/published_counts.tsv`, empty).
+
+**Status:** written; GFF parsing and selection logic tested on an existing miniprot file, not yet run
+on the frozen set.
+
+**Reversibility:** easy — flags only.
+
+---
+
+## 2026-11-14 — Gene tree result (v1) and correction of the V2R-family rule
+
+**Result:** tree of 5,173 frozen proteins + 21 outgroups + 3 mouse V2Rs (MAFFT 7.526, trimAl 1.5,
+FastTree 2.1.11). Rooted on GABA-B. Main V2R clade: 5,165 frozen proteins, branch support 0.990, with
+mouse Vmn2r26 and Vmn2r116 inside. The other 8 frozen proteins (one each in Eublepharis, Podarcis,
+Anolis, Pogona, Furcifer, Liasis, Crotalus, Naja; 915–929 aa; ~40 % identical to their closest
+paralog) form one clade with mouse Vmn2r1 (support 1.000).
+
+**Decision:** these 8 are V2Rs (orthologues of the divergent mouse "family C" V2R Vmn2r1), not other
+class C receptors. `evo_04c_classify_tree.py` was changed: besides the main clade, an outgroup-free
+clade around a reference V2R also counts as V2R, labelled in the new column `v2r_group`
+(`main` / `Vmn2r1_like`). With this rule all 5,173 frozen proteins are V2Rs; no protein is removed by
+the tree. Final counts v1 = column `strict_and_in_v2r_clade` (equal to the strict counts).
+
+**Why the first rule was wrong:** "largest outgroup-free clade" assumes V2Rs are one clade. In this
+tree the Vmn2r1-like group, CaSR + GPRC6A + T1R, and the main V2R clade meet at a poorly resolved node
+(support 0.847 / 0.000), so the Vmn2r1-like group fell outside. The positive control caught it.
+
+**Open:** the Vmn2r1-like gene is found in 8 of 13 species. It is absent from the frozen sets of
+Correlophus, Rhineura, Heloderma, Rhinotyphlops and Thamnophis; to be checked whether it is missing
+from the genome, was not among the candidates, or was called non-intact.
+
+**Also fixed:** `evo_03_locus_check.py` ignores empty GFFs left by an interrupted run, and takes the
+scaffold from the original ID for the 28 full-manual records whose Geneious name carries a suffix
+(e.g. `protein34'`), which `evo_01` did not parse (IDs unchanged in v1; to be cleaned in a v2).
+
+**Reversibility:** easy.
+
+---
+
+## 2026-11-15 — Locus check result, final counts, trait table and first comparative tests
+
+**Locus check (v1, all 13 species):** all 5,173 proteins map to their genome; 4,897 have a clean locus.
+116 proteins share coding exons with another protein (possible double counts, almost all pipeline
+species), 45 show a frameshift or stop codon at the locus, 116 are below 99 % identity without any
+other flag (median 98.3 %), 6 are not at the place named in their header. Six coding exons is the
+most common structure in every species (71–86 %). Open: 809 five-exon proteins lack the first exon
+(~70 aa shorter, start codon taken in exon 2); 188 automatic seven-exon proteins are ~40 aa shorter in
+the large third exon. Both classes to be sampled in IGV before a v2 freeze.
+
+**Decision — primary count:** `strict_locus_clean` = strict sequence tests AND inside the V2R family AND
+no frameshift/stop at the locus AND one protein per locus (where proteins share coding exons one is
+kept: manual before automatic, then higher identity, then longer). Computed by
+`workflow/scripts/evo_05_comparative.py` into `evolution/05_comparative/counts_final.tsv`; no file of
+the frozen set is changed. Inclusive counts are kept as the sensitivity series.
+
+**Decision — traits (`evolution/config/traits.tsv`):** foraging mode in two levels (AC / SW) following
+Baeckens et al. 2017 Table 1 with the primary source per species; baseline tongue-flick rate from the
+same table (species level for 7 lizards, genus level for Crotalus and Thamnophis, family level for
+Liasis); prey chemical discrimination recorded but not tested (only Anolis and Furcifer are "no").
+Liasis is coded SW from species descriptions (primary source still needed) against AC for Python regius
+in Baeckens; the two fossorial species are coded AC with a `fossorial` flag. Both choices have a
+sensitivity run. Traits were assigned after the counts were known; the tests are exploratory.
+
+**Tree:** `evolution/config/species_tree_provisional.nwk` carries approximate node ages written from
+memory of published squamate timetrees. PROVISIONAL: to be replaced by a TimeTree export saved as
+`evolution/config/species_timetree.nwk` (the script picks it up automatically). Every test is repeated
+with Grafen branch lengths.
+
+**First results (12 comparable species; to be re-run on the final tree):** repertoire size shows
+phylogenetic signal (Blomberg's K 1.21 dated / 0.74 Grafen, permutation p = 0.034). Foraging mode is
+not supported once phylogeny is included (1.7-fold, p = 0.24; depends on how Liasis is coded).
+Baseline tongue-flick rate is positively related to repertoire size (species-level values, n = 7:
+p = 0.033 under Brownian motion on the provisional tree, 0.067 with Grafen branch lengths).
+
+**Reversibility:** easy — derived tables only.
+
+---
+
+## 2026-11-15 — Timetree in place; comparative tests re-run; lineage table and heatmap
+
+**Tree:** the TimeTree export (`docs/species/timetree.nwk`) was copied to
+`evolution/config/species_timetree.nwk` and replaces the provisional tree in all tests. Its topology
+places Iguania sister to Anguimorpha and leaves Anolis / Pogona / Furcifer as an unresolved split
+(zero-length branch at 106 Ma).
+
+**Comparative results on the timetree (12 comparable species, count = strict_locus_clean):**
+phylogenetic signal K = 1.27, permutation p = 0.026 (Pagel's lambda = 1.0); foraging mode 1.6-fold,
+p = 0.28; baseline tongue-flick rate, species-level values (n = 7) p = 0.047, with genus/family-level
+values (n = 10) p = 0.014 (Grafen branch lengths: 0.067 and 0.026). Exploratory, traits assigned after
+the counts were known.
+
+**Decision — lineage definition (`workflow/scripts/evo_06_lineages.py`):** deep V2R lineages are cut
+top-down from the main V2R clade: a clade is split into the largest well-supported clades inside it
+(support >= 0.95, >= 100 proteins) when at least two of them together hold >= 80 % of its proteins;
+otherwise it is a lineage. This gives 14 lineages (A1–A7, B1–B7) holding 4,628 of the 5,173 frozen
+proteins; 523 fall between lineages ("A/B other"), 8 are Vmn2r1-like, 9 basal. Alternatives tried:
+minimum size 40 (36 lineages, too fine for one figure), 150 (11 lineages). The thresholds are choices
+and the result is a description of this FastTree topology, not a reconciliation.
+
+**Outputs:** `evolution/06_lineages/` (membership, lineage table, species-by-lineage table, heatmap).
+
+**Reversibility:** easy — derived tables only.
+
+---
+
+## 2026-11-15 — Project tidied: readable docs, local notes, sync extended
+
+**What changed:** bench `README.md` rewritten (the old one was a placeholder); `evolution/README.md`
+shortened; `evolution/RESULTS.md` added (results in plain words); `docs/decisions_summary.md` added (one
+line per decision, pointing to this log). The repo's `README.md` and `STATUS.md` are now written in
+`docs/repo/` and copied to the repo root by `tools/sync_to_repo.sh`; the versions that were on the repo
+before are kept in `docs/repo/_previous/`. `_local/` holds personal notes (map, roadmap) and is
+git-ignored and never synced. The sync now also copies `evolution/` (without raw miniprot output, the
+large alignment and tool logs) and `envs/`. `results/v2r_final_counts.tsv`: Varanus status changed from
+"pending" to "not curated", following the entry of 2026-11-14.
+
+**Why:** the analysis grew quickly over two days; the aim is that every file is either hand-made and
+readable or generated and reproducible, and that it is clear which is which.
+
+---

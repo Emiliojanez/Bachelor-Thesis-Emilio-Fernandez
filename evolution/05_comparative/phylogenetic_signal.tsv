@@ -1,0 +1,5 @@
+count	tree	n	pagel_lambda	lambda_vs_0_p	blomberg_K	K_permutation_p
+strict_locus_clean	species_timetree.nwk	12	1.0	0.0607	1.265	0.0262
+strict_locus_clean	Grafen branch lengths	12	0.42	0.6458	0.493	0.0637
+inclusive	species_timetree.nwk	12	1.0	0.0607	1.263	0.0286
+inclusive	Grafen branch lengths	12	0.43	0.6298	0.489	0.064

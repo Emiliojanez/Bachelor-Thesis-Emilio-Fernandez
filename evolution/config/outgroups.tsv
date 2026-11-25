@@ -1,0 +1,16 @@
+family	gene	uniprot	note
+CaSR	CASR	P41180	calcium-sensing receptor; closest relatives of V2Rs together with GPRC6A and T1Rs
+GPRC6A	GPRC6A	Q5T6X5	
+T1R	TAS1R1	Q7RTX1	taste receptor type 1
+T1R	TAS1R2	Q8TE23	
+T1R	TAS1R3	Q7RTX0	
+mGluR	GRM1	Q13255	metabotropic glutamate receptors
+mGluR	GRM2	Q14416	
+mGluR	GRM3	Q14832	
+mGluR	GRM4	Q14833	
+mGluR	GRM5	P41594	
+mGluR	GRM6	O15303	
+mGluR	GRM7	Q14831	
+mGluR	GRM8	O00222	
+GABAB	GABBR1	Q9UBS5	GABA-B receptors; most distant class C family, used to root the tree
+GABAB	GABBR2	O75899	

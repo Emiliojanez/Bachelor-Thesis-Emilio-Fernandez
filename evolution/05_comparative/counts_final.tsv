@@ -1,0 +1,14 @@
+species	tier	inclusive	strict	strict_locus_clean
+Eublepharis_macularius	comparable	372	358	348
+Correlophus_ciliatus	comparable	417	399	389
+Podarcis_muralis	comparable	465	443	433
+Rhineura_floridana	comparable	418	409	403
+Anolis_carolinensis	comparable	49	45	45
+Pogona_vitticeps	comparable	165	151	151
+Furcifer_pardalis	comparable	37	35	35
+Heloderma_suspectum	comparable	883	838	827
+Rhinotyphlops_lalandei	comparable	571	525	514
+Liasis_olivaceus	comparable	615	569	563
+Crotalus_adamanteus	comparable	468	426	416
+Naja_naja	lower_bound	281	252	248
+Thamnophis_elegans	comparable	432	396	391

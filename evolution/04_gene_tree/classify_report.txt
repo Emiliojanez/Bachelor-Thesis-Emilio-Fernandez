@@ -1,0 +1,9 @@
+tree: /sessions/rcw-018pz8n2v1drchofeesxyjxc/mnt/prakt_arbeit/evolution/04_gene_tree/v2r_classC.nwk
+rooted on the branch separating GABAB (3 sequences) from the rest
+V2R family: 5173 of 5173 frozen proteins (100.0%)
+  main V2R clade: 5165
+  Vmn2r1_like: 8 frozen proteins in an outgroup-free clade with REF_V2R_Vmn2r1_Mmus (support 1.000)
+support of the main V2R clade branch: 0.990
+outgroup families in the next larger clade: CaSR, GPRC6A, T1R
+reference V2Rs inside the V2R family: 3 of 3
+frozen proteins outside the V2R clade: 0

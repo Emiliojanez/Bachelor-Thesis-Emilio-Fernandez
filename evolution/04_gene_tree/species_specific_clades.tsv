@@ -1,0 +1,14 @@
+species	tier	v2r_in_clade	in_species_specific_clades	fraction_species_specific	n_species_specific_clades	largest_species_specific_clade
+Eublepharis_macularius	comparable	372	302	0.812	67	52
+Correlophus_ciliatus	comparable	417	388	0.93	45	30
+Podarcis_muralis	comparable	465	381	0.819	74	41
+Rhineura_floridana	comparable	418	286	0.684	75	40
+Anolis_carolinensis	comparable	49	25	0.51	9	5
+Pogona_vitticeps	comparable	165	133	0.806	16	45
+Furcifer_pardalis	comparable	37	27	0.73	4	14
+Heloderma_suspectum	comparable	883	821	0.93	69	125
+Rhinotyphlops_lalandei	comparable	571	528	0.925	48	92
+Liasis_olivaceus	comparable	615	526	0.855	109	40
+Crotalus_adamanteus	comparable	468	309	0.66	67	29
+Naja_naja	lower_bound	281	120	0.427	45	14
+Thamnophis_elegans	comparable	432	274	0.634	69	21

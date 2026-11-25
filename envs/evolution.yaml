@@ -1,0 +1,15 @@
+# Environment for the evolution/ steps (workflow/scripts/evo_*).
+# Create with:  conda env create -f envs/evolution.yaml && conda activate v2r-evolution
+name: v2r-evolution
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy=2.2.6        # evo_04d_paralog_identity.py
+  - pyhmmer=0.12.3     # bundles HMMER 3.4; evo_02_qc_table.py
+  - miniprot=0.13      # evo_03_locus_check.py
+  - mafft=7.526        # evo_04b_gene_tree.sh
+  - trimal=1.5.0       # evo_04b_gene_tree.sh
+  - fasttree=2.1.11    # evo_04b_gene_tree.sh

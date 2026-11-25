@@ -1,0 +1,25 @@
+id	role	family	gene	accession	source	length
+OUT_CaSR_CASR_Hsap	outgroup_human	CaSR	CASR	P41180	UniProtKB/Swiss-Prot	1078
+OUT_GPRC6A_GPRC6A_Hsap	outgroup_human	GPRC6A	GPRC6A	Q5T6X5	UniProtKB/Swiss-Prot	926
+OUT_T1R_TAS1R1_Hsap	outgroup_human	T1R	TAS1R1	Q7RTX1	UniProtKB/Swiss-Prot	841
+OUT_T1R_TAS1R2_Hsap	outgroup_human	T1R	TAS1R2	Q8TE23	UniProtKB/Swiss-Prot	839
+OUT_T1R_TAS1R3_Hsap	outgroup_human	T1R	TAS1R3	Q7RTX0	UniProtKB/Swiss-Prot	852
+OUT_mGluR_GRM1_Hsap	outgroup_human	mGluR	GRM1	Q13255	UniProtKB/Swiss-Prot	1194
+OUT_mGluR_GRM2_Hsap	outgroup_human	mGluR	GRM2	Q14416	UniProtKB/Swiss-Prot	872
+OUT_mGluR_GRM3_Hsap	outgroup_human	mGluR	GRM3	Q14832	UniProtKB/Swiss-Prot	879
+OUT_mGluR_GRM4_Hsap	outgroup_human	mGluR	GRM4	Q14833	UniProtKB/Swiss-Prot	912
+OUT_mGluR_GRM5_Hsap	outgroup_human	mGluR	GRM5	P41594	UniProtKB/Swiss-Prot	1212
+OUT_mGluR_GRM6_Hsap	outgroup_human	mGluR	GRM6	O15303	UniProtKB/Swiss-Prot	877
+OUT_mGluR_GRM7_Hsap	outgroup_human	mGluR	GRM7	Q14831	UniProtKB/Swiss-Prot	915
+OUT_mGluR_GRM8_Hsap	outgroup_human	mGluR	GRM8	O00222	UniProtKB/Swiss-Prot	908
+OUT_GABAB_GABBR1_Hsap	outgroup_human	GABAB	GABBR1	Q9UBS5	UniProtKB/Swiss-Prot	961
+OUT_GABAB_GABBR2_Hsap	outgroup_human	GABAB	GABBR2	O75899	UniProtKB/Swiss-Prot	941
+OUT_CaSR_CASR_Thaele	outgroup_squamate	CaSR	CASR	XP_032070331.1	data/raw/Thamnophis_elegans/proteome.faa	1050
+OUT_GPRC6A_GPRC6A_Thaele	outgroup_squamate	GPRC6A	GPRC6A	XP_032072965.1	data/raw/Thamnophis_elegans/proteome.faa	930
+OUT_mGluR_GRM2_Thaele	outgroup_squamate	mGluR	GRM2	XP_032066543.1	data/raw/Thamnophis_elegans/proteome.faa	874
+OUT_mGluR_GRM7_Thaele	outgroup_squamate	mGluR	GRM7	XP_032066452.1	data/raw/Thamnophis_elegans/proteome.faa	886
+OUT_mGluR_GRM8_Thaele	outgroup_squamate	mGluR	GRM8	XP_032077290.1	data/raw/Thamnophis_elegans/proteome.faa	908
+OUT_GABAB_GABBR1_Thaele	outgroup_squamate	GABAB	GABBR1	XP_032064383.1	data/raw/Thamnophis_elegans/proteome.faa	994
+REF_V2R_Vmn2r1_Mmus	reference_v2r	V2R	Vmn2r1	O70410	UniProtKB (reviewed)	912
+REF_V2R_Vmn2r26_Mmus	reference_v2r	V2R	Vmn2r26	Q6TAC4	UniProtKB (reviewed)	855
+REF_V2R_Vmn2r116_Mmus	reference_v2r	V2R	Vmn2r116	E9Q6I0	UniProtKB (reviewed)	856

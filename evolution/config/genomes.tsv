@@ -1,0 +1,14 @@
+species	genome
+Eublepharis_macularius	data/raw/Eublepharis_macularius/Eublepharis_genome.fna
+Correlophus_ciliatus	data/raw/Correlophus_ciliatus/genome.fna
+Podarcis_muralis	data/raw/Podarcis_muralis/genome.fna
+Rhineura_floridana	data/raw/Rhineura_floridana/genome.fna
+Anolis_carolinensis	data/raw/0_synvoy_targets/Anolis_genome.fna
+Pogona_vitticeps	data/raw/Pogona_vitticeps/Pogona_genome.fna
+Furcifer_pardalis	data/raw/Furcifer_pardalis/Furcifer_genome.fna
+Heloderma_suspectum	data/raw/Heloderma_suspectum/genome.fna
+Rhinotyphlops_lalandei	data/raw/Rhinotyphlops_lalandei/genome.fa
+Liasis_olivaceus	data/raw/Liasis_olivaceus/genome.fna
+Crotalus_adamanteus	data/raw/Crotalus_adamanteus/genome.fa
+Naja_naja	data/raw/Naja_naja/genome.fa
+Thamnophis_elegans	data/raw/Thamnophis_elegans/Thamnophis_genome.fa

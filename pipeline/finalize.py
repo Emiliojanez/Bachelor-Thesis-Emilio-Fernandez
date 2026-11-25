@@ -1,22 +1,30 @@
 #!/usr/bin/env python3
 """
-finalize.py — assemble the final reliable, genome-traceable V2R intact set,
-deduped by CANDIDATE so skill and manual sources never double-count.
+finalize.py — build the final intact V2R set of one species.
 
-Every intact gene is keyed by its candidate number (chimera splits get one each;
-unique loci use their single candidate; PASS/trusted loci use their backfilled
-candidate). Protein source priority per gene:
-    your IGV extraction (by candidate or locus_id)  >  5'-fixed  >  trusted  >  skill .faa
-QC (sequence level): M-start, no internal stop, length 700-950.
+One protein per intact gene. Genes are identified by candidate number, so a gene
+found both automatically and by hand is counted once.
 
-Outputs (triage/):
-  <Species>_v2r_final.faa     one protein per intact gene, header carries cand + coords + source
-  finalize_report.tsv         candidate, locus, in_sheet, source, qc  (your skill-vs-manual audit)
-Prints the count, the provenance split, and the genes still needing a clean protein.
+Which genes:
+  - every locus you called "intact" in the review sheet (curation_log.tsv)
+  - plus every automatic intact protein (v2r_intact_trusted.faa = triage PASS +
+    5'-fixed), unless you reviewed that locus and called it something else.
+    Your call always wins.
+
+Which protein for each gene (first available):
+  your IGV/Geneious extraction > 5'-fixed > triage PASS > Stage-1 output
+  In the header every non-manual protein is labelled src=skill/trusted.
+
+QC: excluded only if there is no protein or it has an internal stop.
+No M and length outside 400-1100 aa are recorded as flags, not excluded.
+
+Outputs -> triage/
+  <Species>_v2r_final.faa   >cand_N scaffold:start-end(strand) src=IGV|skill/trusted
+                            (coordinates = candidate span from genes.bed, not exons)
+  finalize_report.tsv       one row per gene: source, QC result
 
 Usage:
-  python finalize.py Eublepharis_macularius --base /mnt/c/Users/emili/Desktop/prakt_arbeit \
-      [--igv your_igv_extractions.faa]
+  python finalize.py <Species> --sheet .../triage/curation_log.tsv --igv <extractions.faa>
 """
 import argparse, csv, glob, os, re
 from collections import Counter
@@ -44,6 +52,12 @@ def read_fasta(p):
     return d
 
 def ncand(c):
+    """Reduce every way a candidate is written to one form: cand_N (+ _2 for the
+    second gene of a split chimera).
+       cand_00208, Heloderma_suspectum_cand_0208, protein208 -> cand_208
+    The Geneious form works only because proteins were named proteinN with
+    N = candidate number.
+    """
     c = c or ""
     m = re.search(r"cand_0*(\d+)(_\d+)?", c)            # cand_00208 -> cand_208 ; cand_00207_2 -> cand_207_2 (chimera split)
     if m: return f"cand_{int(m.group(1))}{m.group(2) or ''}"
@@ -51,7 +65,7 @@ def ncand(c):
     if m: return f"cand_{int(m.group(1))}{m.group(2) or ''}"
     return None
 
-# ---- model sequences by locus_id (trusted first, 5'-fixed overrides) ----
+# model sequences by locus_id
 seq = {}
 for p in ([f"{TDIR}/v2r_intact_trusted.faa"] + sorted(glob.glob(f"{FIN}/*intact*batch*.faa"))
           + [f"{FIN}/v2r_fragments.faa", f"{FIN}/v2r_pseudogenes_final.faa", f"{TDIR}/_all_proteins.faa"]):
@@ -60,7 +74,7 @@ for p in ([f"{TDIR}/v2r_intact_trusted.faa"] + sorted(glob.glob(f"{FIN}/*intact*
 if os.path.exists(f"{TDIR}/v2r_5prime_fixed.faa"):
     seq.update(read_fasta(f"{TDIR}/v2r_5prime_fixed.faa"))
 
-# ---- your IGV extractions, indexed by BOTH candidate and locus_id ----
+# IGV extractions, indexed by candidate and locus_id
 igv = {}
 if a.igv and os.path.exists(a.igv):
     for k, v in read_fasta(a.igv).items():
@@ -68,7 +82,7 @@ if a.igv and os.path.exists(a.igv):
         nc = ncand(k)
         if nc: igv[nc] = v
 
-# ---- candidate <-> coords (genes.bed) and locus -> candidate (triage.tsv) ----
+# candidate <-> coords (genes.bed) and locus -> candidate (triage.tsv) 
 coord = {}
 for ln in open(f"{CAND}/genes.bed"):
     f = ln.rstrip("\n").split("\t")
@@ -79,7 +93,7 @@ if os.path.exists(tri):
     for r in csv.DictReader(open(tri), delimiter="\t"):
         loc2cand[r["locus_id"]] = ncand(r.get("cands", "").split(";")[0])
 
-# ---- parse the sheet: intact genes keyed by candidate ----
+# intact genes keyed by candidate, parsing the sheet
 lines = open(sheet, encoding="utf-8").read().replace("\r", "").split("\n")
 hdr = lines[0].split("\t"); ix = lambda n: hdr.index(n) if n in hdr else -1
 iL, iC, iF = ix("locus_id"), ix("cands"), ix("final_call")
@@ -100,14 +114,14 @@ for ln in lines[1:]:
     elif call in ("fragment", "pseudogene", "artifact"):
         demoted.add(cand or locus); demoted.add(locus)
 
-# ---- add trusted PASS/5'-fix loci not already present (human demotion overrides auto-PASS) ----
+# add trusted PASS/5'-fix loci not already present | Human always demotes auto-PASS
 for k in read_fasta(f"{TDIR}/v2r_intact_trusted.faa"):
     cand = loc2cand.get(k)
     if (cand or k) in genes or (cand or k) in demoted or k in demoted:
         continue
     put(cand or k, k, cand, False)
 
-# ---- source + QC each gene ----
+# source + QC every gene
 def qc(p):
     # hard exclude only real defects; length/no-M are non-fatal flags (InterPro-confirmed genes kept)
     if not p: return "no-seq"

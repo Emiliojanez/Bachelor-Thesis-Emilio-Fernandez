@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
 """
-fix_5prime.py — conservative 5' recovery of no-M V2R models.
+fix_5prime.py — recover missing start codons.
 
-For INSPECT loci flagged 'no M-start' that already carry both domains, walk IN-FRAME
-UPSTREAM from the model's translation start to the nearest ATG (within a window, no
-intervening stop). Accept the re-translated ORF ONLY if it is M-started, stop-free,
-and full-length (>= minlen). gap-0 (ambiguous start-loss) and cases with no clean
-upstream ATG stay in INSPECT — we never search downstream, so a lost start codon is
-never silently "rescued".
+Many miniprot models begin a few codons after the real start, so the protein has
+no M. For INSPECT loci that have both domains but no M, this script reads up to
+--window nt (180 = 60 aa) upstream of the model's first codon, in the same frame.
+It takes the most upstream ATG with no stop codon between it and the model and
+prepends that stretch to the stored protein. Accepted only if the result is
+750-950 aa.
 
-Run --validate FIRST: it reconstructs N PASS proteins from genome+GFF and compares to
-the stored sequences, proving the frame handling is correct before any fix is trusted.
+It never reads downstream and never crosses an intron: a stop before any ATG
+leaves the locus in INSPECT for manual curation.
 
-Outputs (triage/):  v2r_5prime_fixed.faa   fix5_report.tsv
-Nothing destructive — you merge the fixed FASTA into the trusted set explicitly.
+Run --validate N first: it rebuilds N PASS proteins from genome + GFF and checks
+that they match the stored ones, i.e. that the frame handling is right.
 
-Usage:
-  python fix_5prime.py Eublepharis_macularius --base /mnt/c/Users/emili/Desktop/prakt_arbeit --validate 40
-  python fix_5prime.py Eublepharis_macularius --base /mnt/c/Users/emili/Desktop/prakt_arbeit
+Outputs -> triage/v2r_5prime_fixed.faa, triage/fix5_report.tsv
+Next:   promote_5prime.py adds the fixed proteins to the trusted set.
 """
 import argparse, csv, os, re, sys
 
@@ -39,7 +38,7 @@ gfa = next((f"{GENDIR}/{x}" for x in os.listdir(GENDIR) if x.endswith((".fna", "
 if not gfa or not os.path.exists(gfa + ".fai"):
     sys.exit(f"!! need genome .fna + .fai in {GENDIR}")
 
-# ---------- genome random access via .fai ----------
+# Genome access
 def load_fai(p):
     fai = {}
     for ln in open(p):
@@ -69,7 +68,7 @@ CODON = {a1 + b + c: _aa[i * 16 + j * 4 + k]
 def translate(nt):
     return "".join(CODON.get(nt[i:i+3], "X") for i in range(0, len(nt) - 2, 3))
 
-# ---------- parse models_clean.gff for wanted models ----------
+# parsing the wanted models (gff)
 def parse_models(gff, wanted):
     m = {}
     for ln in open(gff):
@@ -100,7 +99,11 @@ def coding_seq(g, model):
     return seq[phase:]
 
 def upstream_seq(g, model, window):
-    """window nt immediately 5' of the translation start, in coding orientation."""
+    """Up to `window` nt just before the model's first codon, in gene orientation.
+
+    First codon = first exon start + phase ('+' strand), or first exon end - phase
+    ('-' strand). Returns (sequence, genomic position of that first codon).
+    """
     cds = cds_in_coding_order(model)
     if model["strand"] == "+":
         start = cds[0][0] + cds[0][2]                 # genomic 1-based translation start
@@ -109,7 +112,8 @@ def upstream_seq(g, model, window):
         start = cds[0][1] - cds[0][2]
         return rc(g.fetch(model["scaf"], start + 1, start + window)), start
 
-# ---------- load triage + stored proteins ----------
+# Loading triage and stored proteins
+
 tri = list(csv.DictReader(open(f"{TDIR}/triage.tsv"), delimiter="\t"))
 prot = {}
 apath = f"{TDIR}/_all_proteins.faa"
@@ -124,7 +128,7 @@ if os.path.exists(apath):
 
 g = Genome(gfa)
 
-# ---------- validate mode ----------
+# Validating mode
 if a.validate:
     pass_rows = [r for r in tri if r["bucket"] == "PASS" and r["model_id"]][:a.validate]
     models = parse_models(GFF, {r["model_id"] for r in pass_rows})
@@ -144,12 +148,17 @@ if a.validate:
           f"({'FRAME OK' if ok==len(pass_rows) else 'CHECK MISMATCHES'})")
     sys.exit(0)
 
-# ---------- fix mode ----------
+# Targets: INSPECT loci whose reason contains "no M-start" (text written by triage_v2r.py)
+# with one 7tm_3 and an ANF. Values are strings because they come from a TSV.
 targets = [r for r in tri if r["bucket"] == "INSPECT" and "no M-start" in r["reason"]
            and r["n_7TM"] == "1" and (r["n_ANF"].isdigit() and int(r["n_ANF"]) >= 1)]
 models = parse_models(GFF, {r["model_id"] for r in targets if r["model_id"]})
 
 fixed, report = [], []
+
+# Scan from the far end towards the model. The first ATG whose stretch up to
+# the model has no stop is the most upstream possible start. If it makes the
+# protein too long, try the next ATG closer in.
 for r in targets:
     m = models.get(r["model_id"])
     if not m or not m["cds"]:

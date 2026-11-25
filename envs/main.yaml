@@ -1,0 +1,16 @@
+name: thesis
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - snakemake-minimal
+  - busco
+  - hmmer
+  - mafft
+  - miniprot
+  - diamond
+  - biopython
+  - pandas
+  - pip

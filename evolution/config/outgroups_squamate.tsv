@@ -1,0 +1,7 @@
+family	gene	accession	species_code	source_file	expected_product
+CaSR	CASR	XP_032070331.1	Thaele	data/raw/Thamnophis_elegans/proteome.faa	extracellular calcium-sensing receptor [
+GPRC6A	GPRC6A	XP_032072965.1	Thaele	data/raw/Thamnophis_elegans/proteome.faa	G-protein coupled receptor family C group 6 member A [
+mGluR	GRM2	XP_032066543.1	Thaele	data/raw/Thamnophis_elegans/proteome.faa	metabotropic glutamate receptor 2 [
+mGluR	GRM7	XP_032066452.1	Thaele	data/raw/Thamnophis_elegans/proteome.faa	metabotropic glutamate receptor 7 [
+mGluR	GRM8	XP_032077290.1	Thaele	data/raw/Thamnophis_elegans/proteome.faa	metabotropic glutamate receptor 8 [
+GABAB	GABBR1	XP_032064383.1	Thaele	data/raw/Thamnophis_elegans/proteome.faa	gamma-aminobutyric acid type B receptor subunit 1 [

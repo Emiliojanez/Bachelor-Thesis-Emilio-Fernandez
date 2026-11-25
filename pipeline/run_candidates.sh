@@ -1,10 +1,9 @@
 #!/bin/bash
 # run_candidates.sh <Genus_species>
-# Per-organism V2R candidate generation with FROZEN parameters (identical for all organisms).
+# Generating candidate loci per organism with frozen parameters
+# Based on mmseqs search and miniprot models
 # Produces: loci.keep.bed, genes.bed (candidates), models, domain tables, <Species>_candidates.tsv
 #
-# TEST ON ONE ORGANISM (e.g. Naja_naja) FIRST, verify the candidate count + recall,
-# THEN batch the rest. Do not tweak params between organisms.
 
 set -euo pipefail
 SP="${1:?usage: run_candidates.sh <Genus_species>}"
@@ -18,19 +17,19 @@ SCRIPTS="$ROOT/workflow/scripts"
 OUTROOT="$ROOT/annotation/candidates"
 export TMPDIR="$ROOT/tmp"; mkdir -p "$TMPDIR"
 
-# ---- frozen params (identical for every organism) ----
+# Frozen parameters
 SENS=7.5; EVAL=1e-5; MINID=0.3; SPLIT=6G       # mmseqs
 OUTN=1000; OUTS=0.5                            # miniprot
 MAXLEN=35000; FRAC=0.5                         # collapse
 
-# ---- locate inputs ----
+# Locating the input
 d="$GENOMES/$SP"
 GENOME="$d/genome.fa"; [ -f "$GENOME" ] || GENOME="$d/genome.fna"
 [ -f "$GENOME" ] || { echo "!! no genome (genome.fa or genome.fna) in $d"; exit 1; }
 OUT="$OUTROOT/$SP"; mkdir -p "$OUT"
 echo "== $SP == genome: $GENOME"
 
-# ---- 1. mmseqs -> candidate loci ----
+# mmseqs search based on 870 sequence query -> Candidate loci
 mmseqs createdb "$GENOME" "$OUT/genomeDB" >/dev/null
 mmseqs createdb "$QUERY"  "$OUT/queryDB"  >/dev/null
 mmseqs search  "$OUT/queryDB" "$OUT/genomeDB" "$OUT/resDB" "$TMPDIR/mm_$SP" \
@@ -41,23 +40,23 @@ awk 'BEGIN{OFS="\t"} {s=($7<$8?$7:$8); e=($7>$8?$7:$8); print $2,s,e,$10}' "$OUT
    | sort -k1,1 -k2,2n > "$OUT/hits.bed"
 bedtools merge -d 20000 -c 4 -o count,max -i "$OUT/hits.bed" | awk '$4>=3' > "$OUT/loci.keep.bed"
 
-# ---- 2. miniprot -> models ----
+# Miniprot model generation
 miniprot -t4 --gff --outn=$OUTN --outs=$OUTS "$GENOME" "$QUERY" > "$OUT/models.gff"
 grep -v '^#' "$OUT/models.gff" > "$OUT/models_clean.gff"
 awk -F'\t' '$3=="mRNA"{print $1"\t"$4-1"\t"$5"\t"$6"\t"$9"\t"$7}' "$OUT/models_clean.gff" \
    | sort -k1,1 -k2,2n > "$OUT/mrna.bed"
 
-# ---- 3. collapse -> candidates ----
+# Collapsing the models to reasonable candidates only based on length
 python "$SCRIPTS/collapse_models.py" "$OUT/mrna.bed" --maxlen $MAXLEN --frac $FRAC > "$OUT/genes.bed"
 
-# ---- 4. translate + domains ----
+# Translating the models and getting a preliminary sequence per loci
 gffread "$OUT/models_clean.gff" -g "$GENOME" -y "$OUT/models_prot.faa" 2>/dev/null
 samtools faidx "$GENOME"
 hmmsearch --cut_ga --domtblout "$OUT/dom_7tm.tbl"   "$HMMDIR/PF00003.hmm" "$OUT/models_prot.faa" >/dev/null
 hmmsearch --cut_ga --domtblout "$OUT/dom_anf.tbl"   "$HMMDIR/PF01094.hmm" "$OUT/models_prot.faa" >/dev/null
 hmmsearch --cut_ga --domtblout "$OUT/dom_ncd3g.tbl" "$HMMDIR/PF07562.hmm" "$OUT/models_prot.faa" >/dev/null
 
-# ---- 5. domain-aware candidate TSV ----
+# Domain aware candidates, generates a tsv
 python "$SCRIPTS/build_candidates_tsv.py" "$SP" \
    "$OUT/genes.bed" "$OUT/models_clean.gff" "$OUT/models_prot.faa" \
    "$OUT/loci.keep.bed" "$GENOME.fai" \
@@ -67,7 +66,7 @@ rm -f "$OUT"/genomeDB* "$OUT"/queryDB* "$OUT"/resDB*
 rm -rf "$TMPDIR/mm_$SP"
  
 
-# ---- 5b. neat Geneious tracks: consolidated mmseqs hits + distinct exons ----
+# Files meant for IGV visualization, generates readable input from messy inputs
 { echo "##gff-version 3"
   awk 'BEGIN{OFS="\t"} {s=($7<$8?$7:$8); e=($7>$8?$7:$8); print $2,s,e,$10}' "$OUT/hits.m8" \
    | sort -k1,1 -k2,2n | bedtools merge -d 0 -c 4 -o count,max -i - \
@@ -80,7 +79,7 @@ rm -rf "$TMPDIR/mm_$SP"
 } > "$OUT/exons_merged.gff3"
  
 
-# ---- 6. cleanup large mmseqs intermediates (keep only small outputs) ----
+# Cleanup of messy mmseq intermediates.
 rm -f "$OUT"/genomeDB* "$OUT"/queryDB* "$OUT"/resDB*
 rm -rf "$TMPDIR/mm_$SP"
  

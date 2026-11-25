@@ -1,0 +1,6 @@
+date: 2026-11-14T22:19:34+01:00
+dataset: v2r_intact_v1.faa  md5 d60b32369a4a73f174bb4488b359c5c9
+outgroups: md5 1de9fc88e5c985a47f79758a9dc2f8ff
+mafft: v7.526 (2024/Apr/26)   | mafft --auto
+trimal: trimAl v1.5.rev0 build[2024-05-27]   | trimal -gappyout
+FastTree: Detailed usage for FastTree 2.1.11 Double precision (No SSE3):   | FastTree -lg -gamma

@@ -7,7 +7,7 @@ Rhineura_floridana	amphisbaenian	fossorial	418	pipeline	final	Rhineura_floridana
 Anolis_carolinensis	iguanian	visual ambush	49	full_manual	final	Anolis_v2r_intact_final.faa
 Pogona_vitticeps	iguanian	visual, omnivore	165	full_manual	final	Pogona_vitticeps_v2r_final.faa
 Furcifer_pardalis	iguanian	visual ambush (chameleon)	37	full_manual	final	Furcifer_v2r_intact_final.faa
-Varanus_komodoensis	anguimorph	active forager	-	pipeline	pending	-
+Varanus_komodoensis	anguimorph	active forager	-	pipeline	not curated (assembly breaks the V2R array; see decisions log 2026-11-14)	-
 Heloderma_suspectum	anguimorph	active forager	883	pipeline	final (EXCEPTIONAL: ~2x published squamate max; QC-clean but validate before use)	Heloderma_suspectum_v2r_final.faa
 Rhinotyphlops_lalandei	snake (scolecophidian)	blind fossorial	572	pipeline	final	Rhinotyphlops_lalandei_v2r_final.faa
 Liasis_olivaceus	snake (python)	nocturnal ambush	615	pipeline	final	Liasis_olivaceus_v2r_final.faa

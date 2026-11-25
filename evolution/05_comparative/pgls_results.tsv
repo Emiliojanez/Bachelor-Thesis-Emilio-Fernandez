@@ -1,0 +1,46 @@
+question	variant	n	tree	lambda	slope_log10_count	se	t	p	fold_change_per_unit
+Q2 foraging mode	main: 12 comparable species	12	species_timetree.nwk	1 (Brownian)	0.215	0.186	1.15	0.276	1.64
+Q2 foraging mode	main: 12 comparable species	12	species_timetree.nwk	ML = 1.00	0.215	0.186	1.15	0.276	1.64
+Q2 foraging mode	main: 12 comparable species	12	species_timetree.nwk	0 (no phylogeny)	0.445	0.22	2.02	0.0705	2.78
+Q2 foraging mode	main: 12 comparable species	12	Grafen branch lengths	1 (Brownian)	0.141	0.186	0.76	0.467	1.38
+Q2 foraging mode	main: 12 comparable species	12	Grafen branch lengths	ML = 0.00	0.445	0.22	2.02	0.0705	2.78
+Q2 foraging mode	inclusive counts	12	species_timetree.nwk	1 (Brownian)	0.211	0.188	1.13	0.2863	1.63
+Q2 foraging mode	inclusive counts	12	species_timetree.nwk	ML = 1.00	0.211	0.188	1.13	0.2863	1.63
+Q2 foraging mode	inclusive counts	12	species_timetree.nwk	0 (no phylogeny)	0.44	0.222	1.99	0.0751	2.76
+Q2 foraging mode	inclusive counts	12	Grafen branch lengths	1 (Brownian)	0.138	0.188	0.73	0.4802	1.37
+Q2 foraging mode	inclusive counts	12	Grafen branch lengths	ML = 0.00	0.44	0.222	1.99	0.0751	2.76
+Q2 foraging mode	Liasis coded AC	12	species_timetree.nwk	1 (Brownian)	0.299	0.181	1.65	0.1302	1.99
+Q2 foraging mode	Liasis coded AC	12	species_timetree.nwk	ML = 0.00	0.562	0.196	2.87	0.0167	3.65
+Q2 foraging mode	Liasis coded AC	12	species_timetree.nwk	0 (no phylogeny)	0.562	0.196	2.87	0.0167	3.65
+Q2 foraging mode	Liasis coded AC	12	Grafen branch lengths	1 (Brownian)	0.185	0.188	0.98	0.3486	1.53
+Q2 foraging mode	Liasis coded AC	12	Grafen branch lengths	ML = 0.00	0.562	0.196	2.87	0.0167	3.65
+Q2 foraging mode	without the two fossorial species	10	species_timetree.nwk	1 (Brownian)	0.199	0.221	0.9	0.3954	1.58
+Q2 foraging mode	without the two fossorial species	10	species_timetree.nwk	ML = 1.00	0.199	0.221	0.9	0.3954	1.58
+Q2 foraging mode	without the two fossorial species	10	species_timetree.nwk	0 (no phylogeny)	0.449	0.274	1.64	0.1398	2.81
+Q2 foraging mode	without the two fossorial species	10	Grafen branch lengths	1 (Brownian)	0.141	0.216	0.65	0.5326	1.38
+Q2 foraging mode	without the two fossorial species	10	Grafen branch lengths	ML = 0.00	0.449	0.274	1.64	0.1398	2.81
+Q2 foraging mode	with Naja (lower bound)	13	species_timetree.nwk	1 (Brownian)	0.139	0.18	0.77	0.4551	1.38
+Q2 foraging mode	with Naja (lower bound)	13	species_timetree.nwk	ML = 1.00	0.139	0.18	0.77	0.4551	1.38
+Q2 foraging mode	with Naja (lower bound)	13	species_timetree.nwk	0 (no phylogeny)	0.406	0.206	1.97	0.0749	2.55
+Q2 foraging mode	with Naja (lower bound)	13	Grafen branch lengths	1 (Brownian)	0.151	0.201	0.75	0.468	1.42
+Q2 foraging mode	with Naja (lower bound)	13	Grafen branch lengths	ML = 0.00	0.406	0.206	1.97	0.0749	2.55
+Q3 baseline TFR	main: species-level values only	7	species_timetree.nwk	1 (Brownian)	0.897	0.342	2.62	0.0468	7.89
+Q3 baseline TFR	main: species-level values only	7	species_timetree.nwk	ML = 0.00	1.029	0.299	3.45	0.0183	10.69
+Q3 baseline TFR	main: species-level values only	7	species_timetree.nwk	0 (no phylogeny)	1.029	0.299	3.45	0.0183	10.69
+Q3 baseline TFR	main: species-level values only	7	Grafen branch lengths	1 (Brownian)	0.911	0.39	2.34	0.0666	8.14
+Q3 baseline TFR	main: species-level values only	7	Grafen branch lengths	ML = 0.00	1.029	0.299	3.45	0.0183	10.69
+Q3 baseline TFR	plus genus/family-level values	10	species_timetree.nwk	1 (Brownian)	0.735	0.234	3.14	0.0138	5.43
+Q3 baseline TFR	plus genus/family-level values	10	species_timetree.nwk	ML = 0.00	0.841	0.198	4.25	0.0028	6.94
+Q3 baseline TFR	plus genus/family-level values	10	species_timetree.nwk	0 (no phylogeny)	0.841	0.198	4.25	0.0028	6.94
+Q3 baseline TFR	plus genus/family-level values	10	Grafen branch lengths	1 (Brownian)	0.76	0.278	2.73	0.0257	5.75
+Q3 baseline TFR	plus genus/family-level values	10	Grafen branch lengths	ML = 0.00	0.841	0.198	4.25	0.0028	6.94
+Q3 baseline TFR	plus genus/family-level values, inclusive counts	10	species_timetree.nwk	1 (Brownian)	0.74	0.234	3.16	0.0133	5.49
+Q3 baseline TFR	plus genus/family-level values, inclusive counts	10	species_timetree.nwk	ML = 0.00	0.848	0.197	4.31	0.0026	7.05
+Q3 baseline TFR	plus genus/family-level values, inclusive counts	10	species_timetree.nwk	0 (no phylogeny)	0.848	0.197	4.31	0.0026	7.05
+Q3 baseline TFR	plus genus/family-level values, inclusive counts	10	Grafen branch lengths	1 (Brownian)	0.764	0.28	2.73	0.0258	5.81
+Q3 baseline TFR	plus genus/family-level values, inclusive counts	10	Grafen branch lengths	ML = 0.00	0.848	0.197	4.31	0.0026	7.05
+Q3 baseline TFR	genus-level added, without Liasis (family-level value)	9	species_timetree.nwk	1 (Brownian)	0.78	0.272	2.87	0.024	6.02
+Q3 baseline TFR	genus-level added, without Liasis (family-level value)	9	species_timetree.nwk	ML = 0.00	0.916	0.231	3.96	0.0055	8.23
+Q3 baseline TFR	genus-level added, without Liasis (family-level value)	9	species_timetree.nwk	0 (no phylogeny)	0.916	0.231	3.96	0.0055	8.23
+Q3 baseline TFR	genus-level added, without Liasis (family-level value)	9	Grafen branch lengths	1 (Brownian)	0.793	0.311	2.55	0.0383	6.2
+Q3 baseline TFR	genus-level added, without Liasis (family-level value)	9	Grafen branch lengths	ML = 0.00	0.916	0.231	3.96	0.0055	8.23

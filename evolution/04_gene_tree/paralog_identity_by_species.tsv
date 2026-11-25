@@ -1,0 +1,14 @@
+species	tier	n_proteins	n_with_paralog	median_identity	share_ge_80	share_ge_90	share_ge_95	share_ge_99
+Eublepharis_macularius	comparable	372	372	0.848	0.677	0.306	0.124	0.067
+Correlophus_ciliatus	comparable	417	417	0.924	0.911	0.624	0.35	0.108
+Podarcis_muralis	comparable	465	465	0.895	0.705	0.458	0.189	0.022
+Rhineura_floridana	comparable	418	418	0.816	0.596	0.313	0.206	0.055
+Anolis_carolinensis	comparable	49	49	0.655	0.306	0.122	0.0	0.0
+Pogona_vitticeps	comparable	165	165	0.898	0.703	0.491	0.182	0.0
+Furcifer_pardalis	comparable	37	37	0.922	0.73	0.649	0.189	0.0
+Heloderma_suspectum	comparable	883	883	0.902	0.79	0.511	0.25	0.059
+Rhinotyphlops_lalandei	comparable	571	571	0.915	0.778	0.546	0.282	0.042
+Liasis_olivaceus	comparable	615	615	0.923	0.886	0.646	0.324	0.057
+Crotalus_adamanteus	comparable	468	468	0.924	0.722	0.545	0.415	0.13
+Naja_naja	lower_bound	281	281	0.794	0.463	0.157	0.043	0.0
+Thamnophis_elegans	comparable	432	432	0.888	0.708	0.431	0.213	0.032

@@ -1,0 +1,14 @@
+species	tier	inclusive	strict	strict_locus_clean	foraging_mode	fossorial	baseline_tfr_per_min	tfr_level	prey_chemical_discrimination
+Eublepharis_macularius	comparable	372	358	348	AC	no	5.2	species	yes
+Correlophus_ciliatus	comparable	417	399	389	SW	no	2.0	species	yes
+Podarcis_muralis	comparable	465	443	433	AC	no	4.6	species	yes
+Rhineura_floridana	comparable	418	409	403	AC	yes			yes
+Anolis_carolinensis	comparable	49	45	45	SW	no	1.42	species	no
+Pogona_vitticeps	comparable	165	151	151	SW	no	0.6	species	yes
+Furcifer_pardalis	comparable	37	35	35	SW	no	0	species	no
+Heloderma_suspectum	comparable	883	838	827	AC	no	18.2	species	yes
+Rhinotyphlops_lalandei	comparable	571	525	514	AC	yes			yes
+Liasis_olivaceus	comparable	615	569	563	SW	no	20.6	family	yes
+Crotalus_adamanteus	comparable	468	426	416	SW	no	14.0	genus	yes
+Naja_naja	lower_bound	281	252	248	AC	no			yes
+Thamnophis_elegans	comparable	432	396	391	AC	no	6.4	genus	yes

@@ -1,38 +1,33 @@
 #!/usr/bin/env python3
 """
-render_loci.py — Stage-6 genome-direct per-locus render for a V2R candidate set.
+Per locus render for a v2r candidate set. The idea of this script is to find a reproduceable
+way of tackling a big set of v2r candidates. Mostly claude generated code based on the approach
+that a visual inspecion would follow. What would a script do if it follows what I would do by hand.
+This was implementated after getting different counts from implementing the gene-curation-skill
+on the same genome with the same prompt. 
 
-Implements the procedure the Eublepharis / Furcifer / Thamnophis runs used by hand
-(docs/decisions_log.md, 2026-07-18 entries), as a pinned script:
+  1. Find the miniprot model by exact coordinates in mrna.bed  
 
-  1. exact (scaffold,start,end,strand) match of each candidate into mrna.bed
-     -> model_id   (never the `rep_model` column: it is demonstrably mis-joined)
-  2. CDS exons for that model from models_clean.gff, spliced straight out of the
-     genome FASTA via .fai random access
-  3. phase-aware translation (GFF phase of the first coding exon); if that frame
-     carries internal stops, the other two frames are tried and the best kept
+  2. Cutting the model's coding exons out of the genome and join them
+  
+  3. Phase aware translations; if there are stop codons inside, try the other reading frames and
+  and shifted splice sites
+
   4. 3' stop recovery: a stop-free model that does not end in a stop is extended
-     in-frame downstream (<= --ext3 nt, phase-aware) to the first genomic stop
-  5. per-junction GT-AG canonicity check (Stage 6 splice gate)
-  6. iterative boundary reinvestigation for stop-carrying models: per junction,
-     alternate canonical donor/acceptor pairs within +/- --window nt are tried and
-     the best stop-reducing recut is accepted; repeated until no junction improves
+     in-frame downstream to the first genomic stop
 
-Verdict buckets written (Stage-1 shape only -- triage_v2r.py re-derives the real
-call from HMM architecture + length; these labels are inputs, not verdicts):
+  5. per-junction GT-AG canonicity check (Stage 6 splice gate)
+  
+
+Verdict buckets written. These are later checked and re-derived based on HMM architechture and length
+They serve as inputs, not verdicts
   intact      0 internal stops, terminal stop recovered, >= --minlen aa
   fragment    0 internal stops but no terminal stop found, or below --minlen
   pseudogene  >= 1 internal stop after all recuts (first lesion position cited)
 
-NOTE ON M-START: an M-start is deliberately NOT required here. miniprot models begin
-at the query's aligned start, so only ~23% of models genome-wide carry one; the
-Eublepharis intact set has M on 106 of 247. 5'-completeness is adjudicated downstream
-by triage_v2r.py (no-M -> INSPECT, never PASS) and fix_5prime.py, which is the only
-place allowed to extend a start. Requiring M here would dump the whole set to fragment.
-
-NOTE ON miniprot's models_prot.faa: it renders in-frame stop codons as '.', so every
-model in it looks stop-free. Never read stop counts off it -- this script reads the
-genome.
+! M-start is deliberately not required here, miniprot models often begin at the query's aligned start,
+onlly ~23% of the models genome-wide carry one. 5'-completeness is decided downstream by triage_v2r.py
+and fix_5prime.py. This implementation is based on miniprots tendency to shorten protein starts.
 
 Outputs -> annotation/finals/<Species>/
   <Tag>_v2r_intact_confirmed_batch{N}.faa/.tsv
@@ -53,7 +48,11 @@ import re
 import sys
 from collections import defaultdict
 
-# ---------------------------------------------------------------- genome access
+# accessing the genome
+
+# Standard genetic code. Codons are enumerated in the order T, C, A, G for each
+# position, so _AA lists the amino acids in that order ('*' = stop).
+# translate() returns 'X' for any codon containing N or another unknown base.
 
 COMP = str.maketrans("ACGTNacgtn", "TGCANtgcan")
 _BASES = "TCAG"
@@ -75,7 +74,13 @@ def translate(nt: str) -> str:
 
 
 class Genome:
-    """1-based inclusive random access to a faidx-indexed FASTA."""
+    """Read any stretch of a large FASTA without loading it, using its .fai index.
+
+    .fai columns: name, length, offset (byte where the sequence starts),
+    bases per line, bytes per line (bases + newline).
+    Coordinates are 1-based and inclusive, as in GFF.
+    """
+
 
     def __init__(self, fa: str) -> None:
         self.fh = open(fa, "rb")
@@ -85,6 +90,8 @@ class Genome:
             self.fai[n] = (int(length), int(off), int(lb), int(lw))
 
     def fetch(self, name: str, s: int, e: int) -> str:
+        # byte position of base p = offset + (full lines before p) * bytes per line
+        #                                  + (position of p within its line)
         length, off, lb, lw = self.fai[name]
         s = max(1, s)
         e = min(length, e)
@@ -96,9 +103,10 @@ class Genome:
         return self.fh.read(eb - sb).decode().replace("\n", "").replace("\r", "").upper()
 
 
-# ---------------------------------------------------------------- model handling
 
-Exons = list[tuple[int, int]]  # genomic (start, end) 1-based inclusive, coding order
+# Exons are considered as (start, end), 1-based, listed in CODING order
+# first exon of the gene first. On the minus strand that means descending coordinates
+Exons = list[tuple[int, int]]  
 
 
 def coding_order(exons: Exons, strand: str) -> Exons:
@@ -114,6 +122,10 @@ def spliced(g: Genome, scaf: str, exons: Exons, strand: str, phase: int) -> str:
     return seq[phase:]
 
 
+#For each intron: the first two bases (donor, should be GT) and the last two (AG)
+#read in the gene's direction
+#   + strand:  exon i ...]GT ......... AG[... exon i+1
+#   - strand:  same, but read on the other strand -> fetch, then reverse-complement
 def junction_sites(
     g: Genome, scaf: str, exons: Exons, strand: str
 ) -> list[tuple[str, str]]:
@@ -129,6 +141,13 @@ def junction_sites(
         out.append((donor, acceptor))
     return out
 
+"""Move the splice sites of intron i (between exon i and exon i+1).
+
+A positive shift moves a site downstream in the gene's direction:
+    d_shift = +3  -> exon i becomes 3 bases longer
+    a_shift = +3  -> exon i+1 becomes 3 bases shorter
+Works the same on both strands; the coordinate arithmetic is mirrored for '-'.
+"""
 
 def shift_junction(exons: Exons, strand: str, i: int, d_shift: int, a_shift: int) -> Exons:
     """Move intron i's donor by d_shift and acceptor by a_shift, in coding orientation."""
@@ -147,6 +166,10 @@ def n_internal_stops(prot: str) -> int:
     return core.count("*")
 
 
+# Candidates are compared as (stops, not_declared_phase, frame):
+# fewest internal stops wins; on a tie the frame given in the GFF wins.
+# If the declared frame already has no stops, the others are not tried.
+
 def best_frame(g: Genome, scaf: str, exons: Exons, strand: str, phase: int) -> tuple[int, str]:
     """Translate at the GFF phase; fall back to the other two frames if it has stops."""
     base = spliced(g, scaf, exons, strand, 0)
@@ -162,7 +185,13 @@ def best_frame(g: Genome, scaf: str, exons: Exons, strand: str, phase: int) -> t
     assert best is not None
     return best[2], best[3]
 
+"""If the protein has no stop codon at its end, read on into the genome
+(up to `ext` nt past the last exon, same frame) until the first stop.
 
+Assumes the model is only cut short inside its last exon. If the real gene
+has a further exon after an intron, this finds a stop in the intron instead.
+The exon coordinates are not extended; only the protein is.
+"""
 def extend_3prime(
     g: Genome, scaf: str, exons: Exons, strand: str, frame: int, prot: str, ext: int
 ) -> tuple[str, bool]:
@@ -183,6 +212,20 @@ def extend_3prime(
     return prot + add[: add.index("*") + 1], True
 
 
+"""Try to remove internal stops by moving splice sites.
+
+For each intron in turn:
+    - list every donor position within +/- window nt that reads GT,
+    and every acceptor position that reads AG
+    - try all donor x acceptor combinations, re-translate (best frame)
+    - keep the combination with the fewest stops, if fewer than now
+Repeat over all introns until nothing improves (max `max_rounds` rounds)
+or no stops are left.
+
+The only criterion is "fewer stop codons". A recut can therefore produce a
+stop-free protein that is still wrong; the domain test in triage_v2r.py is
+the safeguard.
+"""
 def recut(
     g: Genome, scaf: str, exons: Exons, strand: str, phase: int, window: int, max_rounds: int = 6
 ) -> tuple[Exons, int, str, int]:
@@ -235,7 +278,7 @@ def recut(
     return exons, frame, prot, fixes
 
 
-# ---------------------------------------------------------------- main
+# MAIN
 
 def read_tsv(path: str) -> list[dict[str, str]]:
     with open(path) as fh:
@@ -274,7 +317,13 @@ def main() -> None:
         sys.exit(f"!! need genome fasta + .fai in {gen_dir}")
     g = Genome(gfa)
 
-    # --- 1. candidate -> model_id by exact coordinate match into mrna.bed -------
+    # 1. Candidate -> model_id
+        # mrna.bed (made by run_candidates.sh) is NOT standard BED6. Its columns are:
+        #   scaffold, start, end, miniprot score, GFF attributes (ID=...), strand
+        # A candidate is matched to models with EXACTLY the same span and strand.
+        # If its rep_model is among those models it is used; otherwise the model with
+        # the highest miniprot score (max(hits) compares the score first).
+        # rep_model alone is never trusted: it can point to a model from another locus.
     bed: dict[tuple[str, int, int, str], list[tuple[int, str]]] = defaultdict(list)
     for ln in open(f"{cand_dir}/mrna.bed"):
         f = ln.rstrip("\n").split("\t")
@@ -296,7 +345,9 @@ def main() -> None:
         mid = r.get("rep_model") if r.get("rep_model") in ids else max(hits)[1]
         picked.append({"row": r, "model": mid})
 
-    # --- 2. CDS exons for the selected models ---------------------------------
+    # CDS exons from selected models
+    # GFF column 8 (index 7) is the phase: how many bases of this exon to skip
+    # before the first complete codon.
     wanted = {p["model"] for p in picked if p["model"]}
     models: dict[str, dict[str, object]] = {}
     for ln in open(f"{cand_dir}/models_clean.gff"):
@@ -309,7 +360,9 @@ def main() -> None:
         d = models.setdefault(m.group(1), {"scaf": f[0], "strand": f[6], "cds": []})
         d["cds"].append((int(f[3]), int(f[4]), int(f[7]) if f[7] in ("0", "1", "2") else 0))
 
-    # --- 3. render every locus -------------------------------------------------
+    # 3. Render every locus
+    # The phase that matters is that of the FIRST coding exon:
+    # lowest coordinate on '+', highest on '-'.
     def render_one(model_id: str) -> dict[str, object]:
         m = models[model_id]
         scaf, strand = m["scaf"], m["strand"]
@@ -329,7 +382,8 @@ def main() -> None:
             "sites": sites, "noncanon": noncanon, "n_exons": len(exons),
         }
 
-    # --- render mode -----------------------------------------------------------
+    # Debug view: print exon by exon (DNA, protein, splice sites) for ONE locus,
+    # using exactly the same steps as the batch run. Used to check a locus by eye.
     if a.render:
         target = a.render
         for p in picked:
@@ -363,7 +417,12 @@ def main() -> None:
             return
         sys.exit(f"locus {target} not found")
 
-    # --- batch mode ------------------------------------------------------------
+    # Classification (a proposal; triage_v2r.py decides):
+    #   intact      no internal stop, ends in a stop, >= --minlen aa (350)
+    #   fragment    no internal stop, but no final stop found or shorter than --minlen
+    #   pseudogene  internal stop(s) left after all repairs
+    # An intact protein without an M start is allowed here on purpose (see docstring).
+
     intact, frags, pseudo, audit, no_model = [], [], [], [], []
     for n, p in enumerate(picked, 1):
         r = p["row"]
@@ -423,7 +482,11 @@ def main() -> None:
         if n % 100 == 0:
             print(f"  ... {n}/{len(picked)}", file=sys.stderr, flush=True)
 
-    # --- 4. write the deliverables --------------------------------------------
+    # Output files copy the layout of the original annotation-skill output
+    # (batches of 100, a members_collapsed column) so that triage_v2r.py and
+    # finalize.py read skill runs and script runs the same way.
+    # members_collapsed always holds one candidate here; the column is kept for that layout
+    
     def dump(path: str, rows: list[tuple[dict, str]], cols: list[str]) -> None:
         with open(path + ".tsv", "w") as fh:
             fh.write("\t".join(cols) + "\n")

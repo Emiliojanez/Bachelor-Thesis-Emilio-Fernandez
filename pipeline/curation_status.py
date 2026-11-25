@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
 """
-curation_status.py — the human-review tracker that sits on top of triage_v2r.py.
+curation_status.py — track the manual review of one species.
 
-Keeps a PERSISTENT curation_log.tsv (your calls) separate from triage.tsv (the
-machine output, regenerated each run). On every call it:
-  * seeds the log the first time with every locus that needs eyes — all INSPECT
-    loci, plus a random spot-check sample of PASS and of FAIL;
-  * merges in any NEW INSPECT loci if you re-ran triage after recalibrating,
-    WITHOUT touching rows you already reviewed;
-  * writes todo.tsv + todo.gff (only the not-yet-reviewed loci) for IGV;
-  * prints where you are and the current intact tally.
+How to use it:
+  1. run it -> todo.tsv (+ todo.gff for IGV) lists every locus not yet reviewed
+  2. fill in todo.tsv: reviewed=Y, final_call, notes (cands for chimera splits)
+  3. run it again -> your calls are copied into curation_log.tsv; todo.tsv shrinks
+curation_log.tsv is the permanent record. todo.tsv is rewritten on every run.
+triage.tsv (machine output) is never edited.
 
-You edit ONLY curation_log.tsv: set reviewed=Y and final_call for each locus.
-final_call vocabulary: intact | pseudogene | fragment | artifact | chimera
+Who is reviewed: all INSPECT loci, plus a random sample of 20 PASS and 15 FAIL
+loci (seed 1, so always the same sample) to check the automatic buckets.
+final_call: intact | pseudogene | fragment | artifact | chimera
 
-Usage:
-  python curation_status.py Eublepharis_macularius --base /mnt/c/Users/emili/Desktop/prakt_arbeit
+Loci repaired by fix_5prime.py are marked reviewed=Y, intact, note "fix5_auto"
+by promote_5prime.py: automatic, not human.
 """
+
 import argparse, csv, os, random, sys
 from collections import Counter
 
@@ -78,12 +78,12 @@ else:
     for lid in random.sample(fails, min(args.fail_sample, len(fails))):
         log[lid] = log_row(tri[lid], "FAIL_spotcheck")
 
-# add any new INSPECT loci not yet tracked (e.g. after recalibration); keep reviewed rows intact
+# add any new INSPECT loci not yet tracked; keep reviewed rows intact
 for lid, r in tri.items():
     if r["bucket"] == "INSPECT" and lid not in log:
         log[lid] = log_row(r, "INSPECT")
 
-# ---- ingest reviews you filled directly in todo.tsv (e.g. edited in a spreadsheet) ----
+# ingest reviews filled in todo.tsv
 todo_prev = f"{OUT}/todo.tsv"
 if os.path.exists(todo_prev):
     with open(todo_prev) as fh:
@@ -93,24 +93,28 @@ if os.path.exists(todo_prev):
             recs = [(r.get("locus_id", "").strip(), r.get("reviewed", "").strip(),
                      r.get("final_call", "").strip(), r.get("notes", "").strip(), r.get("cands", "").strip())
                     for r in csv.DictReader(fh, delimiter="\t")]
-        else:                                            # spreadsheet dropped the header -> read by position
+        else:          
+            # header lost in a spreadsheet: read by position.
+            # Positions follow LOG_COLS: cands=6, reviewed=11, final_call=12, notes=13.
+            # Change LOG_COLS -> change these.
             recs = [(f[0].strip(), f[11].strip(), f[12].strip(),
                      f[13].strip() if len(f) > 13 else "", f[6].strip() if len(f) > 6 else "")
                     for f in csv.reader(fh, delimiter="\t") if len(f) >= 13 and f[0].strip()]
     ing = 0
     for lid, rv, fc, nt, cd in recs:
+        # a row counts as reviewed if reviewed=Y OR a final_call is filled in
         if lid in log and (rv.upper() == "Y" or fc):
             log[lid]["reviewed"] = "Y"
             if fc: log[lid]["final_call"] = fc
             if nt: log[lid]["notes"] = nt
-            if cd: log[lid]["cands"] = cd                # preserve your chimera candidate reassignment
+            if cd: log[lid]["cands"] = cd                
             ing += 1
     if ing:
         print(f"[ingested {ing} review(s) you filled in todo.tsv]")
 
 write_tsv(LOG, list(log.values()), LOG_COLS)
 
-# ---- todo = anything in the log not yet reviewed ----
+# todo: anything in the log not yet reviewed
 todo = [r for r in log.values() if str(r.get("reviewed", "N")).strip().upper() != "Y"]
 write_tsv(f"{OUT}/todo.tsv", todo, LOG_COLS)
 todo_models = {r["model_id"] for r in todo if r.get("model_id")}
@@ -122,7 +126,14 @@ if todo_models and os.path.exists(gff):
             if not ln.startswith("#") and any(m in ln for m in todo_models):
                 out.write(ln)
 
-# ---- status ----
+# Running count of intact genes:
+#     all PASS loci
+#   - PASS spot-checks you called something else
+#   + INSPECT loci you called intact (includes fix5_auto)
+#   + FAIL spot-checks you called intact
+# Unsampled PASS and FAIL loci are taken as triage says. The spot-checks
+# estimate how often that is wrong; they are not used to correct the count.
+
 def norm(c): return (c or "").strip().lower()
 tiers = Counter(r["tier"] for r in log.values())
 def progress(tier):
