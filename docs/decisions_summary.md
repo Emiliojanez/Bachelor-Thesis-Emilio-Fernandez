@@ -37,3 +37,5 @@ One line each: what was decided and why. The full reasoning, alternatives and da
 | 2026-11-15 | Foraging mode in two levels, tongue-flick rate as the quantitative trait, both from Baeckens et al. 2017 | Published, comparable across species; the four-part score was dropped |
 | 2026-11-15 | TimeTree for the species tree | No need to infer a species tree |
 | 2026-11-15 | 14 lineages (support ≥ 0.95, ≥ 100 proteins) | Enough detail for one readable figure |
+| 2026-11-26 | Length window 700–950 aa justified by the data (1st–99th percentile of complete proteins: 745–921 aa) | The earlier justification ("as in finalize.py") was wrong |
+| 2026-11-26 | Figures from scripts (`evo_07`), gene-tree figure exported from iTOL | Reproducible figures; the tree view needs iTOL |

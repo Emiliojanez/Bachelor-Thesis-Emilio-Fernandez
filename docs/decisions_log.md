@@ -2128,3 +2128,66 @@ large alignment and tool logs) and `envs/`. `results/v2r_final_counts.tsv`: Vara
 readable or generated and reproducible, and that it is clear which is which.
 
 ---
+
+## 2026-11-26 — Corrections and additions after reviewing the analysis scripts
+
+**Length window (correction of the entry 2026-11-14 "Two definitions of intact").** That entry says the
+700–950 aa window was taken from the QC flag in `finalize.py`. That is wrong: 700–950 appears only in the
+docstring of `finalize.py`; its code flags proteins outside 400–1100 aa. The window is justified by the
+data instead: median length 857 aa; 700–950 aa contains 99.4 % of all 5,173 frozen proteins and matches
+the 1st–99th percentile (745–921 aa) of the 4,873 proteins with a complete domain set (M start, ANF,
+NCD3G, one 7tm_3 covering ≥ 80 %). The window itself is unchanged.
+
+**Vmn2r1-like rule is post hoc.** The rule that an outgroup-free clade around a reference V2R also counts
+as V2R (entry 2026-11-14, "Gene tree result") was added after the first tree was seen. It is justified by
+the positive control (mouse Vmn2r1 is a known V2R), but the methods must say it was added afterwards.
+In the reduced lineage tree the Vmn2r1-like group sits next to CaSR/GPRC6A/T1R with support 0.000 at
+the joining node: its placement among the class C families is unresolved.
+
+**Paralog identity depends on repertoire size.** With more genes, the closest copy is closer by chance
+alone, so identities are only comparable between species of similar repertoire size. To state as a caveat;
+a size-matched subsample (e.g. 35 genes per species, repeated) would control for it.
+
+**Tongue-flick test, robustness.** On the dated tree, leaving out any one of four of the 7 species with
+species-level rates pushes p above 0.05 (Heloderma 0.19, Furcifer 0.16, Podarcis 0.08, Eublepharis 0.07).
+
+**Statistics cross-check.** GLS with Pagel's lambda and Blomberg's K are implemented in
+`evo_05_comparative.py`. Two values should be reproduced with an R package (phylolm or caper; phytools).
+
+**New outputs.** `evo_06b_itol_files.py` (iTOL files for the full tree and a reduced lineage tree) and
+`evo_07_figures.py` (counts per species; repertoire size against tongue-flick rate). The gene-tree figure
+`evolution/06_lineages/gene_tree_itol.png` is an iTOL export (lineage ranges recoloured by hand in iTOL),
+cropped; it is not produced by a script.
+
+**Check that commented scripts still give the same results.** Steps 01, 02, 04c, 04d, 05, 06 and 06b were
+re-run into a scratch folder after the comment edits; all result tables are byte-identical to the
+published ones (step 05 only after fixing a syntax error introduced by the edit, see _local notes).
+
+---
+
+## 2026-11-26 — "skill" labels renamed to render labels; reliability statistic reframed
+
+**Background.** The LLM-based gene-curation skill was tried on *Eublepharis* (run 1). Two runs on the same
+genome with the same prompt gave different results, so Stage 1 was replaced by the deterministic script
+`render_loci.py` (from *Rhinotyphlops* on, and *Eublepharis* run 2). No final set depends on the skill.
+The Stage-1 label in all current triage tables therefore comes from `render_loci.py`, although the
+column was called `skill_label`.
+
+**Change.** The column is now `render_label` in `triage_v2r.py`, `curation_status.py` and the reliability
+script; older tables and logs with `skill_label` are still read (no values are lost when a log is
+rewritten). `tools/skill_reliability.py` became `tools/render_reliability.py`, output
+`results/render_reliability.tsv`, limited to the 13 species of the dataset (Varanus dropped). It now
+measures what the statistic actually is: how far the automatic first pass of `render_loci.py` would be
+off if taken at face value (precision, recall, overcount per species). The old table is kept in `_local/old/`.
+Its Heloderma row differed by 3 loci from the current logs (curation finished after the old table was made).
+In the GitHub export, `work/skill_output/` folders become `work/render_output/`. The `src=skill/trusted`
+label in final FASTA headers is kept for compatibility and documented as "automatic".
+
+**Also.** `--base` defaults in all curation scripts now point to the project root instead of a local
+Windows path; `run_candidates.sh` likewise.
+
+**Check.** On a copy of *Heloderma*: `triage_v2r.py --skip_hmm` gives identical rows in triage.tsv and
+inspect.tsv and identical FASTA outputs (only the header name changed); `curation_status.py` preserves
+every value of the existing log. Evolution steps 01, 02, 04c, 04d, 05, 06 give byte-identical outputs.
+
+---

@@ -19,10 +19,11 @@ Outputs -> triage/v2r_5prime_fixed.faa, triage/fix5_report.tsv
 Next:   promote_5prime.py adds the fixed proteins to the trusted set.
 """
 import argparse, csv, os, re, sys
+from pathlib import Path
 
 ap = argparse.ArgumentParser()
 ap.add_argument("species")
-ap.add_argument("--base", default="/mnt/c/Users/emili/Desktop/prakt_arbeit")
+ap.add_argument("--base", default=str(Path(__file__).resolve().parents[2]))   # project root
 ap.add_argument("--window", type=int, default=180, help="max upstream nt to search (multiple of 3)")
 ap.add_argument("--minlen", type=int, default=750)
 ap.add_argument("--maxlen", type=int, default=950)

@@ -13,7 +13,8 @@ Which genes:
 
 Which protein for each gene (first available):
   your IGV/Geneious extraction > 5'-fixed > triage PASS > Stage-1 output
-  In the header every non-manual protein is labelled src=skill/trusted.
+  In the header every non-manual protein is labelled src=skill/trusted. The name is
+  historical: it means "automatic" (triage PASS or 5'-fixed), no skill is involved.
 
 QC: excluded only if there is no protein or it has an internal stop.
 No M and length outside 400-1100 aa are recorded as flags, not excluded.
@@ -27,11 +28,12 @@ Usage:
   python finalize.py <Species> --sheet .../triage/curation_log.tsv --igv <extractions.faa>
 """
 import argparse, csv, glob, os, re
+from pathlib import Path
 from collections import Counter
 
 ap = argparse.ArgumentParser()
 ap.add_argument("species")
-ap.add_argument("--base", default="/mnt/c/Users/emili/Desktop/prakt_arbeit")
+ap.add_argument("--base", default=str(Path(__file__).resolve().parents[2]))   # project root
 ap.add_argument("--sheet", default=None)
 ap.add_argument("--igv", default=None, help="FASTA of your IGV-extracted proteins; headers carry cand number or locus_id")
 a = ap.parse_args()

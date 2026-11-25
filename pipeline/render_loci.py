@@ -3,8 +3,8 @@
 Per locus render for a v2r candidate set. The idea of this script is to find a reproduceable
 way of tackling a big set of v2r candidates. Mostly claude generated code based on the approach
 that a visual inspecion would follow. What would a script do if it follows what I would do by hand.
-This was implementated after getting different counts from implementing the gene-curation-skill
-on the same genome with the same prompt. 
+It replaced an LLM-based gene-curation skill, which gave different counts on the same genome
+with the same prompt. 
 
   1. Find the miniprot model by exact coordinates in mrna.bed  
 
@@ -47,6 +47,7 @@ import os
 import re
 import sys
 from collections import defaultdict
+from pathlib import Path
 
 # accessing the genome
 
@@ -288,7 +289,7 @@ def read_tsv(path: str) -> list[dict[str, str]]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("species")
-    ap.add_argument("--base", default="/mnt/c/Users/emili/Desktop/prakt_arbeit")
+    ap.add_argument("--base", default=str(Path(__file__).resolve().parents[2]))   # project root
     ap.add_argument("--tag", default=None, help="locus_id prefix, e.g. Rhilal")
     ap.add_argument("--cand_dir", default=None, help="override annotation/candidates/<Species>")
     ap.add_argument("--out_dir", default=None, help="override annotation/finals/<Species>")

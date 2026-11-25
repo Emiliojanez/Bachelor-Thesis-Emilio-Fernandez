@@ -9,7 +9,7 @@ set -euo pipefail
 SP="${1:?usage: run_candidates.sh <Genus_species>}"
 
 # ---- paths (EDIT THESE ONCE) ----
-ROOT="${ROOT:-/mnt/c/Users/emili/Desktop/prakt_arbeit}"
+ROOT="${ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"   # default: project root
 GENOMES="$ROOT/data/raw"
 QUERY="$ROOT/data/external/seeds/v2r_query_balanced.faa"
 HMMDIR="${HMMDIR:-$ROOT/data/external/hmm}"

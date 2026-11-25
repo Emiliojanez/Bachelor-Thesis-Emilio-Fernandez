@@ -10,6 +10,7 @@ Usage: python plot_final_counts_tree.py     ->    v2r_final_counts_horizontal.pn
 """
 import matplotlib
 import csv
+from pathlib import Path
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -25,7 +26,7 @@ TREE_ORDER = [
 
 FINAL = {}
 # final curated counts (intact, pseudogene, partial). Omit a species = still pending.
-with open("""/mnt/c/Users/emili/Desktop/prakt_arbeit/results/v2r_final_counts.tsv""", "r", newline="", encoding="utf-8") as f:
+with open(Path(__file__).resolve().parents[2] / "results" / "v2r_final_counts.tsv", "r", newline="", encoding="utf-8") as f:
     reader = csv.DictReader(f, delimiter="\t")
 
     for row in reader:

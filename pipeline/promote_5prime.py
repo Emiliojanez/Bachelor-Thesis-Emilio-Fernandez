@@ -13,7 +13,7 @@ decisions log records for every pipeline species from Rhinotyphlops to Liasis:
      so it leaves the manual worklist. Loci you already reviewed are never touched.
 
 The note "fix5_auto" is the marker that these calls are automatic, not human
-(reporting scripts such as tools/skill_reliability.py rely on it).
+(tools/render_reliability.py relies on it).
 
 Usage: python promote_5prime.py <Species> [--base PRAKT_ARBEIT]
 Then:  python curation_status.py <Species>   (refreshes todo.tsv / todo.gff)
@@ -24,6 +24,7 @@ import argparse
 import csv
 import os
 import sys
+from pathlib import Path
 
 
 def read_fasta(path: str) -> list[tuple[str, str]]:
@@ -43,7 +44,7 @@ def read_fasta(path: str) -> list[tuple[str, str]]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("species")
-    ap.add_argument("--base", default="/mnt/c/Users/emili/Desktop/prakt_arbeit")
+    ap.add_argument("--base", default=str(Path(__file__).resolve().parents[2]))   # project root
     a = ap.parse_args()
     tdir = f"{a.base}/annotation/finals/{a.species}/triage"
     clean, fixed, log = f"{tdir}/v2r_intact_clean.faa", f"{tdir}/v2r_5prime_fixed.faa", f"{tdir}/curation_log.tsv"

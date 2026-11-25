@@ -1,0 +1,18 @@
+TREE_COLORS
+SEPARATOR TAB
+DATA
+Eubmac_cand_238|Anocar_NC_085843.1_p10	range	#D6E8F5	Vmn2r1-like
+Eubmac_cand_6|Podmur_cand_9	range	#F4D6C6	B1
+Helsus_cand_206|Rhiflo_cand_172	range	#D8E9D1	B2
+Rhilal_cand_35|Helsus_cand_490	range	#E8D8F0	B3
+Rhilal_cand_127|Rhilal_cand_126	range	#F3E3A6	B4
+Helsus_cand_492|Helsus_cand_542	range	#C6E5E3	B5
+Eubmac_cand_362|Eubmac_cand_80	range	#F0D3DC	B6
+Eubmac_cand_232|Rhilal_cand_30	range	#D8D5F2	B7
+Eubmac_cand_297|Helsus_cand_907	range	#BBD9EE	A1
+Eubmac_cand_265|Eubmac_cand_470	range	#EBC9AD	A2
+Eubmac_cand_409|Podmur_cand_295	range	#C5DFB8	A3
+Croada_cand_761|Liaoli_cand_861	range	#E2C8E8	A4
+Eubmac_cand_335|Eubmac_cand_328	range	#F0D5A1	A5
+Rhiflo_cand_430_2|Eubmac_cand_151	range	#B8DEDA	A6
+Eubmac_cand_373|Rhilal_cand_764	range	#E8BFC9	A7

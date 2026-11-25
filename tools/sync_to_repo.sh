@@ -38,8 +38,9 @@ fi
 # 4. results
 mkdir -p "$REPO/results/figures"
 cp "$BENCH/results/v2r_final_counts.tsv" "$REPO/results/v2r_counts.tsv"
+cp "$BENCH/results/README.md" "$REPO/results/"                           # explains that these are curation-stage tables
 cp "$BENCH/v2r_candidate_summary.tsv" "$REPO/results/"
-[ -f "$BENCH/results/skill_reliability.tsv" ] && cp "$BENCH/results/skill_reliability.tsv" "$REPO/results/"
+[ -f "$BENCH/results/render_reliability.tsv" ] && cp "$BENCH/results/render_reliability.tsv" "$REPO/results/"
 cp "$BENCH/v2r_final_counts_horizontal.png" "$BENCH/v2r_candidate_counts.png" "$REPO/results/figures/"
 
 # 5. exploratory analyses

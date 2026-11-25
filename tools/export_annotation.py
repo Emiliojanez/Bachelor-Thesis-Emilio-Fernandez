@@ -13,7 +13,7 @@ Layout produced for every species:
       qc/         triage.tsv, finalize_report.tsv, curation_log.tsv, fix5_report.tsv, summary.txt
       cds/        manually extracted coding sequences (+ their translations)
       nonintact/  pseudogene / fragment calls (NOT used for comparisons)
-      work/       everything else: skill output batches, worklists, domain tables, redo runs
+      work/       everything else: render_loci.py output batches, worklists, domain tables, redo runs
 
 usage: export_annotation.py <bench_root> <out_dir> [--force]
 """
@@ -111,7 +111,7 @@ def route(rel: Path, src: Path, sp: str) -> str:
     if re.fullmatch(r"v2r_(pseudogenes_final|fragments)\.(faa|tsv)", name):
         return f"nonintact/{name.replace('_final', '')}"
     if "batch" in name:
-        return f"work/skill_output/{name}"
+        return f"work/render_output/{name}"
     return f"work/{rel}"
 
 

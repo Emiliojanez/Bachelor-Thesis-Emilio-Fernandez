@@ -41,15 +41,13 @@ Outputs  evolution/05_comparative/
 Requires numpy, scipy.
 
 Usage    python workflow/scripts/evo_05_comparative.py
-"""
-"""
+
 Phylogenetic covariane: How much two species are expected to resemble each other based on shared ancestry
 Blomberg's K + permutation: Do relatives resemble each other more than chance?
 Pagel's lambda (ML): Same question, scaling of the tree 
 PGLS: Does a trait predict repertoire size beyond shared ancestry?
 Grafen branch lengths: Does the result depend on TimeTree dates?
-"""
-"""
+
 References to cite: (Orientative, specifics have to be tied down to what actually is fundamental to the methods)
 Felsenstein 1985 (Am Nat 125:1);
 Grafen 1989 (Phil Trans R Soc B 326:119); 

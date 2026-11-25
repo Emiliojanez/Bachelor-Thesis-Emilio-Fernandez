@@ -18,11 +18,12 @@ by promote_5prime.py: automatic, not human.
 """
 
 import argparse, csv, os, random, sys
+from pathlib import Path
 from collections import Counter
 
 ap = argparse.ArgumentParser()
 ap.add_argument("species")
-ap.add_argument("--base", default="/mnt/c/Users/emili/Desktop/prakt_arbeit")
+ap.add_argument("--base", default=str(Path(__file__).resolve().parents[2]))   # project root
 ap.add_argument("--pass_sample", type=int, default=20)
 ap.add_argument("--fail_sample", type=int, default=15)
 ap.add_argument("--seed", type=int, default=1)
@@ -49,13 +50,13 @@ def write_tsv(p, rows, cols):
 tri = {r["locus_id"]: r for r in read_tsv(TRI)}
 
 LOG_COLS = ["locus_id", "scaffold", "start", "end", "strand", "model_id", "cands",
-            "tier", "skill_label", "reason", "lesion", "reviewed", "final_call", "notes"]
+            "tier", "render_label", "reason", "lesion", "reviewed", "final_call", "notes"]
 
 def log_row(r, tier):
     return {"locus_id": r["locus_id"], "scaffold": r.get("scaffold", ""),
             "start": r.get("start", ""), "end": r.get("end", ""), "strand": r.get("strand", ""),
             "model_id": r.get("model_id", ""), "cands": r.get("cands", ""),
-            "tier": tier, "skill_label": r.get("skill_label", ""),
+            "tier": tier, "render_label": r.get("render_label") or r.get("skill_label", ""),   # older triage tables: skill_label
             "reason": r.get("reason", ""), "lesion": r.get("lesion", ""),
             "reviewed": "N", "final_call": "", "notes": ""}
 
@@ -63,6 +64,9 @@ def log_row(r, tier):
 random.seed(args.seed)
 if os.path.exists(LOG):
     log = {r["locus_id"]: r for r in read_tsv(LOG)}
+    for r in log.values():                           # logs written before 26 Nov 2026 call the column skill_label
+        if "skill_label" in r and not r.get("render_label"):
+            r["render_label"] = r.pop("skill_label")
     for lid, r in log.items():                       # backfill cands for logs seeded before this column existed
         if not r.get("cands") and lid in tri:
             r["cands"] = tri[lid].get("cands", "")
