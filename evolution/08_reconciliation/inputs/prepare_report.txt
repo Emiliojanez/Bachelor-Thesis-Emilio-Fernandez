@@ -1,0 +1,10 @@
+gene tree: 5197 leaves in the class C tree, 4763 kept (final count)
+  removed   410  not in final count
+  removed    21  outgroup
+  removed     3  mouse reference
+nodes with >2 children (identical sequences) resolved with weak zero-length branches: 1
+kept per species: Helsus 827, Liaoli 563, Rhilal 514, Podmur 433, Croada 416, Rhiflo 403, Thaele 391, Corcil 389, Eubmac 348, Najnaj 248, Pogvit 151, Anocar 45, Furpar 35
+internal branches: 4761; with support < 0.9: 1674 (35%) -> these are the branches Notung may rearrange at threshold 0.9
+practice tree: lineage A6, 136 genes, clade written with 136 leaves
+species tree 'main' from species_timetree.nwk: ((Corcil,Eubmac)Gekkota,(((Rhilal,(Liaoli,(Croada,(Thaele,Najnaj)Thamnophis+Naja)Colubroidea)Alethinophidia)Serpentes,(((Furpar,Pogvit)Acrodonta,Anocar)Iguania,Helsus)Iguania+Anguimorpha)Toxicofera,(Podmur,Rhiflo)Lacertoidea)Unidentata)Squamata;
+species tree 'alt' from species_topology_alt.nwk: ((Corcil,Eubmac)Gekkota,((((Furpar,Pogvit)Acrodonta,Anocar)Iguania,(Helsus,(Rhilal,(Liaoli,(Croada,(Thaele,Najnaj)Thamnophis+Naja)Colubroidea)Alethinophidia)Serpentes)Anguimorpha+Serpentes)Toxicofera,(Podmur,Rhiflo)Lacertoidea)Unidentata)Squamata;

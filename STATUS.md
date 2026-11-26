@@ -10,6 +10,8 @@
 - Comparative tests: phylogenetic signal, foraging mode, tongue-flick rate.
 - Gene tree cut into 14 deep lineages; identity of every gene to its closest copy.
 - Figures: counts per species, tongue-flick rate, lineage heatmap, gene tree.
+- Reconciliation of the gene tree with the species tree (Notung 2.9): duplications and losses on every
+  branch, copies in every ancestor; three support thresholds and two species-tree arrangements.
 
 Results: [`evolution/RESULTS.md`](evolution/RESULTS.md).
 
@@ -24,16 +26,19 @@ Results: [`evolution/RESULTS.md`](evolution/RESULTS.md).
 | Table of published V2R counts for the same species | External check of the counts |
 | Search for the Vmn2r1-like gene in the five species where it was not found | A conserved single-copy gene should be in all 13 |
 | Lineage names on the gene-tree figure | So the figure can be read next to the heatmap |
+| Reference for the alternative species-tree arrangement used in the reconciliation | The sensitivity run needs a citation |
 
 ## Not planned
 
-- Gain and loss of genes along the species tree (gene-tree/species-tree reconciliation).
 - Tests for selection (dN/dS).
+- Probabilistic reconciliation (GeneRax, ALE), which would also account for uncertainty in the gene tree.
 
-Both are the natural next steps and are named as outlook in the thesis.
+Both are named as outlook in the thesis.
 
 ## Questions for review
 
 1. Is the framing right: reliable counts first, ecology as an exploratory second part?
 2. Is the tongue-flick result worth presenting, given seven to ten species and its sensitivity to single species?
 3. Should the five-exon genes count as intact if their first exon cannot be found?
+4. Is the reconciliation the right centre for the evolutionary part (loss at the base of Iguania,
+   expansions after the families split), with the trait tests as context?

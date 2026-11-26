@@ -1,0 +1,6 @@
+run reconcile_alt: tree /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_alt/v2r_final.nwk.reconciled
+species tree: alt
+tip copies equal the genes per species in the tree and the final counts (evo_05): OK
+copies_end = copies_start + duplications - losses on every branch: OK
+total: 3944 duplications, 1409 losses, D/L score 7325
+Notung's numbers in reconcile_alt: {'D': 3944.0, 'L': 1409.0, 'score': 7325.0} -> agree: yes

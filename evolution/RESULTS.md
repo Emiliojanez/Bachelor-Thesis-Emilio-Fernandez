@@ -11,6 +11,9 @@
   taken into account; species that tongue-flick more do have more V2Rs (exploratory, 7–10 species).
 - Large repertoires grew by separate expansions in snakes, *Heloderma*, lacertoids and geckos on top of
   old lineages that all species share. The small iguanian repertoires are small in different ways.
+- Reconciling the gene tree with the species tree: the squamate ancestor had about 72 intact V2Rs.
+  Iguania lost more than half of its genes on the branch at its base; snakes started with no more genes
+  than their ancestors and expanded later. Most duplications happened after the families in the dataset split.
 
 ---
 
@@ -131,6 +134,74 @@ Tables: [`06_lineages/`](06_lineages/), [`04_gene_tree/paralog_identity_by_speci
 
 ---
 
+## 5. When were genes gained and lost?
+
+![Duplications and losses on the species tree](08_reconciliation/figures/dl_tree_rearr090_main.png)
+
+*Species tree (branching order only). On each branch: V2R duplications (+) and losses (−) booked on that
+branch. Boxes: number of V2R copies in the ancestor. Right: final count and baseline tongue-flick rate.*
+
+The gene tree was reconciled with the species tree in Notung 2.9: every gene-tree node is read as a
+speciation or a duplication, and a species missing below a node as a loss. Before counting, Notung was
+allowed to move weakly supported branches (support below 0.9) to where they give fewer events; strong
+branches stay. The counts come from the 4,763 final-count genes. Notung's own totals and the counts in
+`evo_08c` agree in every run.
+
+**How robust is it?**
+
+| Run | Duplications | Losses | Copies in the squamate ancestor |
+|---|---:|---:|---:|
+| no rearrangement | 3,936 | 1,382 | 97 |
+| rearranged, support < 0.8 | 3,855 | 1,047 | 73 |
+| **rearranged, support < 0.9 (main)** | **3,822** | **916** | **72** |
+| rearranged, support < 0.95 | 3,775 | 793 | 72 |
+| main, other arrangement of Iguania, Anguimorpha, snakes | 3,822 | 917 | 71 |
+
+- The arrangement of Iguania, Anguimorpha and snakes changes almost nothing (D/L score 6,649 vs 6,650).
+- Duplications hardly depend on the threshold (−4 % from no rearrangement to 0.95). Losses do (−43 %):
+  many losses in the unrearranged tree were caused by misplaced genes. Duplications are the solid result;
+  losses are upper bounds.
+
+**What it shows**
+
+- **The squamate ancestor had about 72 intact V2Rs** (71–73 in all rearranged runs; a minimum, because
+  genes lost in all 13 lineages leave no trace). All seven A lineages, B1, B6, B7, the Vmn2r1-like gene
+  and the basal group were already present; B2, B3, B4 and B5 arose later. The 27 duplications on the root
+  that join several deep lineages say that the deep lineages split before the squamate ancestor.
+- **Iguania lost genes at its base.** The branch to the iguanian ancestor carries 1 duplication and
+  81 losses (73–93 across thresholds): from 144 copies to 64. The losses are spread over the old lineages
+  (A7, A4, A5, A1 most), not one lineage. Afterwards *Anolis* (−32) and *Furcifer* (−35) lost more,
+  while *Pogona* gained again (+105). This is the clearest single event in the data, and it falls on
+  the branch leading to the visual sit-and-wait iguanians.
+- **Snakes did not start large.** The snake stem gains fewer genes than it loses (+54/−70): the snake
+  ancestor had about 137 copies, fewer than the toxicoferan ancestor (153). Snake repertoires grew later,
+  on the inner snake branches (Alethinophidia +75, Colubroidea +135) and in each species. The
+  snake-specific lineage B4 grows on the snake stem and on both inner snake branches (14, 18 and 52
+  duplications).
+- **Most duplications fall on the branch leading to a single species** (84 % in the main run; *Heloderma*
+  +706, *Rhinotyphlops* +431, *Liasis* +393, *Correlophus* +317). With one species per family these
+  branches are 50–160 million years long, so this means "after this lineage split from the others in the
+  dataset", not "recent". *Heloderma*'s gains sit mainly in its own lineage B5 (118) and in B7, B2 and A4.
+- Lacertoidea (+86/−38) and Gekkota (+65/−11) each gained moderately on their stem branches.
+
+**How far this goes**
+
+- Losses include real deletions, genes that became pseudogenes (only intact genes are counted) and genes
+  the annotation missed. *Naja naja* is a minimum count; its losses (−92) are not interpreted.
+- Gene conversion between neighbouring copies in a tandem array can make old duplicates look young, which
+  shifts duplications towards the tips.
+- Events on deep branches depend on the order of the deep lineages, which the gene tree mostly does not resolve.
+- No test is run against tongue-flick rate here: large gains occur in species with high rates
+  (*Heloderma*, *Liasis*) and with low ones (*Correlophus*, *Pogona*). The pattern is one clear loss
+  at the base of Iguania and several separate expansions.
+
+Sensitivity of every branch: [`08_reconciliation/figures/dl_sensitivity.png`](08_reconciliation/figures/dl_sensitivity.png).
+Tables: [`08_reconciliation/results/runs_overview.tsv`](08_reconciliation/results/runs_overview.tsv),
+[`08_reconciliation/results/rearr090_main/events_by_branch.tsv`](08_reconciliation/results/rearr090_main/events_by_branch.tsv),
+`events_by_branch_and_lineage.tsv` and `copies_by_node_and_lineage.tsv` in the same folder.
+
+---
+
 ## Open checks
 
 1. 809 genes have five exons and lack the first one. Five-exon structures are biologically plausible and
@@ -141,3 +212,5 @@ Tables: [`06_lineages/`](06_lineages/), [`04_gene_tree/paralog_identity_by_speci
 5. The Vmn2r1-like gene was found in 8 of 13 species; the other five need a search.
 6. The comparative statistics are self-written; two of them should be re-run with an R package
    (`phylolm` or `caper`, `phytools`) as a cross-check.
+7. Reconciliation: a published reference for the alternative species-tree arrangement
+   (`config/species_topology_alt.nwk`); a check that the main branches stay the same on dataset v2.

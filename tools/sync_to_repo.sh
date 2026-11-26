@@ -23,7 +23,8 @@ rsync -a --delete "$EXPORT/" "$REPO/annotation/"
 mkdir -p "$REPO/pipeline" "$REPO/tools"
 rsync -a --delete --exclude='__pycache__/' --exclude='.gitkeep' --exclude='extract_v2rs.sh' \
       "$BENCH/workflow/scripts/" "$REPO/pipeline/"
-rsync -a --delete --exclude='__pycache__/' "$BENCH/tools/" "$REPO/tools/"
+# tools/notung/ holds the Notung program (third-party, downloaded separately): never copied
+rsync -a --delete --exclude='__pycache__/' --exclude='notung/' "$BENCH/tools/" "$REPO/tools/"
 
 # 3. query set and species metadata
 mkdir -p "$REPO/data/query" "$REPO/docs"
@@ -61,11 +62,12 @@ cp "$BENCH"/papers/*.md "$REPO/docs/literature/"
 
 # 7. evolution: dataset, quality checks, gene tree, tests, lineages
 #    left out: raw miniprot output, the big alignment and tool logs (all can be regenerated),
-#    single-species trial tables, the placeholder species tree
+#    single-species trial tables, the placeholder species tree, the reconciliation practice runs
 rsync -a --delete \
       --exclude='03_locus_check/miniprot/' --exclude='locus_*.*_*.tsv' \
       --exclude='04_gene_tree/tree_input.*' --exclude='04_gene_tree/*.log' \
       --exclude='config/species_tree_provisional.nwk' --exclude='__pycache__/' \
+      --exclude='08_reconciliation/notung/practice_*/' --exclude='08_reconciliation/results/practice_*/' \
       "$BENCH/evolution/" "$REPO/evolution/"
 
 # 8. conda environments

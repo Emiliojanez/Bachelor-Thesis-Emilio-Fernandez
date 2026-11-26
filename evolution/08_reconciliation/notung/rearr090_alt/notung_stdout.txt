@@ -1,0 +1,17 @@
+| Reading gene tree file /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/inputs/v2r_final.nwk
+| Reading species tree file /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/inputs/species_alt.nwk
+| 	Costs:   --costdup 1.5, --costloss 1.0
+| 
+| Reconciling v2r_final.nwk with species_alt.nwk
+| Rearranging gene tree
+|  With --threshold 0.9
+|  1 optimal histories found, reporting up to 1 of them.  Use --maxtrees option to output more.
+| Saving /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/rearr090_alt/v2r_final.nwk.rearrange.0
+|  Has 3822 duplications and 917 losses, Event Score is 6650.0
+| Saving event statistics to /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/rearr090_alt/v2r_final.nwk.rearrange.0.events.txt
+| Saving tree statistics to /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/rearr090_alt/v2r_final.nwk.rearrange.0.stats.txt
+During rerooting, we found that one branch has multiple bootstrap values. This happens when two branches of an internal have differing values. Notung will pick the higher value and proceed.| This branch has two conflicting bootstrap values: 0.99 and 1.0. Notung will use the higher value.
+| Saving parsable statistics to /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/rearr090_alt/v2r_final.nwk.rearrange.0.parsable.txt
+During rerooting, we found that one branch has multiple bootstrap values. This happens when two branches of an internal have differing values. Notung will pick the higher value and proceed.| This branch has two conflicting bootstrap values: 0.99 and 1.0. Notung will use the higher value.
+| 
+| Writing log to file /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/rearr090_alt/v2r_final.nwk.rearrange.ntglog

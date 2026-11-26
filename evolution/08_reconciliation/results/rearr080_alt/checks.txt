@@ -1,0 +1,6 @@
+run rearr080_alt: tree /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/rearr080_alt/v2r_final.nwk.rearrange.0
+species tree: alt
+tip copies equal the genes per species in the tree and the final counts (evo_05): OK
+copies_end = copies_start + duplications - losses on every branch: OK
+total: 3857 duplications, 1053 losses, D/L score 6838.5
+Notung's numbers in rearr080_alt: {'D': 3857.0, 'L': 1053.0, 'score': 6838.5} -> agree: yes

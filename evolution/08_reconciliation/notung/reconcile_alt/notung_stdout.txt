@@ -1,0 +1,14 @@
+| Reading gene tree file /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/inputs/v2r_final.nwk
+| Reading species tree file /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/inputs/species_alt.nwk
+| 	Costs:   --costdup 1.5, --costloss 1.0
+| 
+| Reconciling v2r_final.nwk with species_alt.nwk
+| Saving /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_alt/v2r_final.nwk.reconciled
+| Saving event statistics to /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_alt/v2r_final.nwk.reconciled.events.txt
+| Saving tree statistics to /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_alt/v2r_final.nwk.reconciled.stats.txt
+During rerooting, we found that one branch has multiple bootstrap values. This happens when two branches of an internal have differing values. Notung will pick the higher value and proceed.| This branch has two conflicting bootstrap values: 0.173447 and 0.825867. Notung will use the higher value.
+| Saving parsable statistics to /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_alt/v2r_final.nwk.reconciled.parsable.txt
+During rerooting, we found that one branch has multiple bootstrap values. This happens when two branches of an internal have differing values. Notung will pick the higher value and proceed.| This branch has two conflicting bootstrap values: 0.173447 and 0.825867. Notung will use the higher value.
+| ======================================================
+| 
+| Writing log to file /mnt/c/Users/emili/Desktop/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_alt/v2r_final.nwk.reconciled.ntglog

@@ -1,0 +1,44 @@
+Statistics for: v2r_final.nwk
+
+Reconciliation Information
+- Duplications: 3855
+- Co-Divergences: 0
+- Transfers: 0
+- Losses: 1047
+- Number of Temporally Feasible Optimal Solutions: N/A
+
+
+Tree Without Losses
+- Total nodes: 9525
+- Internal nodes: 4762
+- Leaf nodes: 4763
+- Polytomies: 0
+- Size of largest polytomy: 0
+- Height: 51
+
+Tree With Losses
+- Total nodes: 11619
+- Internal nodes: 5809
+- Leaf nodes: 5810
+- Size of largest polytomy: 0
+- Height: 53
+
+Edge weight range: [0.0, 1.0]
+
+
+This gene tree is reconciled.
+ - In GUI mode, the pruned species tree can be viewed
+   by clicking "Show Species Tree" in the
+   Reconcile Panel.
+ - From the command line, the pruned species tree can
+   be saved with the option --stpruned.
+
+Statistics for: species_main.nwk
+
+- Total nodes: 25
+- Internal nodes: 12
+- Leaf nodes: 13
+- Polytomies: 0
+- Size of largest polytomy: 0
+- Height: 7
+

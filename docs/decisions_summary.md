@@ -39,3 +39,4 @@ One line each: what was decided and why. The full reasoning, alternatives and da
 | 2026-11-15 | 14 lineages (support ≥ 0.95, ≥ 100 proteins) | Enough detail for one readable figure |
 | 2026-11-26 | Length window 700–950 aa justified by the data (1st–99th percentile of complete proteins: 745–921 aa) | The earlier justification ("as in finalize.py") was wrong |
 | 2026-11-26 | Figures from scripts (`evo_07`), gene-tree figure exported from iTOL | Reproducible figures; the tree view needs iTOL |
+| 2026-11-26 | Gene gains and losses per branch by reconciliation (Notung 2.9, rearranging branches with support < 0.9) | Places the expansions and losses on the species tree; keeps the existing gene tree, feasible on the laptop; checked at 0.8/0.95 and on a second species-tree arrangement |

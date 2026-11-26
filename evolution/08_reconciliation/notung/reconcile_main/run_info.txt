@@ -1,0 +1,9 @@
+run: reconcile_main
+task: reconcile 
+gene tree: /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/inputs/v2r_final.nwk
+species tree: /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/inputs/species_main.nwk
+notung jar: /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/tools/notung/Notung-2.9.1.5.jar  md5 c648ada4e5532787439b1c217d2a3751
+java: openjdk version "11.0.33" 2026-10-20
+command: java -Xmx2g -jar /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/tools/notung/Notung-2.9.1.5.jar -g /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/inputs/v2r_final.nwk -s /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/inputs/species_main.nwk --reconcile --speciestag postfix --treeoutput newick --nolosses --parsable --events --treestats --log --outputdir /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_main
+start: 2026-11-26T00:55:38+00:00
+end: 2026-11-26T00:57:19+00:00

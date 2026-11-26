@@ -1,0 +1,26 @@
+branch	parent	tip	duplications	losses	copies_start	copies_end	net_change
+Squamata		0	71	0	1	72	71
+Unidentata	Squamata	0	87	5	72	154	82
+Lacertoidea	Unidentata	0	86	38	154	202	48
+Rhiflo	Lacertoidea	1	224	23	202	403	201
+Podmur	Lacertoidea	1	289	58	202	433	231
+Toxicofera	Unidentata	0	15	16	154	153	-1
+Iguania+Anguimorpha	Toxicofera	0	6	15	153	144	-9
+Helsus	Iguania+Anguimorpha	1	706	23	144	827	683
+Iguania	Iguania+Anguimorpha	0	1	81	144	64	-80
+Anocar	Iguania	1	13	32	64	45	-19
+Acrodonta	Iguania	0	1	16	64	49	-15
+Pogvit	Acrodonta	1	105	3	49	151	102
+Furpar	Acrodonta	1	21	35	49	35	-14
+Serpentes	Toxicofera	0	54	70	153	137	-16
+Alethinophidia	Serpentes	0	75	16	137	196	59
+Colubroidea	Alethinophidia	0	135	47	196	284	88
+Thamnophis+Naja	Colubroidea	0	28	37	284	275	-9
+Najnaj	Thamnophis+Naja	1	65	92	275	248	-27
+Thaele	Thamnophis+Naja	1	195	79	275	391	116
+Croada	Colubroidea	1	212	80	284	416	132
+Liaoli	Alethinophidia	1	393	26	196	563	367
+Rhilal	Serpentes	1	431	54	137	514	377
+Gekkota	Squamata	0	65	11	72	126	54
+Eubmac	Gekkota	1	227	5	126	348	222
+Corcil	Gekkota	1	317	54	126	389	263

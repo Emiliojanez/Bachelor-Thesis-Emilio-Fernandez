@@ -1,0 +1,11 @@
+run	species_tree	tree_file	duplications	losses	dl_score	copies_in_squamate_ancestor	agrees_with_notung
+baseline_main	main	inputs/v2r_final.nwk	3936	1382	7286.0	97	yes
+baseline_alt	alt	inputs/v2r_final.nwk	3944	1409	7325.0	97	yes
+rearr080_alt	alt	notung/rearr080_alt/v2r_final.nwk.rearrange.0	3857	1053	6838.5	73	yes
+rearr080_main	main	notung/rearr080_main/v2r_final.nwk.rearrange.0	3855	1047	6829.5	73	yes
+rearr090_alt	alt	notung/rearr090_alt/v2r_final.nwk.rearrange.0	3822	917	6650.0	71	yes
+rearr090_main	main	notung/rearr090_main/v2r_final.nwk.rearrange.0	3822	916	6649.0	72	yes
+rearr095_alt	alt	notung/rearr095_alt/v2r_final.nwk.rearrange.0	3773	791	6450.5	71	yes
+rearr095_main	main	notung/rearr095_main/v2r_final.nwk.rearrange.0	3775	793	6455.5	72	yes
+reconcile_alt	alt	notung/reconcile_alt/v2r_final.nwk.reconciled	3944	1409	7325.0	97	yes
+reconcile_main	main	notung/reconcile_main/v2r_final.nwk.reconciled	3936	1382	7286.0	97	yes

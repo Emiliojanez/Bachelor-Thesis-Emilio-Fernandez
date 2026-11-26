@@ -1,0 +1,15 @@
+Picked up JAVA_TOOL_OPTIONS: -javaagent:/usr/local/lib/node_modules_global/lib/node_modules/@anthropic-ai/sandbox-runtime/vendor/java-proxy-agent/srt-proxy-agent.jar
+| Reading gene tree file /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/inputs/v2r_final.nwk
+| Reading species tree file /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/inputs/species_main.nwk
+| 	Costs:   --costdup 1.5, --costloss 1.0
+| 
+| Reconciling v2r_final.nwk with species_main.nwk
+| Saving /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_main/v2r_final.nwk.reconciled
+| Saving event statistics to /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_main/v2r_final.nwk.reconciled.events.txt
+| Saving tree statistics to /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_main/v2r_final.nwk.reconciled.stats.txt
+During rerooting, we found that one branch has multiple bootstrap values. This happens when two branches of an internal have differing values. Notung will pick the higher value and proceed.| This branch has two conflicting bootstrap values: 0.173447 and 0.825867. Notung will use the higher value.
+| Saving parsable statistics to /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_main/v2r_final.nwk.reconciled.parsable.txt
+During rerooting, we found that one branch has multiple bootstrap values. This happens when two branches of an internal have differing values. Notung will pick the higher value and proceed.| This branch has two conflicting bootstrap values: 0.173447 and 0.825867. Notung will use the higher value.
+| ======================================================
+| 
+| Writing log to file /sessions/rcw-018pz8mxnrmtwfmbk82g53z3/mnt/prakt_arbeit/evolution/08_reconciliation/notung/reconcile_main/v2r_final.nwk.reconciled.ntglog

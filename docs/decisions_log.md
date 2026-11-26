@@ -2191,3 +2191,67 @@ inspect.tsv and identical FASTA outputs (only the header name changed); `curatio
 every value of the existing log. Evolution steps 01, 02, 04c, 04d, 05, 06 give byte-identical outputs.
 
 ---
+
+## 2026-11-26 — Gene duplications and losses per branch: reconciliation with Notung (step 08)
+
+**Question.** The lineage heatmap shows *where* the V2R genes of each species sit in the gene tree, but
+not *when* they were gained or lost. Reconciling the gene tree with the species tree places every
+duplication and loss on a branch of the species tree and gives the number of V2R copies in each ancestor.
+This turns "separate expansions on top of a shared ancestral set" from a reading of the heatmap into
+numbers per branch.
+
+**Method.** Parsimony reconciliation with Notung 2.9 (Chen, Durand & Farach-Colton 2000; rearrangement:
+Durand, Halldórsson & Vernot 2006). Notung keeps the existing gene tree (step 04b) and only moves branches
+whose support is below a threshold to where they give fewer duplications and losses; well-supported
+branches stay. Costs are Notung's defaults (duplication 1.5, loss 1.0), not tuned.
+
+**Alternatives considered.** GeneRax and ALE are probabilistic and more rigorous, but they re-infer or
+sample the gene tree for ~4,800 sequences, which is too heavy for the 16 GB laptop and the time left.
+A count-only method (Wagner parsimony in Count, CAFE5) on the lineage table would ignore the gene-tree
+structure inside each lineage. Notung is the standard choice at this scale.
+
+**Settings.**
+- Input: the rooted class C tree, pruned to the 4,763 final-count proteins (outgroups and mouse references
+  removed). The root of the pruned tree is the base of the V2R family (Vmn2r1-like on one side). One
+  three-way node (identical *Eublepharis* sequences) was split with weak zero-length branches.
+- Leaves renamed `g00001_Eubmac` (Notung postfix species tag); `inputs/id_map.tsv` maps back.
+- Species trees: TimeTree topology (main) and the alternative arrangement of Iguania, Anguimorpha and snakes
+  (`config/species_topology_alt.nwk`, sensitivity). Reference for the alternative still to be added.
+- Runs: plain reconciliation (baseline) and rearrangement at support 0.8, 0.9 (main result) and 0.95,
+  each on both species trees.
+- Events are counted by `evo_08c` with LCA mapping on the trees Notung writes, not parsed from Notung's
+  report files; totals are compared with Notung's own numbers. Bookkeeping check on every branch:
+  copies at the end = copies at the start + duplications − losses.
+- *Naja naja* stays in (helps place snake events); its losses are not interpreted (lower-bound count).
+
+**Interpretation limits.** Losses include pseudogenisation and annotation misses ("losses of intact
+copies"). Gene conversion in tandem arrays can make old duplicates look recent. Deep events depend on the
+poorly resolved order of the deep lineages. Duplications on the root branch happened in the squamate
+ancestor or before it.
+
+**First result (baseline, no rearrangement, overestimates events).** 3,936 duplications, 1,382 losses;
+97 copies in the squamate ancestor. Rearranged runs pending (Notung must be installed locally).
+
+---
+
+## 2026-11-26 — Reconciliation (step 08): runs done, results
+
+Follows the entry "Gene duplications and losses per branch: reconciliation with Notung (step 08)" above.
+
+**Software.** Notung 2.9.1.5 (`tools/notung/Notung-2.9.1.5.jar`, md5 c648ada4e5532787439b1c217d2a3751),
+OpenJDK 21. Notung 2.9 has no `--info` option (listed in older manuals); totals are written with `--parsable`.
+Notung exits with status 0 even when it stops on an error, so `evo_08b` judges a run by the files it wrote.
+
+**Runs.** Practice (lineage A6), reconcile_main/alt, rearr080/090/095 on main and alt. All eight full runs
+together took about 10 minutes. In every run the totals counted by `evo_08c` equal Notung's own totals
+(`results/runs_overview.tsv`, column agrees_with_notung); tip copies equal the final counts; the bookkeeping
+check holds on every branch.
+
+**Result.** Main run (rearr090_main): 3,822 duplications, 916 losses, D/L score 6,649; 72 copies in the
+squamate ancestor (71–73 in all rearranged runs). Duplications change little with the threshold
+(3,936 without rearrangement, 3,775 at 0.95); losses change a lot (1,382 → 793), so losses are read as upper
+bounds. The alternative species-tree arrangement changes the score by 1. Robust branch results: loss at the
+base of Iguania (+1/−81; −73 to −93), snake stem without net gain (+54/−70), most duplications (84 %) on
+branches leading to single species. Written up in `evolution/RESULTS.md` section 5.
+
+---
